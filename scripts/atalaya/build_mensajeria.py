@@ -238,7 +238,7 @@ def main():
         seg = subs or (hist[-1]["n"] if hist else c.get("seguidores"))
         rec = [m for m in ms if m["f"] >= corte]
         pd = Counter(m["f"][:10] for m in rec)
-        dias = max(1, (ahora.date() - datetime.fromisoformat(rec[0]["f"]).date()).days + 1) if rec else 1
+        dias = max(1, (ahora.date() - datetime.fromisoformat(rec[0]["f"][:10]).date()).days + 1) if rec else 1
         dias = min(dias, VENTANA_DIAS)
         vs = [m["v"] for m in rec if m["v"]]
         fm = Counter(f for m in rec for f in m["fmt"])

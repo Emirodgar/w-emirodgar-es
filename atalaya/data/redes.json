@@ -1,0 +1,1978 @@
+{
+ "actualizado": "2026-11-28T21:02:07+00:00",
+ "ventana_dias": 30,
+ "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
+ "canales": [
+  {
+   "partido": "Sumar",
+   "plataforma": "youtube",
+   "handle": "sumar_oficial",
+   "url": "https://www.youtube.com/channel/UCEg-oyYjgbOL0NG5qjtuRFA",
+   "nombre": "Sumar",
+   "origen": "enlazado_web",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2026-07-27",
+   "ultimo": "2026-10-17",
+   "ventana": {
+    "dias": 1,
+    "mensajes": 0,
+    "por_dia": 0.0,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {},
+    "reenviados": 0,
+    "serie": []
+   },
+   "ultimos": [
+    {
+     "f": "2026-10-17T12:02:32+00:00",
+     "t": "Es la hora del Frente Amplio",
+     "u": "https://www.youtube.com/watch?v=KDvfiCLaH5U",
+     "v": 10882,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-10-06T00:56:58+00:00",
+     "t": "Rueda de prensa de Verónica Barbero, Mónica García, Ernest Urtasun y Antonio Maíllo. 5 de octubre",
+     "u": "https://www.youtube.com/watch?v=-HwPtBoGEKA",
+     "v": 3179,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-10-02T12:05:55+00:00",
+     "t": "Bustinduy defensa Decreto Maricarmen.| 02.10.2026",
+     "u": "https://www.youtube.com/watch?v=VAoMZD2dSO8",
+     "v": 27364,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-09-22T16:33:31+00:00",
+     "t": "La transformación del sistema de cuidados es ya una realidad. | Pablo Bustinduy",
+     "u": "https://www.youtube.com/watch?v=waNHQs-tByA",
+     "v": 545,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-09-21T11:02:30+00:00",
+     "t": "Ernest Urtasun comparece en la rueda de prensa conjunta del 21 de septiembre de 2026",
+     "u": "https://www.youtube.com/watch?v=17kFJjmz8Hs",
+     "v": 573,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "Junts",
+   "plataforma": "youtube",
+   "handle": "junts",
+   "url": "https://www.youtube.com/channel/UCG6dZxszooC9hpNRr1-LlJw",
+   "nombre": "Junts per Catalunya",
+   "origen": "enlazado_web",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2026-11-16",
+   "ultimo": "2026-11-28",
+   "ventana": {
+    "dias": 13,
+    "mensajes": 15,
+    "por_dia": 1.2,
+    "vistas_total": 41239,
+    "vistas_mediana": 1758,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {
+     "vídeo": 15
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-16",
+      "n": 1
+     },
+     {
+      "f": "2026-11-17",
+      "n": 1
+     },
+     {
+      "f": "2026-11-18",
+      "n": 1
+     },
+     {
+      "f": "2026-11-19",
+      "n": 1
+     },
+     {
+      "f": "2026-11-20",
+      "n": 1
+     },
+     {
+      "f": "2026-11-21",
+      "n": 1
+     },
+     {
+      "f": "2026-11-22",
+      "n": 5
+     },
+     {
+      "f": "2026-11-24",
+      "n": 1
+     },
+     {
+      "f": "2026-11-25",
+      "n": 1
+     },
+     {
+      "f": "2026-11-27",
+      "n": 1
+     },
+     {
+      "f": "2026-11-28",
+      "n": 1
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-28T08:40:58+00:00",
+     "t": "Acte Final de Campanya a Barcelona · 27.11.2026",
+     "u": "https://www.youtube.com/watch?v=pfPDdBTcyL0",
+     "v": 2917,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T08:00:47+00:00",
+     "t": "🎙 Acte final de campanya a Tarragona - 26.11.2026",
+     "u": "https://www.youtube.com/watch?v=NDwugclVG-M",
+     "v": 1758,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-25T08:43:04+00:00",
+     "t": "🎙 Acte final de campanya a Girona - 24.11.2026",
+     "u": "https://www.youtube.com/watch?v=80Po-DqgF6w",
+     "v": 3080,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-24T03:49:02+00:00",
+     "t": "🎙 Roda de premsa - 23.11.2026",
+     "u": "https://www.youtube.com/watch?v=7whLC2IOre4",
+     "v": 1447,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-22T14:31:20+00:00",
+     "t": "Intervenció del president Carles Puigdemont · 22.11.26",
+     "u": "https://www.youtube.com/watch?v=R3JexViL-_c",
+     "v": 6469,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "EH Bildu",
+   "plataforma": "youtube",
+   "handle": "ehbildu",
+   "url": "https://www.youtube.com/channel/UCbL7d4Gubav2tnardHApS7Q",
+   "nombre": "Euskal Herria Bildu",
+   "origen": "enlazado_web",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2026-11-26",
+   "ultimo": "2026-11-27",
+   "ventana": {
+    "dias": 3,
+    "mensajes": 15,
+    "por_dia": 5.0,
+    "vistas_total": 23175,
+    "vistas_mediana": 739,
+    "vistas_por_seguidor": null,
+    "temas": {
+     "empleo": 1
+    },
+    "con_tema": 1,
+    "formatos": {
+     "vídeo": 15
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-26",
+      "n": 9
+     },
+     {
+      "f": "2026-11-27",
+      "n": 6
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-27T22:46:01+00:00",
+     "t": "POSIBLE EGIN | Igandean mobilizazio herritar orokorra",
+     "u": "https://www.youtube.com/watch?v=fWM603rxjmA",
+     "v": 508,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T14:38:22+00:00",
+     "t": "Bi boto paper, bi gutun azal, indar bikoitza",
+     "u": "https://www.youtube.com/watch?v=CHIyoLalOqA",
+     "v": 334,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T12:43:43+00:00",
+     "t": "Elkarrizketa | MIKEL OTEIZA Euskalerria Irratian",
+     "u": "https://www.youtube.com/watch?v=a8e8C7Ld18A",
+     "v": 497,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T08:47:17+00:00",
+     "t": "¡El viento sopla a favor y tenemos hambre de victoria!",
+     "u": "https://www.youtube.com/watch?v=VZA8ZX7FH0E",
+     "v": 659,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T08:37:05+00:00",
+     "t": "Solo hay una única comunidad nacional popular de trabajadores y trabajadoras",
+     "u": "https://www.youtube.com/watch?v=EwK6twWIL7U",
+     "v": 6939,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "PNV",
+   "plataforma": "youtube",
+   "handle": "eaj-pnv",
+   "url": "https://www.youtube.com/channel/UCMv59ay_eYWNTNPLpFJSBYw",
+   "nombre": "EAJ PNV",
+   "origen": "enlazado_web",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2026-11-26",
+   "ultimo": "2026-11-28",
+   "ventana": {
+    "dias": 3,
+    "mensajes": 15,
+    "por_dia": 5.0,
+    "vistas_total": 4358,
+    "vistas_mediana": 141,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {
+     "vídeo": 15
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-26",
+      "n": 1
+     },
+     {
+      "f": "2026-11-27",
+      "n": 13
+     },
+     {
+      "f": "2026-11-28",
+      "n": 1
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-28T07:58:48+00:00",
+     "t": "Bilbao - Mitina",
+     "u": "https://www.youtube.com/watch?v=D7U8sg-ZYjk",
+     "v": 1442,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:26:41+00:00",
+     "t": "Idoia Sagastizabal - Bilbo - Etxe bat, sei letra",
+     "u": "https://www.youtube.com/watch?v=Y1XHxD6cQ6k",
+     "v": 92,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:23:02+00:00",
+     "t": "Donostia - Ekitaldi politikoa",
+     "u": "https://www.youtube.com/watch?v=VizD6teoZFQ",
+     "v": 148,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:23:02+00:00",
+     "t": "Gorka Urtaran - Bilbo - Porque ayer lo hiciste, confía en EAJ-PNV",
+     "u": "https://www.youtube.com/watch?v=QAVc8pR_pow",
+     "v": 54,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:19:53+00:00",
+     "t": "Maribel Vaquero - Bilbo - Bertsoa",
+     "u": "https://www.youtube.com/watch?v=kVr3SD3oJWQ",
+     "v": 74,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "BNG",
+   "plataforma": "youtube",
+   "handle": "telebng",
+   "url": "https://www.youtube.com/channel/UClwhV8zFxorQ6jFnYWIG1dg",
+   "nombre": "BNG - Bloque Nacionalista Galego",
+   "origen": "enlazado_web",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2026-11-26",
+   "ultimo": "2026-11-28",
+   "ventana": {
+    "dias": 3,
+    "mensajes": 15,
+    "por_dia": 5.0,
+    "vistas_total": 20827,
+    "vistas_mediana": 1510,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {
+     "vídeo": 15
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-26",
+      "n": 2
+     },
+     {
+      "f": "2026-11-27",
+      "n": 12
+     },
+     {
+      "f": "2026-11-28",
+      "n": 1
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-28T09:17:14+00:00",
+     "t": "XERAIS 2026. Retransmisión do peche de campaña electoral",
+     "u": "https://www.youtube.com/watch?v=FDxT10Rsv3M",
+     "v": 2690,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:45:21+00:00",
+     "t": "FIN DUNHA GRAN CAMPAÑA",
+     "u": "https://www.youtube.com/watch?v=XVnkPwkdg0Q",
+     "v": 1510,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:30:19+00:00",
+     "t": "Deixámosche a última mensaxe desta campaña electoral da nosa portavoz nacional, Ana Pontón.",
+     "u": "https://www.youtube.com/watch?v=AkTotg9wJMs",
+     "v": 1899,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:14:34+00:00",
+     "t": "A ti, que estas dubidando, pídoche que confíes en min. O #29N imos facer historia! #EnGalizaBNG",
+     "u": "https://www.youtube.com/watch?v=7v1Yb4sDtFQ",
+     "v": 1502,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T21:13:32+00:00",
+     "t": "Deixámosche a última mensaxe desta campaña electoral de Olalla Rodil",
+     "u": "https://www.youtube.com/watch?v=a_SGXaYUnhA",
+     "v": 1987,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "CC",
+   "plataforma": "youtube",
+   "handle": "coalicioncanaria",
+   "url": "https://www.youtube.com/channel/UCxwJkU4G-17XQZ97rcB6u5g",
+   "nombre": "Coalición Canaria",
+   "origen": "enlazado_web",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2025-04-06",
+   "ultimo": "2026-11-24",
+   "ventana": {
+    "dias": 16,
+    "mensajes": 3,
+    "por_dia": 0.2,
+    "vistas_total": 659,
+    "vistas_mediana": 329,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {
+     "vídeo": 3
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-13",
+      "n": 1
+     },
+     {
+      "f": "2026-11-24",
+      "n": 2
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-24T23:59:14+00:00",
+     "t": "Rueda de prensa Contrato Con Canarias - Cristina Valido",
+     "u": "https://www.youtube.com/watch?v=NWEKGsDHERQ",
+     "v": 129,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-24T10:42:07+00:00",
+     "t": "CC lleva al Congreso la necesidad de adaptar la ley de residuos a la realidad de Canarias",
+     "u": "https://www.youtube.com/watch?v=GYSFqAY3k5Q",
+     "v": 0,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-13T00:29:57+00:00",
+     "t": "Defiende Canarias - Elecciones 29N 2026",
+     "u": "https://www.youtube.com/watch?v=IuEqCRqgVu0",
+     "v": 530,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-09-29T11:56:00+00:00",
+     "t": "50 Aniversario Asamblea Majorera",
+     "u": "https://www.youtube.com/watch?v=vnPIsxMBOjo",
+     "v": 63,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-09-29T11:51:32+00:00",
+     "t": "50 aniversario de Asamblea Majorera",
+     "u": "https://www.youtube.com/watch?v=l98eFETbHqo",
+     "v": 32,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "PP",
+   "plataforma": "youtube",
+   "handle": "partidopopular",
+   "url": "https://www.youtube.com/channel/UCeU36a862I10WEndeJHo3jg",
+   "nombre": "GPPopular",
+   "origen": "enlazado_web",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2020-10-16",
+   "ultimo": "2021-05-21",
+   "ventana": {
+    "dias": 1,
+    "mensajes": 0,
+    "por_dia": 0.0,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {},
+    "reenviados": 0,
+    "serie": []
+   },
+   "ultimos": [
+    {
+     "f": "2021-05-21T16:29:00+00:00",
+     "t": "La situación de Ceuta supera lo que es una crisis migratoria",
+     "u": "https://www.youtube.com/watch?v=YqmGJUwwJlo",
+     "v": 286,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2021-05-21T16:26:25+00:00",
+     "t": "Marlaska, el peor ministro de la democracia",
+     "u": "https://www.youtube.com/watch?v=-UiNvOoRslo",
+     "v": 370,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2021-05-21T16:23:26+00:00",
+     "t": "Cuanto más abusan, más hartos tienen a los españoles",
+     "u": "https://www.youtube.com/watch?v=crpG0hU9Ek4",
+     "v": 115,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2021-05-13T16:38:52+00:00",
+     "t": "Señor Marlaska, váyase ya",
+     "u": "https://www.youtube.com/watch?v=q6EjpAq00pw",
+     "v": 355,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2021-05-12T17:26:07+00:00",
+     "t": "Este Gobierno nos va a cobrar hasta por respirar",
+     "u": "https://www.youtube.com/watch?v=ydQ6Jmppr0I",
+     "v": 157,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "PSOE",
+   "plataforma": "youtube",
+   "handle": "psoe",
+   "url": "https://www.youtube.com/channel/UCzdB_V-xLZqUIwFU8Y4TswA",
+   "nombre": "PSOE Congreso",
+   "origen": "hallado_por_nombre",
+   "seguidores": null,
+   "historial_seguidores": [],
+   "mensajes_archivados": 15,
+   "primero": "2026-09-10",
+   "ultimo": "2026-11-03",
+   "ventana": {
+    "dias": 26,
+    "mensajes": 1,
+    "por_dia": 0.0,
+    "vistas_total": 4018,
+    "vistas_mediana": 4018,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {
+     "vídeo": 1
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-03",
+      "n": 1
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-03T19:03:33+00:00",
+     "t": "#DiputacionPermanente Intervención de Patxi López - (03/11/26)",
+     "u": "https://www.youtube.com/watch?v=Aq23tcmRGw8",
+     "v": 4018,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-10-16T14:14:40+00:00",
+     "t": "Convalidados los nuevos RDL",
+     "u": "https://www.youtube.com/watch?v=g8AnCiS-LRA",
+     "v": 1848,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-10-16T08:40:11+00:00",
+     "t": "#Declaraciones - Patxi López el 16 de octubre",
+     "u": "https://www.youtube.com/watch?v=H6PYs8tIS0w",
+     "v": 3840,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-10-02T12:36:30+00:00",
+     "t": "#congreso - Intervención de Montse Mínguez (02/10/26)",
+     "u": "https://www.youtube.com/watch?v=jLvssGVEnr4",
+     "v": 2151,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-10-02T10:56:18+00:00",
+     "t": "#congreso - Intervención de Patxi López (02/10/26)",
+     "u": "https://www.youtube.com/watch?v=MTLByYTVI-w",
+     "v": 3069,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "PSOE",
+   "plataforma": "bluesky",
+   "handle": "psoe-cef.bsky.social",
+   "url": "https://bsky.app/profile/psoe-cef.bsky.social",
+   "nombre": "PSOE",
+   "origen": "hallado_por_nombre",
+   "seguidores": 18811,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 18811
+    }
+   ],
+   "mensajes_archivados": 200,
+   "primero": "2026-08-16",
+   "ultimo": "2026-11-27",
+   "ventana": {
+    "dias": 26,
+    "mensajes": 69,
+    "por_dia": 2.7,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {
+     "vivienda": 5,
+     "educación": 5,
+     "economía": 5,
+     "empleo": 4,
+     "corrupción y justicia": 2,
+     "inmigración": 1,
+     "sanidad": 1,
+     "seguridad": 1
+    },
+    "con_tema": 15,
+    "formatos": {
+     "vídeo": 34,
+     "imagen": 27,
+     "enlace": 8
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-03",
+      "n": 1
+     },
+     {
+      "f": "2026-11-04",
+      "n": 1
+     },
+     {
+      "f": "2026-11-06",
+      "n": 2
+     },
+     {
+      "f": "2026-11-07",
+      "n": 3
+     },
+     {
+      "f": "2026-11-09",
+      "n": 2
+     },
+     {
+      "f": "2026-11-11",
+      "n": 1
+     },
+     {
+      "f": "2026-11-12",
+      "n": 4
+     },
+     {
+      "f": "2026-11-13",
+      "n": 7
+     },
+     {
+      "f": "2026-11-14",
+      "n": 1
+     },
+     {
+      "f": "2026-11-15",
+      "n": 3
+     },
+     {
+      "f": "2026-11-16",
+      "n": 3
+     },
+     {
+      "f": "2026-11-17",
+      "n": 4
+     },
+     {
+      "f": "2026-11-18",
+      "n": 2
+     },
+     {
+      "f": "2026-11-19",
+      "n": 3
+     },
+     {
+      "f": "2026-11-20",
+      "n": 6
+     },
+     {
+      "f": "2026-11-21",
+      "n": 4
+     },
+     {
+      "f": "2026-11-22",
+      "n": 7
+     },
+     {
+      "f": "2026-11-23",
+      "n": 2
+     },
+     {
+      "f": "2026-11-24",
+      "n": 5
+     },
+     {
+      "f": "2026-11-25",
+      "n": 3
+     },
+     {
+      "f": "2026-11-26",
+      "n": 4
+     },
+     {
+      "f": "2026-11-27",
+      "n": 1
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-27T00:42:30.433Z",
+     "t": "🗓️ ¡Buenas noches! Compartimos la agenda de la Comisión Ejecutiva Federal para mañana, viernes 27 de noviembre. www.psoe.es/agenda/previ...",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3axewh6722j",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-26T23:51:00.566Z",
+     "t": "Ni un paso atrás, todo al rojo. #LaFuerzaDeLaGente #VotaPSOE",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3auitptys2u",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-26T23:01:21.563Z",
+     "t": "Al Perro no le engañas, Abascal. #LaPeterLoPeta ❤️",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3arq2pvf22y",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-26T22:36:45.583Z",
+     "t": "En el debate a 4 hay cuatro atriles, pero el próximo domingo va a haber 2 caminos muy diferentes. #LaFuerzaDeLaGente ❤️",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3aqe34jos2e",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-26T08:30:23.409Z",
+     "t": "Queda muy poco para #MásQueUnMitin, donde se unen la cultura y nuestros principios. Ven a vivir el cierre de campaña: el futuro está en tu decisión. #LaFuerzaDeLaGente #VotaPSOE",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n37b2nhmts23",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "Podemos",
+   "plataforma": "bluesky",
+   "handle": "ahorapodemos.bsky.social",
+   "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
+   "nombre": "Podemos",
+   "origen": "hallado_por_nombre",
+   "seguidores": 23854,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 23854
+    }
+   ],
+   "mensajes_archivados": 193,
+   "primero": "2026-09-28",
+   "ultimo": "2026-11-27",
+   "ventana": {
+    "dias": 30,
+    "mensajes": 110,
+    "por_dia": 3.7,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {
+     "empleo": 10,
+     "vivienda": 8,
+     "economía": 7,
+     "seguridad": 5,
+     "educación": 3,
+     "inmigración": 3,
+     "sanidad": 1
+    },
+    "con_tema": 29,
+    "formatos": {
+     "vídeo": 59,
+     "imagen": 29,
+     "enlace": 21,
+     "texto": 1
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-10-29",
+      "n": 1
+     },
+     {
+      "f": "2026-11-01",
+      "n": 2
+     },
+     {
+      "f": "2026-11-02",
+      "n": 3
+     },
+     {
+      "f": "2026-11-03",
+      "n": 6
+     },
+     {
+      "f": "2026-11-04",
+      "n": 3
+     },
+     {
+      "f": "2026-11-05",
+      "n": 2
+     },
+     {
+      "f": "2026-11-06",
+      "n": 3
+     },
+     {
+      "f": "2026-11-07",
+      "n": 3
+     },
+     {
+      "f": "2026-11-08",
+      "n": 5
+     },
+     {
+      "f": "2026-11-09",
+      "n": 3
+     },
+     {
+      "f": "2026-11-10",
+      "n": 3
+     },
+     {
+      "f": "2026-11-11",
+      "n": 4
+     },
+     {
+      "f": "2026-11-12",
+      "n": 6
+     },
+     {
+      "f": "2026-11-13",
+      "n": 4
+     },
+     {
+      "f": "2026-11-14",
+      "n": 6
+     },
+     {
+      "f": "2026-11-15",
+      "n": 5
+     },
+     {
+      "f": "2026-11-16",
+      "n": 3
+     },
+     {
+      "f": "2026-11-17",
+      "n": 4
+     },
+     {
+      "f": "2026-11-18",
+      "n": 6
+     },
+     {
+      "f": "2026-11-19",
+      "n": 8
+     },
+     {
+      "f": "2026-11-20",
+      "n": 5
+     },
+     {
+      "f": "2026-11-21",
+      "n": 2
+     },
+     {
+      "f": "2026-11-22",
+      "n": 3
+     },
+     {
+      "f": "2026-11-23",
+      "n": 7
+     },
+     {
+      "f": "2026-11-24",
+      "n": 3
+     },
+     {
+      "f": "2026-11-25",
+      "n": 2
+     },
+     {
+      "f": "2026-11-26",
+      "n": 3
+     },
+     {
+      "f": "2026-11-27",
+      "n": 5
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-27T22:22:16.803Z",
+     "t": "Si te rebelas contra el \"calladita estás más guapa\" vota Podemos, que es a quien más han intentado silenciar en estos años. #VotaIrene 🎥 Irene Montero",
+     "u": "https://bsky.app/profile/ahorapodemos.bsky.social/post/3n3d7z427ps2k",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T18:17:03.224Z",
+     "t": "¡Comienza el acto de cierre de campaña de Podemos para las elecciones generales! Paz, casa y trabajo 🟣 #VotaIrene Puedes verlo en directo aquí www.youtube.com/live/tvTjexh...",
+     "u": "https://bsky.app/profile/ahorapodemos.bsky.social/post/3n3cscm3h7c2f",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-27T10:19:53.555Z",
+     "t": "#VotaIrene",
+     "u": "https://bsky.app/profile/ahorapodemos.bsky.social/post/3n3bxnepa4k2o",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T08:28:22.429Z",
+     "t": "No admitimos migajas. La clase trabajadora se merece una vida digna y Podemos ni se resigna ni se vende. Paz, casa y trabajo. 🎥 Serigne Mbayé",
+     "u": "https://bsky.app/profile/ahorapodemos.bsky.social/post/3n3brfxkcec2o",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T07:50:55.656Z",
+     "t": "🟣 Hoy cerramos campaña en Madrid con un potente cartel: Irene Montero, Ione Belarra, Pablo Iglesias, Dina Bousselham, Tito Morano, Alejandra Sandoval, Pablo Fernández, Isa Serra, Serigne Mbaye, Mar Cambrollé y Manu Pravi",
+     "u": "https://bsky.app/profile/ahorapodemos.bsky.social/post/3n3bpcyua422z",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "Sumar",
+   "plataforma": "bluesky",
+   "handle": "movimientosumar.es",
+   "url": "https://bsky.app/profile/movimientosumar.es",
+   "nombre": "Sumar",
+   "origen": "enlazado_web",
+   "seguidores": 15085,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 15085
+    }
+   ],
+   "mensajes_archivados": 81,
+   "primero": "2026-09-22",
+   "ultimo": "2026-11-27",
+   "ventana": {
+    "dias": 26,
+    "mensajes": 21,
+    "por_dia": 0.8,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {
+     "vivienda": 3,
+     "empleo": 2,
+     "inmigración": 1,
+     "economía": 1
+    },
+    "con_tema": 7,
+    "formatos": {
+     "vídeo": 7,
+     "texto": 5,
+     "imagen": 5,
+     "enlace": 4
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-03",
+      "n": 1
+     },
+     {
+      "f": "2026-11-04",
+      "n": 1
+     },
+     {
+      "f": "2026-11-08",
+      "n": 1
+     },
+     {
+      "f": "2026-11-10",
+      "n": 2
+     },
+     {
+      "f": "2026-11-11",
+      "n": 1
+     },
+     {
+      "f": "2026-11-12",
+      "n": 3
+     },
+     {
+      "f": "2026-11-13",
+      "n": 3
+     },
+     {
+      "f": "2026-11-15",
+      "n": 1
+     },
+     {
+      "f": "2026-11-18",
+      "n": 1
+     },
+     {
+      "f": "2026-11-19",
+      "n": 1
+     },
+     {
+      "f": "2026-11-20",
+      "n": 1
+     },
+     {
+      "f": "2026-11-23",
+      "n": 2
+     },
+     {
+      "f": "2026-11-24",
+      "n": 1
+     },
+     {
+      "f": "2026-11-26",
+      "n": 1
+     },
+     {
+      "f": "2026-11-27",
+      "n": 1
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-27T09:39:54.880Z",
+     "t": "Subir las pensiones es cuidar de nuestros mayores. Hoy aprobamos el aumento de las pensiones contributivas en un 3,5%, lo que supone una media de 774 euros más al año. Aunque algunos digan que es insostenible nosotros de",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n3bvfv5j222k",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-11-26T09:23:26.177Z",
+     "t": "Recuerda que HOY jueves a las 14:00h acaba el plazo para votar por correo. Acércate a tu oficina y ejerce tu derecho. ¡Nos jugamos un país de avances o retroceso! #UnVotoComoUnaCasa",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n37dzisegs2m",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-24T08:37:20.647Z",
+     "t": "La Junta Electoral está para velar por la transparencia y objetividad de los procesos electorales. No para hacer campaña. Esta sanción es lo segundo.",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n32ajah6u22l",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-11-23T22:16:40.676Z",
+     "t": "Vox dice que subir el salario mínimo destruye empleo. El dato: entre 2018 y 2026 el SMI ha subido un 75 % y hay 3.324.600 personas ocupadas más (INE). Subir salarios funciona. #DebateA8RTVE",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n2z5tfngp22w",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-23T22:02:28.910Z",
+     "t": "¿Por qué Ayuso manda a las mujeres a abortar fuera de Madrid? La pregunta de @emiliodelgado.bsky.social que Esther Muñoz no quiere responder. #DebateA8RTVE",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n2z4zzdlxk2w",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "Frente Amplio",
+   "plataforma": "bluesky",
+   "handle": "frenteamplio.info",
+   "url": "https://bsky.app/profile/frenteamplio.info",
+   "nombre": "Frente Amplio",
+   "origen": "hallado_por_nombre",
+   "seguidores": 6630,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 6630
+    }
+   ],
+   "mensajes_archivados": 166,
+   "primero": "2026-11-08",
+   "ultimo": "2026-11-27",
+   "ventana": {
+    "dias": 21,
+    "mensajes": 166,
+    "por_dia": 7.9,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {
+     "vivienda": 34,
+     "empleo": 28,
+     "economía": 15,
+     "corrupción y justicia": 5,
+     "inmigración": 3,
+     "seguridad": 2,
+     "sanidad": 2,
+     "medio ambiente": 2,
+     "educación": 1
+    },
+    "con_tema": 69,
+    "formatos": {
+     "vídeo": 114,
+     "imagen": 41,
+     "enlace": 6,
+     "texto": 5
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-08",
+      "n": 18
+     },
+     {
+      "f": "2026-11-09",
+      "n": 6
+     },
+     {
+      "f": "2026-11-10",
+      "n": 13
+     },
+     {
+      "f": "2026-11-11",
+      "n": 4
+     },
+     {
+      "f": "2026-11-12",
+      "n": 14
+     },
+     {
+      "f": "2026-11-13",
+      "n": 13
+     },
+     {
+      "f": "2026-11-14",
+      "n": 5
+     },
+     {
+      "f": "2026-11-15",
+      "n": 11
+     },
+     {
+      "f": "2026-11-16",
+      "n": 7
+     },
+     {
+      "f": "2026-11-17",
+      "n": 4
+     },
+     {
+      "f": "2026-11-18",
+      "n": 5
+     },
+     {
+      "f": "2026-11-19",
+      "n": 2
+     },
+     {
+      "f": "2026-11-20",
+      "n": 2
+     },
+     {
+      "f": "2026-11-21",
+      "n": 7
+     },
+     {
+      "f": "2026-11-22",
+      "n": 1
+     },
+     {
+      "f": "2026-11-23",
+      "n": 9
+     },
+     {
+      "f": "2026-11-24",
+      "n": 8
+     },
+     {
+      "f": "2026-11-25",
+      "n": 5
+     },
+     {
+      "f": "2026-11-26",
+      "n": 27
+     },
+     {
+      "f": "2026-11-27",
+      "n": 5
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-27T22:50:01.801Z",
+     "t": "Hay un día en que ellos tienen el mismo poder que tú. Ese día es el próximo domingo. Vota Frente Amplio",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n3dbkpvwdc2e",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T16:06:35.268Z",
+     "t": "Una historia bonita. Una historia nuestra.",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n3ckzcr6wc2x",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T11:58:10.671Z",
+     "t": "En muchas provincias el último escaño se decide entre Frente Amplio y Vox por muy pocos votos. Esos votos pueden cambiar el curso de la historia. Por eso te pedimos dos cosas: 🗳 Vota Frente Amplio 🗣 Habla con 3 personas ",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n3c554myg22r",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-27T11:12:41.239Z",
+     "t": "🐕 ¡GUAU! Dale al ▶️",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n3c2lrncis2y",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T09:20:06.948Z",
+     "t": "Hoy vamos a hacer mucho ruido. Y tenemos novedades que contaros… 🥁🥁🥁 Ayer Ada lo dejó claro en el debate y este viernes queremos que se nos escuche bien alto. Se suman al acto Inés Hernand y Nerea Pérez de las Heras y, p",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n3buciar5k2k",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "EH Bildu",
+   "plataforma": "bluesky",
+   "handle": "ehbildu.bsky.social",
+   "url": "https://bsky.app/profile/ehbildu.bsky.social",
+   "nombre": "EH Bildu",
+   "origen": "hallado_por_nombre",
+   "seguidores": 6501,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 6501
+    }
+   ],
+   "mensajes_archivados": 117,
+   "primero": "2026-11-17",
+   "ultimo": "2026-11-28",
+   "ventana": {
+    "dias": 12,
+    "mensajes": 117,
+    "por_dia": 9.8,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {
+     "empleo": 12,
+     "vivienda": 9,
+     "economía": 8,
+     "corrupción y justicia": 2
+    },
+    "con_tema": 23,
+    "formatos": {
+     "vídeo": 97,
+     "imagen": 11,
+     "texto": 8,
+     "enlace": 1
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-17",
+      "n": 10
+     },
+     {
+      "f": "2026-11-18",
+      "n": 8
+     },
+     {
+      "f": "2026-11-19",
+      "n": 8
+     },
+     {
+      "f": "2026-11-20",
+      "n": 4
+     },
+     {
+      "f": "2026-11-21",
+      "n": 1
+     },
+     {
+      "f": "2026-11-22",
+      "n": 14
+     },
+     {
+      "f": "2026-11-23",
+      "n": 20
+     },
+     {
+      "f": "2026-11-24",
+      "n": 24
+     },
+     {
+      "f": "2026-11-25",
+      "n": 8
+     },
+     {
+      "f": "2026-11-26",
+      "n": 13
+     },
+     {
+      "f": "2026-11-27",
+      "n": 5
+     },
+     {
+      "f": "2026-11-28",
+      "n": 2
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-28T11:25:21.801Z",
+     "t": "Ha sido una campaña electoral atípica. Y la de hoy es también una jornada de reflexión atípica, más aún tras el asesinato machista ocurrido en Bilbo. @oihanaetxebarrieta.bsky.social",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3elregmrs2n",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-28T11:24:06.351Z",
+     "t": "Ezohiko hauteskunde kanpaina izan da. Eta gaurkoa ere ezohiko hausnarketa eguna da, are gehiago Bilbon izandako erailketa matxistaren ostean. @oihanaetxebarrieta.bsky.social: «Zein norabide hartu nahi dugun hausnartzeko ",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3elp4i44k2n",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:40:42.565Z",
+     "t": "Mobilizazio herritar orokorra. Posible egin. Garantía y derechos.",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3db22lkck2a",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T10:00:13.047Z",
+     "t": "",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3bwk6vnr222",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-27T09:53:39.833Z",
+     "t": "⚫️ EH Bilduk ostiral honetarako aurreikusita zituen kanpaina ekitaldi guztiak bertan behera uztea erabaki du, gaur goizaldean Bilbon gertatutako hilketa matxista salatzeko eta dolua adierazteko.",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3bw6hvgwc22",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "BNG",
+   "plataforma": "bluesky",
+   "handle": "obloque.gal",
+   "url": "https://bsky.app/profile/obloque.gal",
+   "nombre": "BNG - Bloque Nacionalista Galego",
+   "origen": "enlazado_web",
+   "seguidores": 4022,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 4022
+    }
+   ],
+   "mensajes_archivados": 200,
+   "primero": "2026-11-16",
+   "ultimo": "2026-11-28",
+   "ventana": {
+    "dias": 13,
+    "mensajes": 200,
+    "por_dia": 15.4,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {
+     "empleo": 6,
+     "economía": 4,
+     "educación": 3,
+     "inmigración": 2,
+     "medio ambiente": 2
+    },
+    "con_tema": 15,
+    "formatos": {
+     "imagen": 84,
+     "enlace": 60,
+     "vídeo": 56
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-11-16",
+      "n": 1
+     },
+     {
+      "f": "2026-11-17",
+      "n": 15
+     },
+     {
+      "f": "2026-11-18",
+      "n": 14
+     },
+     {
+      "f": "2026-11-19",
+      "n": 13
+     },
+     {
+      "f": "2026-11-20",
+      "n": 13
+     },
+     {
+      "f": "2026-11-21",
+      "n": 18
+     },
+     {
+      "f": "2026-11-22",
+      "n": 16
+     },
+     {
+      "f": "2026-11-23",
+      "n": 24
+     },
+     {
+      "f": "2026-11-24",
+      "n": 19
+     },
+     {
+      "f": "2026-11-25",
+      "n": 22
+     },
+     {
+      "f": "2026-11-26",
+      "n": 18
+     },
+     {
+      "f": "2026-11-27",
+      "n": 25
+     },
+     {
+      "f": "2026-11-28",
+      "n": 2
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-28T16:03:24.149891925Z",
+     "t": "🔥 Gustaríache recibir no Whatsapp a información do que fai o BNG, os nosos contidos, vídeos, avisos...? Telo moi fácil. Preme na ligazón e únete á canle do BNG. 🔗 https://whatsapp.com/channel/0029Va84lfy0wajvPNPdOz0T",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3f3cl3k6r2n",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-28T15:11:40.206Z",
+     "t": "▶️ Pontón pide que os galegos e as galegas falen este 29N nas urnas cunha gran mobilización ▶️ Agradece a implicación da militancia nunha campaña electoral intensa con moita ilusión e expectativa cara a formación naciona",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3eyfzsrt225",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:59:50.294666944Z",
+     "t": "Para dar voz a Galiza 🩵 Para defender os dereitos e a vida digna ✊🏻 Para gañar os escanos que disputamos coas dereitas ✅ Este domingo, dálle valor ao teu voto! #EnGalizaBNG",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3dc4bekmf2v",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:26:38.495Z",
+     "t": "FIN DUNHA GRAN CAMPAÑA. Para dar voz a Galiza, avanzar en dereitos e frear á dereita en Galiza, adiante co BNG. #EnGalizaBNG",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3daavmgcs24",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T22:15:45.660Z",
+     "t": "A ti, que estas dubidando, pídoche que confíes en min. O #29N imos facer historia! #EnGalizaBNG",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3d7ngzh5s24",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "SALF",
+   "plataforma": "bluesky",
+   "handle": "alvise.bsky.social",
+   "url": "https://bsky.app/profile/alvise.bsky.social",
+   "nombre": "Alvise Pérez",
+   "origen": "hallado_por_nombre",
+   "seguidores": 206,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 206
+    }
+   ],
+   "mensajes_archivados": 10,
+   "primero": "2023-09-26",
+   "ultimo": "2026-10-04",
+   "ventana": {
+    "dias": 1,
+    "mensajes": 0,
+    "por_dia": 0.0,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {},
+    "reenviados": 0,
+    "serie": []
+   },
+   "ultimos": [
+    {
+     "f": "2026-10-04T21:11:28.296Z",
+     "t": "Me encanta.",
+     "u": "https://bsky.app/profile/alvise.bsky.social/post/3mx3curhl422b",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-02-13T17:27:02.047Z",
+     "t": "Bien dicho, en el campo español lo que ha habido siempre son toros bravos y cerdos pata negra. Para los lobos, bisontes y demás alimañas que le quitan el pan a los ganaderos, plomo (o estricnina). bsky.app/profile/sego..",
+     "u": "https://bsky.app/profile/alvise.bsky.social/post/3meqzownjcs2a",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-02-04T00:08:20.181Z",
+     "t": "Quedaron subcampeones, efectivamente.",
+     "u": "https://bsky.app/profile/alvise.bsky.social/post/3mdylhcqd322o",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2025-01-25T19:57:01.812Z",
+     "t": "A tope con esto. TODA LA RAZÓN.",
+     "u": "https://bsky.app/profile/alvise.bsky.social/post/3lglozmikd22c",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2024-12-10T06:51:26.801Z",
+     "t": "Me estáis confundiendo con mi primo Abu, yo le doy a las ardillas y él a los jerbos. Nada que ver.",
+     "u": "https://bsky.app/profile/alvise.bsky.social/post/3lcwnojto5c2g",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "Frente Amplio",
+   "plataforma": "bluesky",
+   "handle": "adacolau.bsky.social",
+   "url": "https://bsky.app/profile/adacolau.bsky.social",
+   "nombre": "Ada Colau",
+   "origen": "hallado_por_nombre",
+   "seguidores": 4113,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 4113
+    }
+   ],
+   "mensajes_archivados": 3,
+   "primero": "2024-11-18",
+   "ultimo": "2024-11-20",
+   "ventana": {
+    "dias": 1,
+    "mensajes": 0,
+    "por_dia": 0.0,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {},
+    "reenviados": 0,
+    "serie": []
+   },
+   "ultimos": [
+    {
+     "f": "2024-11-20T12:17:26.673Z",
+     "t": "Aquest divendres amb @juliamengo.bsky.social ❤️‍🔥 Poders fàctics i extrema dreta son especialment violents amb dones feministes que ocupem llocs de molta visibilitat a mitjans, institucions o xarxes. Un plaer conversar a",
+     "u": "https://bsky.app/profile/adacolau.bsky.social/post/3lbewl2eol222",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2024-11-18T20:17:03.173Z",
+     "t": "En abril de 2021 abandoné twitter a pesar de tener casi un 1 millón de seguidores, y no me he arrepentido. De hecho creo que el tiempo me dió la razón. Ahora probaremos esta nueva red, con todas las prevenciones y escept",
+     "u": "https://bsky.app/profile/adacolau.bsky.social/post/3lbaqgsu6ge2b",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2024-11-18T20:13:39.399Z",
+     "t": "A l’abril de 2021 vaig abandonar twitter malgrat tenir quasi 1 milió de seguidors, i no me n’he penedit. De fet crec que el temps m’ha donat la raó. Ara provarem aquesta nova xarxa, amb totes les prevencions i escepticis",
+     "u": "https://bsky.app/profile/adacolau.bsky.social/post/3lbaqaqjieu2b",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "ERC",
+   "plataforma": "bluesky",
+   "handle": "grufian.bsky.social",
+   "url": "https://bsky.app/profile/grufian.bsky.social",
+   "nombre": "Gabriel Rufián",
+   "origen": "hallado_por_nombre",
+   "seguidores": 47832,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 47832
+    }
+   ],
+   "mensajes_archivados": 126,
+   "primero": "2024-11-21",
+   "ultimo": "2025-11-04",
+   "ventana": {
+    "dias": 1,
+    "mensajes": 0,
+    "por_dia": 0.0,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {},
+    "reenviados": 0,
+    "serie": []
+   },
+   "ultimos": [
+    {
+     "f": "2025-11-04T18:10:53.061Z",
+     "t": "No tienen perdón de Dios.",
+     "u": "https://bsky.app/profile/grufian.bsky.social/post/3m4t52e7wwc2r",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2025-11-02T10:18:14.002Z",
+     "t": "El proceso de blanqueamiento de lo que está haciendo Junts está en marcha. Y solo sé que cuando todo pase se dirán dos cosas: 1) Que cómo ha podido pasar. 2) Que la culpa la tenemos todos. Y sobre todo lo dirán quienes h",
+     "u": "https://bsky.app/profile/grufian.bsky.social/post/3m4nbpdynek2l",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2025-10-23T15:03:58.561Z",
+     "t": "¿Qué tipo de propaganda se debe comprar (o problema cognitivo se debe tener) para considerar a un grupo de guardias civiles entrando en el Congreso con pistolas patriotismo y a un grupo de personas entrando en colegios e",
+     "u": "https://bsky.app/profile/grufian.bsky.social/post/3m3umz3pkrc2z",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2025-10-09T09:56:58.228Z",
+     "t": "En 24h un futbolista de la selección ha insinuado que nos fumigan con aviones y otro ha dicho que cualquier protesta es válida contra el genocidio en Gaza. Para muchos el 1º es un valiente que se enfrenta al sistema y el",
+     "u": "https://bsky.app/profile/grufian.bsky.social/post/3m2qvdab4d22x",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2025-10-03T08:16:30.623Z",
+     "t": "A estas alturas solo un idiota malvado o un idiota malvado pagado defiende a Israel. Con rojigualda o con estelada. Y gracias a la flotilla sabemos exactamente quiénes son. Solo por eso ha valido la pena.",
+     "u": "https://bsky.app/profile/grufian.bsky.social/post/3m2bmw34odk2v",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "Podemos",
+   "plataforma": "bluesky",
+   "handle": "irenemonterog.bsky.social",
+   "url": "https://bsky.app/profile/irenemonterog.bsky.social",
+   "nombre": "Irene Montero",
+   "origen": "hallado_por_nombre",
+   "seguidores": 38938,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 38938
+    }
+   ],
+   "mensajes_archivados": 40,
+   "primero": "2024-11-18",
+   "ultimo": "2025-06-04",
+   "ventana": {
+    "dias": 1,
+    "mensajes": 0,
+    "por_dia": 0.0,
+    "vistas_total": 0,
+    "vistas_mediana": null,
+    "vistas_por_seguidor": null,
+    "temas": {},
+    "con_tema": 0,
+    "formatos": {},
+    "reenviados": 0,
+    "serie": []
+   },
+   "ultimos": [
+    {
+     "f": "2025-06-04T10:56:29.250Z",
+     "t": "¿Os acordáis cuando decían que “hacíamos ruido”, que el bipartidismo era estabilidad? Con este bochorno se vuelve a ver que bipartidismo es corrupción y que todo siga igual La mayor estabilidad en España los últimos años",
+     "u": "https://bsky.app/profile/irenemonterog.bsky.social/post/3lqrngqcrjc2b",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2025-05-21T11:02:00.321Z",
+     "t": "Claramente, el feminismo molestaba al Presidente. Ahora están más cómodos, gastando el dinero en armas y recortando en políticas feministas",
+     "u": "https://bsky.app/profile/irenemonterog.bsky.social/post/3lpoh7plyu22f",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2025-03-18T11:34:46.920Z",
+     "t": "Israel ha roto el alto al fuego bombardeando masivamente Gaza. Su objetivo fue siempre el mismo: exterminar al pueblo palestino y apropiarse de sus tierras. La complicidad de Europa y EEUU con los genocidas, que Trump ha",
+     "u": "https://bsky.app/profile/irenemonterog.bsky.social/post/3lknl7flmu22o",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2025-02-25T12:10:15.049Z",
+     "t": "Quieren desahuciar un asentamiento de temporeros en Níjar donde viven 58 personas, entre ellas 9 niños y niñas que se quedarán en la calle si las administraciones no hacen nada. Es absolutamente inhumano. Estas personas ",
+     "u": "https://bsky.app/profile/irenemonterog.bsky.social/post/3liytfihdqc2i",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2025-02-24T14:10:20.022Z",
+     "t": "Europa toma la peor decisión apostando por la lógica de guerra y el envío de armas frente al reparto colonial de Ucrania propuesto por Trump y Putin. La impotencia e incapacidad de las élites europeas aleja la posibilida",
+     "u": "https://bsky.app/profile/irenemonterog.bsky.social/post/3liwjnc723k2z",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    }
+   ]
+  }
+ ]
+}

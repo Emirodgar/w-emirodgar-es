@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-28T20:58:52+00:00",
+ "actualizado": "2026-11-28T21:02:07+00:00",
  "ventana_dias": 30,
- "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No mide apoyo ni alcance total.",
+ "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
   {
    "partido": "PP",
@@ -238,7 +238,7 @@
    "plataforma": "telegram",
    "handle": "juntsxcat",
    "url": "https://t.me/juntsxcat",
-   "nombre": "Junts per Catalunya",
+   "nombre": "Junts per Catalunya🎗",
    "origen": "enlazado_web",
    "seguidores": 3930,
    "historial_seguidores": [
@@ -1125,27 +1125,27 @@
      "n": 5120
     }
    ],
-   "mensajes_archivados": 170,
+   "mensajes_archivados": 171,
    "primero": "2026-09-28",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-28",
    "ventana": {
     "dias": 28,
-    "mensajes": 88,
-    "por_dia": 3.1,
-    "vistas_total": 91782,
-    "vistas_mediana": 1090,
+    "mensajes": 89,
+    "por_dia": 3.2,
+    "vistas_total": 92056,
+    "vistas_mediana": 1080,
     "vistas_por_seguidor": 0.21,
     "temas": {
      "vivienda": 7,
      "economía": 7,
      "empleo": 5,
-     "educación": 2,
+     "educación": 3,
      "inmigración": 2,
      "corrupción y justicia": 1
     },
-    "con_tema": 18,
+    "con_tema": 19,
     "formatos": {
-     "texto": 38,
+     "texto": 39,
      "enlace": 36,
      "imagen": 11,
      "vídeo": 3
@@ -1259,10 +1259,23 @@
      {
       "f": "2026-11-27",
       "n": 9
+     },
+     {
+      "f": "2026-11-28",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-28T19:37:29+00:00",
+     "t": "👋 ¡Buenas tardes!, esperamos que estéis reflexionando bien. ELECCIONES GENERALES 29 N 📨 Aquí tenéis la información sobre el colegio electoral y la hora de votación de los ministros y ministras de Sumar, cocoordinadoras y",
+     "u": "https://t.me/Sumar_Oficial/4988",
+     "v": 274,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-11-27T21:16:18+00:00",
      "t": "😉 Así de claro: Verónica Barbero: \"Hay otra cosa fantástica que nos permite la democracia. ¡Les podemos dejar fuera calladitas! ¡Votando el 29N al Frente Amplio!, ¡votando en jauría a los chuchos!. ¡Les vamos a dejar fue",
@@ -1297,15 +1310,6 @@
      "v": 532,
      "fmt": [
       "enlace"
-     ]
-    },
-    {
-     "f": "2026-11-27T12:00:50+00:00",
-     "t": "Por si aún no lo tienes claro...🦮🐕🐩🐕‍🦺",
-     "u": "https://t.me/Sumar_Oficial/4983",
-     "v": 582,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -1682,9 +1686,9 @@
    "plataforma": "telegram",
    "handle": "VOXTelegram",
    "url": "https://t.me/VOXTelegram",
-   "nombre": "VOX España",
+   "nombre": "VOX España 🇪🇸",
    "origen": "enlazado_web",
-   "seguidores": 935,
+   "seguidores": 937,
    "historial_seguidores": [
     {
      "f": "2026-11-26",

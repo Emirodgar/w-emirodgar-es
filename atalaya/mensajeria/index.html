@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mensajería | Atalaya</title>
-<meta name="description" content="Qué publican los partidos en sus canales públicos de Telegram: ritmo, formatos y visualizaciones, con la lista de canales de WhatsApp y de partidos sin canal confirmado.">
+<meta name="description" content="Qué publican los partidos en sus canales públicos de Telegram, YouTube y Bluesky: ritmo, formatos y visualizaciones, con la lista de canales de WhatsApp y de partidos sin canal confirmado.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://emirodgar.es/atalaya/mensajeria/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -54,7 +54,7 @@ ul.p{list-style:none}ul.p li{padding:6px 0;border-bottom:1px solid var(--line);f
 <body>
 <script src="/atalaya/assets/shell.js?v=7"></script>
 <header class="top">
-  <h1 class="pt">Mensajería <small>canales públicos de Telegram de los partidos</small></h1>
+  <h1 class="pt">Mensajería <small>Telegram, YouTube y Bluesky de los partidos</small></h1>
   <span class="tagline">Inteligencia electoral</span>
 </header>
 
@@ -88,12 +88,15 @@ var COL={PP:'#3b9cff',PSOE:'#ef4444',Vox:'#7ac943',Podemos:'#9b59d0',Sumar:'#d62
 var FC={'imagen':'#22d3ee','vídeo':'#a78bfa','texto':'#94a3b8','enlace':'#fbbf24','audio':'#34d399','encuesta':'#f472b6','documento':'#fb923c'};
 var FMT=['imagen','vídeo','enlace','texto','audio','encuesta','documento'];
 var sel=null,D=null;
+var PL={telegram:'Telegram',youtube:'YouTube',bluesky:'Bluesky'};
+var key=function(c){return (c.plataforma||'telegram')+':'+c.handle};
 
 Promise.all([
   fetch('../data/mensajeria.json').then(function(r){return r.json()}),
+  fetch('../data/redes.json').then(function(r){return r.ok?r.json():{canales:[]}}).catch(function(){return {canales:[]}}),
   fetch('../data/canales_mensajeria.json').then(function(r){return r.json()})
 ]).then(function(r){
-  D=r[0];var C=r[1];
+  D=r[0];D.canales=D.canales.concat(r[1].canales||[]);var C=r[2];
   render();
   $('wa').innerHTML=C.canales.filter(function(c){return c.plataforma==='whatsapp'}).map(function(c){return '<li><b>'+esc(c.partido)+'</b> · <a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">canal de WhatsApp</a></li>'}).join('')||'<li>Ninguno.</li>';
   var pend=C.canales.filter(function(c){return c.lectura==='pendiente_confirmar'}).map(function(c){return '<li><b>'+esc(c.partido)+'</b> · <span style="color:var(--mut)">'+esc(c.nota||'Pendiente de confirmar')+'</span></li>'});
@@ -105,13 +108,13 @@ function render(){
   var msg=L.reduce(function(a,c){return a+c.ventana.mensajes},0),subs=L.reduce(function(a,c){return a+(c.seguidores||0)},0);
   var top=L[0];
   $('kpis').innerHTML=
-    k(L.length,'Canales leídos','de partidos con canal público de Telegram')+k(f0(msg),'Mensajes en '+D.ventana_dias+' días','suma de los canales')+
+    k(L.length,'Canales leídos','de partidos en Telegram, YouTube y Bluesky')+k(f0(msg),'Mensajes en '+D.ventana_dias+' días','suma de los canales')+
     k(f0(subs),'Seguidores','suma; un mismo usuario puede seguir varios')+k(top?top.partido:'—','Más activo',top?f1(top.ventana.por_dia)+' mensajes al día':'');
   $('cnt').textContent=L.length+' canales · actualizado '+String(D.actualizado).slice(0,10);
   var h='<thead><tr><th>Partido</th><th class="n">Seguidores</th><th class="n">Mensajes/día</th><th class="n">Vistas (mediana)</th><th class="n">Vistas/seguidor</th><th>Formatos</th><th>Último</th></tr></thead><tbody>';
   L.forEach(function(c){
     var v=c.ventana,tot=FMT.reduce(function(a,f){return a+(v.formatos[f]||0)},0);
-    h+='<tr class="r'+(sel===c.handle?' on':'')+'" tabindex="0" data-h="'+esc(c.handle)+'"><td><span class="dot" style="background:'+(COL[c.partido]||'#94a3b8')+'"></span>'+esc(c.partido)+'<span class="tag">@'+esc(c.handle)+'</span>'+(c.origen!=='enlazado_web'?'<span class="tag" title="No lo enlaza la web del partido; parece oficial pero conviene confirmarlo">sin confirmar</span>':'')+'</td>'+
+    h+='<tr class="r'+(sel===key(c)?' on':'')+'" tabindex="0" data-h="'+esc(key(c))+'"><td><span class="dot" style="background:'+(COL[c.partido]||'#94a3b8')+'"></span>'+esc(c.partido)+'<span class="tag" title="'+esc(c.handle)+'">'+(PL[c.plataforma||'telegram'])+'</span>'+(c.origen!=='enlazado_web'?'<span class="tag" title="No lo enlaza la web del partido; parece oficial pero conviene confirmarlo">sin confirmar</span>':'')+'</td>'+
       '<td class="n">'+f0(c.seguidores)+'</td><td class="n">'+f1(v.por_dia)+'</td><td class="n">'+f0(v.vistas_mediana)+'</td><td class="n">'+(v.vistas_por_seguidor==null?'—':f1(v.vistas_por_seguidor*100)+' %')+'</td>'+
       '<td><div class="stk" title="'+esc(JSON.stringify(v.formatos))+'">'+FMT.map(function(f){var n=v.formatos[f]||0;return n?'<i style="width:'+(n*100/tot).toFixed(1)+'%;background:'+FC[f]+'"></i>':''}).join('')+'</div></td>'+
       '<td>'+esc(c.ultimo||'—')+'</td></tr>';
@@ -122,16 +125,16 @@ function render(){
     tr.onclick=go;tr.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
   });
   $('leg').innerHTML=FMT.map(function(f){return '<span><i style="background:'+FC[f]+'"></i>'+f+'</span>'}).join('');
-  $('nt').textContent='Canales públicos de Telegram que enlaza la web de cada partido, más los marcados «sin confirmar» (como el de Alvise Pérez, líder de SALF: es un canal personal que el partido usa como vía principal). Las visualizaciones son las de la primera captura de cada mensaje, así que los más recientes pueden estar infravalorados. Un mensaje puede tener más de un formato. No mide apoyo ni alcance total, y la ausencia de un partido aquí significa que no hay canal confirmado, no que no comunique por Telegram.';
+  $('nt').textContent='Canales públicos de Telegram, YouTube y Bluesky que enlaza la web de cada partido (o con cuenta verificada), más los marcados «sin confirmar» (como el de Alvise Pérez, líder de SALF: es un canal personal que el partido usa como vía principal). Las visualizaciones son las de la primera captura de cada mensaje, así que los más recientes pueden estar infravalorados. Un mensaje puede tener más de un formato. YouTube no da seguidores y Bluesky no da visualizaciones: en esas filas el dato sale como «—». No mide apoyo ni alcance total, y la ausencia de un partido aquí significa que no hay canal confirmado, no que no comunique por Telegram.';
   if(sel)detail();else $('det').hidden=true;
 }
 function k(b,s,sm){return '<div class="kpi"><b>'+b+'</b><span>'+s+'</span><small>'+sm+'</small></div>'}
 function detail(){
-  var c=D.canales.filter(function(x){return x.handle===sel})[0];if(!c){$('det').hidden=true;return}
-  $('det').hidden=false;$('dt').textContent='· '+c.partido;
+  var c=D.canales.filter(function(x){return key(x)===sel})[0];if(!c){$('det').hidden=true;return}
+  $('det').hidden=false;$('dt').textContent='· '+c.partido+' ('+PL[c.plataforma||'telegram']+')';
   var s=c.ventana.serie||[],mx=Math.max.apply(null,s.map(function(x){return x.n}).concat([1]));
   $('spk').innerHTML=s.length?'<div class="note" style="margin:0 0 6px">Mensajes por día ('+c.ventana.mensajes+' en '+c.ventana.dias+' días; archivados desde '+esc(c.primero||'—')+': '+f0(c.mensajes_archivados)+')</div><svg viewBox="0 0 '+(s.length*14)+' 44" width="100%" height="56" preserveAspectRatio="none" role="img" aria-label="Mensajes por día">'+s.map(function(x,i){var hh=Math.max(2,x.n/mx*40);return '<rect x="'+(i*14+2)+'" y="'+(42-hh)+'" width="10" height="'+hh+'" rx="2" fill="'+(COL[c.partido]||'#94a3b8')+'"><title>'+x.f+': '+x.n+'</title></rect>'}).join('')+'</svg>':'<p class="note" style="margin:0">Sin mensajes en la ventana.</p>';
-  $('dl').innerHTML=c.ultimos.map(function(m){return '<li><span class="d">'+esc(m.f.slice(0,10))+'</span><span><a href="'+esc(m.u)+'" target="_blank" rel="noopener noreferrer">'+esc(m.t||'(sin texto)')+'</a> <small>· '+esc(m.fmt.join(', '))+' · '+f0(m.v)+' vistas</small></span></li>'}).join('');
+  $('dl').innerHTML=c.ultimos.map(function(m){return '<li><span class="d">'+esc(m.f.slice(0,10))+'</span><span><a href="'+esc(m.u)+'" target="_blank" rel="noopener noreferrer">'+esc(m.t||'(sin texto)')+'</a> <small>· '+esc(m.fmt.join(', '))+(m.v==null?'':' · '+f0(m.v)+' vistas')+'</small></span></li>'}).join('');
   $('det').scrollIntoView({block:'nearest',behavior:'smooth'});
 }
 })();
