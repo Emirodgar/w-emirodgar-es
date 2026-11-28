@@ -25,6 +25,11 @@ CCAA = {"Andalucía": "04 11 14 18 21 23 29 41", "Aragón": "22 44 50", "Asturia
         "Comunidad Valenciana": "03 12 46", "Extremadura": "06 10", "Galicia": "15 27 32 36", "Comunidad de Madrid": "28",
         "Región de Murcia": "30", "País Vasco": "01 20 48", "La Rioja": "26", "Navarra": "31"}
 P2C = {p: c for c, ps in CCAA.items() for p in ps.split()}
+# Correcciones a mano del presidente autonómico cuando Wikidata está desactualizado (o la consulta no lo devuelve): se revisan en cada ejecución.
+#   Canarias: Wikidata seguía dando a Ángel Víctor Torres (presidente solo entre 2019 y 2023); desde el 14-07-2023 lo es Fernando Clavijo.
+#   Navarra: la consulta por etiqueta no devolvía a la presidenta (María Chivite, desde el 06-08-2019).
+CORRECCION_AUTON = {"Canarias": ("Fernando Clavijo Batlle", "Coalición Canaria", "Fernando_Clavijo_Batlle"),
+                    "Navarra": ("María Chivite Navascués", "Partido Socialista de Navarra", "María_Chivite")}
 CAP = {"01": ["Vitoria-Gasteiz", "Vitoria"], "03": ["Alicante"], "07": ["Palma"], "12": ["Castelló de la Plana", "Castellón de la Plana"], "15": ["A Coruña", "La Coruña"],
        "20": ["San Sebastián", "Donostia"], "26": ["Logroño"], "30": ["Murcia"], "31": ["Pamplona"], "33": ["Oviedo"], "35": ["Las Palmas de Gran Canaria"],
        "38": ["Santa Cruz de Tenerife"], "39": ["Santander"], "46": ["Valencia", "València"], "48": ["Bilbao"], "51": ["Ceuta"], "52": ["Melilla"], "32": ["Ourense", "Orense"],
@@ -74,7 +79,10 @@ def gobierno():
     for pc, nom in prov.items():
         g = []
         c = P2C.get(pc)
-        if c and c in ccaa: g.append(wd_persona(ccaa[c], f"Presidente/a de {c}", "autonómico", "Wikidata"))
+        if c in CORRECCION_AUTON:
+            n, pt, wk = CORRECCION_AUTON[c]
+            g.append({"rol": f"Presidente/a de {c}", "ambito": "autonómico", "nombre": n, "partido": pt, "wiki": wk, "fuente": "Wikipedia (corregido a mano)"})
+        elif c and c in ccaa: g.append(wd_persona(ccaa[c], f"Presidente/a de {c}", "autonómico", "Wikidata"))
         hallado = False
         for n in CAP.get(pc, [ES.get(nom, nom)]):
             r = caps.get(nrm(n)) or next((x for k, x in caps.items() if k.startswith(nrm(n)) or nrm(n) in k.split(" de ")), None)
