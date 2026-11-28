@@ -427,6 +427,9 @@ def main():
         ("politico/abascal/", "¿Es coherente Abascal con los votos de Vox en el Congreso?"),
         ("politico/sanchidrian/", "¿Quién es Cristina Sanchidrián, consejera de Movilidad de Castilla y León?"),
         ("politico/garcia-carbayo/", "¿Quién es Carlos García Carbayo, alcalde de Salamanca?"),
+        ("politico/colau/", "¿Quién es Ada Colau, candidata de Frente Amplio?"),
+        ("politico/montero/", "¿Quién es Irene Montero, candidata de Podemos?"),
+        ("politico/rufian/", "¿Quién es Gabriel Rufián, cabeza de lista de ERC por Barcelona?"),
     ]
     FICHAS_MACRO = [
         ("macro/presion-fiscal/", "¿Cómo ha evolucionado la presión fiscal en España desde 1995?"),

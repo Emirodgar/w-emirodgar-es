@@ -1,49 +1,681 @@
 {
-  "aviso": "Perfiles biográficos con datos públicos y fuente enlazada en cada hecho. Solo se incluye lo contrastado; lo no verificado se declara como tal. Nunca se borra: se amplía o se marca como histórico.",
-  "politicos": [
+ "aviso": "Perfiles biográficos con datos públicos y fuente enlazada en cada hecho. Solo se incluye lo contrastado; lo no verificado se declara como tal. Nunca se borra: se amplía o se marca como histórico.",
+ "politicos": [
+  {
+   "slug": "sanchidrian",
+   "nombre": "Cristina Sanchidrián Blázquez",
+   "cargo": "Consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
+   "partido": "PP",
+   "actualizado": "2026-11-24",
+   "resumen": "Cristina Sanchidrián Blázquez (PP) es consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León desde el 15 de junio de 2026, en el tercer Gobierno de Alfonso Fernández Mañueco, y procuradora por Ávila en las Cortes de Castilla y León (XII Legislatura). Es arquitecta de profesión y funcionaria, y es una cara nueva en el Consejo de Gobierno.",
+   "hechos": [
     {
-      "slug": "sanchidrian",
-      "nombre": "Cristina Sanchidrián Blázquez",
-      "cargo": "Consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
-      "partido": "PP",
-      "actualizado": "2026-11-24",
-      "resumen": "Cristina Sanchidrián Blázquez (PP) es consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León desde el 15 de junio de 2026, en el tercer Gobierno de Alfonso Fernández Mañueco, y procuradora por Ávila en las Cortes de Castilla y León (XII Legislatura). Es arquitecta de profesión y funcionaria, y es una cara nueva en el Consejo de Gobierno.",
-      "hechos": [
-        {"fecha": "2026-06-15", "texto": "Toma posesión como consejera de Movilidad, Transformación Digital e Inteligencia Artificial en el Consejo de Gobierno formado tras las elecciones del 15 de marzo de 2026 (coalición PP-Vox). Es una de las cinco caras nuevas del Ejecutivo.", "fuentes": [["Democrata: ficha de Cristina Sanchidrián Blázquez", "https://www.democrata.es/politicos/cristina-sanchidrian-blazquez-7486"], ["¿Quién Gobierna CyL?", "/quien-gobierna-cyl/"]]},
-        {"fecha": "2026-04-14", "texto": "Procuradora en las Cortes de Castilla y León por el Grupo Parlamentario Popular (XII Legislatura), según el registro de cargos de Demócrata.", "fuentes": [["Democrata", "https://www.democrata.es/politicos/cristina-sanchidrian-blazquez-7486"]]},
-        {"fecha": "2026-01-29", "texto": "El PP la designa cabeza de lista por Ávila para las elecciones autonómicas. La prensa local la presenta como funcionaria del Ayuntamiento de Ávila, donde ejerció como arquitecta, y como jefa de servicio de Movilidad de la Junta antes de dar el salto a la política.", "fuentes": [["Ávilared: Cristina Sanchidrián, candidata del PP en Ávila", "https://avilared.com/art/89612/cristina-sanchidrian-candidata-pp-avila-compromiso-gestion"]]}
+     "fecha": "2026-06-15",
+     "texto": "Toma posesión como consejera de Movilidad, Transformación Digital e Inteligencia Artificial en el Consejo de Gobierno formado tras las elecciones del 15 de marzo de 2026 (coalición PP-Vox). Es una de las cinco caras nuevas del Ejecutivo.",
+     "fuentes": [
+      [
+       "Democrata: ficha de Cristina Sanchidrián Blázquez",
+       "https://www.democrata.es/politicos/cristina-sanchidrian-blazquez-7486"
       ],
-      "competencias": ["Infraestructuras y transporte", "Carreteras", "Administración electrónica", "Inteligencia artificial y digitalización"],
-      "no_verificado": "No hemos podido contrastar con una fuente primaria su formación académica ni su fecha de nacimiento, así que no se publican. Las fuentes consultadas discrepan sobre su trayectoria previa en la Junta (una la niega, otra la sitúa como jefa de servicio de Movilidad): se ofrece la versión de la prensa local con su fuente y queda pendiente de confirmar con el BOCYL. No consta ninguna controversia contrastada.",
-      "enlaces": [["¿Quién Gobierna CyL?", "/quien-gobierna-cyl/", "composición completa del Consejo de Gobierno de la Junta."], ["Panel Económico CyL", "/panel-economico-cyl/", "datos económicos de Castilla y León."]],
-      "faq": [
-        ["¿Quién es Cristina Sanchidrián?", "Es la consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León desde el 15 de junio de 2026. Pertenece al PP, es arquitecta de profesión y procuradora por Ávila en las Cortes regionales."],
-        ["¿Qué competencias tiene su consejería?", "Infraestructuras y transporte, carreteras, administración electrónica, inteligencia artificial y digitalización."]
+      [
+       "¿Quién Gobierna CyL?",
+       "/quien-gobierna-cyl/"
       ]
+     ]
     },
     {
-      "slug": "garcia-carbayo",
-      "nombre": "Carlos García Carbayo",
-      "cargo": "Alcalde de Salamanca y presidente del PP de Salamanca",
-      "partido": "PP",
-      "actualizado": "2026-11-24",
-      "resumen": "Carlos Manuel García Carbayo (Salamanca, 1 de noviembre de 1962) es alcalde de Salamanca desde el 20 de diciembre de 2018 y presidente del PP de Salamanca desde marzo de 2023. Licenciado en Derecho por la Universidad de Salamanca y funcionario de la Junta de Castilla y León, sustituyó a Alfonso Fernández Mañueco al frente del Ayuntamiento y revalidó la alcaldía con mayoría absoluta en 2023 (14 de 27 concejales).",
-      "hechos": [
-        {"fecha": "1984", "texto": "Se licencia en Derecho por la Universidad de Salamanca. Después aprueba una oposición y obtiene plaza de funcionario de la Junta de Castilla y León; desde 1996 fue profesor de Formación y Orientación Laboral en institutos de Zamora y Segovia.", "fuentes": [["Wikipedia (es)", "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"], ["Wikipedia (en)", "https://en.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"]]},
-        {"fecha": "2001", "texto": "Inicia su actividad política como miembro del PP. En la Junta fue jefe del Servicio de Estudios y Documentación de las consejerías de Presidencia y de Interior y Justicia, y trabajó con Mañueco cuando este fue consejero de Interior y Justicia (2007-2011).", "fuentes": [["Wikipedia (es)", "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"], ["ABC: Carbayo, sustituto de Mañueco", "https://www.abc.es/espana/castilla-leon/abci-carlos-garcia-carbayo-sustituto-manueco-leal-y-discreto-201812061253_noticia.html"]]},
-        {"fecha": "2011-06-11", "texto": "Concejal del Ayuntamiento de Salamanca (Fomento y Patrimonio, también urbanismo y tráfico). En 2015 pasa a ser primer teniente de alcalde.", "fuentes": [["Wikipedia (es)", "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"]]},
-        {"fecha": "2018-12-20", "texto": "Es investido alcalde de Salamanca tras la marcha de Mañueco, que dejó la alcaldía para presentarse a la presidencia de la Junta.", "fuentes": [["Wikipedia (es)", "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"]]},
-        {"fecha": "2019-06-15", "texto": "Reelegido alcalde con los votos de los 11 concejales del PP y los 4 de Ciudadanos, que entraron en el gobierno municipal.", "fuentes": [["El Norte de Castilla", "https://www.elnortedecastilla.es/salamanca/carbayo-nuevo-alcalde-20190615131706-nt.html"]]},
-        {"fecha": "2023-03-11", "texto": "Gana las primarias del PP de Salamanca (1.309 votos frente a 499, un 72,3 %) y preside el partido a nivel provincial, tras Francisco Javier Iglesias.", "fuentes": [["Diario de Castilla y León", "https://www.diariodecastillayleon.es/salamanca/230303/17031/garcia-carbayo-presidira-pp-salamanca-arrasar-primarias-72-3-votos.html"]]},
-        {"fecha": "2023-05-28", "texto": "Mayoría absoluta en las municipales: 14 de los 27 concejales, con Ciudadanos fuera del Ayuntamiento.", "fuentes": [["El Español", "https://www.elespanol.com/castilla-y-leon/region/salamanca/20230528/escrutado-garcia-carbayo-pp-alcanza-mayoria-absoluta/767173493_0.html"]]}
-      ],
-      "competencias": [],
-      "no_verificado": "No hemos podido contrastar su porcentaje de voto en 2019 y 2023 ni su participación en la FEMP u otros organismos. Los datos biográficos proceden de Wikipedia y de la prensa que esta cita. No consta ninguna controversia contrastada.",
-      "enlaces": [["Ficha de Salamanca en Atalaya", "/atalaya/fichas/salamanca/", "quién ganaría en la provincia en las elecciones generales."], ["¿Quién Gobierna CyL?", "/quien-gobierna-cyl/", "el Gobierno de la Junta, presidida por Mañueco."]],
-      "faq": [
-        ["¿Quién es Carlos García Carbayo?", "Es el alcalde de Salamanca desde diciembre de 2018 y presidente del PP de Salamanca desde marzo de 2023. Nació en Salamanca en 1962 y es licenciado en Derecho."],
-        ["¿Qué mayoría tiene Carbayo en el Ayuntamiento de Salamanca?", "Mayoría absoluta desde las municipales de mayo de 2023, con 14 de los 27 concejales."]
+     "fecha": "2026-04-14",
+     "texto": "Procuradora en las Cortes de Castilla y León por el Grupo Parlamentario Popular (XII Legislatura), según el registro de cargos de Demócrata.",
+     "fuentes": [
+      [
+       "Democrata",
+       "https://www.democrata.es/politicos/cristina-sanchidrian-blazquez-7486"
       ]
+     ]
+    },
+    {
+     "fecha": "2026-01-29",
+     "texto": "El PP la designa cabeza de lista por Ávila para las elecciones autonómicas. La prensa local la presenta como funcionaria del Ayuntamiento de Ávila, donde ejerció como arquitecta, y como jefa de servicio de Movilidad de la Junta antes de dar el salto a la política.",
+     "fuentes": [
+      [
+       "Ávilared: Cristina Sanchidrián, candidata del PP en Ávila",
+       "https://avilared.com/art/89612/cristina-sanchidrian-candidata-pp-avila-compromiso-gestion"
+      ]
+     ]
     }
-  ]
+   ],
+   "competencias": [
+    "Infraestructuras y transporte",
+    "Carreteras",
+    "Administración electrónica",
+    "Inteligencia artificial y digitalización"
+   ],
+   "no_verificado": "No hemos podido contrastar con una fuente primaria su formación académica ni su fecha de nacimiento, así que no se publican. Las fuentes consultadas discrepan sobre su trayectoria previa en la Junta (una la niega, otra la sitúa como jefa de servicio de Movilidad): se ofrece la versión de la prensa local con su fuente y queda pendiente de confirmar con el BOCYL. No consta ninguna controversia contrastada.",
+   "enlaces": [
+    [
+     "¿Quién Gobierna CyL?",
+     "/quien-gobierna-cyl/",
+     "composición completa del Consejo de Gobierno de la Junta."
+    ],
+    [
+     "Panel Económico CyL",
+     "/panel-economico-cyl/",
+     "datos económicos de Castilla y León."
+    ]
+   ],
+   "faq": [
+    [
+     "¿Quién es Cristina Sanchidrián?",
+     "Es la consejera de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León desde el 15 de junio de 2026. Pertenece al PP, es arquitecta de profesión y procuradora por Ávila en las Cortes regionales."
+    ],
+    [
+     "¿Qué competencias tiene su consejería?",
+     "Infraestructuras y transporte, carreteras, administración electrónica, inteligencia artificial y digitalización."
+    ]
+   ]
+  },
+  {
+   "slug": "garcia-carbayo",
+   "nombre": "Carlos García Carbayo",
+   "cargo": "Alcalde de Salamanca y presidente del PP de Salamanca",
+   "partido": "PP",
+   "actualizado": "2026-11-24",
+   "resumen": "Carlos Manuel García Carbayo (Salamanca, 1 de noviembre de 1962) es alcalde de Salamanca desde el 20 de diciembre de 2018 y presidente del PP de Salamanca desde marzo de 2023. Licenciado en Derecho por la Universidad de Salamanca y funcionario de la Junta de Castilla y León, sustituyó a Alfonso Fernández Mañueco al frente del Ayuntamiento y revalidó la alcaldía con mayoría absoluta en 2023 (14 de 27 concejales).",
+   "hechos": [
+    {
+     "fecha": "1984",
+     "texto": "Se licencia en Derecho por la Universidad de Salamanca. Después aprueba una oposición y obtiene plaza de funcionario de la Junta de Castilla y León; desde 1996 fue profesor de Formación y Orientación Laboral en institutos de Zamora y Segovia.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"
+      ],
+      [
+       "Wikipedia (en)",
+       "https://en.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"
+      ]
+     ]
+    },
+    {
+     "fecha": "2001",
+     "texto": "Inicia su actividad política como miembro del PP. En la Junta fue jefe del Servicio de Estudios y Documentación de las consejerías de Presidencia y de Interior y Justicia, y trabajó con Mañueco cuando este fue consejero de Interior y Justicia (2007-2011).",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"
+      ],
+      [
+       "ABC: Carbayo, sustituto de Mañueco",
+       "https://www.abc.es/espana/castilla-leon/abci-carlos-garcia-carbayo-sustituto-manueco-leal-y-discreto-201812061253_noticia.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2011-06-11",
+     "texto": "Concejal del Ayuntamiento de Salamanca (Fomento y Patrimonio, también urbanismo y tráfico). En 2015 pasa a ser primer teniente de alcalde.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"
+      ]
+     ]
+    },
+    {
+     "fecha": "2018-12-20",
+     "texto": "Es investido alcalde de Salamanca tras la marcha de Mañueco, que dejó la alcaldía para presentarse a la presidencia de la Junta.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Carlos_Garc%C3%ADa_Carbayo"
+      ]
+     ]
+    },
+    {
+     "fecha": "2019-06-15",
+     "texto": "Reelegido alcalde con los votos de los 11 concejales del PP y los 4 de Ciudadanos, que entraron en el gobierno municipal.",
+     "fuentes": [
+      [
+       "El Norte de Castilla",
+       "https://www.elnortedecastilla.es/salamanca/carbayo-nuevo-alcalde-20190615131706-nt.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2023-03-11",
+     "texto": "Gana las primarias del PP de Salamanca (1.309 votos frente a 499, un 72,3 %) y preside el partido a nivel provincial, tras Francisco Javier Iglesias.",
+     "fuentes": [
+      [
+       "Diario de Castilla y León",
+       "https://www.diariodecastillayleon.es/salamanca/230303/17031/garcia-carbayo-presidira-pp-salamanca-arrasar-primarias-72-3-votos.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2023-05-28",
+     "texto": "Mayoría absoluta en las municipales: 14 de los 27 concejales, con Ciudadanos fuera del Ayuntamiento.",
+     "fuentes": [
+      [
+       "El Español",
+       "https://www.elespanol.com/castilla-y-leon/region/salamanca/20230528/escrutado-garcia-carbayo-pp-alcanza-mayoria-absoluta/767173493_0.html"
+      ]
+     ]
+    }
+   ],
+   "competencias": [],
+   "no_verificado": "No hemos podido contrastar su porcentaje de voto en 2019 y 2023 ni su participación en la FEMP u otros organismos. Los datos biográficos proceden de Wikipedia y de la prensa que esta cita. No consta ninguna controversia contrastada.",
+   "enlaces": [
+    [
+     "Ficha de Salamanca en Atalaya",
+     "/atalaya/fichas/salamanca/",
+     "quién ganaría en la provincia en las elecciones generales."
+    ],
+    [
+     "¿Quién Gobierna CyL?",
+     "/quien-gobierna-cyl/",
+     "el Gobierno de la Junta, presidida por Mañueco."
+    ]
+   ],
+   "faq": [
+    [
+     "¿Quién es Carlos García Carbayo?",
+     "Es el alcalde de Salamanca desde diciembre de 2018 y presidente del PP de Salamanca desde marzo de 2023. Nació en Salamanca en 1962 y es licenciado en Derecho."
+    ],
+    [
+     "¿Qué mayoría tiene Carbayo en el Ayuntamiento de Salamanca?",
+     "Mayoría absoluta desde las municipales de mayo de 2023, con 14 de los 27 concejales."
+    ]
+   ]
+  },
+  {
+   "slug": "colau",
+   "nombre": "Ada Colau",
+   "cargo": "Cabeza de lista de Frente Amplio por Barcelona y candidata de la coalición a la Presidencia del Gobierno",
+   "partido": "Frente Amplio (Comuns)",
+   "actualizado": "2026-11-28",
+   "resumen": "Ada Colau (Inmaculada Colau Ballano, Barcelona, 3 de marzo de 1974) es la candidata de Frente Amplio —la coalición de Sumar, IU, Más Madrid y Comuns— para las elecciones generales del 29 de noviembre de 2026, designada el 12 de octubre. Fue portavoz de la Plataforma de Afectados por la Hipoteca (PAH) y alcaldesa de Barcelona de 2015 a 2023, la primera mujer en ocupar el cargo. Según Artículo 14, encabeza la lista de Comuns-Front Ampli por Barcelona.",
+   "hechos": [
+    {
+     "fecha": "2026-11-03",
+     "texto": "El BOE publica las candidaturas proclamadas. Según Artículo 14, Colau ocupa el primer puesto de la lista de Comuns-Front Ampli por Barcelona, seguida de Ernest Urtasun. Es la única fuente de la que consta este dato: no hemos leído el BOE.",
+     "fuentes": [
+      [
+       "Artículo 14",
+       "https://www.articulo14.es/politica/quien-encabeza-frente-amplio-en-el-29n-trayectoria-politica-y-personal-de-ada-colau-20261105.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2026-10-12",
+     "texto": "Sumar, IU, Más Madrid y Comuns acuerdan designarla candidata a la Presidencia del Gobierno para el 29 de noviembre. Podemos no se integra en Frente Amplio y concurre por separado.",
+     "fuentes": [
+      [
+       "Orain (agencias)",
+       "https://orain.eus/es/politica/2026/10/12/frente-amplio-acuerda-designar-ada-colau-cabeza-lista-en-las-generales/"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/2026/11/13/ada-colau-exalcaldesa-barcelona-unir-izquierda-espanola-29n"
+      ],
+      [
+       "Artículo 14",
+       "https://www.articulo14.es/politica/quien-encabeza-frente-amplio-en-el-29n-trayectoria-politica-y-personal-de-ada-colau-20261105.html"
+      ],
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ]
+     ]
+    },
+    {
+     "fecha": "2025-10-02",
+     "texto": "Es detenida por Israel al ser interceptado el barco de la Global Sumud Flotilla en el que viajaba rumbo a Gaza. Llega a Barcelona el 5 de octubre.",
+     "fuentes": [
+      [
+       "Euronews",
+       "https://es.euronews.com/2026/11/13/ada-colau-exalcaldesa-barcelona-unir-izquierda-espanola-29n"
+      ]
+     ]
+    },
+    {
+     "fecha": "2024-10-25",
+     "texto": "Deja el acta de concejala del Ayuntamiento de Barcelona, que ocupaba desde 2015. Según Wikipedia, cesa como coordinadora general de Catalunya en Comú el 17 de noviembre de 2024.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ]
+     ]
+    },
+    {
+     "fecha": "2023-06-17",
+     "texto": "Deja la alcaldía de Barcelona, que pasa a Jaume Collboni (PSC), después de que Barcelona en Comú quedase tercera en las municipales de mayo.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/2026/11/13/ada-colau-exalcaldesa-barcelona-unir-izquierda-espanola-29n"
+      ]
+     ]
+    },
+    {
+     "fecha": "2019",
+     "texto": "Repite como cabeza de lista de Barcelona en Comú y es reelegida alcaldesa tras un pacto de gobierno con el PSC.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/2026/11/13/ada-colau-exalcaldesa-barcelona-unir-izquierda-espanola-29n"
+      ]
+     ]
+    },
+    {
+     "fecha": "2015-06-13",
+     "texto": "Toma posesión como alcaldesa de Barcelona, la primera mujer en el cargo, tras la victoria de Barcelona en Comú en las municipales de mayo. Fue también presidenta del Área Metropolitana de Barcelona hasta julio de 2023.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ],
+      [
+       "Artículo 14",
+       "https://www.articulo14.es/politica/quien-encabeza-frente-amplio-en-el-29n-trayectoria-politica-y-personal-de-ada-colau-20261105.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2014-05-07",
+     "texto": "Anuncia que deja de ser portavoz de la PAH para dar el salto a la política institucional, con la plataforma Guanyem Barcelona, que se convertiría en Barcelona en Comú.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ]
+     ]
+    },
+    {
+     "fecha": "2013-02",
+     "texto": "Presenta en el Congreso, en nombre de la PAH y otros colectivos, una iniciativa legislativa popular sobre vivienda con 1.402.845 firmas.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ],
+      [
+       "Artículo 14",
+       "https://www.articulo14.es/politica/quien-encabeza-frente-amplio-en-el-29n-trayectoria-politica-y-personal-de-ada-colau-20261105.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2009-02",
+     "texto": "Participa en la fundación de la PAH en Barcelona, de la que fue portavoz hasta mayo de 2014. Antes trabajó en vivienda en el Observatorio DESC.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/2026/11/13/ada-colau-exalcaldesa-barcelona-unir-izquierda-espanola-29n"
+      ]
+     ]
+    },
+    {
+     "fecha": "1974-03-03",
+     "texto": "Nace en Barcelona y crece en el barrio del Guinardó. Estudia Filosofía en la Universidad de Barcelona, pero no termina la carrera.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Ada_Colau"
+      ],
+      [
+       "Euronews",
+       "https://es.euronews.com/2026/11/13/ada-colau-exalcaldesa-barcelona-unir-izquierda-espanola-29n"
+      ],
+      [
+       "Artículo 14",
+       "https://www.articulo14.es/politica/quien-encabeza-frente-amplio-en-el-29n-trayectoria-politica-y-personal-de-ada-colau-20261105.html"
+      ]
+     ]
+    }
+   ],
+   "competencias": [],
+   "no_verificado": "El puesto de Colau en la lista por Barcelona consta solo en Artículo 14, que cita el BOE del 3 de noviembre; no hemos contrastado el BOE. Las fuentes no coinciden sobre cuándo dejó de coordinar Catalunya en Comú (octubre de 2024 según Artículo 14, 17 de noviembre según Wikipedia). Tampoco hemos podido contrastar su cargo actual en la Fundació Sentit Comú. Los ciudadanos votan listas al Congreso y no eligen directamente al presidente: «candidata a la Presidencia» es la fórmula que usa la coalición.",
+   "enlaces": [
+    [
+     "Fichas de las elecciones generales",
+     "/atalaya/fichas/calendario/",
+     "Cuándo son las elecciones generales y cómo se vota."
+    ],
+    [
+     "Panel de políticos de Atalaya",
+     "/atalaya/politicos/",
+     "Los candidatos y figuras que seguimos."
+    ],
+    [
+     "Wikipedia: Ada Colau",
+     "https://es.wikipedia.org/wiki/Ada_Colau",
+     "Biografía completa."
+    ]
+   ],
+   "faq": [
+    [
+     "¿Quién es Ada Colau?",
+     "Es activista por el derecho a la vivienda y política de Barcelona. Fue alcaldesa de Barcelona entre 2015 y 2023 y es la candidata de Frente Amplio para las generales del 29 de noviembre de 2026."
+    ],
+    [
+     "¿Con qué partidos se presenta Ada Colau?",
+     "Con Frente Amplio, una coalición de Sumar, Izquierda Unida, Más Madrid y Comuns. Podemos no se integró y concurre por separado, según las fuentes."
+    ],
+    [
+     "¿Por qué circunscripción se presenta?",
+     "Según Artículo 14, encabeza la lista de Comuns-Front Ampli por Barcelona. En Madrid la lista la encabeza Emilio Delgado, de Más Madrid."
+    ],
+    [
+     "¿Qué fue la PAH?",
+     "La Plataforma de Afectados por la Hipoteca se fundó en Barcelona en febrero de 2009. Colau fue su portavoz hasta mayo de 2014 y presentó en 2013 en el Congreso su iniciativa legislativa popular sobre vivienda."
+    ]
+   ]
+  },
+  {
+   "slug": "montero",
+   "nombre": "Irene Montero",
+   "cargo": "Eurodiputada y candidata de Podemos a las elecciones generales",
+   "partido": "Podemos",
+   "actualizado": "2026-11-28",
+   "resumen": "Irene Montero (Madrid, 13 de febrero de 1988) es la candidata de Podemos a las elecciones generales del 29 de noviembre de 2026. Eurodiputada desde las europeas de 2024, fue diputada por Madrid, portavoz de Unidas Podemos en el Congreso y ministra de Igualdad de 2020 a 2023. Podemos no cerró una alianza estatal con Frente Amplio y concurre por separado, con acuerdos territoriales en algunas comunidades.",
+   "hechos": [
+    {
+     "fecha": "2026-11-06",
+     "texto": "Artículo 14 recoge que Podemos concurre con Montero como candidata nacional, que no se cerró la alianza estatal con Frente Amplio y que hay acuerdos conjuntos en la Comunidad Valenciana y Canarias. Según esa fuente, encabeza la lista por Madrid.",
+     "fuentes": [
+      [
+       "Artículo 14 (candidatos del 29N)",
+       "https://www.articulo14.es/politica/quienes-son-los-candidatos-a-las-elecciones-generales-del-29-de-noviembre-de-2026-20261106.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2026-09-12",
+     "texto": "Oficializa en un acto en Madrid, con el lema «Paz, casa, trabajo», su candidatura a las generales. Las fuentes dicen que se someterá a unas primarias abiertas: Ara habla de ratificación por la militancia y Orain de que podría participar cualquier persona.",
+     "fuentes": [
+      [
+       "Orain",
+       "https://orain.eus/es/politica/2026/09/12/irene-montero-se-sometera-unas-primarias-abiertas-ser-candidata-podemos-las-elecciones/"
+      ],
+      [
+       "Ara",
+       "https://es.ara.cat/politica/irene-montero-presenta-candidatura-generales-gente-buena_1_5848007.html"
+      ],
+      [
+       "Artículo 14 (candidatura)",
+       "https://www.articulo14.es/politica/irene-montero-candidatura-izquierdas-generales-20260911.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2025-04",
+     "texto": "Podemos la propone como futura candidata a las generales, según Orain y Artículo 14, que lo sitúan «en abril del año pasado».",
+     "fuentes": [
+      [
+       "Orain",
+       "https://orain.eus/es/politica/2026/09/12/irene-montero-se-sometera-unas-primarias-abiertas-ser-candidata-podemos-las-elecciones/"
+      ],
+      [
+       "Artículo 14 (candidatura)",
+       "https://www.articulo14.es/politica/irene-montero-candidatura-izquierdas-generales-20260911.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2024-07-05",
+     "texto": "Es elegida vicepresidenta del grupo The Left en el Parlamento Europeo. Había encabezado la lista de Podemos en las europeas de junio de 2024 y salió elegida eurodiputada.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Irene_Montero"
+      ],
+      [
+       "Artículo 14 (candidatos del 29N)",
+       "https://www.articulo14.es/politica/quienes-son-los-candidatos-a-las-elecciones-generales-del-29-de-noviembre-de-2026-20261106.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2023-12-29",
+     "texto": "Asume la secretaría política de Podemos, tras dejar el Ministerio de Igualdad.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Irene_Montero"
+      ]
+     ]
+    },
+    {
+     "fecha": "2020-01-13",
+     "texto": "Ministra de Igualdad hasta el 21 de noviembre de 2023, cuando la sustituye Ana Redondo.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Irene_Montero"
+      ]
+     ]
+    },
+    {
+     "fecha": "2017-02-18",
+     "texto": "Pasa a ser portavoz del grupo parlamentario en el Congreso, en sustitución de Íñigo Errejón, hasta el 8 de enero de 2020.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Irene_Montero"
+      ]
+     ]
+    },
+    {
+     "fecha": "2016-01-13",
+     "texto": "Toma posesión como diputada por Madrid, cargo que ocupa hasta el 17 de agosto de 2023. Había ido de número cuatro en la lista de Podemos en las generales de diciembre de 2015.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Irene_Montero"
+      ]
+     ]
+    },
+    {
+     "fecha": "2014",
+     "texto": "Entra en Podemos y en noviembre es candidata al Consejo Ciudadano, donde asume la responsabilidad de Movimientos Sociales. Procedía de la PAH.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Irene_Montero"
+      ]
+     ]
+    },
+    {
+     "fecha": "1988-02-13",
+     "texto": "Nace en Madrid. Se licencia en Psicología por la Universidad Autónoma de Madrid en 2011 y cursa después un máster en psicología de la educación.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Irene_Montero"
+      ]
+     ]
+    }
+   ],
+   "competencias": [],
+   "no_verificado": "Ninguna fuente que hemos leído da la fecha ni el resultado de las primarias de Podemos, y se contradicen sobre quién podía votar. Que Montero encabece la lista por Madrid consta solo en Artículo 14. La ficha de Wikipedia que leímos no recoge la candidatura de 2026. Su propuesta de jornada laboral aparece como 30 horas en Ara y 35 horas en Artículo 14. Montero no «concurre en solitario» en sentido estricto: hay acuerdos territoriales, según Artículo 14.",
+   "enlaces": [
+    [
+     "Fichas de las elecciones generales",
+     "/atalaya/fichas/calendario/",
+     "Cuándo son las elecciones generales y cómo se vota."
+    ],
+    [
+     "Panel de políticos de Atalaya",
+     "/atalaya/politicos/",
+     "Los candidatos y figuras que seguimos."
+    ],
+    [
+     "Panel del Parlamento Europeo",
+     "/atalaya/europarlamento/",
+     "Los eurodiputados de España."
+    ],
+    [
+     "Wikipedia: Irene Montero",
+     "https://es.wikipedia.org/wiki/Irene_Montero",
+     "Biografía completa."
+    ]
+   ],
+   "faq": [
+    [
+     "¿Quién es Irene Montero?",
+     "Es política de Podemos. Fue diputada por Madrid, portavoz parlamentaria y ministra de Igualdad entre 2020 y 2023. Desde 2024 es eurodiputada y es la candidata de Podemos a las generales del 29 de noviembre de 2026."
+    ],
+    [
+     "¿Irene Montero sigue siendo ministra?",
+     "No. Fue ministra de Igualdad desde el 13 de enero de 2020 hasta el 21 de noviembre de 2023, cuando la sustituyó Ana Redondo."
+    ],
+    [
+     "¿Se presenta con Frente Amplio?",
+     "No. Según Artículo 14, Podemos no cerró una alianza estatal con Frente Amplio y las dos candidaturas compiten por separado en buena parte de España, con acuerdos en la Comunidad Valenciana y Canarias."
+    ],
+    [
+     "¿Qué es ser eurodiputada?",
+     "Montero fue elegida en las europeas de 2024 y es vicepresidenta del grupo The Left en el Parlamento Europeo desde el 5 de julio de 2024. Puedes ver a todos los eurodiputados españoles en el panel del Parlamento Europeo de Atalaya."
+    ]
+   ]
+  },
+  {
+   "slug": "rufian",
+   "nombre": "Gabriel Rufián",
+   "cargo": "Diputado y portavoz de ERC en el Congreso; cabeza de lista de ERC por Barcelona",
+   "partido": "ERC",
+   "actualizado": "2026-11-28",
+   "resumen": "Gabriel Rufián (Juan Gabriel Rufián Romero, Santa Coloma de Gramenet, 8 de febrero de 1982) es diputado de ERC por Barcelona desde 2016 y portavoz de su grupo en el Congreso. El 11 de octubre de 2026 ERC confirmó que repetirá como cabeza de lista por Barcelona en las generales del 29 de noviembre, después de meses de intentar articular un frente amplio de izquierdas.",
+   "hechos": [
+    {
+     "fecha": "2026-10-14",
+     "texto": "La ejecutiva de ERC elige a Mireia Ingla, exalcaldesa de Sant Cugat del Vallès, como número dos por Barcelona; el tres es Jordi Albert y la cuatro, Laura Pelay. Ara añade que Junqueras se niega a entrar en una coalición como Frente Amplio, liderado por Ada Colau.",
+     "fuentes": [
+      [
+       "Ara",
+       "https://es.ara.cat/politica/elecciones-generales/acompanara-rufian-lista-erc_1_5879268.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2026-10-11",
+     "texto": "ERC confirma que Rufián será su candidato a las generales y número uno por Barcelona. Según Ara, Podem no presentará lista propia en Cataluña y Rufián participará en un acto con Irene Montero. La unidad de la izquierda que él proponía no cuajó: ERC irá sola.",
+     "fuentes": [
+      [
+       "Ara (en inglés)",
+       "https://en.ara.cat/politics/erc-confirms-that-rufian-will-be-its-candidate-for-the-spanish-elections_1_5876143.html"
+      ],
+      [
+       "Diario de León (EFE)",
+       "https://www.diariodeleon.es/nacional/261011/2099951/elecciones-generales-leon-2026-gabriel-rufian-sera-el-cabeza-de-cartel-de-erc-en-las-elecciones-del-29-de-noviembre.html"
+      ]
+     ]
+    },
+    {
+     "fecha": "2026-02",
+     "texto": "Plantea formalmente a formaciones progresistas y soberanistas el frente amplio de izquierdas estatal que venía articulando desde finales de 2025. Según Wikipedia, se ha ofrecido a encabezarlo en las generales.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Gabriel_Rufi%C3%A1n"
+      ]
+     ]
+    },
+    {
+     "fecha": "2019-06-11",
+     "texto": "Pasa a ser portavoz del Grupo Parlamentario Republicano en el Congreso, en sucesión de Joan Tardá, según la ficha de Wikipedia.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Gabriel_Rufi%C3%A1n"
+      ]
+     ]
+    },
+    {
+     "fecha": "2016-01-13",
+     "texto": "Toma posesión como diputado por Barcelona, tras ser elegido en las generales del 20 de diciembre de 2015 como cabeza de lista de ERC.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Gabriel_Rufi%C3%A1n"
+      ]
+     ]
+    },
+    {
+     "fecha": "2015-10-30",
+     "texto": "Anuncia que deja la ANC para encabezar la lista de ERC por Barcelona en las generales de diciembre, como independiente.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Gabriel_Rufi%C3%A1n"
+      ]
+     ]
+    },
+    {
+     "fecha": "1982-02-08",
+     "texto": "Nace en Santa Coloma de Gramenet. Es hijo y nieto de trabajadores llegados de Jaén y Granada, y se crió entre el barrio del Fondo y Badalona. Es diplomado en Relaciones Laborales por la UPF y trabajó unos diez años en una ETT antes de la política.",
+     "fuentes": [
+      [
+       "Wikipedia (es)",
+       "https://es.wikipedia.org/wiki/Gabriel_Rufi%C3%A1n"
+      ]
+     ]
+    }
+   ],
+   "competencias": [],
+   "no_verificado": "Wikipedia da 2018 como fecha de afiliación a ERC, pero en 2015 ya era su cabeza de lista, como independiente. Su ficha fecha el inicio como portavoz el 11 de junio de 2019, mientras que una referencia de la misma página lo sitúa como portavoz el 21 de noviembre de 2018, y no aclara si hoy es portavoz o portavoz adjunto. Las fuentes de prensa que leímos no coinciden sobre si la negociación de unidad de la izquierda sigue viva. La validación de las listas por el Consejo Nacional de ERC no consta en las páginas leídas.",
+   "enlaces": [
+    [
+     "Ficha de diputado de Gabriel Rufián",
+     "/atalaya/fichas/diputado/gabriel-rufian-romero/",
+     "Su mandato en el Congreso."
+    ],
+    [
+     "Fichas de las elecciones generales",
+     "/atalaya/fichas/calendario/",
+     "Cuándo son las elecciones generales y cómo se vota."
+    ],
+    [
+     "Panel de políticos de Atalaya",
+     "/atalaya/politicos/",
+     "Los candidatos y figuras que seguimos."
+    ],
+    [
+     "Wikipedia: Gabriel Rufián",
+     "https://es.wikipedia.org/wiki/Gabriel_Rufi%C3%A1n",
+     "Biografía completa."
+    ]
+   ],
+   "faq": [
+    [
+     "¿Quién es Gabriel Rufián?",
+     "Es diputado de ERC por Barcelona desde 2016 y portavoz de su grupo en el Congreso. Es el cabeza de lista de ERC por Barcelona en las generales del 29 de noviembre de 2026."
+    ],
+    [
+     "¿Cuándo entró Rufián en el Congreso?",
+     "Fue elegido en las generales del 20 de diciembre de 2015 y tomó posesión el 13 de enero de 2016."
+    ],
+    [
+     "¿Quién va de número dos en la lista de ERC por Barcelona?",
+     "Según Ara, la ejecutiva eligió el 14 de octubre de 2026 a Mireia Ingla, exalcaldesa de Sant Cugat del Vallès. El tres es Jordi Albert y la cuatro, Laura Pelay."
+    ],
+    [
+     "¿Rufián se presenta con Frente Amplio o Podemos?",
+     "No. ERC irá con lista propia. Según Ara, Podem no presentará lista propia en Cataluña y Rufián participará en un acto con Irene Montero, pero la coalición de izquierdas que proponía no se concretó."
+    ]
+   ]
+  }
+ ]
 }
