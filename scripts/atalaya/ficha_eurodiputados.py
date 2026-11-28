@@ -41,6 +41,52 @@ def periodo(m):
     return (f_es(m.get("alta")) or "—") + (" → " + f_es(m["baja"]) if m.get("baja") else "")
 
 
+_ALIAS = {"araba": "01", "alava": "01", "alacant": "03", "alicante": "03", "castello": "12", "castellon": "12", "valencia": "46", "illes balears": "07",
+          "baleares": "07", "islas baleares": "07", "bizkaia": "48", "vizcaya": "48", "gipuzkoa": "20", "guipuzcoa": "20", "a coruna": "15", "la coruna": "15",
+          "coruna": "15", "lleida": "25", "lerida": "25", "girona": "17", "gerona": "17", "ourense": "32", "orense": "32", "las palmas": "35", "gran canaria": "35",
+          "la rioja": "26", "rioja": "26", "santa cruz de tenerife": "38", "tenerife": "38", "asturias": "33", "cantabria": "39", "navarra": "31", "madrid": "28",
+          "murcia": "30", "barcelona": "08", "sevilla": "41", "malaga": "29", "granada": "18", "cadiz": "11", "cordoba": "14", "jaen": "23", "huelva": "21", "almeria": "04",
+          "badajoz": "06", "caceres": "10", "toledo": "45", "albacete": "02", "ciudad real": "13", "cuenca": "16", "guadalajara": "19", "avila": "05", "burgos": "09",
+          "leon": "24", "palencia": "34", "salamanca": "37", "segovia": "40", "soria": "42", "valladolid": "47", "zamora": "49", "huesca": "22", "teruel": "44",
+          "zaragoza": "50", "tarragona": "43", "lugo": "27", "pontevedra": "36", "ceuta": "51", "melilla": "52"}
+# municipios habituales con nombre distinto al de indice.json o con variantes
+_MUN = {"san sebastian": "20", "donostia san sebastian": "20", "donostia": "20", "palma de mallorca": "07", "palma": "07", "pamplona": "31", "baracaldo": "48",
+        "barakaldo": "48", "llodio": "01", "santurce": "48", "castro urdiales": "39", "burriana": "12", "la orotava": "38", "bilbao": "48", "vitoria": "01",
+        "gijon": "33", "oviedo": "33", "santander": "39", "logrono": "26", "las palmas de gran canaria": "35", "vigo": "36", "la laguna": "38"}
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9 ]", " ", unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()).split()
+
+
+def nacidos_por_provincia():
+    """{código de provincia: [id de persona]} según el lugar de nacimiento del Parlamento Europeo. Solo lo que se resuelve sin ambigüedad:
+    provincia explícita (entre paréntesis, tras una coma o un guion, o al final), o un municipio de nombre único. Lo que no se resuelve se omite."""
+    d = J(D / "parlamento/europarlamento.json"); ix = J(D / "indice.json")
+    muns = {}
+    for c, n in ix["mun"]: muns.setdefault(" ".join(_norm(n)), set()).add(c[:2])
+    pn = {" ".join(_norm(n)): c for c, n in ix["prov"].items()}; pn.update(_ALIAS)
+    out = {}
+    for pid, p in d["personas"].items():
+        l = (p.get("lugar") or "").strip()
+        if not l: continue
+        m = re.match(r"^(.*?)\s*(?:\((.*?)\)?|,\s*(.*)|\s-\s(.*))\s*$", l)
+        base = (m.group(1) if m else l); q = (m and (m.group(2) or m.group(3) or m.group(4))) or ""
+        nb, nq = " ".join(_norm(base)), " ".join(_norm(q))
+        pc = None
+        if nq:
+            pc = pn.get(nq)
+        else:
+            pc = pn.get(nb) or _MUN.get(nb)
+            if not pc:
+                tok = _norm(l)
+                for k in (2, 1):   # «Níjar Almería»: provincia al final
+                    if len(tok) > k and " ".join(tok[-k:]) in pn: pc = pn[" ".join(tok[-k:])]; break
+            if not pc and len(muns.get(nb, ())) == 1: pc = next(iter(muns[nb]))
+        if pc: out.setdefault(pc, []).append(pid)
+    return out
+
+
 def generar():
     d = J(D / "parlamento/europarlamento.json")
     cur = d["legislatura_actual"]; cap = d["capturado"]

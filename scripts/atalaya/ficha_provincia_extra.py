@@ -91,6 +91,31 @@ def bloques(c, pc, nombre):
                          f"Sumando todos los municipios de {nombre}, {lid[0]} fue la lista con más votos ({_c1(100 * lid[1] / validos)} % de los votos válidos). "
                          "Es un agregado de votos de todos los municipios; no indica quién gobierna cada ayuntamiento."))
             fuentes.append("Municipales 2023: <a href='https://infoelectoral.interior.gob.es/'>Ministerio del Interior</a>.")
+    # eurodiputados de España nacidos en la provincia (lugar de nacimiento del Parlamento Europeo; no es una circunscripción)
+    try:
+        import ficha_eurodiputados as feu
+        if not hasattr(feu, "_CACHE_NAC"):
+            feu._CACHE_NAC = feu.nacidos_por_provincia(); feu._CACHE_EU = J(D / "parlamento/europarlamento.json"); feu._CACHE_SL = J(D / "parlamento/europarlamento_fichas.json")
+        ids = [i for i in feu._CACHE_NAC.get(pc, []) if i in feu._CACHE_SL]
+        if ids:
+            eu, sl_ = feu._CACHE_EU, feu._CACHE_SL
+            por_p = {}
+            for m in eu["mandatos"]: por_p.setdefault(m["p"], []).append(m)
+            fila = lambda i: (lambda ms: f"<li><a href='/atalaya/fichas/eurodiputado/{sl_[i]}/'>{E(eu['personas'][i]['n'])}</a> <span class='meta'>({E(ms[0].get('pt') or 'sin partido')}; {E(eu['personas'][i].get('lugar') or '')})</span></li>")(sorted(por_p[i], key=lambda m: -m["l"]))
+            act = sorted((i for i in ids if any(m["l"] == eu["legislatura_actual"] and m.get("vig") for m in por_p[i])), key=lambda i: eu["personas"][i]["n"])
+            ant = sorted((i for i in ids if i not in act), key=lambda i: eu["personas"][i]["n"])
+            html += (f"<h2>Eurodiputados nacidos en {E(nombre)}</h2><p>Según el lugar de nacimiento que consta en el Parlamento Europeo, {len(ids)} de las personas que han sido eurodiputadas por España desde 1987 nacieron en la provincia de {E(nombre)}"
+                     + (f", {len(act)} de ellas en activo" if act else ", ninguna en activo") + ". No equivale a que la representen: España elige a sus eurodiputados en una sola circunscripción nacional.</p>"
+                     + (f"<h3>En activo</h3><ul>{''.join(fila(i) for i in act)}</ul>" if act else "")
+                     + (f"<details><summary>Anteriores ({len(ant)})</summary><ul>{''.join(fila(i) for i in ant)}</ul></details>" if ant else "")
+                     + "<p class='meta'>Fuente: <a href='https://data.europarl.europa.eu/'>Parlamento Europeo</a>; el lugar de nacimiento no consta o no se ha podido asignar a una provincia en algunos casos. "
+                     "Más en el <a href='/atalaya/europarlamento/'>panel del Parlamento Europeo</a>.</p>")
+            faqs.append((f"¿Cuántos eurodiputados españoles han nacido en {nombre}?",
+                         f"Según el lugar de nacimiento que consta en el Parlamento Europeo, {len(ids)} de las personas que han sido eurodiputadas por España desde 1987 nacieron en la provincia de {nombre}"
+                         + (f" ({len(act)} en activo)." if act else " (ninguna en activo).")))
+            fuentes.append("Eurodiputados: <a href='https://data.europarl.europa.eu/'>Parlamento Europeo</a>.")
+    except (ImportError, OSError, KeyError, ValueError):
+        pass
     # voto CERA (españoles residentes en el extranjero): datos del INE por provincia, generales 2016 (atalaya/data/cera.json)
     try:
         cj = J(D / "cera.json")
