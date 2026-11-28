@@ -92,7 +92,7 @@
     var L2 = P.filter(pass).sort(function (a, b) { return D.personas[a.p].n.localeCompare(D.personas[b.p].n, 'es'); });
     $('cnt').textContent = L2.length + ' de ' + P.length;
     $('list').innerHTML = L2.length ? L2.map(function (m) { return '<button class="pr' + (m.vig ? '' : ' off') + '" data-p="' + esc(m.p) + '" style="--c:' + col(m.k) + '"><i></i><span><b>' + esc(D.personas[m.p].n) + '</b><small>' + esc(m.pt || 'Sin partido') + ' · ' + esc(m.g || '—') + (m.vig ? '' : ' · baja ' + fdate(m.baja || '')) + '</small></span></button>'; }).join('') : '<p class="empty">Nadie coincide con el filtro.</p>';
-    $('list').querySelectorAll('button').forEach(function (b) { b.onclick = function () { openP(b.dataset.p); }; });
+    $('list').querySelectorAll('button').forEach(function (b) { b.onclick = function () { openP(b.dataset.p); openP2(b.dataset.p); }; });
     $('lg').innerHTML = ks.map(function (k) { return '<span><i style="background:' + col(k) + '"></i>' + esc(nm(k)) + '</span>'; }).join('');
     hemi(P);
   }
@@ -114,7 +114,7 @@
       var ok = pass(m);
       return '<circle class="seat" data-p="' + esc(m.p) + '" cx="' + st.x.toFixed(1) + '" cy="' + st.y.toFixed(1) + '" r="' + rad.toFixed(1) + '" fill="' + col(m.k) + '" fill-opacity="' + (ok ? (m.vig ? .95 : .35) : .1) + '" stroke="' + (ok && fK ? '#ffffff' : '#05070a') + '" stroke-width="1" style="cursor:pointer"><title>' + esc(D.personas[m.p].n) + ' · ' + esc(m.pt || '') + ' · ' + esc(m.g || '') + '</title></circle>';
     }).join('') + '<g pointer-events="none"><text x="' + cx + '" y="' + (cy - 30) + '" text-anchor="middle" fill="#e5e9f0" font-size="40" font-weight="700" font-family="JetBrains Mono,monospace">' + P.filter(pass).length + '</text><text x="' + cx + '" y="' + (cy - 8) + '" text-anchor="middle" fill="#8b97a8" font-size="12">' + (fK ? esc(nm(fK)) + ' · ' : '') + 'eurodiputados de España</text></g>';
-    svg.querySelectorAll('.seat').forEach(function (c) { c.onclick = function () { openP(c.getAttribute('data-p')); }; });
+    svg.querySelectorAll('.seat').forEach(function (c) { c.onclick = function () { var i = c.getAttribute('data-p'); openP(i); openP2(i); }; });
   }
   function openP(id) {
     var p = D.personas[id], ms = (byP[id] || []).slice().sort(function (a, b) { return b.l - a.l; }), m = ms[0], k = m ? m.k : 'OTROS';
