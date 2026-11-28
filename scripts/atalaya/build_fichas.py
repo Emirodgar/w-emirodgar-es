@@ -434,6 +434,11 @@ def main():
         ("politico/colau/", "¿Quién es Ada Colau, candidata de Frente Amplio?"),
         ("politico/montero/", "¿Quién es Irene Montero, candidata de Podemos?"),
         ("politico/rufian/", "¿Quién es Gabriel Rufián, cabeza de lista de ERC por Barcelona?"),
+        ("politico/nogueras/", "¿Quién es Míriam Nogueras, portavoz de Junts en el Congreso?"),
+        ("politico/vaquero/", "¿Quién es Maribel Vaquero, portavoz del PNV en el Congreso?"),
+        ("politico/rego/", "¿Quién es Néstor Rego, diputado del BNG por A Coruña?"),
+        ("politico/valido/", "¿Quién es Cristina Valido, diputada de Coalición Canaria?"),
+        ("politico/catalan/", "¿Quién es Alberto Catalán, diputado de UPN por Navarra?"),
         ("eurodiputado/", "¿Quiénes son los eurodiputados de España?"),
     ]
     FICHAS_MACRO = [
