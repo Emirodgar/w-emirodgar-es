@@ -416,6 +416,10 @@ def main():
     urls_prom, _, _ = ficha_promesas.generar(dict(E=E, BASE=BASE, FECHA=FECHA, fecha_es=fecha_es, slug=slug, pagina=pagina, J=J, D=D), pidx)
     urls += urls_prom
     print("Fichas partido×tema:", len(urls_prom))
+    from ficha_eurodiputados import generar as generar_eu   # una ficha por eurodiputado de España (+ índice, que enlaza FICHAS_POLITICO)
+    urls_eu = generar_eu()
+    urls += urls_eu
+    print("Fichas de eurodiputados:", len(urls_eu))
 
     # fichas de político (Promesas vs. Hechos / Discurso vs. Votos) y de histórico macro: cada una la genera
     # su propio script aparte (ficha_politico_autonomico.py, ficha_discurso_votos.py, ficha_macro.py); aquí
@@ -430,6 +434,7 @@ def main():
         ("politico/colau/", "¿Quién es Ada Colau, candidata de Frente Amplio?"),
         ("politico/montero/", "¿Quién es Irene Montero, candidata de Podemos?"),
         ("politico/rufian/", "¿Quién es Gabriel Rufián, cabeza de lista de ERC por Barcelona?"),
+        ("eurodiputado/", "¿Quiénes son los eurodiputados de España?"),
     ]
     FICHAS_MACRO = [
         ("macro/presion-fiscal/", "¿Cómo ha evolucionado la presión fiscal en España desde 1995?"),

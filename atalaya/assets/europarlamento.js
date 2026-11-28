@@ -40,12 +40,13 @@
   var GORD = [/left|gue|ngl/i, /verts|verdes|greens/i, /s&d|^s-d|pse|socialist/i, /renew|alde|ldr|liberal/i, /ppe|epp|^pe$/i, /ecr|cre/i, /pfe|patriots|^id$|ni$|esn|ind|upe|eld|edd|ueo|rde|^fe$/i];
   function gorden(g) { for (var i = 0; i < GORD.length; i++) if (GORD[i].test(g || '')) return i; return GORD.length; }
 
-  var D, GJ, map, byP = {}, cur, vig = [], fG = '', fQ = '', showOff = false, chart, chartV, layer, CEN = {}, PN = {};
+  var D, GJ, map, byP = {}, cur, vig = [], fG = '', fK = '', fQ = '', showOff = false, SL = {}, chart, chartV, layer, CEN = {}, PN = {};
 
   Promise.all([
     fetch('../data/parlamento/europarlamento.json').then(function (r) { return r.json(); }),
-    fetch('../data/provincias.geojson').then(function (r) { return r.json(); })
-  ]).then(function (a) { D = a[0]; GJ = a[1]; init(); }).catch(function (e) { $('main').innerHTML = '<p class="empty">No se pudieron cargar los datos (' + esc(e && e.message) + ').</p>'; });
+    fetch('../data/provincias.geojson').then(function (r) { return r.json(); }),
+    fetch('../data/parlamento/europarlamento_fichas.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+  ]).then(function (a) { D = a[0]; GJ = a[1]; SL = a[2] || {}; init(); }).catch(function (e) { $('main').innerHTML = '<p class="empty">No se pudieron cargar los datos (' + esc(e && e.message) + ').</p>'; });
 
   var ROM = { 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII', 8: 'VIII', 9: 'IX', 10: 'X' };
   function legName(n) { var l = D.legislaturas[n]; return l ? l.nombre : n; }
@@ -55,7 +56,8 @@
     GJ.features.forEach(function (f) { PN[f.properties.c] = f.properties.n; });
     vig = D.mandatos.filter(function (m) { return m.l === cur; });
     $('capt').textContent = 'Datos oficiales del Parlamento Europeo capturados el ' + fdate(D.capturado);
-    tabs(); renderAll(); fillSel(); $('dx').onclick = closeP;
+    tabs(); renderAll(); fillSel(); $('dx').onclick = closeP; $('d2x').onclick = closeP2;
+    document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; if (!$('dr2').hidden) closeP2(); else if (!$('dr').hidden) closeP(); });
     $('q').oninput = function () { fQ = this.value; renderAll(); };
     $('fg').onchange = function () { fG = this.value; renderAll(); };
     $('off').onchange = function () { showOff = this.checked; renderAll(); };
@@ -73,6 +75,7 @@
   function pool() { return vig.filter(function (m) { return showOff ? true : m.vig; }); }
   function pass(m) {
     if (fG && (m.g || '') !== fG) return false;
+    if (fK && m.k !== fK) return false;
     if (fQ && norm(D.personas[m.p].n).indexOf(norm(fQ)) < 0) return false; return true;
   }
 
@@ -80,7 +83,9 @@
   function renderAll() {
     var P = pool(), cnt = {}; P.forEach(function (m) { cnt[m.k] = (cnt[m.k] || 0) + 1; });
     var ks = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; });
-    $('kpis').innerHTML = '<button class="m" data-k="" aria-pressed="true"><span>Total</span><b>' + P.length + '</b></button>' + ks.map(function (k) { return '<button class="m" style="--c:' + col(k) + '" data-k="' + k + '" disabled><span>' + esc(nm(k)) + '</span><b>' + cnt[k] + '</b></button>'; }).join('');
+    if (fK && !cnt[fK]) fK = '';
+    $('kpis').innerHTML = '<button class="m" data-k="" aria-pressed="' + (fK === '') + '"><span>Total</span><b>' + P.length + '</b></button>' + ks.map(function (k) { return '<button class="m" style="--c:' + col(k) + '" data-k="' + k + '" aria-pressed="' + (fK === k) + '" title="Resaltar ' + esc(nm(k)) + ' en el hemiciclo"><span>' + esc(nm(k)) + '</span><b>' + cnt[k] + '</b></button>'; }).join('');
+    $('kpis').querySelectorAll('button').forEach(function (b) { b.onclick = function () { fK = (b.dataset.k === fK) ? '' : b.dataset.k; renderAll(); }; });
     var gs = {}; P.forEach(function (m) { if (m.g) gs[m.g] = 1; });
     var gl = Object.keys(gs).sort(function (a, b) { return gorden(a) - gorden(b) || a.localeCompare(b); });
     $('fg').innerHTML = '<option value="">Todos los grupos</option>' + gl.map(function (g) { return '<option value="' + esc(g) + '"' + (fG === g ? ' selected' : '') + '>' + esc(g) + '</option>'; }).join('');
@@ -92,7 +97,7 @@
     hemi(P);
   }
   function hemi(P) { /* semicírculo: los escaños se ordenan por ángulo y se reparten por grupo europeo (izquierda→derecha), partido y nombre */
-    var n = P.length, svg = $('hemi'), W = 700, H = 360, cx = W / 2, cy = H - 20, R0 = 70, R1 = 320;
+    var n = P.length, svg = $('hemi'), W = 700, H = 350, cx = W / 2, cy = H - 20, R0 = 125, R1 = 325;
     var filas = Math.max(2, Math.round(Math.sqrt(n / 6))), rs = [], tot = 0, i, j;
     for (i = 0; i < filas; i++) { var r = filas === 1 ? R1 : R0 + (R1 - R0) * i / (filas - 1); rs.push(r); tot += r; }
     var seats = [];
@@ -107,24 +112,43 @@
     svg.innerHTML = seats.map(function (st, q) {
       var m = ord[q]; if (!m) return '';
       var ok = pass(m);
-      return '<circle class="seat" data-p="' + esc(m.p) + '" cx="' + st.x.toFixed(1) + '" cy="' + st.y.toFixed(1) + '" r="' + rad.toFixed(1) + '" fill="' + col(m.k) + '" fill-opacity="' + (ok ? (m.vig ? .95 : .35) : .12) + '" stroke="#05070a" stroke-width="1" style="cursor:pointer"><title>' + esc(D.personas[m.p].n) + ' · ' + esc(m.pt || '') + ' · ' + esc(m.g || '') + '</title></circle>';
-    }).join('') + '<text x="' + cx + '" y="' + (cy - 20) + '" text-anchor="middle" fill="#e5e9f0" font-size="40" font-weight="700" font-family="JetBrains Mono,monospace">' + P.length + '</text><text x="' + cx + '" y="' + (cy + 2) + '" text-anchor="middle" fill="#8b97a8" font-size="13">eurodiputados de España</text>';
+      return '<circle class="seat" data-p="' + esc(m.p) + '" cx="' + st.x.toFixed(1) + '" cy="' + st.y.toFixed(1) + '" r="' + rad.toFixed(1) + '" fill="' + col(m.k) + '" fill-opacity="' + (ok ? (m.vig ? .95 : .35) : .1) + '" stroke="' + (ok && fK ? '#ffffff' : '#05070a') + '" stroke-width="1" style="cursor:pointer"><title>' + esc(D.personas[m.p].n) + ' · ' + esc(m.pt || '') + ' · ' + esc(m.g || '') + '</title></circle>';
+    }).join('') + '<g pointer-events="none"><text x="' + cx + '" y="' + (cy - 30) + '" text-anchor="middle" fill="#e5e9f0" font-size="40" font-weight="700" font-family="JetBrains Mono,monospace">' + P.filter(pass).length + '</text><text x="' + cx + '" y="' + (cy - 8) + '" text-anchor="middle" fill="#8b97a8" font-size="12">' + (fK ? esc(nm(fK)) + ' · ' : '') + 'eurodiputados de España</text></g>';
     svg.querySelectorAll('.seat').forEach(function (c) { c.onclick = function () { openP(c.getAttribute('data-p')); }; });
   }
   function openP(id) {
     var p = D.personas[id], ms = (byP[id] || []).slice().sort(function (a, b) { return b.l - a.l; }), m = ms[0], k = m ? m.k : 'OTROS';
-    $('dFace').textContent = initials(p.n); $('dFace').style.setProperty('--c', col(k)); $('dName').textContent = p.n;
+    $('dFace').textContent = initials(p.n); $('dFace').style.setProperty('--c', col(k));
+    $('dFace').setAttribute('role', 'button'); $('dFace').setAttribute('tabindex', '0'); $('dFace').setAttribute('aria-label', 'Abrir el segundo panel de ' + p.n);
+    $('dFace').onclick = function () { openP2(id); }; $('dFace').onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openP2(id); } };
+    $('dName').innerHTML = '<button type="button" class="lk" title="Abrir el segundo panel">' + esc(p.n) + '</button>';
+    $('dName').firstChild.onclick = function () { openP2(id); };
     $('dSub').textContent = (m && m.pt ? m.pt : 'Sin partido') + (m && m.g ? ' · ' + m.g : '');
     var rows = [];
     if (p.nac) rows.push(['Nacimiento', fdate(p.nac) + (p.lugar ? ' · ' + esc(p.lugar) : '')]);
     if (m) rows.push(['Estado', m.vig ? 'Eurodiputado/a en activo' : (m.l === cur ? 'Baja el ' + fdate(m.baja) : 'Fue eurodiputado/a')]);
     if (m && m.alta) rows.push(['Desde', fdate(m.alta)]);
     $('dBody').innerHTML = '<dl>' + rows.map(function (r) { return '<dt>' + r[0] + '</dt><dd>' + r[1] + '</dd>'; }).join('') + '</dl><h3>Legislaturas</h3><div class="chips">' +
-      ms.map(function (x) { return '<span class="' + (x.l === cur ? 'cur' : '') + '" title="' + esc(x.pt || '') + (x.g ? ' · ' + esc(x.g) : '') + '">' + ROM[x.l] + ' · ' + esc(x.pt || '—') + '</span>'; }).join('') + '</div>';
+      ms.map(function (x) { return '<span class="' + (x.l === cur ? 'cur' : '') + '" title="' + esc(x.pt || '') + (x.g ? ' · ' + esc(x.g) : '') + '">' + ROM[x.l] + ' · ' + esc(x.pt || '—') + '</span>'; }).join('') + '</div>' +
+      '<p class="sub" style="margin-top:12px">Pulsa el nombre para abrir el segundo panel, con los mandatos y la foto.</p>';
     $('dFoot').innerHTML = 'Ficha oficial: <a href="https://www.europarl.europa.eu/meps/es/' + encodeURIComponent(id) + '" rel="nofollow noopener" target="_blank">Parlamento Europeo</a>';
     $('dr').hidden = false; $('dName').focus();
+    if (!$('dr2').hidden) openP2(id);   /* con el segundo panel abierto, sigue a la persona elegida */
   }
-  function closeP() { $('dr').hidden = true; }
+  /* segundo panel, a la izquierda del primero y sin cerrarlo: mandatos, foto y enlace a la ficha completa */
+  function openP2(id) {
+    var p = D.personas[id], ms = (byP[id] || []).slice().sort(function (a, b) { return b.l - a.l; }), m = ms[0], k = m ? m.k : 'OTROS';
+    var f = $('d2Face'); f.style.setProperty('--c', col(k)); f.textContent = initials(p.n);
+    if (p.foto) { var im = new Image(); im.alt = ''; im.onload = function () { f.textContent = ''; f.appendChild(im); }; im.src = p.foto; }
+    $('d2Name').textContent = p.n; $('d2Sub').textContent = (m && m.pt ? m.pt : 'Sin partido') + (m && m.g ? ' · ' + m.g : '');
+    var filas = ms.map(function (x) { return '<tr><td>' + ROM[x.l] + '</td><td>' + esc(x.pt || '—') + '</td><td>' + esc(x.g || '—') + '</td><td>' + fdate(x.alta) + (x.baja ? ' → ' + fdate(x.baja) : '') + '</td></tr>'; }).join('');
+    $('d2Body').innerHTML = '<h3>Mandatos</h3><table class="mt"><thead><tr><th>Leg.</th><th>Partido</th><th>Grupo</th><th>Periodo</th></tr></thead><tbody>' + filas + '</tbody></table>' +
+      '<p class="sub" style="margin-top:10px">' + ms.length + (ms.length === 1 ? ' mandato' : ' mandatos') + ' desde ' + ROM[ms[ms.length - 1].l] + ' legislatura. Las altas y bajas son las registradas por el Parlamento Europeo.</p>';
+    $('d2Foot').innerHTML = (SL[id] ? '<a href="/atalaya/fichas/eurodiputado/' + esc(SL[id]) + '/">Ficha completa</a> · ' : '') + '<a href="https://www.europarl.europa.eu/meps/es/' + encodeURIComponent(id) + '" rel="nofollow noopener" target="_blank">Parlamento Europeo</a>';
+    $('dr2').hidden = false;
+  }
+  function closeP2() { $('dr2').hidden = true; if (!$('dr').hidden) { var b = $('dName').firstChild; if (b && b.focus) b.focus(); } }
+  function closeP() { $('dr').hidden = true; $('dr2').hidden = true; }
 
   /* ───── Dónde se votó ───── */
   var vInit = false, vRes, vKeys;
