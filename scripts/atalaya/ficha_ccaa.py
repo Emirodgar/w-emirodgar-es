@@ -70,6 +70,15 @@ def generar(c):
     except (OSError, KeyError, ValueError):
         CERA, CERA_ORDEN, cnac = {}, [], {}
 
+    # eurodiputados de España nacidos en la comunidad (lugar de nacimiento del Parlamento Europeo; no es una circunscripción)
+    try:
+        import ficha_eurodiputados as feu
+        NAC = feu.nacidos_por_provincia(); EU = J(D / "parlamento/europarlamento.json"); EUSL = J(D / "parlamento/europarlamento_fichas.json")
+        EUMS = {}
+        for m_ in EU["mandatos"]: EUMS.setdefault(m_["p"], []).append(m_)
+    except (ImportError, OSError, KeyError, ValueError):
+        NAC, EU, EUSL, EUMS = {}, None, {}, {}
+
     for nombre, (sl, en_, cods) in CCAA.items():
         pcs = cods.split(); ruta = f"comunidad/{sl}/"
         P = [VOL["P"][pc] for pc in pcs]
@@ -155,6 +164,19 @@ def generar(c):
                       "<p class='meta'>Fuente: <a href='https://ine.es/jaxiPx/Tabla.htm?L=0&amp;tpx=32091'>INE, tabla 32091</a>; suma de las provincias, con la participación ponderada por electores. "
                       "Más cifras y la evolución desde 2008 en el <a href='/atalaya/cera/'>panel del voto CERA</a>.</p>")
 
+        # eurodiputados nacidos en la comunidad
+        eur_h, eur_ids, eur_act = "", [i for pc_ in pcs for i in NAC.get(pc_, []) if i in EUSL], []
+        if EU and eur_ids:
+            eur_act = sorted((i for i in eur_ids if any(m["l"] == EU["legislatura_actual"] and m.get("vig") for m in EUMS[i])), key=lambda i: EU["personas"][i]["n"])
+            eur_ant = sorted((i for i in eur_ids if i not in eur_act), key=lambda i: EU["personas"][i]["n"])
+            fila = lambda i: (lambda ms: f"<li><a href='/atalaya/fichas/eurodiputado/{EUSL[i]}/'>{E(EU['personas'][i]['n'])}</a> <span class='meta'>({E(ms[0].get('pt') or 'sin partido')}; {E(EU['personas'][i].get('lugar') or '')})</span></li>")(sorted(EUMS[i], key=lambda m: -m["l"]))
+            eur_h = (f"<h2>Eurodiputados nacidos {E(en_)}</h2><p>Según el lugar de nacimiento que consta en el Parlamento Europeo, {len(eur_ids)} de las personas que han sido eurodiputadas por España desde 1987 nacieron {E(en_)}"
+                     + (f", {len(eur_act)} de ellas en activo" if eur_act else ", ninguna en activo") + ". No equivale a que la representen: España elige a sus eurodiputados en una sola circunscripción nacional.</p>"
+                     + (f"<h3>En activo</h3><ul>{''.join(fila(i) for i in eur_act)}</ul>" if eur_act else "")
+                     + (f"<details><summary>Anteriores ({len(eur_ant)})</summary><ul>{''.join(fila(i) for i in eur_ant)}</ul></details>" if eur_ant else "")
+                     + "<p class='meta'>Fuente: <a href='https://data.europarl.europa.eu/'>Parlamento Europeo</a>; el lugar de nacimiento no consta o no se ha podido asignar a una provincia en algunos casos. "
+                     "Más en el <a href='/atalaya/europarlamento/'>panel del Parlamento Europeo</a>.</p>")
+
         # prensa: agregado y titulares recientes
         cl = {"n": 0, "neg": 0, "pos": 0, "riesgo": 0, "temas": {}}
         for pc in pcs:
@@ -192,6 +214,7 @@ def generar(c):
                 (f"¿Puede cambiar de partido {nombre} en las elecciones del 29N?", (f"Con la proyección de sondeos recientes, el partido más votado cambiaría en {len(cambian)} de {len(P)} provincias." if cambian else "Con la proyección de sondeos recientes, ninguna provincia cambiaría de partido más votado. Es una proyección orientativa, no una previsión.")),
                 ("¿Cuándo son las próximas elecciones generales?", "Las elecciones generales se celebran el 29 de noviembre de 2026.")]
         if pres: faqs.insert(2, (f"¿Quién preside {nombre}?", f"{pres['nombre']}" + (f" ({pres['partido']})" if pres.get("partido") else "") + ", según Wikidata y Wikipedia."))
+        if eur_ids: faqs.append((f"¿Cuántos eurodiputados españoles han nacido {en_}?", f"Según el lugar de nacimiento que consta en el Parlamento Europeo, {len(eur_ids)} de las personas que han sido eurodiputadas por España desde 1987 nacieron {en_}" + (f" ({len(eur_act)} en activo)." if eur_act else " (ninguna en activo).")))
         if nombre in CERA: faqs.append((f"¿Cuántos electores CERA hay {en_}?", f"En las elecciones generales de 2016, según el INE, {nombre} sumaba {nes(int(CERA[nombre]['cera']))} electores CERA (españoles residentes en el extranjero), el {_c1(CERA[nombre]['pct'])} % de su censo electoral."))
         if pt_: faqs.append((f"¿Cuántos habitantes tiene {nombre}?", f"{nombre} tiene {nes(pt_)} habitantes según el padrón del INE a 1 de enero de {anio_pad}."))
         faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
@@ -199,11 +222,11 @@ def generar(c):
         cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)} · Elecciones generales del 29 de noviembre de 2026</p><p class='ans'>{E(resp)}</p>"
                   f"<h2>1. Provincias y diputados</h2>{uni}{tabla}"
                   f"<p class='meta'>«Más votado con sondeos»: se aplica a los votos de 2023 de cada provincia el cambio proporcional de la media de sondeos nacionales y se reparten los escaños con D'Hondt y barrera del 3 %. Ventaja = puntos entre el primero y el segundo.</p>"
-                  f"{votos}{gob}{cab}{dtxt}{cera_h}{prensa}{senal}"
+                  f"{votos}{gob}{cab}{dtxt}{cera_h}{eur_h}{prensa}{senal}"
                   "<h2>Lo que este análisis no incluye</h2><p class='warn'>No hay encuestas autonómicas: la proyección supone que el cambio nacional se repite igual en todas las provincias. Es un ejercicio orientativo, no una encuesta ni una previsión oficial.</p>"
                   f"{faq_html}<h2>Otras comunidades</h2><ul>{otras}</ul>"
                   "<h2>Fuentes y método</h2><ul><li>Escaños y votos de 2023: Ministerio del Interior y Wikipedia.</li><li>Sondeos: media ponderada en <a href='/elecciones-espana/'>Elecciones en España</a>.</li>"
-                  "<li>Población, renta y voto CERA: INE.</li><li>Cargos y candidaturas: Wikidata y Wikipedia.</li><li>Prensa: titulares por RSS clasificados automáticamente.</li></ul>"
+                  "<li>Población, renta y voto CERA: INE. Eurodiputados: Parlamento Europeo.</li><li>Cargos y candidaturas: Wikidata y Wikipedia.</li><li>Prensa: titulares por RSS clasificados automáticamente.</li></ul>"
                   "<p class='meta'><a href='/atalaya/fichas/metodologia/'>Metodología y fuentes de Atalaya</a></p>")
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": desc, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
                "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
