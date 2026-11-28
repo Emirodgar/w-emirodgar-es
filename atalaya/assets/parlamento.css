@@ -57,7 +57,7 @@ button,select,input{font:inherit;color:inherit}
 @media (max-width:1000px){.grid{grid-template-columns:1fr}.cmp{grid-template-columns:1fr}#map{height:420px}.dr{top:0;bottom:0;right:0;width:min(400px,100vw);border-radius:0;z-index:2000}}
 .lk{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.lk:hover{text-decoration-color:var(--acc);color:var(--acc)}
 .big[role=button]{cursor:pointer}.big[role=button]:hover{border-color:var(--acc)}
-.dr2{right:calc(16px + min(380px,calc(100vw - 32px)) + 8px);width:min(380px,calc(100vw - min(380px,calc(100vw - 32px)) - 56px));z-index:1790}
+.dr2{z-index:1790}
 .dr2 .big{overflow:hidden}.dr2 .big img{display:block;width:58px;height:58px;object-fit:cover;border-radius:50%}
 table.mt{border-collapse:collapse;width:100%;font-size:12.5px}table.mt th,table.mt td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}table.mt th{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
 .m[aria-pressed=true] b{color:var(--c,var(--txt))}
