@@ -179,6 +179,16 @@
       "nota": "Canal personal del líder de Se Acabó La Fiesta, el que el partido usa como vector central de comunicación. No hay web oficial del partido que lo enlace: confirmar. El canal t.me/SALF_oficial existe pero tiene 2 suscriptores y apenas contenido."
     },
     {
+      "partido": "Frente Amplio",
+      "plataforma": "telegram",
+      "handle": "adacolau",
+      "url": "https://t.me/adacolau",
+      "nombre": "Ada Colau",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Canal de la cabeza de lista de Frente Amplio, alianza heredera de Sumar. Su descripción enlaza con famplio.info; no hay verificación de Telegram, confirmar."
+    },
+    {
       "partido": "PNV",
       "plataforma": "whatsapp",
       "url": "https://whatsapp.com/channel/0029Va8Vp1T2UPBGAcxMBz32",
@@ -230,6 +240,10 @@
     {
       "partido": "Frente Amplio y Democracia21",
       "motivo": "No se encontró ningún canal de Telegram con los nombres probados."
+    },
+    {
+      "partido": "Líderes: Feijóo, Sánchez, Abascal, Montero, Rufián, Nogueras, Rego",
+      "motivo": "Se probaron handles habituales en Telegram (28 de noviembre de 2026) y no hay canal oficial identificable: los que existen son homónimos, inactivos o con decenas de suscriptores (p. ej. t.me/santiagoabascal, 32 suscriptores, reposta tuits de terceros)."
     }
   ]
 }

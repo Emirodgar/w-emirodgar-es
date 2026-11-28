@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T20:06:11+00:00",
+ "actualizado": "2026-11-28T20:39:32+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -1738,7 +1738,7 @@
     "por_dia": 4.9,
     "vistas_total": 15529360,
     "vistas_mediana": 104000,
-    "vistas_por_seguidor": 0.17,
+    "vistas_por_seguidor": 104000.0,
     "temas": {
      "corrupción y justicia": 13,
      "seguridad": 11,
@@ -1922,6 +1922,196 @@
      "v": 63100,
      "fmt": [
       "vídeo"
+     ]
+    }
+   ]
+  },
+  {
+   "partido": "Frente Amplio",
+   "handle": "adacolau",
+   "url": "https://t.me/adacolau",
+   "nombre": "Ada Colau",
+   "origen": "hallado_por_nombre",
+   "seguidores": 2440,
+   "historial_seguidores": [
+    {
+     "f": "2026-11-28",
+     "n": 2440
+    }
+   ],
+   "mensajes_archivados": 135,
+   "primero": "2024-05-03",
+   "ultimo": "2026-11-27",
+   "ventana": {
+    "dias": 30,
+    "mensajes": 60,
+    "por_dia": 2.0,
+    "vistas_total": 63077,
+    "vistas_mediana": 1070,
+    "vistas_por_seguidor": 0.44,
+    "temas": {
+     "vivienda": 14,
+     "empleo": 9,
+     "economía": 7,
+     "educación": 3,
+     "sanidad": 3,
+     "seguridad": 2
+    },
+    "con_tema": 20,
+    "formatos": {
+     "vídeo": 38,
+     "imagen": 20,
+     "enlace": 1,
+     "texto": 1
+    },
+    "reenviados": 0,
+    "serie": [
+     {
+      "f": "2026-10-29",
+      "n": 1
+     },
+     {
+      "f": "2026-11-02",
+      "n": 1
+     },
+     {
+      "f": "2026-11-03",
+      "n": 1
+     },
+     {
+      "f": "2026-11-04",
+      "n": 2
+     },
+     {
+      "f": "2026-11-05",
+      "n": 1
+     },
+     {
+      "f": "2026-11-06",
+      "n": 1
+     },
+     {
+      "f": "2026-11-07",
+      "n": 1
+     },
+     {
+      "f": "2026-11-08",
+      "n": 2
+     },
+     {
+      "f": "2026-11-10",
+      "n": 2
+     },
+     {
+      "f": "2026-11-12",
+      "n": 3
+     },
+     {
+      "f": "2026-11-13",
+      "n": 3
+     },
+     {
+      "f": "2026-11-14",
+      "n": 2
+     },
+     {
+      "f": "2026-11-15",
+      "n": 3
+     },
+     {
+      "f": "2026-11-16",
+      "n": 3
+     },
+     {
+      "f": "2026-11-17",
+      "n": 2
+     },
+     {
+      "f": "2026-11-18",
+      "n": 1
+     },
+     {
+      "f": "2026-11-19",
+      "n": 3
+     },
+     {
+      "f": "2026-11-20",
+      "n": 4
+     },
+     {
+      "f": "2026-11-21",
+      "n": 1
+     },
+     {
+      "f": "2026-11-22",
+      "n": 3
+     },
+     {
+      "f": "2026-11-23",
+      "n": 3
+     },
+     {
+      "f": "2026-11-24",
+      "n": 2
+     },
+     {
+      "f": "2026-11-25",
+      "n": 4
+     },
+     {
+      "f": "2026-11-26",
+      "n": 6
+     },
+     {
+      "f": "2026-11-27",
+      "n": 5
+     }
+    ]
+   },
+   "ultimos": [
+    {
+     "f": "2026-11-27T22:56:23+00:00",
+     "t": "Hay un día en que ellos tienen el mismo poder que tú. Ese día es el próximo domingo. Vota Frente Amplio.",
+     "u": "https://t.me/adacolau/2440",
+     "v": 613,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T21:45:44+00:00",
+     "t": "El Frente Amplio no se va a rendir jamás. Sabemos lo que está en juego. El domingo vamos a salir a votar, y no lo haremos por miedo, lo haremos con ilusión. A ganar con ilusión, por un país valiente y diverso. ¡El 29N, v",
+     "u": "https://t.me/adacolau/2439",
+     "v": 1100,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T15:52:15+00:00",
+     "t": "No vamos a votar por miedo, vamos a votar con ilusión. Somos mayoría. 📲 ¡Necesitamos tu ayuda! Vota a Frente Amplio y convence como mínimo a 3 personas más para que también lo hagan. Solo tienes que escribir el nombre de",
+     "u": "https://t.me/adacolau/2438",
+     "v": 566,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T13:57:34+00:00",
+     "t": "Nos vemos esta tarde, Madrid. Vamos a celebrarlo juntas. A las 19h en La Nave de Villaverde.",
+     "u": "https://t.me/adacolau/2437",
+     "v": 636,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-27T09:57:08+00:00",
+     "t": "Si nos quieren calladitas… ¡hoy se lo vamos a decir todavía más fuerte! Os esperamos esta tarde. Vamos a hacernos oír. 📲 ¡Necesitamos tu ayuda! Vota a Frente Amplio y convence como mínimo a 3 personas más para que tambié",
+     "u": "https://t.me/adacolau/2436",
+     "v": 628,
+     "fmt": [
+      "imagen"
      ]
     }
    ]
