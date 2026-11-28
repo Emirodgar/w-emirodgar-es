@@ -182,6 +182,14 @@ def generar(c):
         urls.append(f"{BASE}/atalaya/fichas/{ruta}"); hub_p.append((pt["nombre"], sig, ruta))
 
     # ---------- temas ----------
+    # propuestas de los programas sobre voto exterior / CERA (promesas.json, con cita y página), agrupadas por tema
+    import re as _re
+    RX_CERA = _re.compile(r"voto exterior|voto CERA|residentes ausentes|voto rogado|votar desde el extranjero|voto (?:de|desde)[^.]{0,30}extranjero", _re.I)
+    cera_prom = {}
+    try:
+        for x in J(D / "promesas.json")["promesas"]:
+            if RX_CERA.search((x.get("enunciado") or "") + " " + (x.get("cita") or "")): cera_prom.setdefault(x["tema"], []).append(x)
+    except (OSError, KeyError, ValueError): pass
     for t in sorted({a["tema"] for a in afs}):
         ruta = f"tema/{slug(t)}/"; sub = [a for a in afs if a["tema"] == t]
         cnt = {pt["siglas"]: (Counter((a["posiciones"].get(pt["id"]) or a["posiciones"].get(pt["siglas"]) or {}).get("posicion") for a in sub)) for pt in partidos}
@@ -193,6 +201,11 @@ def generar(c):
         if k:
             pr = prensa(lambda s, k=k: s["tema"] == k, n_min=10)
             cuerpo += f"<h2>2. Presencia en prensa</h2>{bloque_prensa(pr, t.lower(), False)}"
+        if cera_prom.get(t):
+            li = "".join(f"<li><b>{E(x['partido'])}</b> ({x['anio']}, p. {x['pagina']}): {E(x['enunciado'] if len(x['enunciado']) < 240 else x['enunciado'].rsplit(' ', 1)[0] + '…')}"
+                         + (f" <a href='{E(seguro(x['url_documento']))}' rel='nofollow noopener'>programa</a>" if x.get("url_documento") else "") + "</li>" for x in cera_prom[t])
+            cuerpo += ("<h2>Voto exterior (CERA) en los programas</h2><p>Propuestas de los programas sobre el voto de los españoles que viven en el extranjero (CERA), con su página de origen:</p>"
+                       f"<ul>{li}</ul><p class='meta'>Datos del voto CERA y su peso en elecciones anteriores en el <a href='/atalaya/cera/'>panel del voto CERA</a>.</p>")
         pt_ = sorted((s_, len(v)) for (s_, tm), v in pidx.items() if tm == t)
         if pt_:
             cuerpo += (f"<h2>Propuestas de los programas electorales</h2><ul>" + "".join(
