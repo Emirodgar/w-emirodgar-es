@@ -1,10 +1,11 @@
 {
- "actualizado": "2026-11-28T20:39:32+00:00",
+ "actualizado": "2026-11-28T20:58:52+00:00",
  "ventana_dias": 30,
- "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
+ "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No mide apoyo ni alcance total.",
  "canales": [
   {
    "partido": "PP",
+   "plataforma": "telegram",
    "handle": "Partido_Popular",
    "url": "https://t.me/Partido_Popular",
    "nombre": "Partido Popular",
@@ -97,6 +98,7 @@
   },
   {
    "partido": "Podemos",
+   "plataforma": "telegram",
    "handle": "ahorapodemos",
    "url": "https://t.me/ahorapodemos",
    "nombre": "PODEMOS.",
@@ -233,6 +235,7 @@
   },
   {
    "partido": "Junts",
+   "plataforma": "telegram",
    "handle": "juntsxcat",
    "url": "https://t.me/juntsxcat",
    "nombre": "Junts per Catalunya",
@@ -418,6 +421,7 @@
   },
   {
    "partido": "PNV",
+   "plataforma": "telegram",
    "handle": "eajpnveus",
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
@@ -595,6 +599,7 @@
   },
   {
    "partido": "EH Bildu",
+   "plataforma": "telegram",
    "handle": "ehbildu",
    "url": "https://t.me/ehbildu",
    "nombre": "EH Bildu",
@@ -754,6 +759,7 @@
   },
   {
    "partido": "BNG",
+   "plataforma": "telegram",
    "handle": "bloquenacionalistagalego",
    "url": "https://t.me/bloquenacionalistagalego",
    "nombre": "BNG - Bloque Nacionalista Galego",
@@ -964,6 +970,7 @@
   },
   {
    "partido": "UPN",
+   "plataforma": "telegram",
    "handle": "upn_org",
    "url": "https://t.me/upn_org",
    "nombre": "Unión del Pueblo Navarro (oficial)",
@@ -1098,6 +1105,7 @@
   },
   {
    "partido": "Sumar",
+   "plataforma": "telegram",
    "handle": "sumar_oficial",
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
@@ -1304,6 +1312,7 @@
   },
   {
    "partido": "PSOE",
+   "plataforma": "telegram",
    "handle": "canalPSOE",
    "url": "https://t.me/canalPSOE",
    "nombre": "PSOE",
@@ -1488,6 +1497,7 @@
   },
   {
    "partido": "ERC",
+   "plataforma": "telegram",
    "handle": "esquerrarepublicana",
    "url": "https://t.me/esquerrarepublicana",
    "nombre": "Esquerra Republicana",
@@ -1669,6 +1679,7 @@
   },
   {
    "partido": "Vox",
+   "plataforma": "telegram",
    "handle": "VOXTelegram",
    "url": "https://t.me/VOXTelegram",
    "nombre": "VOX España",
@@ -1718,6 +1729,7 @@
   },
   {
    "partido": "SALF",
+   "plataforma": "telegram",
    "handle": "AlvisePerez",
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
@@ -1738,7 +1750,7 @@
     "por_dia": 4.9,
     "vistas_total": 15529360,
     "vistas_mediana": 104000,
-    "vistas_por_seguidor": 104000.0,
+    "vistas_por_seguidor": 0.17,
     "temas": {
      "corrupción y justicia": 13,
      "seguridad": 11,
@@ -1928,6 +1940,7 @@
   },
   {
    "partido": "Frente Amplio",
+   "plataforma": "telegram",
    "handle": "adacolau",
    "url": "https://t.me/adacolau",
    "nombre": "Ada Colau",

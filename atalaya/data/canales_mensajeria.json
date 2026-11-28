@@ -3,7 +3,9 @@
   "aviso": "Catálogo de canales de mensajería de los partidos. 'enlazado_web' indica que la web oficial del partido enlaza ese canal; 'hallado_por_nombre' que existe y parece oficial pero la web no lo enlaza (o no se pudo leer) y hay que confirmarlo. Los seguidores son los que muestra Telegram en la fecha de captura. Pendiente de revisar las condiciones de uso antes de automatizar la lectura.",
   "metodo_lectura": {
     "telegram": "Vista web pública t.me/s/<canal>: devuelve unos 20 mensajes por petición con fecha, texto, formato y visualizaciones. Histórico con ?before=<id>. No hay clave ni cuenta.",
-    "whatsapp": "Los canales de WhatsApp no tienen API ni RSS públicos: solo seguimiento manual (catálogo con enlace y seguidores)."
+    "whatsapp": "Los canales de WhatsApp no tienen API ni RSS públicos: solo seguimiento manual (catálogo con enlace y seguidores).",
+    "youtube": "Feed RSS oficial del canal (youtube.com/feeds/videos.xml?channel_id=...): últimos 15 vídeos con fecha y visualizaciones. Sin clave ni cuenta; no da suscriptores.",
+    "bluesky": "API pública de Bluesky (public.api.bsky.app): perfil y publicaciones propias, sin respuestas ni reposts. Sin clave ni cuenta; no da visualizaciones."
   },
   "canales": [
     {
@@ -189,6 +191,186 @@
       "nota": "Canal de la cabeza de lista de Frente Amplio, alianza heredera de Sumar. Su descripción enlaza con famplio.info; no hay verificación de Telegram, confirmar."
     },
     {
+      "partido": "Sumar",
+      "plataforma": "youtube",
+      "handle": "sumar_oficial",
+      "channel_id": "UCEg-oyYjgbOL0NG5qjtuRFA",
+      "url": "https://www.youtube.com/channel/UCEg-oyYjgbOL0NG5qjtuRFA",
+      "nombre": "Sumar",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "Junts",
+      "plataforma": "youtube",
+      "handle": "junts",
+      "channel_id": "UCG6dZxszooC9hpNRr1-LlJw",
+      "url": "https://www.youtube.com/channel/UCG6dZxszooC9hpNRr1-LlJw",
+      "nombre": "Junts per Catalunya",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "EH Bildu",
+      "plataforma": "youtube",
+      "handle": "ehbildu",
+      "channel_id": "UCbL7d4Gubav2tnardHApS7Q",
+      "url": "https://www.youtube.com/channel/UCbL7d4Gubav2tnardHApS7Q",
+      "nombre": "Euskal Herria Bildu",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "PNV",
+      "plataforma": "youtube",
+      "handle": "eaj-pnv",
+      "channel_id": "UCMv59ay_eYWNTNPLpFJSBYw",
+      "url": "https://www.youtube.com/channel/UCMv59ay_eYWNTNPLpFJSBYw",
+      "nombre": "EAJ PNV",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "BNG",
+      "plataforma": "youtube",
+      "handle": "telebng",
+      "channel_id": "UClwhV8zFxorQ6jFnYWIG1dg",
+      "url": "https://www.youtube.com/channel/UClwhV8zFxorQ6jFnYWIG1dg",
+      "nombre": "BNG - Bloque Nacionalista Galego",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "CC",
+      "plataforma": "youtube",
+      "handle": "coalicioncanaria",
+      "channel_id": "UCxwJkU4G-17XQZ97rcB6u5g",
+      "url": "https://www.youtube.com/channel/UCxwJkU4G-17XQZ97rcB6u5g",
+      "nombre": "Coalición Canaria",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "PP",
+      "plataforma": "youtube",
+      "handle": "partidopopular",
+      "channel_id": "UCeU36a862I10WEndeJHo3jg",
+      "url": "https://www.youtube.com/channel/UCeU36a862I10WEndeJHo3jg",
+      "nombre": "Partido Popular",
+      "origen": "enlazado_web",
+      "lectura": "automatica",
+      "nota": "Lo enlaza pp.es, pero su último vídeo es de 2021: canal abandonado."
+    },
+    {
+      "partido": "PSOE",
+      "plataforma": "youtube",
+      "handle": "psoe",
+      "channel_id": "UCzdB_V-xLZqUIwFU8Y4TswA",
+      "url": "https://www.youtube.com/channel/UCzdB_V-xLZqUIwFU8Y4TswA",
+      "nombre": "PSOE",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "psoe.es no enlaza YouTube. Es el canal @PSOE, activo; conviene confirmarlo."
+    },
+    {
+      "partido": "PSOE",
+      "plataforma": "bluesky",
+      "handle": "psoe-cef.bsky.social",
+      "url": "https://bsky.app/profile/psoe-cef.bsky.social",
+      "nombre": "PSOE",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta con verificación de Bluesky; psoe.es no la enlaza."
+    },
+    {
+      "partido": "Podemos",
+      "plataforma": "bluesky",
+      "handle": "ahorapodemos.bsky.social",
+      "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
+      "nombre": "Podemos",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta con verificación de Bluesky; podemos.info no la enlaza."
+    },
+    {
+      "partido": "Sumar",
+      "plataforma": "bluesky",
+      "handle": "movimientosumar.es",
+      "url": "https://bsky.app/profile/movimientosumar.es",
+      "nombre": "Sumar",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "Frente Amplio",
+      "plataforma": "bluesky",
+      "handle": "frenteamplio.info",
+      "url": "https://bsky.app/profile/frenteamplio.info",
+      "nombre": "Frente Amplio",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta con verificación de Bluesky (dominio frenteamplio.info)."
+    },
+    {
+      "partido": "EH Bildu",
+      "plataforma": "bluesky",
+      "handle": "ehbildu.bsky.social",
+      "url": "https://bsky.app/profile/ehbildu.bsky.social",
+      "nombre": "EH Bildu",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta con verificación de Bluesky; ehbildu.eus no la enlaza."
+    },
+    {
+      "partido": "BNG",
+      "plataforma": "bluesky",
+      "handle": "obloque.gal",
+      "url": "https://bsky.app/profile/obloque.gal",
+      "nombre": "BNG - Bloque Nacionalista Galego",
+      "origen": "enlazado_web",
+      "lectura": "automatica"
+    },
+    {
+      "partido": "SALF",
+      "plataforma": "bluesky",
+      "handle": "alvise.bsky.social",
+      "url": "https://bsky.app/profile/alvise.bsky.social",
+      "nombre": "Alvise Pérez",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta personal del líder, 206 seguidores. Sin verificar: su descripción es la antigua de periodista."
+    },
+    {
+      "partido": "Frente Amplio",
+      "plataforma": "bluesky",
+      "handle": "adacolau.bsky.social",
+      "url": "https://bsky.app/profile/adacolau.bsky.social",
+      "nombre": "Ada Colau",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta de la cabeza de lista de Frente Amplio. Sin verificar."
+    },
+    {
+      "partido": "ERC",
+      "plataforma": "bluesky",
+      "handle": "grufian.bsky.social",
+      "url": "https://bsky.app/profile/grufian.bsky.social",
+      "nombre": "Gabriel Rufián",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta del portavoz de ERC en el Congreso. Sin verificar."
+    },
+    {
+      "partido": "Podemos",
+      "plataforma": "bluesky",
+      "handle": "irenemonterog.bsky.social",
+      "url": "https://bsky.app/profile/irenemonterog.bsky.social",
+      "nombre": "Irene Montero",
+      "origen": "hallado_por_nombre",
+      "lectura": "automatica",
+      "nota": "Cuenta de la candidata de Podemos. Sin verificar."
+    },
+    {
       "partido": "PNV",
       "plataforma": "whatsapp",
       "url": "https://whatsapp.com/channel/0029Va8Vp1T2UPBGAcxMBz32",
@@ -244,6 +426,18 @@
     {
       "partido": "Líderes: Feijóo, Sánchez, Abascal, Montero, Rufián, Nogueras, Rego",
       "motivo": "Se probaron handles habituales en Telegram (28 de noviembre de 2026) y no hay canal oficial identificable: los que existen son homónimos, inactivos o con decenas de suscriptores (p. ej. t.me/santiagoabascal, 32 suscriptores, reposta tuits de terceros)."
+    },
+    {
+      "partido": "Vox",
+      "motivo": "voxespana.es bloquea la lectura automática (403) y no se halló un canal de YouTube ni de Bluesky que sea claramente suyo."
+    },
+    {
+      "partido": "Podemos (YouTube)",
+      "motivo": "podemos.info enlaza el canal de Círculos Podemos, con su último vídeo de 2022: no se lee."
+    },
+    {
+      "partido": "PP y SALF (Bluesky) y líderes (YouTube)",
+      "motivo": "Solo hay cuentas con menos de 500 seguidores y apenas publicaciones, o ninguna; no se leen hasta confirmar una oficial."
     }
   ]
 }
