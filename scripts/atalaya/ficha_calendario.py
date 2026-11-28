@@ -53,7 +53,7 @@ def construir(c):
         f"<p>Se puede pedir desde el {fecha_es(vc['solicitudDesde'])} hasta el {fecha_es(vc['solicitudHasta'])}. Recibirás la documentación entre el {fecha_es(vc['envioDesde'])} y el {fecha_es(vc['envioHasta'])} y debes entregar el voto en Correos como máximo el {fecha_es(vc['remisionHasta'])}. "
         "Si pides el voto por correo ya no puedes votar en persona. Los pasos, uno a uno, están en la <a href='/como-votar-por-correo/'>guía de voto por correo</a>.</p>"
         "<h3>Residentes en el extranjero</h3>"
-        "<p>Quien está inscrito en el censo de residentes ausentes (CERA) tiene un procedimiento propio a través de los consulados. Consulta el <a href='https://www.exteriores.gob.es/'>Ministerio de Asuntos Exteriores</a>.</p>"
+        "<p>Quien está inscrito en el censo de residentes ausentes (CERA) tiene un procedimiento propio a través de los consulados. Consulta el <a href='https://www.exteriores.gob.es/'>Ministerio de Asuntos Exteriores</a>. Cuántos votan y cuándo se cuenta su voto, en el <a href='/atalaya/cera/'>panel del voto CERA</a>.</p>"
         "<h2>3. Qué se elige: Congreso y Senado</h2>"
         "<ul><li><b>Congreso de los Diputados:</b> 350 escaños, repartidos por provincias con la regla D'Hondt; la mayoría absoluta son 176. Se vota una lista cerrada de partido. Consulta cómo se reparten en <a href='/atalaya/fichas/'>cada provincia</a>.</li>"
         "<li><b>Senado:</b> 209 senadores de elección directa (más 58 designados por los parlamentos autonómicos). "

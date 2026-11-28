@@ -51,6 +51,9 @@ def construir(c):
         f"<h2>5. Un ejemplo: las elecciones de julio de 2023</h2><p>En 2023 votaron {nes(vots)} personas de un censo de {nes(censo)} ({f1(100 * vots / censo)} %). Reparto final de los votos válidos: {cuatro}. "
         "Fuente: resultados oficiales del <a href='https://infoelectoral.interior.gob.es/'>Ministerio del Interior</a>. Cómo se convierten esos votos en escaños: <a href='/atalaya/fichas/circunscripciones/'>circunscripciones y reparto D'Hondt</a>.</p>"
     )
+    from ficha_cera import escrutinio as cera_esc
+    cera_h, cera_faq = cera_esc(c, fecha_es(esc['fecha']), fecha_es(esc['fechaFin']))
+    cuerpo += cera_h
     faqs = [
         ("¿Cuándo se conocen los resultados de las elecciones generales?", resp),
         ("¿A qué hora empieza el recuento de votos?", "Al cerrar los colegios electorales, a las 20:00 del domingo 29 de noviembre de 2026. Cada mesa cuenta sus papeletas en público."),
@@ -59,6 +62,7 @@ def construir(c):
         ("¿Son definitivos los resultados de la noche electoral?", "No. Son un avance provisional. Los oficiales llegan con el escrutinio general, que incorpora el voto por correo y el voto exterior."),
         ("¿Cuándo se constituyen las nuevas Cortes?", f"El {fecha_es(cor['fecha'])}. La investidura del presidente no tiene fecha fijada."),
     ]
+    if cera_faq: faqs.append(cera_faq)
     faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
     desc = "Los primeros resultados llegan la noche del 29N y son provisionales; el escrutinio general oficial es del 4 al 7 de diciembre. Calendario y cómo seguir el recuento."
     return cuerpo + faq_html, faqs, resp, desc

@@ -176,6 +176,9 @@ def construir(c):
         ("¿Cómo se calcula esta media de encuestas?", f"Es una media ponderada por la raíz de la muestra de los sondeos publicados en los 30 días previos al {fecha_es(ref.strftime('%Y-%m-%d'))}, sin el CIS. Ahora incluye {len(rec)} sondeos."),
         ("¿Es una previsión de escaños?", "No. La proyección de escaños aplica el cambio de voto nacional de forma uniforme sobre los resultados provinciales de 2023, así que debe leerse como un ejercicio orientativo con un rango amplio."),
     ]
+    from ficha_cera import nacional as cera_nac
+    cera_h, cera_faq = cera_nac(c)
+    if cera_faq: faqs.append(cera_faq)
     faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
 
     cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)} · último sondeo: {fecha_es(sond[0]['fecha'])} · Elecciones generales del 29 de noviembre de 2026</p><p class='ans'>{E(resp)}</p>"
@@ -188,6 +191,7 @@ def construir(c):
               "<h2>Qué podría cambiar el resultado</h2><ul><li>La participación y el reparto de los indecisos en las semanas finales de la campaña.</li>"
               "<li>El voto provincial: con 52 circunscripciones, pequeñas diferencias mueven escaños donde se reparten pocos diputados.</li>"
               "<li>Los partidos regionales y su peso en los pactos, que casi ningún sondeo nacional mide.</li></ul>"
+              f"{cera_h}"
               "<h2>Por provincias</h2><p>Consulta cómo ha votado cada provincia y quién va primero en las <a href='/atalaya/fichas/'>fichas por provincia</a>.</p>"
               "<h2>Fuentes</h2><ul><li>Sondeos: empresas y medios citados en <a href='/elecciones-espana/'>Elecciones en España</a>, que recopila las encuestas desde "
               "<a href='https://www.politicaelectoral.com/es/espana/generales-2026/nacional'>politicaelectoral.com</a> y <a href='https://es.wikipedia.org/wiki/Encuestas_de_opini%C3%B3n_para_las_elecciones_generales_de_Espa%C3%B1a_de_2026'>Wikipedia</a>.</li>"
