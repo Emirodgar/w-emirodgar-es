@@ -94,6 +94,12 @@ def generar(c):
     sin_prog = [{"id": x["id"], "siglas": x["siglas"], "nombre": x["nombre"]} for x in pinfo.values()
                 if x["siglas"] == "SALF" and x["siglas"] not in {p["siglas"] for p in partidos}]
     canales = {k["partido"]: k for k in J(D / "mensajeria.json")["canales"]} if (D / "mensajeria.json").exists() else {}
+    # eurodiputados en activo por partido (europarlamento.json) y enlace a su ficha (europarlamento_fichas.json)
+    PT_EU = {"PP": ("PP",), "PSOE": ("PSOE", "PSC-PSOE"), "VOX": ("VOX",), "PODEMOS": ("PODEMOS",), "SALF": ("SALF",), "SUMAR": ("SMR",)}
+    try:
+        eu = J(D / "parlamento/europarlamento.json"); eu_sl = J(D / "parlamento/europarlamento_fichas.json")
+        eu_act = [m for m in eu["mandatos"] if m["l"] == eu["legislatura_actual"] and m.get("vig")]
+    except (OSError, KeyError, ValueError): eu, eu_sl, eu_act = None, {}, []
     try: cera_esc = J(D / "cera.json")["escanos"]   # escaños que el recuento CERA cambió de un partido a otro (con fuente)
     except (OSError, KeyError, ValueError): cera_esc = []
     def media_reciente(clave):
@@ -140,6 +146,15 @@ def generar(c):
         tg = canales.get(sig)
         tg_html = (f"<h2>Canal de Telegram</h2><p>Su comunicación se concentra en <a href='{E(seguro(tg['url']))}' rel='nofollow noopener'>{E(tg['nombre'])}</a>, un canal público con {nes(tg['seguidores'])} seguidores. "
                    f"Atalaya archiva sus mensajes ({nes(tg.get('mensajes_archivados', 0))} desde el {fecha_es(tg['primero'])}); más datos en <a href='/atalaya/mensajeria/'>mensajería de los partidos</a>.</p>") if tg and tg.get("primero") else ""
+        eur_html = ""
+        if eu and PT_EU.get(sig.upper()):
+            ms_ = sorted((m for m in eu_act if m.get("pt") in PT_EU[sig.upper()]), key=lambda m: eu["personas"][m["p"]]["n"])
+            if ms_:
+                gr_ = ", ".join(sorted({m.get("g") for m in ms_ if m.get("g")}))
+                li_ = "".join(f"<li><a href='/atalaya/fichas/eurodiputado/{eu_sl[m['p']]}/'>{E(eu['personas'][m['p']]['n'])}</a>" + (f" <span class='meta'>({E(m['g'])})</span>" if m.get("g") else "") + "</li>" for m in ms_ if m["p"] in eu_sl)
+                eur_html = (f"<h2>Eurodiputados de {E(sig)}</h2><p>{E(sig)} tiene {len(ms_)} {'eurodiputado' if len(ms_) == 1 else 'eurodiputados'} en activo en el Parlamento Europeo (X legislatura)"
+                            + (f", en {'el grupo' if ',' not in gr_ else 'los grupos'} {E(gr_)}" if gr_ else "") + f".</p><ul>{li_}</ul>"
+                            "<p class='meta'>Fuente: <a href='https://data.europarl.europa.eu/'>Parlamento Europeo</a>, datos capturados el " + fecha_es(eu["capturado"]) + ". Más en el <a href='/atalaya/europarlamento/'>panel del Parlamento Europeo</a>.</p>")
         cera_html = ""
         if cera_esc:
             gan = [e for e in cera_esc if e["a"] == sig]; per = [e for e in cera_esc if e["de"] == sig]
@@ -163,7 +178,7 @@ def generar(c):
                   f"<h2>3. Qué posición tiene en cada tema</h2>{aviso}"
                   f"<p>De {len(afs)} afirmaciones analizadas: a favor en {pos_cnt.get('favor', 0)}, en contra en {pos_cnt.get('contra', 0)}, matizada en {pos_cnt.get('matizada', 0)} y sin posición clara en {pos_cnt.get('sin_posicion', 0)}.</p>{pos_html}") +
                   f"<h2>4. Clima de prensa</h2>{bloque_prensa(pr, sig)}"
-                  + prop_html + tg_html + cera_html +
+                  + prop_html + tg_html + eur_html + cera_html +
                   "<h2>Qué no incluye</h2><p class='warn'>No es un test de voto ni una recomendación. No usa todavía encuestas provinciales.</p>")
         faqs = [(f"¿Qué dicen las encuestas sobre {sig}?", (f"La media de encuestas le da un {enc} %." if enc else "No hay media de encuestas disponible para este partido.")),
                 (f"¿Quién es el candidato de {sig} en 2026?", (f"{cd['nombre']} ({cd.get('cargo') or 'cabeza de lista anunciado'})." if cd.get("nombre") else "Aún no hay un candidato anunciado con los datos disponibles.")),
