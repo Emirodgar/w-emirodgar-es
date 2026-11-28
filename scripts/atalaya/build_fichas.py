@@ -458,6 +458,7 @@ def main():
     urls.insert(0, f"{BASE}/atalaya/fichas/")
     urls.append(f"{BASE}/atalaya/ley-dhont/")
     urls.append(f"{BASE}/atalaya/cera/")
+    urls.append(f"{BASE}/atalaya/europarlamento/")
     urls.append(f"{BASE}/atalaya/privacidad/")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n", encoding="utf8")
     print(len(urls), "páginas;", sum(1 for _, _, n, _ in items if n != "sin datos"), "provincias con histórico")

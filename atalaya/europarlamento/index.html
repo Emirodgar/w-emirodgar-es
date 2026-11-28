@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parlamento Europeo | Atalaya</title>
+<meta name="description" content="Los eurodiputados de España, dónde se ha votado a cada partido en las elecciones europeas, y el histórico de legislaturas desde 1986 con quién entra y quién sale.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/atalaya/europarlamento/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/atalaya/assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/atalaya/assets/shell.css">
+<link rel="stylesheet" href="/atalaya/assets/parlamento.css">
+<link rel="stylesheet" href="/atalaya/assets/fonts.css">
+<script src="/atalaya/assets/vendor/leaflet/leaflet.js"></script>
+<script src="/atalaya/assets/mapa-bloqueo.js"></script>
+<script src="/atalaya/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body>
+<script src="/atalaya/assets/shell.js?v=6"></script>
+<header class="top">
+  <h1 class="pt">Parlamento Europeo <small>quién nos representa y dónde se votó</small></h1>
+  <span class="tagline" id="capt">Inteligencia electoral</span>
+  <div class="tabs" role="tablist"><button role="tab" data-t="act" aria-selected="true">Eurodiputados</button><button role="tab" data-t="vot" aria-selected="false">Dónde se votó</button><button role="tab" data-t="his" aria-selected="false">Histórico y relevos</button></div>
+</header>
+
+<main class="wrap" id="main">
+  <div id="tAct" class="grid">
+    <section class="card">
+      <h2>Hemiciclo <em>un escaño por persona</em></h2>
+      <div class="body">
+        <div class="kpis" id="kpis"></div>
+        <svg id="hemi" role="img" aria-label="Hemiciclo de los eurodiputados españoles" viewBox="0 0 700 360" style="width:100%;height:auto;display:block"></svg>
+        <div class="lg" id="lg"></div>
+        <p class="disc">España elige a sus eurodiputados en una sola circunscripción nacional: no hay escaños por provincia, por eso se muestran en hemiciclo, agrupados por grupo político europeo y coloreados por partido. Pincha en un escaño o en la lista para abrir la ficha. Para ver dónde se votó a cada partido, abre la pestaña «Dónde se votó».</p>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Personas <em id="cnt"></em></h2>
+      <div class="body">
+        <div class="tools"><input id="q" type="search" placeholder="Buscar por nombre…" aria-label="Buscar por nombre"><select id="fg" aria-label="Grupo político europeo"></select></div>
+        <label class="chk"><input type="checkbox" id="off"> Incluir también bajas de la legislatura</label>
+        <div class="list" id="list" style="margin-top:8px"></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="tVot" hidden>
+    <section class="card">
+      <h2>Voto por provincia <em id="vSub"></em></h2>
+      <div class="body" id="vBody">
+        <div class="hsel"><div><label for="vE">Elección</label><select id="vE"></select></div><div><label for="vP">Partido</label><select id="vP"></select></div></div>
+        <div class="grid">
+          <div><div id="map" aria-label="Mapa de España con el voto de cada provincia"></div><div class="lg" id="vLg"></div>
+            <div class="tools" style="margin-top:10px"><button class="btn" id="pen" type="button">Península</button><button class="btn" id="can" type="button">Canarias</button></div></div>
+          <div><div class="list" id="vList"></div></div>
+        </div>
+        <p class="disc" id="vDisc"></p>
+      </div>
+    </section>
+    <section class="card" id="vTotCard">
+      <h2>Voto total en España <em>candidaturas con más votos</em></h2>
+      <div class="body"><div id="vTot"></div><div class="chartbox" style="margin-top:12px"><canvas id="chV" aria-label="Evolución del voto a los partidos"></canvas></div></div>
+    </section>
+  </div>
+
+  <div id="tHis" hidden>
+    <section class="card">
+      <h2>Composición por legislatura <em>eurodiputados por partido</em></h2>
+      <div class="body"><div class="chartbox"><canvas id="ch" aria-label="Composición por legislatura"></canvas></div></div>
+    </section>
+    <section class="card">
+      <h2>Entradas y salidas entre dos legislaturas</h2>
+      <div class="body">
+        <div class="hsel"><div><label for="hA">Legislatura anterior</label><select id="hA"></select></div><div><label for="hB">Legislatura a comparar</label><select id="hB"></select></div></div>
+        <p class="sub" id="hSum" style="margin-bottom:10px"></p>
+        <div class="cmp" id="hCmp"></div>
+        <p class="disc">Se compara por persona. Nada se borra: cada legislatura queda archivada con quienes pasaron por ella, incluidos los relevos a mitad de mandato. España entró en las Comunidades Europeas en 1986 y votó por primera vez en 1987; antes los eurodiputados españoles fueron designados por las Cortes.</p>
+      </div>
+    </section>
+  </div>
+<aside class="dr" id="dr" hidden aria-labelledby="dName">
+  <div class="dh"><div class="big" id="dFace"></div><div style="min-width:0"><h2 id="dName" tabindex="-1"></h2><p class="sub" id="dSub"></p></div><button class="dx" id="dx" aria-label="Cerrar ficha">×</button></div>
+  <div class="db" id="dBody"></div>
+  <div class="df" id="dFoot"></div>
+</aside>
+</main>
+
+<script src="/atalaya/assets/europarlamento.js"></script>
+</body>
+</html>

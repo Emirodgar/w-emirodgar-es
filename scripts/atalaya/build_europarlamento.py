@@ -15,7 +15,7 @@ Salida: atalaya/data/parlamento/europarlamento.json
 Principio del proyecto: NUNCA se borra nada. Lo que deja de aparecer en la fuente se conserva marcado con «ausente».
 Uso (raíz del repo): python3 scripts/atalaya/build_europarlamento.py
 """
-import json, sys, time, urllib.request, urllib.parse
+import json, sys, time, urllib.error, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
@@ -34,18 +34,31 @@ LEGS = {2: ("1984-07-24", "1989-07-24", "1987-06"), 3: ("1989-07-25", "1994-07-1
         5: ("1999-07-20", "2004-07-19", "1999-06"), 6: ("2004-07-20", "2009-07-13", "2004-06"), 7: ("2009-07-14", "2014-06-30", "2009-06"),
         8: ("2014-07-01", "2019-07-01", "2014-05"), 9: ("2019-07-02", "2024-07-15", "2019-05"), 10: ("2024-07-16", None, "2024-06")}
 ACTUAL = 10
+ACT_IDS = set()
 MESES = {"01": "enero", "02": "febrero", "03": "marzo", "04": "abril", "05": "mayo", "06": "junio", "07": "julio", "08": "agosto", "09": "septiembre",
          "10": "octubre", "11": "noviembre", "12": "diciembre"}
 
 
-def get(ruta, **q):
+CACHE = RAIZ / "data-private/europarlamento"      # respuestas de la API (carpeta privada, no se publica): permite reanudar si la API limita el ritmo
+PAUSA = 1.0                                       # la API responde 429 si se la presiona: una petición por segundo
+
+
+def get(ruta, cache=True, **q):
     url = API + ruta + "?" + urllib.parse.urlencode({"format": "application/ld+json", **q})
-    for i in range(4):
+    f = CACHE / (ruta.replace("/", "_") + "_" + "_".join(f"{k}{v}" for k, v in sorted(q.items())) + ".json")
+    if cache and f.exists(): return json.loads(f.read_text(encoding="utf8"))
+    err = None
+    for i in range(8):
         try:
+            time.sleep(PAUSA)
             req = urllib.request.Request(url, headers={"User-Agent": P.UA})
-            with urllib.request.urlopen(req, timeout=40) as r: return json.loads(r.read())["data"]
+            with urllib.request.urlopen(req, timeout=40) as r: d = json.loads(r.read())["data"]
+            if cache: CACHE.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf8")
+            return d
+        except urllib.error.HTTPError as e:
+            err = e; time.sleep(int(e.headers.get("Retry-After") or 0) or 10 * (i + 1)) if e.code == 429 else time.sleep(3)
         except Exception as e:
-            err = e; time.sleep(2 + 3 * i)
+            err = e; time.sleep(3 + 3 * i)
     print("   fallo", ruta, err, file=sys.stderr); return None
 
 
@@ -69,17 +82,21 @@ def periodo(m):
 
 
 def ficha(i):
-    d = get("meps/" + i)
+    d = get("meps/" + i, cache=i not in ACT_IDS)     # los de la legislatura actual se piden siempre (bajas y relevos)
     return i, (d[0] if d else None)
 
 
-def personas_y_mandatos():
+def personas_y_mandatos(cerradas=frozenset()):
     ids = {}
     for t in LEGS:
-        lista = get("meps", **{"parliamentary-term": t, "country-of-representation": "ES", "limit": 400})
-        for x in lista or []: ids.setdefault(x["identifier"], x["label"])
+        lista = get("meps", cache=t < ACTUAL, **{"parliamentary-term": t, "country-of-representation": "ES", "limit": 400})
+        for x in lista or []:
+            ids.setdefault(x["identifier"], x["label"])
+            if t == ACTUAL: ACT_IDS.add(x["identifier"])
         print(f"   legislatura {ROMAN[t]}: {len(lista or [])} eurodiputados")
-    with ThreadPoolExecutor(6) as ex: fichas = dict(ex.map(ficha, ids))
+    ids = {i: n for i, n in ids.items() if i not in cerradas or i in ACT_IDS}          # quien ya está archivado y no es de la legislatura actual no se vuelve a pedir
+    print(f"   fichas a leer: {len(ids)}")
+    with ThreadPoolExecutor(2) as ex: fichas = dict(ex.map(ficha, ids))
     cache = {}
     pers, mand = {}, []
     for i, f in fichas.items():
@@ -90,7 +107,8 @@ def personas_y_mandatos():
         nac = [(m["organization"], *periodo(m)) for m in ms if m.get("membershipClassification") == "def/ep-entities/NATIONAL_POLITICAL_GROUP" and m.get("organization")]
         grp = [(m["organization"], *periodo(m)) for m in ms if m.get("membershipClassification") == "def/ep-entities/EU_POLITICAL_GROUP" and m.get("organization")]
         for m in ms:
-            if m.get("membershipClassification") != "def/ep-entities/EU_INSTITUTION" or m.get("role") != "def/ep-roles/MEMBER": continue
+            rol = m.get("role")                       # los vicepresidentes traen MEMBER_PARLIAMENT y sin clasificación
+            if not ((rol == "def/ep-roles/MEMBER" and m.get("membershipClassification") == "def/ep-entities/EU_INSTITUTION") or rol == "def/ep-roles/MEMBER_PARLIAMENT"): continue
             org = str(m.get("organization", ""))
             if not org.startswith("org/ep-"): continue
             t = int(org.split("-")[1])
@@ -103,7 +121,14 @@ def personas_y_mandatos():
                 c.sort(key=lambda x: x[1] or "")
                 return org_nombre(c[-1][0], cache) if c else None
             mand.append({"p": i, "l": t, "pt": activo(nac), "g": activo(grp), "alta": a, "baja": b, "vig": t == ACTUAL and b is None})
-    return pers, mand
+    # una persona puede tener varios tramos en una legislatura (cambio de partido o de sustituto a titular): un solo mandato por legislatura
+    unidos = {}
+    for m in sorted(mand, key=lambda m: m["alta"] or ""):
+        u = unidos.get((m["p"], m["l"]))
+        if not u: unidos[(m["p"], m["l"])] = m; continue
+        u["pt"] = m["pt"] or u["pt"]; u["g"] = m["g"] or u["g"]
+        u["baja"] = None if (u["baja"] is None or m["baja"] is None) else max(u["baja"], m["baja"]); u["vig"] = u["vig"] or m["vig"]
+    return pers, list(unidos.values())
 
 
 def resultados():
@@ -129,12 +154,13 @@ def resultados():
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    pers, mand = personas_y_mandatos()
+    viejo = P.cargar("europarlamento.json")
+    cerradas = {p for p in (viejo or {}).get("personas", {}) if all(m["l"] < ACTUAL for m in viejo["mandatos"] if m["p"] == p)}
+    pers, mand = personas_y_mandatos(cerradas)
     if not mand: print("europarlamento.json SIN DATOS: no se sobrescribe", file=sys.stderr); return
     legs = {str(t): {"nombre": f"{ROMAN[t]} legislatura ({LEGS[t][0][:4]}–{(LEGS[t][1] or '')[:4]})", "inicio": a, "fin": b, "actual": t == ACTUAL, "eleccion": e}
             for t, (a, b, e) in LEGS.items()}
     nuevo = {"fuente": "https://data.europarl.europa.eu/", "capturado": HOY, "legislatura_actual": ACTUAL, "legislaturas": legs, "personas": pers, "mandatos": mand}
-    viejo = P.cargar("europarlamento.json")
     d = P.fusionar(viejo, nuevo, lambda m: (m["p"], m["l"]))
     res = resultados()
     d["resultados"] = {**((viejo or {}).get("resultados") or {}), **res}          # nunca se borra una elección ya importada

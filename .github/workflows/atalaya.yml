@@ -119,6 +119,12 @@ jobs:
           MAX_FICHAS: '300'
         run: python3 scripts/atalaya/build_parlamento.py
 
+      - name: Parlamento Europeo (eurodiputados de España; solo añade)
+        if: steps.hoy.outputs.ejecutar == 'true'
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python3 scripts/atalaya/build_europarlamento.py
+
       - name: Sentimiento de los titulares (Gemini, opcional)
         if: steps.hoy.outputs.ejecutar == 'true'
         # Si falta la clave o Gemini falla, el resto del workflow sigue con la heurística de palabras clave.
