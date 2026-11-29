@@ -165,13 +165,78 @@
     }).join('');
   }
 
+  /* ---------- Grandes empresas ---------- */
+  var PROP = { cotizada: 'Cotizada', familiar: 'Familiar', publica: 'Pública', filial_extranjera: 'Filial extranjera', cooperativa: 'Cooperativa', mutua: 'Mutua', otra: 'Otra' };
+  var TIPO = { cifra_negocios: 'Cifra de negocios', ingresos: 'Ingresos', margen_bruto: 'Margen bruto', primas: 'Primas' };
+  var PAL = ['#f5b942', '#60a5fa', '#34d399', '#f87171', '#a78bfa', '#fb923c', '#22d3ee', '#f472b6', '#a3e635', '#94a3b8', '#e879f9', '#facc15'];
+  function empresasPage(d) {
+    $('#fecha').textContent = 'Ranking de ' + d.n_ranking + ' empresas · generado ' + d.generado.slice(0, 10);
+    $('#kpis').innerHTML =
+      '<div class="kpi"><span>Empresas en el ranking</span><b>' + d.n_ranking + '</b><small>de ' + d.n_candidatas + ' candidatas revisadas</small></div>' +
+      '<div class="kpi"><span>Facturación conjunta</span><b>' + n(d.total_facturacion_meur / 1000, 0) + ' mil M€</b><small>Suma de las cifras de cada ejercicio</small></div>' +
+      '<div class="kpi"><span>Peso de las 10 primeras</span><b>' + n(d.top10_pct, 1) + ' %</b><small>Sobre la facturación del ranking</small></div>' +
+      '<div class="kpi"><span>Empleados</span><b>' + n(d.total_empleados, 0) + '</b><small>Plantilla de las empresas con dato</small></div>';
+    chartBase();
+    var e = d.empresas;
+    var t15 = e.slice(0, 15);
+    new Chart($('#top15'), { type: 'bar', data: { labels: t15.map(function (x) { return x.nombre; }), datasets: [{ label: 'Facturación (M€)', data: t15.map(function (x) { return x.facturacion_meur; }), backgroundColor: COL.acc }] },
+      options: { indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false } } } });
+    var rep, vistas = { por_sector: 'Sector', por_propiedad: 'Propiedad', por_ccaa: 'Sede' };
+    function dibuja(k) {
+      if (rep) rep.destroy();
+      var ks = Object.keys(d[k]);
+      rep = new Chart($('#reparto'), { type: 'doughnut', data: { labels: ks.map(function (s) { return k === 'por_propiedad' ? (PROP[s] || s) : s; }), datasets: [{ data: ks.map(function (s) { return Math.round(d[k][s].facturacion_meur); }), backgroundColor: ks.map(function (_, i) { return PAL[i % PAL.length]; }), borderColor: '#0d1322' }] },
+        options: { maintainAspectRatio: false, plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
+    }
+    var vt = $('#vista'); vt.innerHTML = '';
+    Object.keys(vistas).forEach(function (k, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = vistas[k]; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.onclick = function () { vt.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true'); dibuja(k); };
+      vt.appendChild(b);
+    });
+    dibuja('por_sector');
+
+    var props = Array.from(new Set(e.map(function (x) { return x.propiedad; }))).sort();
+    var st = { p: '', key: 'rank', dir: 1 };
+    var pt = $('#prop'); pt.innerHTML = '';
+    ['Todas'].concat(props).forEach(function (p, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = i === 0 ? p : (PROP[p] || p); b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
+      b.onclick = function () { pt.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true'); st.p = i === 0 ? '' : p; pintar(); };
+      pt.appendChild(b);
+    });
+    var COLS = [['rank', '#'], ['nombre', 'Empresa'], ['sector_grupo', 'Sector'], ['propiedad', 'Propiedad'], ['facturacion_meur', 'Facturación M€'], ['variacion_pct', 'Var. %'], ['resultado_neto_meur', 'Resultado M€'], ['empleados', 'Empleados'], ['pct_espana', '% España'], ['ejercicio', 'Ejercicio']];
+    function num(v, dd) { return v === null || v === undefined ? '–' : n(v, dd); }
+    function pintar() {
+      var l = e.filter(function (x) { return !st.p || x.propiedad === st.p; });
+      l.sort(function (a, b) {
+        var x = a[st.key], y = b[st.key];
+        if (x === null || x === undefined) return 1; if (y === null || y === undefined) return -1;
+        return (typeof x === 'string' ? x.localeCompare(y, 'es') : x - y) * st.dir;
+      });
+      $('#th').innerHTML = '<tr>' + COLS.map(function (c) { return '<th tabindex="0" data-k="' + c[0] + '" aria-sort="' + (st.key === c[0] ? (st.dir > 0 ? 'ascending' : 'descending') : 'none') + '">' + c[1] + '</th>'; }).join('') + '<th>Tipo de cifra</th></tr>';
+      $('#tb').innerHTML = l.map(function (x) {
+        return '<tr><td>' + x.rank + '</td><td><a href="/brujula/fichas/gran-empresa/' + x.slug + '/">' + esc(x.nombre) + '</a></td><td title="' + esc(x.actividad || '') + '">' + esc(x.sector_grupo) + '</td><td>' + esc(PROP[x.propiedad] || x.propiedad) + '</td>' +
+          '<td>' + num(x.facturacion_meur, 0) + '</td><td class="' + cls(x.variacion_pct) + '">' + (x.variacion_pct === null ? '–' : sg(x.variacion_pct, 1) + ' %') + '</td>' +
+          '<td>' + num(x.resultado_neto_meur, 0) + '</td><td>' + num(x.empleados, 0) + '</td><td>' + (x.pct_espana === null || x.pct_espana === undefined ? '–' : n(x.pct_espana, 0) + ' %') + '</td>' +
+          '<td>' + esc(x.ejercicio || '–') + '</td><td>' + esc(TIPO[x.tipo_cifra] || x.tipo_cifra || '–') + (x.base_documental === 'nota_prensa' ? ' <span class="pill" title="La cifra procede de la nota de resultados de la empresa, no de las cuentas anuales">nota de resultados</span>' : '') + '</td></tr>';
+      }).join('');
+      $('#th').querySelectorAll('th[data-k]').forEach(function (th) {
+        function ord() { var k = th.getAttribute('data-k'); st.dir = st.key === k ? -st.dir : (k === 'rank' || k === 'nombre' || k === 'sector_grupo' || k === 'propiedad' ? 1 : -1); st.key = k; pintar(); }
+        th.onclick = ord; th.onkeydown = function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); ord(); } };
+      });
+    }
+    pintar();
+    $('#nota').innerHTML = esc(d.criterio) + ' Cada cifra enlaza, en su <a href="/brujula/fichas/">ficha</a>, con el documento original. Información divulgativa; no es asesoramiento financiero. Ver <a href="/brujula/fichas/metodologia/">metodología</a>.';
+  }
+
   var page = document.body.getAttribute('data-page');
-  var need = { panel: ['macro', 'ibex'], macro: ['macro'], ibex: ['ibex'], bancos: ['macro', 'ibex'] }[page] || [];
+  var need = { panel: ['macro', 'ibex'], macro: ['macro'], ibex: ['ibex'], bancos: ['macro', 'ibex'], empresas: ['empresas'] }[page] || [];
   Promise.all(need.map(function (k) { return get('/brujula/data/' + k + '.json'); })).then(function (d) {
     if (page === 'panel') panel(d[0], d[1]);
     else if (page === 'macro') macroPage(d[0]);
     else if (page === 'ibex') ibexPage(d[0]);
     else if (page === 'bancos') bancosPage(d[0], d[1]);
+    else if (page === 'empresas') empresasPage(d[0]);
   }).catch(function (e) {
     var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; }
   });

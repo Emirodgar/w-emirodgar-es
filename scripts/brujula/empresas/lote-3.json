@@ -1,0 +1,409 @@
+[
+  {
+    "ticker": "ACS",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 41633,
+    "pct_espana": null,
+    "empleados": 167803,
+    "nombre": "ACS",
+    "razon_social": "ACS, Actividades de Construcción y Servicios, S.A.",
+    "sector": "Construcción e infraestructuras",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 49848,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Ventas (Turnover en la versión inglesa de la nota de resultados) consolidadas",
+    "resultado_neto_meur": 950,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/pressroom/ficheros_editor/file/07_sala_prensa/01_noticias/01_notas_prensa/2026/20260225_press-release-2025-results.pdf",
+        "documento": "Nota de prensa Resultados 2025 ACS (25-02-2026), tabla Key operating & financial figures",
+        "pagina": "1"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://edge.sitecorecloud.io/cimicgroupleb2c-acs8077-prod0c04-cac2/media/project/acs/corp/acs_corp/sustainability/social/s1-own-workforce.pdf",
+        "documento": "Estado de sostenibilidad ACS 2025, S1-6 Characteristics of the undertaking's employees (plantilla a cierre 2025; España 86.216)",
+        "pagina": null
+      }
+    ],
+    "notas": "Resultado neto = beneficio neto atribuible a la sociedad dominante (NPAT 950). Empleados = plantilla a cierre de 2025 (167.803, incluye Thiess, Dornan y UTEs/joint operations a prorrata); en España 86.216 empleados (plantilla, no ventas). pct_espana null: la nota de resultados no desglosa ventas por país; no pude abrir las cuentas anuales consolidadas 2025 (no localicé la URL del PDF). Sede (Madrid) según conocimiento general, no verificada en documento leído."
+  },
+  {
+    "ticker": "FER",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 9148,
+    "pct_espana": 19.6,
+    "empleados": 22609,
+    "nombre": "Ferrovial",
+    "razon_social": "Ferrovial SE",
+    "sector": "Infraestructuras (autopistas, construcción, aeropuertos, energía)",
+    "sede_municipio": "Ámsterdam",
+    "sede_ccaa": null,
+    "propiedad": "cotizada",
+    "facturacion_meur": 9627,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Ingresos (línea 'Ingresos' de la cuenta de pérdidas y ganancias consolidada)",
+    "resultado_neto_meur": 888,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur, empleados, pct_espana",
+        "url": "https://static-iai.ferrovial.com/wp-content/uploads/sites/14/2026/05/14093919/estados-financieros-consolidados.pdf",
+        "documento": "Informe Anual Integrado 2025 - Estados financieros consolidados (PyG consolidada; Nota 2.1 ventas por área geográfica; Nota 2.3 plantilla)",
+        "pagina": "~339-363 (paginación EEFF consolidados_362/363)"
+      },
+      {
+        "campo": "facturacion_meur, resultado_neto_meur",
+        "url": "https://static.newsroom.ferrovial.com/wp-content/uploads/2026/02/25215332/nota-de-prensa-resultados-anuales-2025-ferrovial.pdf",
+        "documento": "Nota de prensa resultados anuales 2025 (25-02-2026)",
+        "pagina": "1"
+      }
+    ],
+    "notas": "Ferrovial SE tiene domicilio social en Ámsterdam (Países Bajos) y sede operativa/corporativa en Madrid; sede_ccaa null por domicilio extranjero. Resultado = neto atribuido a la sociedad dominante (888; 2024: 3.239 por plusvalías de ventas). Empleados = plantilla a 31-12-2025 (22.609). pct_espana = ventas España 1.891 / 9.627 (nota 2.1 'ventas por área geográfica'). La tabla del PDF salió con columnas desordenadas en la extracción de texto; los importes de ventas por país cuadran con el total (9.627) y con 2024 (9.148)."
+  },
+  {
+    "ticker": "ANA",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 19190,
+    "pct_espana": null,
+    "empleados": 68502,
+    "nombre": "Acciona",
+    "razon_social": "ACCIONA, S.A.",
+    "sector": "Infraestructuras, energía renovable y agua",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 20236,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Cifra de negocios consolidada (el informe integrado la llama 'revenue' y la nota de prensa 'turnover')",
+    "resultado_neto_meur": 803,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, empleados",
+        "url": "https://www.acciona.com/content/dam/acciona-global/documentos/informes/2025-acciona-integrated-report.pdf",
+        "documento": "Integrated Report 2025 - ACCIONA in 2025 (Record revenue 20,236 M; Employees 68,502)",
+        "pagina": "~12-13"
+      },
+      {
+        "campo": "resultado_neto_meur",
+        "url": "https://www.acciona.com/updates/news/acciona-rises-net-profit-803-millones",
+        "documento": "Nota de prensa resultados 2025 de ACCIONA (26-02-2026): net profit 803 M (+90,4%)",
+        "pagina": null
+      },
+      {
+        "campo": "facturacion_anterior_meur",
+        "url": "https://www.acciona.com/content/dam/acciona-global/documentos/cnmv/2025/informe-resultados-31diciembre2024-acciona.pdf",
+        "documento": "Informe de resultados 31-12-2024 (CNMV): Cifra de Negocios 19.190; Resultado neto atribuible 422",
+        "pagina": "~10"
+      }
+    ],
+    "notas": "No localicé el PDF de cuentas anuales consolidadas 2025; las cifras 2025 salen del Integrated Report 2025 y de la nota de prensa. El 803 se presenta como 'net profit' en la nota; por coherencia con 2024 (422 atribuible, +90,4% = 803) se interpreta como atribuible a la dominante, pero no lo vi rotulado 'atribuible' en el documento leído. Empleados: 'Employees 68,502 (+3,76%)' del informe integrado, sin precisar si es cierre o media. 2024 (19.190) es la cifra publicada entonces; el crecimiento +5,5% es coherente. pct_espana null: sin desglose a nivel grupo. Sede Madrid (Avda. Gran Vía de Hortaleza 3 aparece en documento CNMV 2024)."
+  },
+  {
+    "ticker": "SCYR",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 4571.004,
+    "pct_espana": 30.0,
+    "empleados": 14841,
+    "nombre": "Sacyr",
+    "razon_social": "Sacyr, S.A.",
+    "sector": "Concesiones e infraestructuras",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 4659.539,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Cifra de Negocios consolidada",
+    "resultado_neto_meur": 85.787,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur, pct_espana",
+        "url": "https://sacyr.com/documents/d/sacyr-corp/informe-resultados-2025",
+        "documento": "Informe de resultados 2025 Sacyr (26-02-2026), Principales Magnitudes y apartado Cifra de Negocios",
+        "pagina": "5-6"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://sacyr.com/en/about-us",
+        "documento": "Web corporativa Sacyr - key figures 2025: Average headcount 14,841",
+        "pagina": null
+      }
+    ],
+    "notas": "Resultado = Beneficio neto atribuible 85,787 M (tras impacto contable negativo de la venta de 3 activos en Colombia; sin ese efecto la compañía cita 165 M). Empleados = plantilla MEDIA 2025 (web corporativa, no leída en cuentas). pct_espana derivado: la empresa dice 'la cifra de negocios internacional supone un 70% del total' -> España 30% (inferencia por diferencia, no cifra directa). Sede según conocimiento general."
+  },
+  {
+    "ticker": "FCC",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": null,
+    "pct_espana": null,
+    "empleados": null,
+    "nombre": "FCC",
+    "razon_social": "Fomento de Construcciones y Contratas, S.A.",
+    "sector": "Servicios medioambientales, agua y construcción",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 9700.1,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Cifra de negocio del Grupo FCC",
+    "resultado_neto_meur": 164.4,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, resultado_neto_meur",
+        "url": "https://www.corresponsables.com/actualidad/fcc-alcanza-9700-millones-ingresos-refuerza-crecimiento-internacional/",
+        "documento": "Artículo que reproduce la comunicación de FCC en la JGA 2026 (fuente SECUNDARIA; el documento primario fcc.es/documents/d/portalwebfcc/discurso-ceo-jga-2026_es-pdf devuelve bloqueo Incapsula)",
+        "pagina": null
+      }
+    ],
+    "notas": "VERIFICACIÓN PARCIAL: no pude abrir ningún documento primario de FCC (fcc.es bloquea descargas automatizadas con Incapsula). Las cifras 9.700,1 M (+6,9%) y resultado atribuido 164,4 M (2024: 432,1 M) proceden de un artículo que reproduce la comunicación de FCC; otra fuente de prensa da 9.071,4 M para 2024 y 429,9 M de resultado 2024 (posible reexpresión), por eso facturacion_anterior queda null. Plantilla: el artículo dice 'más de 72.000 personas' (+2,16%), no un dato exacto -> null. pct_espana null. Sede según conocimiento general. Requiere revisión contra el informe financiero anual / CNMV."
+  },
+  {
+    "ticker": "TEF",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 35671,
+    "pct_espana": null,
+    "empleados": 82655,
+    "nombre": "Telefónica",
+    "razon_social": "Telefónica, S.A.",
+    "sector": "Telecomunicaciones",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 35120,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Importe neto de la cifra de negocios consolidado (operaciones continuadas; Hispanoamérica vendida va a discontinuadas)",
+    "resultado_neto_meur": -4318,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.telefonica.com/es/wp-content/uploads/sites/4/2026/01/rdos25t4-esp.pdf",
+        "documento": "Informe de resultados enero-diciembre 2025 (datos no auditados), Cuentas de resultados consolidadas (Anexos)",
+        "pagina": "~24-25"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.telefonica.com/es/wp-content/uploads/sites/4/2026/03/informacion-social-informe-consolidado-telefonica.pdf",
+        "documento": "Informe consolidado 2025 - Información social, S1-6 (82.655 = 77.252 continuadas + 5.403 discontinuadas)",
+        "pagina": "128"
+      }
+    ],
+    "notas": "Resultado = atribuido a los accionistas de la Sociedad dominante, incluidas operaciones continuadas (-2.049) y discontinuadas (-2.269): total -4.318. Ingresos/resultado salen del informe de resultados trimestral NO AUDITADO; no localicé el PDF de cuentas anuales consolidadas auditadas. 2024 comparativo (35.671) es el reexpresado del propio informe. Empleados = plantilla a 31-12-2025 (2024: 100.870; descenso por salida de Hispanoamérica). pct_espana null: el desglose por segmento (Telefónica España) salió ilegible en la extracción."
+  },
+  {
+    "ticker": null,
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": null,
+    "pct_espana": null,
+    "empleados": null,
+    "nombre": "MasOrange",
+    "razon_social": "MasOrange (MasOrange, S.L.)",
+    "sector": "Telecomunicaciones",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "filial_extranjera",
+    "facturacion_meur": 7601,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Ingresos totales (según comunicado de resultados FY25)",
+    "fuentes": [
+      {
+        "campo": "facturacion_meur",
+        "url": "https://masorange.es/wp-content/uploads/2026/02/260218__FullYear25_MasOrange.pdf",
+        "documento": "Comunicado de prensa resultados 2025 MasOrange (18-02-2026)",
+        "pagina": "1"
+      }
+    ],
+    "notas": "Solo el comunicado de prensa: ingresos 7.601 M (+2,9%), EBITDA ajustado 2.842 M. No localicé cuentas anuales auditadas ni informe anual: resultado neto null (una fuente secundaria, Mobile World Live, habla de pérdidas de 310 M frente a 510 M, NO verificada en documento primario), empleados null, 2024 null (solo el +2,9%). Propiedad: durante 2025 era joint venture 50/50 Orange / accionistas de MásMóvil; fuente secundaria indica que Orange ha pasado a controlar el 100% (no verificado) -> se clasifica filial_extranjera de forma provisional. Sede según conocimiento general. razon_social a confirmar en Registro Mercantil."
+  },
+  {
+    "ticker": "CLNX",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 4353,
+    "pct_espana": 14.5,
+    "empleados": 2511,
+    "nombre": "Cellnex",
+    "razon_social": "Cellnex Telecom, S.A.",
+    "sector": "Infraestructuras de telecomunicaciones (torres)",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 4418.346,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Operating Income (ingresos de explotación) consolidados, incluyen pass-through y advances to customers; excluyendo pass-through (Revenues ex pass-through) serían 3.995 M",
+    "resultado_neto_meur": -352.674,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, pct_espana",
+        "url": "https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf",
+        "documento": "Integrated Annual Report 2025 - Management report: Operating Income by country (España 640 M de 4.418 M) y APM",
+        "pagina": "~35"
+      },
+      {
+        "campo": "resultado_neto_meur",
+        "url": "https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf",
+        "documento": "Integrated Annual Report 2025 - Consolidated Income Statement: Net loss attributable to the Parent Company (352,674) miles EUR (2024: +657,779)",
+        "pagina": null
+      },
+      {
+        "campo": "facturacion_anterior_meur",
+        "url": "https://www.cellnex.com/app/uploads/2026/02/Cellnex-Q4-2025-Backup.pdf",
+        "documento": "Backup Q4 2025: Operating income 4,353 (2024) / 4,418 (2025)",
+        "pagina": null
+      },
+      {
+        "campo": "empleados",
+        "url": "https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf",
+        "documento": "Integrated Annual Report 2025 - nota KPI: 'total headcount of 2,511'",
+        "pagina": null
+      }
+    ],
+    "notas": "Resultado = pérdida atribuible a la sociedad dominante -352,7 M (pérdida consolidada total -451,8 M; la nota de prensa habla de -361 M 'beneficio neto', cifra distinta que no pude conciliar). Empleados: 2.511 = 'total headcount' citado en nota al pie de KPIs del informe integrado (no verifiqué si coincide con el total consolidado a cierre). pct_espana = 640/4.418 ingresos de explotación por país. Domicilio social: C/ Juan Esplandiú 11-13, Madrid según el informe. Las tablas de dos columnas del PDF salieron entremezcladas; Spain 640 para 2025 y 627 para 2024."
+  },
+  {
+    "ticker": "AENA",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 5827.8,
+    "pct_espana": null,
+    "empleados": 11053,
+    "nombre": "Aena",
+    "razon_social": "Aena S.M.E., S.A.",
+    "sector": "Gestión aeroportuaria",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 6379.2,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Ingresos totales consolidados del Grupo Aena (nota de prensa); incluye aeronáuticos 3.346,8 y comerciales 1.975,1",
+    "resultado_neto_meur": 2136.7,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, resultado_neto_meur",
+        "url": "https://www.aena.es/doc/detalleprensa/260225-aena-resultados-2025.pdf",
+        "documento": "Nota de prensa Resultados anuales 2025 (25-02-2026)",
+        "pagina": "1"
+      },
+      {
+        "campo": "facturacion_anterior_meur",
+        "url": "https://www.aena.es/es/prensa/resultados-anuales-2024--aena-obtiene-un-beneficio-neto-record-de-1.934-millones-de-euros-en-2024.html",
+        "documento": "Nota de prensa resultados anuales 2024 de Aena (ingresos totales 5.827,8)",
+        "pagina": null
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.aena.es/es/corporativa/rc/balance-sostenibilidad/indicadores-del-desempeno.html",
+        "documento": "Aena - Indicadores del desempeño: plantilla consolidada 2025 11.053 (España 9.141, Reino Unido 999, Brasil 913)",
+        "pagina": null
+      }
+    ],
+    "notas": "Resultado = beneficio neto del Grupo (la nota no dice explícitamente 'atribuible a la dominante'). Empleados: 'total de la plantilla consolidada' 11.053; la página no indica si es cierre o media. No localicé las cuentas anuales consolidadas auditadas; las cifras vienen de notas de prensa/web de la empresa. 'Ingresos totales' puede no coincidir con la línea 'Importe neto de la cifra de negocios' de las cuentas (no leída). pct_espana null (no desglosado en lo leído; España concentra 9.141 de 11.053 empleados). Sede según conocimiento general."
+  },
+  {
+    "ticker": "IAG",
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 32100,
+    "pct_espana": null,
+    "empleados": 75786,
+    "nombre": "IAG",
+    "razon_social": "International Consolidated Airlines Group, S.A.",
+    "sector": "Transporte aéreo",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "facturacion_meur": 33213,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Total revenue (ingresos totales) consolidado",
+    "resultado_neto_meur": 3342,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur, empleados",
+        "url": "https://www.iairgroup.com/press-releases/2026/iag-full-year-results-2025",
+        "documento": "IAG Full Year Results 2025 (26-02-2026), Financial summary / Statutory results; apartado 'Committed to our people'",
+        "pagina": "~2-3"
+      }
+    ],
+    "notas": "Resultado = 'Profit after tax' 3.342 M (2024: 2.732 M); no leí la cifra atribuible a accionistas de la dominante (diferencia por minoritarios, pequeña). Empleados: la nota dice 'increased our headcount to 75,786'; no precisa si cierre o media (la fila 'Average headcount' salió ilegible). IAG tiene domicilio social en Madrid y gestión operativa Madrid/Londres; sede según conocimiento general. pct_espana null: IAG no desglosa ingresos de España en lo leído."
+  },
+  {
+    "ticker": null,
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_anterior_meur": 1923.582,
+    "pct_espana": null,
+    "empleados": 19644,
+    "nombre": "Renfe",
+    "razon_social": "Renfe-Operadora (Entidad Pública Empresarial) y sociedades dependientes",
+    "sector": "Transporte ferroviario",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "publica",
+    "facturacion_meur": 2207.022,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Importe neto de la cifra de negocios consolidado del Grupo Renfe (excluye subvenciones de explotación incluidas en otros ingresos de explotación)",
+    "resultado_neto_meur": 60.17,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur, empleados",
+        "url": "https://grupo.renfe.com/content/dam/grupo-renfe/gobierno-y-transparencia/documentos/informacion-economica/cuentas-anuales/grupo-renfe/2025_InfAudit+CCAA+InfGestion+EINF_CONSO_FIRMADAS.pdf",
+        "documento": "Cuentas Anuales Consolidadas, Informe de Gestión e Informe de Auditoría 2025 Grupo Renfe: PyG consolidada; Nota 23 (INCN); nota de personal (número medio de empleados)",
+        "pagina": null
+      }
+    ],
+    "notas": "Perímetro consolidado Grupo Renfe (cuentas firmadas, publicadas en grupo.renfe.com). Resultado = 'Resultado atribuido a la sociedad dominante' 60.170 miles EUR. INCN 2025 2.207.022 miles (2024: 1.923.582); los ~4.480 M de 'ingresos totales' que cita la prensa incluyen subvenciones. Empleados = NÚMERO MEDIO 2025 (19.644; 2024: 19.214); el EINF 2025 da 17.073 a cierre de ejercicio. No leí las cuentas individuales de Renfe-Operadora EPE por separado. pct_espana null. Páginas no determinadas en la extracción de texto."
+  },
+  {
+    "ticker": null,
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": null,
+    "facturacion_anterior_meur": null,
+    "pct_espana": null,
+    "empleados": null,
+    "nombre": "Correos",
+    "razon_social": "Sociedad Estatal Correos y Telégrafos, S.A., S.M.E.",
+    "sector": "Servicios postales y logística",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "publica",
+    "facturacion_meur": 1658,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Cifra de negocios 2025 EXCLUYENDO ingresos extraordinarios por elecciones (según nota de prensa); no es la línea total de las cuentas",
+    "resultado_neto_meur": 14.4,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, resultado_neto_meur",
+        "url": "https://www.correos.com/en/sala-prensa/correos-returns-to-profit-in-2025-after-a-decade-burdened-by-losses/",
+        "documento": "Nota de prensa de Correos (03-03-2026): estimaciones provisionales",
+        "pagina": null
+      },
+      {
+        "campo": "contexto",
+        "url": "https://www.sepi.es/en/press-room/news/correos-returns-profits-2025-after-decade-burdened-losses",
+        "documento": "SEPI - nota sobre Correos 2025",
+        "pagina": null
+      }
+    ],
+    "notas": "DATOS PROVISIONALES: la nota (03-03-2026) habla de estimaciones provisionales pendientes de aprobación definitiva por el Consejo y no indica si el perímetro es Grupo Correos o la Sociedad Estatal (perimetro null). Beneficio 14,4 M excluye el impacto de la provisión extraordinaria del plan de rejuvenecimiento de plantilla (2024: -94 M con ese mismo criterio). Facturación 1.658 M excluye ingresos extraordinarios por elecciones; 2024 no indicado. Empleados null: solo hay cifra web de 48.141 sin fecha ni tipo. No localicé las cuentas anuales 2025 aprobadas. Sede Madrid según conocimiento general."
+  }
+]

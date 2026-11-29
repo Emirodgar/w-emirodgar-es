@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grandes empresas | Brújula</title>
+<meta name="description" content="Ranking de grandes empresas de España por facturación, con ejercicio, resultado, plantilla y el documento oficial de cada cifra. Ranking propio y no exhaustivo.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/empresas/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="empresas">
+<script src="/brujula/assets/shell.js?v=2"></script>
+<header class="top"><h1><em>Grandes empresas</em> · Ranking por facturación</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid">
+  <section class="card"><h2><span>Facturación de las <em>15 mayores</em> (M€)</span></h2><div class="body"><div class="chart" style="height:420px"><canvas id="top15" role="img" aria-label="Facturación de las 15 mayores empresas"></canvas></div></div></section>
+  <section class="card"><h2><span>Reparto por <em>sector</em></span><div class="tabs" id="vista" role="group" aria-label="Agrupar por"></div></h2><div class="body"><div class="chart" style="height:420px"><canvas id="reparto" role="img" aria-label="Reparto de la facturación"></canvas></div></div></section>
+</div>
+<div class="grid one"><section class="card"><h2><span>Ranking</span><div class="tabs" id="prop" role="group" aria-label="Filtrar por propiedad"></div></h2><div class="scroll"><table class="t"><thead id="th"></thead><tbody id="tb"></tbody></table></div></section></div>
+<p class="note" id="nota"></p>
+<script src="/brujula/assets/app.js?v=3"></script>
+</body>
+</html>

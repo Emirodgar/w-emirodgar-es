@@ -1,0 +1,476 @@
+[
+ {
+  "nombre": "Inditex",
+  "razon_social": "Industria de Diseño Textil, S.A.",
+  "sector": "Distribución textil / moda",
+  "sede_municipio": "Arteixo",
+  "sede_ccaa": "Galicia",
+  "propiedad": "cotizada",
+  "ticker": "ITX",
+  "ejercicio": "2025",
+  "fecha_cierre": "2026-01-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 39864,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Sales (ventas del grupo, tiendas y online)",
+  "facturacion_anterior_meur": 38632,
+  "resultado_neto_meur": 6220,
+  "empleados": 163047,
+  "pct_espana": 15.9,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior / pct_espana",
+    "url": "https://www.inditex.com/itxcomweb/hk/en/press/news-detail/b870d5ec-6b7e-491d-b38e-340cd69036df/fy2025-results",
+    "documento": "Nota de prensa FY2025 Results (11-03-2026), tablas de ventas por concepto y por area geografica",
+    "pagina": "web"
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf?t=1773242842343",
+    "documento": "Results 2025 Annexes (net profit attributable to the Parent 6,220 vs 5,866)",
+    "pagina": "6"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.inditex.com/itxcomweb/api/media/50ba1fc0-3862-4408-8da2-4f973f1be18e/AnnualAccountsDirectorsReportandAuditReportconsolidated.pdf?t=1773650991401",
+    "documento": "Cuentas anuales consolidadas FY2025, plantilla a 31-01-2026 (163,047)",
+    "pagina": "40 (PDF)"
+   }
+  ],
+  "notas": "Ejercicio FY2025 = 1-feb-2025 a 31-ene-2026. Resultado neto atribuible a la dominante (2024: 5,866). Plantilla a cierre (31-01-2026), incluye entidades controladas conjuntamente. pct_espana = % de ventas tienda+online en España (15,9%). Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Mercadona",
+  "razon_social": "Mercadona, S.A.",
+  "sector": "Distribución alimentaria (supermercados)",
+  "sede_municipio": "Tavernes Blanques",
+  "sede_ccaa": "Comunitat Valenciana",
+  "propiedad": "familiar",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 41858,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Ventas consolidadas (turnover/facturacion), España 39.766 + Portugal 2.092",
+  "facturacion_anterior_meur": 38835,
+  "resultado_neto_meur": 1729,
+  "empleados": 115000,
+  "pct_espana": 95.0,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, resultado_neto, empleados, pct_espana",
+    "url": "https://info.mercadona.es/en/current-affairs/mercadona-achieves-turnover-of-e41858-million-up-8-and-net-profit-of-e1729-million/news",
+    "documento": "Nota de prensa resultados Mercadona 2025 (10-03-2026)",
+    "pagina": "web"
+   },
+   {
+    "campo": "facturacion_anterior_meur",
+    "url": "https://info.mercadona.es/en/current-affairs/mercadona-records-a-turnover-of-38835-million-an-increase-of-9-and-creates-more-than-6000-new-jobs/news",
+    "documento": "Nota de prensa resultados Mercadona 2024 (11-03-2025)",
+    "pagina": "web"
+   }
+  ],
+  "notas": "Cifras redondeadas a millones tal como las publica la empresa (resultado 1.729, +25%; 2024: 1.384). Plantilla a cierre: 107.500 España + 7.500 Portugal. pct_espana = 39.766/41.858 (calculado). No se pudo descargar la Memoria Anual PDF (403 del servidor); sede y fecha de cierre (dic) no verificadas en documento leido. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "El Corte Inglés",
+  "razon_social": "El Corte Inglés, S.A.",
+  "sector": "Grandes almacenes / distribución",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "otra",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2026-02-28",
+  "perimetro": "consolidado",
+  "facturacion_meur": 14988,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Cifra de negocio consolidada (la empresa publica ademas un 'volumen global de ingresos' de 17.247 que incluye ventas brutas de operadores externos)",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": 628,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, resultado_neto_meur",
+    "url": "https://www.elcorteingles.es/informacioncorporativa/es/comunicacion/notas-de-prensa/resultados-del-ejercicio-2025-26/",
+    "documento": "Nota de prensa Resultados del ejercicio 2025-26 (15-06-2026)",
+    "pagina": "web"
+   },
+   {
+    "campo": "contexto ejercicio anterior (no usado)",
+    "url": "https://www.elcorteingles.es/informacioncorporativa/es/comunicacion/notas-de-prensa/resultados-del-ejercicio-2024-25/",
+    "documento": "Nota de prensa Resultados ejercicio 2024-25 (19-06-2025)",
+    "pagina": "web"
+   }
+  ],
+  "notas": "La empresa denomina el ejercicio 2025-26 (cerrado 28-feb-2026). Cifra de negocio anterior no verificable: la nota 2024-25 solo da volumen global de ingresos 16.675 y la nota 2025-26 indica que el de 2024 fue reformulado (incorporando ventas brutas de operadores externos); la tabla de principales cifras es una imagen no legible. Resultado neto 628 (+22,8%; 2024-25: 512), segun la nota, sin especificar atribuible. Plantilla y % España no publicados en la nota. Propiedad (privada, sin cotizacion) no verificada en documento. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Carrefour España",
+  "razon_social": "Centros Comerciales Carrefour, S.A.",
+  "sector": "Distribución alimentaria (hiper y supermercados)",
+  "sede_municipio": "Alcobendas",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "filial_extranjera",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 10958,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Net sales de España (segmento pais del Grupo Carrefour, nota ventas netas por pais)",
+  "facturacion_anterior_meur": 10807,
+  "resultado_neto_meur": null,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior",
+    "url": "https://www.carrefour.com/sites/default/files/2026-02/Carrefour%20Group_Consolidated%20financial%20statement%202025.pdf",
+    "documento": "Carrefour Group Consolidated financial statements 2025, 'Net sales by country' (Spain 10,958 vs 10,807 IFRS 5 restated)",
+    "pagina": "33 (PDF)"
+   },
+   {
+    "campo": "contexto crecimiento España +1,4%",
+    "url": "https://www.carrefour.com/sites/default/files/2026-02/Press%20release%20Carrefour%20Q4%2BFY%202025_1.pdf",
+    "documento": "Press release Q4 and FY 2025 results (17-02-2026), geographic breakdown",
+    "pagina": "16 (PDF)"
+   }
+  ],
+  "notas": "Perimetro: segmento España del grupo (no cuentas depositadas de la sociedad española). Resultado neto de España y plantilla de España no publicados por el grupo en los documentos leidos -> null (plantilla solo a nivel grupo). Ojo: la tabla de ventas incluyendo combustible del comunicado da 11.903 para España; se usa la cifra Net sales de las cuentas. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Alcampo",
+  "razon_social": "Alcampo, S.A.",
+  "sector": "Distribución alimentaria (hipermercados)",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "filial_extranjera",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 4540,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Revenue de Alcampo en España segun Auchan Retail",
+  "facturacion_anterior_meur": 4611,
+  "resultado_neto_meur": null,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur",
+    "url": "https://www.auchan-retail.com/storage/app/uploads/public/69a/978/977/69a9789770f0d402331451.pdf",
+    "documento": "Auchan Retail 2025 annual results press release (05-03-2026)",
+    "pagina": "3 (PDF)"
+   },
+   {
+    "campo": "facturacion_anterior_meur",
+    "url": "https://www.auchan-retail.com/storage/app/uploads/public/67c/020/1da/67c0201daae7d679521370.pdf",
+    "documento": "Auchan Retail 2024 annual results press release",
+    "pagina": "seccion Spain and Portugal"
+   }
+  ],
+  "notas": "Variacion publicada -1,4% (4.540 vs 4.611 daria -1,5%: posible redondeo o reexpresion). Resultado neto y plantilla de Alcampo España: sin fuente primaria verificable leida (prensa sectorial cita 11,4 M de beneficio de cuentas del Registro Mercantil, pero no es fuente primaria y no se verifico) -> null. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Lidl España",
+  "razon_social": "Lidl Supermercados, S.A.U.",
+  "sector": "Distribución alimentaria (supermercados)",
+  "sede_municipio": "Montcada i Reixac",
+  "sede_ccaa": "Cataluña",
+  "propiedad": "filial_extranjera",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2026-02-28",
+  "perimetro": "individual",
+  "facturacion_meur": 7641,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "'Ingresos netos' (7.641 millones) citados en el EINF 2025 de Lidl Supermercados SAU",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": null,
+  "empleados": 20895,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur",
+    "url": "https://empresa.lidl.es/pdf/show/163703",
+    "documento": "Informe de Sostenibilidad/EINF 2025 Lidl Supermercados SAU (ejercicio 1-mar-2025 a 28-feb-2026), tabla de intensidad energetica sobre ingresos netos",
+    "pagina": "117 (PDF)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://empresa.lidl.es/pdf/show/163703",
+    "documento": "Mismo documento, Caracteristicas de la plantilla (S1-6): total 20.895 (2024: 19.681)",
+    "pagina": "53 (PDF)"
+   },
+   {
+    "campo": "sede",
+    "url": "https://empresa.lidl.es/pdf/show/163703",
+    "documento": "Mismo documento, modelo de negocio: sede nacional en Montcada i Reixac",
+    "pagina": "5 (PDF)"
+   }
+  ],
+  "notas": "Ejercicio no natural 1-mar-2025 a 28-feb-2026. Cifra de ventas tomada del EINF (no de las cuentas anuales depositadas, que no se localizaron). Ventas anteriores y resultado neto solo en prensa (Alimarket: 6.952 y 274) -> null por no ser fuente primaria. Plantilla = numero de personas trabajadoras reportado en el EINF (fecha de corte no explicitada). Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Eroski",
+  "razon_social": "Eroski, S. Coop.",
+  "sector": "Distribución alimentaria",
+  "sede_municipio": "Elorrio",
+  "sede_ccaa": "País Vasco",
+  "propiedad": "cooperativa",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2026-01-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 5486.925,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Ingresos ordinarios de operaciones continuadas (cuenta de resultados consolidada). La nota de prensa habla de facturacion 6.081 (ventas brutas con franquicias)",
+  "facturacion_anterior_meur": 5335.007,
+  "resultado_neto_meur": -5.424,
+  "empleados": 28673,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior / resultado / sede",
+    "url": "https://corporativo.eroski.es/wp-content/uploads/estados-financieros-auditados-2025.pdf",
+    "documento": "Estados financieros auditados consolidados 2025 (cierre 31-01-2026), cuenta de resultados",
+    "pagina": "10 (PDF)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://corporativo.eroski.es/wp-content/uploads/estados-financieros-auditados-2025.pdf",
+    "documento": "Misma memoria, nota gastos de personal: numero medio de empleados",
+    "pagina": "109 (PDF)"
+   },
+   {
+    "campo": "contraste ingresos 5.487 / 5.335",
+    "url": "https://corporativo.eroski.es/wp-content/uploads/eroski%E2%80%93fy-2025-results-presentation.pdf",
+    "documento": "FY2025 results presentation",
+    "pagina": "—"
+   }
+  ],
+  "notas": "Ejercicio 2025 = 1-feb-2025 a 31-ene-2026. resultado_neto_meur = atribuible a la dominante (-5,424; 2024: +41,268). Beneficio total del ejercicio incl. minoritarios = 47,095 (2024: 81,698), que es la cifra de 47 M de la nota de prensa. Plantilla = media. pct_espana no publicado. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Consum",
+  "razon_social": "Consum, S. Coop. V.",
+  "sector": "Distribución alimentaria (supermercados)",
+  "sede_municipio": "Silla",
+  "sede_ccaa": "Comunitat Valenciana",
+  "propiedad": "cooperativa",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 5163.6,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Facturacion (segun nota de prensa de resultados)",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": 122,
+  "empleados": 23031,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion, resultado, empleados",
+    "url": "https://www.consum.es/sites/default/files/2026-04/260429-%20NdP%20Resultados%20Consum%202025.pdf",
+    "documento": "Nota de prensa resultados Consum 2025 (29-04-2026)",
+    "pagina": "1-2"
+   },
+   {
+    "campo": "sede (domicilio social Avda. Alginet 1, Silla)",
+    "url": "https://www.consum.es/en/legal-terms-and-conditions/legal-notice/",
+    "documento": "Aviso legal Consum (visto en resultado de busqueda)",
+    "pagina": "—"
+   }
+  ],
+  "notas": "Facturacion anterior: la nota solo da +9,7% (sin importe 2024) y la nota de 2024 no pudo leerse -> null. Resultado 122 M (+12,3%), redondeado, sin especificar atribuible (cooperativa). Plantilla 23.031 alcanzada en 2025 (supuestamente a cierre; la nota no lo precisa). No se leyeron cuentas anuales. Fecha de cierre dic no explicitada en la nota. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Dia",
+  "razon_social": "Distribuidora Internacional de Alimentación, S.A.",
+  "sector": "Distribución alimentaria (proximidad)",
+  "sede_municipio": "Las Rozas de Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "DIA",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 5715.1,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Ventas netas (importe neto de la cifra de negocios) consolidadas, España + Argentina",
+  "facturacion_anterior_meur": 5880.3,
+  "resultado_neto_meur": 129.0,
+  "empleados": 16887,
+  "pct_espana": 80.8,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior",
+    "url": "https://diacorporate.com/wp-content/uploads/2026/02/Informe-ANUAL-Grupo-Dia-2025_ES.pdf",
+    "documento": "Informe Anual Grupo Dia 2025, reconciliacion ventas netas a brutas",
+    "pagina": "36 (PDF)"
+   },
+   {
+    "campo": "pct_espana (Dia España 4.616,4 de ventas netas)",
+    "url": "https://diacorporate.com/wp-content/uploads/2026/02/Informe-ANUAL-Grupo-Dia-2025_ES.pdf",
+    "documento": "Informe Anual Grupo Dia 2025, principales magnitudes por pais",
+    "pagina": "39 (PDF)"
+   },
+   {
+    "campo": "resultado_neto_meur (129)",
+    "url": "https://diacorporate.com/wp-content/uploads/2026/02/NP_Resultados-financieros-2025.pdf",
+    "documento": "Nota de prensa resultados 2025 (26-02-2026)",
+    "pagina": "1-3"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://diacorporate.com/wp-content/uploads/2026/02/Informe-ANUAL-Grupo-Dia-2025_ES.pdf",
+    "documento": "Informe Anual Grupo Dia 2025: 16.887 personas de empleo directo (2024: 16.896)",
+    "pagina": "81 (PDF)"
+   }
+  ],
+  "notas": "Ventas brutas bajo enseña (con IVA y franquicias) = 7.075,5 (la nota de prensa habla de ventas 7.076); no se usan. Resultado neto atribuible grupo 129,0 (2024: perdida, ~78,7 segun prensa, no verificado). pct_espana = 4.616,4/5.715,1 (calculado). Plantilla: dato global de empleo directo sin indicar si media o cierre. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Logista",
+  "razon_social": "Compañía de Distribución Integral Logista Holdings, S.A. (Logista Integral, S.A. en el documento de cuentas)",
+  "sector": "Distribución mayorista y logística",
+  "sede_municipio": "Leganés",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "LOG",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-09-30",
+  "perimetro": "consolidado",
+  "facturacion_meur": 13536.241,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Revenue / Ingresos consolidados (las 'ventas economicas' de 1.809 son otra magnitud)",
+  "facturacion_anterior_meur": 12985.534,
+  "resultado_neto_meur": 281.072,
+  "empleados": 7752,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion / anterior / resultado",
+    "url": "https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/financial-reports/en/3.%20Consolidated%20Report%20-%20Logista%20%20FY25.pdf",
+    "documento": "Logista Integral y sociedades dependientes, cuentas anuales consolidadas FY25, income statement",
+    "pagina": "12 (PDF)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/financial-reports/en/3.%20Consolidated%20Report%20-%20Logista%20%20FY25.pdf",
+    "documento": "Mismas cuentas, nota plantilla media (6.804 fijos + 948 temporales)",
+    "pagina": "67 (PDF)"
+   },
+   {
+    "campo": "segmento Iberia 5.172",
+    "url": "https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/financial-reports/en/3.%20Consolidated%20Report%20-%20Logista%20%20FY25.pdf",
+    "documento": "Mismas cuentas, informacion por segmentos",
+    "pagina": "66 (PDF)"
+   },
+   {
+    "campo": "contraste",
+    "url": "https://www.logista.com/content/dam/documents/logista-corporate/economic-financial-information/results-presentations/es/2025/FY-2025%20Results%20Presentation%20-%20ESP_VF.pdf",
+    "documento": "Presentacion de resultados FY2025",
+    "pagina": "27"
+   }
+  ],
+  "notas": "Ejercicio fiscal 2025 = 1-oct-2024 a 30-sep-2025. A fecha de hoy (29-nov-2026) ya existe FY2026 (cerrado 30-sep-2026), pero se usa FY2025 por instruccion; prensa cita beneficio FY2026 de 282 M (no verificado). Resultado neto atribuible. Plantilla = media del ejercicio (a 30-09-2025: 7.695). pct_espana null: el grupo desglosa Iberia (España+Portugal) 5.172 (38% de los ingresos), no España. Sede tomada de las cuentas (Leganes). Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Ebro Foods",
+  "razon_social": "Ebro Foods, S.A.",
+  "sector": "Alimentación (arroz y pasta)",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "EBRO",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 3013.559,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Ventas / total ingresos consolidados (cifra de ventas consolidada)",
+  "facturacion_anterior_meur": 3140.493,
+  "resultado_neto_meur": 214.879,
+  "empleados": 6753,
+  "pct_espana": 8.4,
+  "fuentes": [
+   {
+    "campo": "facturacion / anterior / resultado",
+    "url": "https://www.ebrofoods.es/wp-content/uploads/2026/02/Informe-de-Gestion-2025.pdf",
+    "documento": "Informe de Gestion 2025 (resultados cierre 2025), cuenta de resultados",
+    "pagina": "8 (PDF)"
+   },
+   {
+    "campo": "pct_espana (253.478 ventas externas España)",
+    "url": "https://www.ebrofoods.es/wp-content/uploads/2026/04/Cuentas-Anuales-Consolidadas-correspondientes-al-ejercicio-2025-que-seran-sometidas-a-aprobacion-bajo-el-punto-1.1-del-orden-del-dia.pdf",
+    "documento": "Cuentas anuales consolidadas 2025, informacion geografica",
+    "pagina": "41 (PDF)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.ebrofoods.es/wp-content/uploads/2026/04/Cuentas-Anuales-Consolidadas-correspondientes-al-ejercicio-2025-que-seran-sometidas-a-aprobacion-bajo-el-punto-1.1-del-orden-del-dia.pdf",
+    "documento": "Cuentas anuales consolidadas 2025, nota 7.4 numero medio de empleados",
+    "pagina": "48 (PDF)"
+   },
+   {
+    "campo": "sede",
+    "url": "https://www.ebrofoods.es/wp-content/uploads/2026/04/Cuentas-Anuales-Consolidadas-correspondientes-al-ejercicio-2025-que-seran-sometidas-a-aprobacion-bajo-el-punto-1.1-del-orden-del-dia.pdf",
+    "documento": "Cuentas anuales consolidadas 2025, domicilio social Paseo de la Castellana 20, Madrid",
+    "pagina": "10 (PDF)"
+   }
+  ],
+  "notas": "Resultado neto atribuido a la sociedad dominante (2024: 207,867). Plantilla = media 2025 (cierre: 6.586). pct_espana = 253,478/3.013,559 (ventas externas por localizacion del cliente, calculado). Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ },
+ {
+  "nombre": "Puig",
+  "razon_social": "Puig Brands, S.A.",
+  "sector": "Belleza premium y moda (perfumeria, maquillaje)",
+  "sede_municipio": "L'Hospitalet de Llobregat",
+  "sede_ccaa": "Cataluña",
+  "propiedad": "cotizada",
+  "ticker": "PUIG",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 5042.026,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Net revenues (ingresos netos) consolidados",
+  "facturacion_anterior_meur": 4789.779,
+  "resultado_neto_meur": 593.696,
+  "empleados": 11553,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion / anterior",
+    "url": "https://uploads.puig.com/uploads/PUIG_BRANDS_Consolidated_Annual_Accounts_2025_eng_33d2988396.pdf",
+    "documento": "Consolidated Annual Accounts 2025, income statement",
+    "pagina": "6 (PDF)"
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://uploads.puig.com/uploads/PUIG_BRANDS_Consolidated_Annual_Accounts_2025_eng_33d2988396.pdf",
+    "documento": "Nota 23 beneficio por accion: net profit attributable to the Parent 593,696 (2024: 530,649)",
+    "pagina": "79 (PDF)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://uploads.puig.com/uploads/PUIG_BRANDS_Consolidated_Annual_Accounts_2025_eng_33d2988396.pdf",
+    "documento": "Nota gastos de personal: average headcount 11,553",
+    "pagina": "42 (PDF)"
+   },
+   {
+    "campo": "sede",
+    "url": "https://uploads.puig.com/uploads/PUIG_BRANDS_Consolidated_Annual_Accounts_2025_eng_33d2988396.pdf",
+    "documento": "Nota 1: Plaza Europa 46-48, L'Hospitalet de Llobregat",
+    "pagina": "—"
+   }
+  ],
+  "notas": "Neto atribuible a la dominante 593,696 (beneficio total del ejercicio 617,102 incluyendo minoritarios; la extraccion de texto del PDF desordena las lineas de la cuenta de resultados, 593,696 confirmado en la nota de BPA). Plantilla = media. pct_espana null: solo se desglosa EMEA (2.752 M), no España. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+ }
+]

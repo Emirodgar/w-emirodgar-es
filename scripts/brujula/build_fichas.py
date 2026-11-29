@@ -220,6 +220,77 @@ def ficha_empresa(e, ranking, medias):
     pagina(ruta, f"{e['nombre']} ({e['ticker']}): cotización, rentabilidad y tendencia | Brújula", desc, h1, cuerpo, ld, bc)
 
 
+# ------------------------------------------------------------------ Grandes empresas por facturación
+GE = J(D / "empresas.json") if (D / "empresas.json").exists() else None
+VERBO = {"cifra_negocios": "facturó", "ingresos": "tuvo unos ingresos de", "margen_bruto": "obtuvo un margen bruto de", "primas": "ingresó en primas"}
+TIPO_ES = {"cifra_negocios": "Cifra de negocios", "ingresos": "Ingresos", "margen_bruto": "Margen bruto", "primas": "Primas"}
+PROP_ES = {"cotizada": "Cotizada", "familiar": "Familiar", "publica": "Pública", "filial_extranjera": "Filial de multinacional", "cooperativa": "Cooperativa", "mutua": "Mutua", "otra": "Otra"}
+
+
+def url_ok(u):
+    return isinstance(u, str) and u.startswith(("http://", "https://"))
+
+
+def ficha_gran_empresa(e):
+    ruta = f"gran-empresa/{e['slug']}/"
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    n_ = e["nombre"]
+    f = e["facturacion_meur"]
+    tipo = e.get("tipo_cifra", "ingresos")
+    detalle = e.get("tipo_cifra_detalle") or TIPO_ES.get(tipo, tipo)
+    ej = e.get("ejercicio", "")
+    h1 = f"¿Cuánto factura {n_}?"
+    var = e.get("variacion_pct")
+    vtxt = "" if var is None else f", un {nf(abs(var), 1)} % {'más' if var > 0 else 'menos'} que el ejercicio anterior" if var != 0 else ", igual que el ejercicio anterior"
+    rn, emp, pe = e.get("resultado_neto_meur"), e.get("empleados"), e.get("pct_espana")
+    docs = ", ".join(dict.fromkeys(E(x.get("documento") or "documento") for x in e.get("fuentes", []) if url_ok(x.get("url"))))
+    resp = (f"{E(n_)} {VERBO.get(tipo, 'registró')} <b>{nf(f, 0)} millones de euros</b> en el ejercicio {E(ej)} ({E(detalle)}){vtxt}. "
+            f"Ocupa el puesto {e['rank']} de {GE['n_ranking']} en el ranking de Brújula, que no es exhaustivo. "
+            + (f"Resultado neto: {nf(rn, 0)} millones de euros. " if rn is not None else "")
+            + (f"Plantilla: {nf(emp, 0)} personas. " if emp else "")
+            + (f"El {nf(pe, 0)} % de la cifra procede de España. " if pe is not None else "")
+            + f"Fuente: {docs}.")
+    filas = [("Facturación", f"{nf(f, 0)} M€"), ("Tipo de cifra", detalle), ("Ejercicio", f"{ej} (cierre {fecha_es(e['fecha_cierre'])})" if e.get("fecha_cierre") else ej),
+             ("Perímetro", e.get("perimetro", "–")), ("Variación interanual", "–" if var is None else f"{sg(var, 1)} %"),
+             ("Resultado neto", "–" if rn is None else f"{nf(rn, 0)} M€"), ("Margen neto sobre ventas", "–" if e.get("margen_neto_pct") is None else f"{nf(e['margen_neto_pct'], 1)} %"),
+             ("Empleados", "–" if not emp else nf(emp, 0)), ("Facturación por empleado", "–" if not e.get("facturacion_por_empleado_keur") else f"{nf(e['facturacion_por_empleado_keur'], 0)} miles de €"),
+             ("% de la cifra en España", "–" if pe is None else f"{nf(pe, 0)} %"), ("Sector", e.get("sector_grupo", e["sector"])), ("Actividad", e["sector"]),
+             ("Sede", ", ".join(x for x in [e.get("sede_municipio"), e.get("sede_ccaa")] if x) or "–"), ("Propiedad", PROP_ES.get(e["propiedad"], e["propiedad"])),
+             ("Posición en el ranking", f"{e['rank']} de {GE['n_ranking']}")]
+    if e.get("ticker"):
+        filas.append(("Ticker (BME)", e["ticker"]))
+    filas.append(("Base documental de la facturación", "Nota de resultados de la empresa (no son las cuentas anuales auditadas)" if e.get("base_documental") == "nota_prensa" else "Informe anual o cuentas"))
+    tabla = "<table><tbody>" + "".join(f"<tr><td>{E(a)}</td><td style='text-align:left'>{E(str(b))}</td></tr>" for a, b in filas) + "</tbody></table>"
+    fu = "".join(f'<li><a href="{E(x["url"])}" rel="nofollow noopener">{E(x.get("documento") or x["url"])}</a>'
+                 f' ({E(str(x.get("campo", "")))}{", p. " + E(str(x["pagina"])) if x.get("pagina") else ""})</li>' for x in e.get("fuentes", []) if url_ok(x.get("url")))
+    cuerpo = f'<p class="meta">Ejercicio {E(ej)} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p><h2>Datos clave</h2>{tabla}'
+    if e.get("ibex_slug"):
+        cuerpo += f'<p>{E(n_)} cotiza en el IBEX 35: consulta su <a href="/brujula/fichas/empresa/{e["ibex_slug"]}/">ficha bursátil</a>.</p>'
+    if e.get("notas"):
+        cuerpo += f"<h2>Notas sobre los datos</h2><p>{E(e['notas'])}</p>"
+    cuerpo += f"<h2>Fuentes</h2><ul>{fu}</ul>"
+    pares = [(h1, resp)]
+    if emp:
+        pares.append((f"¿Cuántos empleados tiene {n_}?", f"{E(n_)} tenía {nf(emp, 0)} empleados en el ejercicio {E(ej)} según su documentación oficial."))
+    if rn is not None:
+        pares.append((f"¿Qué resultado obtuvo {n_}?", f"En el ejercicio {E(ej)}, {E(n_)} obtuvo un resultado neto de {nf(rn, 0)} millones de euros."))
+    cuerpo += faq_html(pares) + cita(h1, ruta, f"ejercicio {ej}")
+    cuerpo += '<h2>Datos abiertos</h2><p>Ranking completo en JSON: <a href="/brujula/data/empresas.json">/brujula/data/empresas.json</a>.</p>'
+    bc, bcl = migas(("Grandes empresas", "/brujula/fichas/#empresas"), (n_, None))
+    desc = f"{n_} facturó {nf(f, 0)} millones de euros en el ejercicio {ej}: puesto {e['rank']} del ranking de Brújula, con resultado, plantilla y fuente de cada cifra."
+    org = {"@context": "https://schema.org", "@type": "Corporation" if e.get("ticker") else "Organization", "name": n_, "url": url, "industry": e.get("sector_grupo", e["sector"]),
+           "address": {"@type": "PostalAddress", "addressCountry": "ES", **({"addressLocality": e["sede_municipio"]} if e.get("sede_municipio") else {}),
+                       **({"addressRegion": e["sede_ccaa"]} if e.get("sede_ccaa") else {})}}
+    if e.get("razon_social"):
+        org["legalName"] = e["razon_social"]
+    if e.get("ticker"):
+        org["tickerSymbol"] = f"BME:{e['ticker']}"
+    if emp:
+        org["numberOfEmployees"] = {"@type": "QuantitativeValue", "value": emp}
+    ld = [articulo(url, h1, desc, {"@type": "Organization", "name": n_}), bcl, faq_ld(pares), org]
+    pagina(ruta, f"¿Cuánto factura {n_}? Facturación {ej}, resultado y plantilla | Brújula", desc, h1, cuerpo, ld, bc)
+
+
 # ------------------------------------------------------------------ Metodología e índice
 def metodologia():
     ruta = "metodologia/"
@@ -236,6 +307,8 @@ def metodologia():
 <p>Precios de cierre diario de Yahoo Finance. Brújula calcula las variaciones a 1 día, 1 mes, 6 meses, en el año y a 12 meses; la distancia al máximo de 52 semanas; el RSI de 14 sesiones y las medias móviles de 50 y 200 sesiones. El workflow se ejecuta cada día hábil tras el cierre y no vuelve a escribir una sesión ya procesada.</p>
 <p>El <b>cribado técnico</b> marca como «vigilancia» las empresas con una caída de al menos el 25 % desde su máximo de 52 semanas, mantenida durante meses y bajo su media de 200 sesiones; y como «giro» las que además muestran señales de rebote (mínimo reciente, RSI recuperado desde sobreventa, precio sobre su media de 20 sesiones). Es una herramienta de análisis técnico, no una recomendación.</p>
 <p>La composición del IBEX 35 se revisa cuando el comité de BME la modifica (junio y diciembre).</p>
+<h2>Grandes empresas por facturación</h2>
+<p>El ranking de grandes empresas es propio y <b>no es exhaustivo</b>: se parte de una lista de empresas candidatas y solo entran las que tienen la facturación respaldada por un documento oficial, por lo que puede haber grandes empresas todavía sin incorporar y su puesto es relativo al conjunto publicado. Se ordena por la facturación consolidada del último ejercicio cerrado, tomada del informe anual, las cuentas anuales o la nota de resultados de cada empresa, con la URL del documento en su ficha (y se indica si la cifra procede de una nota de resultados y no de las cuentas auditadas). Una cifra que solo aparece en medios de comunicación, o que es provisional, no se publica. No se copian rankings de terceros. La cifra es la línea de ventas totales del grupo (cifra de negocios o ingresos); en bancos se usa el margen bruto y en aseguradoras las primas, por lo que no son estrictamente comparables y la ficha indica siempre el tipo de cifra. En filiales de multinacionales se usa el perímetro España publicado. Si una cifra no se puede verificar en un documento, no se publica: la empresa queda fuera del ranking y consta como excluida en los datos abiertos. Los ejercicios no coinciden siempre con el año natural (por ejemplo, Inditex y El Corte Inglés cierran en enero y febrero), y cada ficha indica el ejercicio y su fecha de cierre.</p>
 <h2>Límites</h2><ul>
 <li>Las cotizaciones son de cierre, no en tiempo real, y pueden tener retrasos o errores de la fuente.</li>
 <li>Un dato macro «preliminar» o «avance» puede revisarse; la ficha lo indica cuando es así.</li>
@@ -254,6 +327,9 @@ def indice():
     emp = "".join(f'<li><a href="/brujula/fichas/empresa/{e["slug"]}/">{E(e["nombre"])}</a> ({E(e["ticker"])}) — {E(e["sector"])}</li>' for e in sorted(ibex["empresas"], key=lambda x: x["nombre"]))
     cuerpo = (f'<p class="ans">Fichas de Brújula con la cifra, su fecha y su fuente: {len(macro["indicadores"])} indicadores macroeconómicos de España y las {len(ibex["empresas"])} empresas del IBEX 35.</p>'
               f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul><h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
+              + (('<h2 id="empresas">Grandes empresas por facturación</h2><ul>' + "".join(
+                  f'<li>{e["rank"]}. <a href="/brujula/fichas/gran-empresa/{e["slug"]}/">{E(e["nombre"])}</a> — {nf(e["facturacion_meur"], 0)} M€ ({E(e.get("ejercicio", ""))})</li>' for e in GE["empresas"]) + "</ul>") if GE else "")
+              +
               '<h2>Cómo se elaboran</h2><p>Consulta la <a href="/brujula/fichas/metodologia/">metodología y fuentes</a>.</p>')
     bc = '<a href="/brujula/">Brújula</a> › Fichas'
     desc = "Fichas de indicadores macro de España y empresas del IBEX 35 con fuente y fecha de cada dato."
@@ -282,6 +358,9 @@ def main():
         ficha_indicador(i)
     for e in ibex["empresas"]:
         ficha_empresa(e, ranking, medias)
+    if GE:
+        for e in GE["empresas"]:
+            ficha_gran_empresa(e)
     metodologia()
     indice()
     sitemap()

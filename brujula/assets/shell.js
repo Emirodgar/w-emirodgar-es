@@ -6,7 +6,8 @@
     ['Panel', '/brujula/', I('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>')],
     ['Macro', '/brujula/macro/', I('<path d="M3 20h18M6 20v-6M11 20V8M16 20v-9M21 20V4"/>')],
     ['IBEX 35', '/brujula/ibex/', I('<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>')],
-    ['Bancos', '/brujula/bancos/', I('<path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M3 10l9-6 9 6z"/>')]
+    ['Bancos', '/brujula/bancos/', I('<path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M3 10l9-6 9 6z"/>')],
+    ['Empresas', '/brujula/empresas/', I('<path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/>')]
   ];
   var small = window.matchMedia && matchMedia('(max-width:700px)').matches, saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}

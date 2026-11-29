@@ -1,0 +1,389 @@
+[
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Repsol",
+    "razon_social": "Repsol, S.A.",
+    "sector": "Energía (petróleo, gas, refino, electricidad y renovables)",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "ticker": "REP",
+    "facturacion_meur": 54861,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Ingresos de las actividades ordinarias = Ventas (54.421) + Ingresos por prestación de servicios y otros ingresos (440), según la nota 5.1 'Distribución geográfica de los ingresos'. La cuenta de resultados separa 'Ventas' = 54.421 M EUR.",
+    "facturacion_anterior_meur": 57122,
+    "resultado_neto_meur": 1899,
+    "empleados": 25614,
+    "pct_espana": 59.4,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, pct_espana",
+        "url": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-anuales/2025/cuentas-anuales-consolidadas.pdf",
+        "documento": "Cuentas Anuales Consolidadas 2025 (Repsol)",
+        "pagina": "PDF p.35 (nota 5.1 Distribución geográfica de los ingresos; España 32.581 de 54.861; 2024: 57.122)"
+      },
+      {
+        "campo": "resultado_neto_meur",
+        "url": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-anuales/2025/cuentas-anuales-consolidadas.pdf",
+        "documento": "Cuentas Anuales Consolidadas 2025 (Repsol)",
+        "pagina": "PDF p.15 (cuenta de resultados: resultado total atribuido a la sociedad dominante 1.899 vs 1.756; ventas 54.421 vs 56.713)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-anuales/2025/cuentas-anuales-consolidadas.pdf",
+        "documento": "Cuentas Anuales Consolidadas 2025 (Repsol)",
+        "pagina": "PDF p.36 (plantilla media 25.614; 25.826 en 2024)"
+      }
+    ],
+    "notas": "Resultado neto = atribuible a la sociedad dominante (NIIF-UE), no el ajustado (2.568). Empleados = plantilla media; plantilla a cierre 24.523 (España 18.126). pct_espana = ingresos en España / total de ingresos de actividades ordinarias (por mercado de destino, incluye impuestos especiales). Domicilio: calle Méndez Álvaro 44, Madrid (cuentas, PDF p.20)."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Iberdrola",
+    "razon_social": "Iberdrola, S.A.",
+    "sector": "Energía eléctrica (redes, generación renovable y comercialización)",
+    "sede_municipio": "Bilbao",
+    "sede_ccaa": "País Vasco",
+    "propiedad": "cotizada",
+    "ticker": "IBE",
+    "facturacion_meur": 44076,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Línea 'Revenue' (Ingresos) de la cuenta de resultados consolidada NIIF-UE (versión inglesa de las cuentas depositadas en la CNMV).",
+    "facturacion_anterior_meur": 42988,
+    "resultado_neto_meur": 6285,
+    "empleados": 43555,
+    "pct_espana": 38.2,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=9aL6Zr2yrWu%2bJNlmFxsy3CJs3cK80xVpwaYndxidzOuEhY8wWp9yOrsFup0pipEp",
+        "documento": "Annual Financial Report 2025 Iberdrola, S.A. and subsidiaries (cuentas consolidadas, CNMV, 27/02/2026)",
+        "pagina": "PDF p.16 (impreso p.6): Revenue 44.076 vs 42.988 reexpresado; beneficio atribuible a la dominante 6.285 vs 5.612"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=9aL6Zr2yrWu%2bJNlmFxsy3CJs3cK80xVpwaYndxidzOuEhY8wWp9yOrsFup0pipEp",
+        "documento": "Annual Financial Report 2025 Iberdrola (consolidado), nota 40",
+        "pagina": "PDF p.201 (impreso p.191): plantilla media 43.555 (40.775 en 2024)"
+      },
+      {
+        "campo": "pct_espana",
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=9aL6Zr2yrWu%2bJNlmFxsy3CJs3cK80xVpwaYndxidzOuEhY8wWp9yOrsFup0pipEp",
+        "documento": "Annual Financial Report 2025 Iberdrola (consolidado), nota 38 Revenue",
+        "pagina": "PDF p.194 (impreso p.184): columna Spain 16.845"
+      }
+    ],
+    "notas": "Resultado neto = atribuible a la dominante (2024: 5.612). Cifra 2024 reexpresada. Empleados = plantilla media del grupo (incluye negocios conjuntos por participación). pct_espana = 16.845/44.076: la columna 'Spain' de la nota 38 es previa a ajustes de corporación y operaciones interrumpidas (subtotal países 45.547), por lo que es aproximado. Las cuentas en iberdrola.com devuelven 403 a clientes automáticos; se leyó la copia depositada en la CNMV (versión inglesa; prevalece la española). Sede: Plaza Euskadi 5, Bilbao."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Naturgy",
+    "razon_social": "Naturgy Energy Group, S.A.",
+    "sector": "Energía (gas, electricidad, redes y comercialización)",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "ticker": "NTGY",
+    "facturacion_meur": 19455,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Importe neto de la cifra de negocios (estado del resultado consolidado).",
+    "facturacion_anterior_meur": 19267,
+    "resultado_neto_meur": 2023,
+    "empleados": 6764,
+    "pct_espana": 51.1,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.naturgy.com/files/JGO2026_DOC5_Informe_Financiero_Anual_Consolidado_NATURGY_2025_ES.pdf",
+        "documento": "Informe financiero anual consolidado 2025 Naturgy",
+        "pagina": "PDF p.14 (estado del resultado: INCN 19.455 vs 19.267; resultado sociedad dominante 2.023 vs 1.901)"
+      },
+      {
+        "campo": "pct_espana",
+        "url": "https://www.naturgy.com/files/JGO2026_DOC5_Informe_Financiero_Anual_Consolidado_NATURGY_2025_ES.pdf",
+        "documento": "Informe financiero anual consolidado 2025 Naturgy, nota 22.1",
+        "pagina": "PDF p.152 (INCN por país de destino; España 9.949 de 19.455)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.naturgy.com/files/JGO2026_DOC5_Informe_Financiero_Anual_Consolidado_NATURGY_2025_ES.pdf",
+        "documento": "Informe financiero anual consolidado 2025 Naturgy, nota 25",
+        "pagina": "PDF p.155 (empleados a cierre 6.764; 6.941 en 2024)"
+      }
+    ],
+    "notas": "Resultado neto = atribuible a la sociedad dominante. Empleados = a cierre de ejercicio (la nota 25 también da media, no leída con claridad por maquetación). pct_espana = INCN en España por país de destino / total; las etiquetas de la tabla extraída están desplazadas, pero la reconstrucción cuadra (Resto de Europa 2.079 = suma de sus países; total 19.455). Domicilio social: Avenida de América 38, Madrid (nota 1)."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Endesa",
+    "razon_social": "Endesa, S.A.",
+    "sector": "Energía eléctrica y gas (generación, redes y comercialización)",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "ticker": "ELE",
+    "facturacion_meur": 21424,
+    "tipo_cifra": "ingresos",
+    "tipo_cifra_detalle": "Línea 'Ingresos' del estado de resultados consolidado = Ingresos por ventas y prestaciones de servicios (21.031) + Otros ingresos de explotación (393).",
+    "facturacion_anterior_meur": 21307,
+    "resultado_neto_meur": 2198,
+    "empleados": 8946,
+    "pct_espana": 83.8,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.endesa.com/content/dam/enel-es/home/inversores/gobiernocorporativo/juntagenerales/documentos/junta-general-2026-accesible/007-Informe-Anual-Consolidado-Endesa-2025_ACC.pdf",
+        "documento": "Informe Anual Consolidado Endesa 2025 (cuentas anuales e informe de gestión consolidados)",
+        "pagina": "PDF p.390 (Estados del resultado consolidados: Ingresos 21.424 vs 21.307; Sociedad dominante 2.198 vs 1.888)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.endesa.com/content/dam/enel-es/home/inversores/gobiernocorporativo/juntagenerales/documentos/junta-general-2026-accesible/007-Informe-Anual-Consolidado-Endesa-2025_ACC.pdf",
+        "documento": "Informe Anual Consolidado Endesa 2025, estado de sostenibilidad",
+        "pagina": "PDF p.309 (8.946 empleados a 31/12/2025)"
+      },
+      {
+        "campo": "pct_espana",
+        "url": "https://www.endesa.com/content/dam/enel-es/home/inversores/gobiernocorporativo/juntagenerales/documentos/junta-general-2026-accesible/007-Informe-Anual-Consolidado-Endesa-2025_ACC.pdf",
+        "documento": "Informe Anual Consolidado Endesa 2025, nota 9.3.1",
+        "pagina": "PDF p.504 (ingresos por ventas y servicios por país; España 17.616 de 21.031)"
+      },
+      {
+        "campo": "beneficio ordinario neto (complementaria)",
+        "url": "https://www.endesa.com/es/prensa/sala-de-prensa/noticias/informacion-economica/resultados-2025-plan-estrategico-2026-2028",
+        "documento": "Nota de prensa resultados 2025 Endesa",
+        "pagina": "web (beneficio ordinario neto 2.351)"
+      }
+    ],
+    "notas": "Resultado neto reportado atribuible a la dominante = 2.198 (2024: 1.888); el beneficio ordinario neto es 2.351. Empleados = plantilla final (8.946); existe además plantilla media. pct_espana = ingresos por ventas y servicios en España / 21.031 (no sobre los 21.424); el orden de países en la tabla extraída está desplazado y se asigna a España la mayor cifra (17.616); el resto cuadra con 21.031. Controlada por Enel (~70%). Domicilio: Ribera del Loira 60, Madrid."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Moeve",
+    "razon_social": "Moeve, S.A. (antes Cepsa)",
+    "sector": "Energía (refino, química, movilidad y transición energética)",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "otra",
+    "ticker": null,
+    "facturacion_meur": 23381,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Importe neto de la cifra de negocios (nota 6 segmentos); en la cuenta de resultados figura como 'Ingresos ordinarios procedentes de contratos con clientes' (23.381).",
+    "facturacion_anterior_meur": 24868,
+    "resultado_neto_meur": 341,
+    "empleados": 11160,
+    "pct_espana": 72.8,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.moeveglobal.com/stfls/corporativo/FICHEROS/cuentas-anuales-consolidadas-2025-esp.pdf",
+        "documento": "Informe financiero anual 2025 Moeve, S.A. y sociedades dependientes (cuentas consolidadas)",
+        "pagina": "PDF p.12 (Estado de resultados: 23.381 vs 24.868; resultado atribuido a la sociedad dominante 341 vs 92)"
+      },
+      {
+        "campo": "pct_espana",
+        "url": "https://www.moeveglobal.com/stfls/corporativo/FICHEROS/cuentas-anuales-consolidadas-2025-esp.pdf",
+        "documento": "Moeve cuentas consolidadas 2025, nota 6.2",
+        "pagina": "PDF p.42 (España 17.030 de 23.381)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.moeveglobal.com/stfls/corporativo/FICHEROS/cuentas-anuales-consolidadas-2025-esp.pdf",
+        "documento": "Moeve cuentas consolidadas 2025",
+        "pagina": "PDF p.83 (plantilla media 11.160; 11.334 en 2024)"
+      }
+    ],
+    "notas": "Propiedad 'otra': no cotiza; controlada por Mubadala (Abu Dhabi) y The Carlyle Group (38,41%) según las cuentas (PDF p.19 y 69). Resultado neto = atribuible a la dominante (IFRS) 341; no es el 'CCS ajustado' (686) de la nota de prensa. Domicilio: Paseo de la Castellana 259A, Madrid. Empleados = plantilla media."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Redeia",
+    "razon_social": "Redeia Corporación, S.A.",
+    "sector": "Transporte y operación del sistema eléctrico; fibra óptica; transmisión internacional",
+    "sede_municipio": "Alcobendas",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "ticker": "RED",
+    "facturacion_meur": 1659.5,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Importe neto de la cifra de negocio consolidada (sin participación en beneficios de sociedades por el método de la participación; con ella, los 'ingresos' son 1.716).",
+    "facturacion_anterior_meur": 1594.2,
+    "resultado_neto_meur": 505.6,
+    "empleados": 2021,
+    "pct_espana": null,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bd9816fc7-b87d-45af-b0ab-0fd785625954%7D",
+        "documento": "Informe de resultados enero-diciembre 2025 (26/02/2026), registrado en la CNMV, con estados consolidados auditados",
+        "pagina": "PDF p.13 (cifra de negocio 1.659,5 vs 1.594,2) y p.20 (resultado atribuido a la dominante 505,6)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bd9816fc7-b87d-45af-b0ab-0fd785625954%7D",
+        "documento": "Informe de resultados enero-diciembre 2025",
+        "pagina": "PDF p.18 (plantilla media 2.021; final 2.099)"
+      },
+      {
+        "campo": "sede",
+        "url": "https://www.redeia.com/sites/default/files/publication/2026/02/downloadable/ccaa-2025-redeia-individual.pdf",
+        "documento": "Cuentas anuales individuales 2025 Redeia",
+        "pagina": "PDF p.16 (domicilio en Alcobendas, Madrid)"
+      }
+    ],
+    "notas": "Fuente = informe de resultados de la compañía (estados consolidados auditados), no el PDF completo de cuentas anuales consolidadas, que no se leyó. 2024 reexpresado (Hispasat como operación interrumpida). Resultado neto = atribuido a la dominante 505,6 (2024: 368,4). Empleados = plantilla media (final 2.099). pct_espana null: Redeia no da un porcentaje de ingresos de España, solo por actividad (nacional 1.466,9; fibra 149,5; internacional 79,0)."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Enagás",
+    "razon_social": "Enagás, S.A.",
+    "sector": "Transporte y almacenamiento de gas natural; regasificación",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "ticker": "ENG",
+    "facturacion_meur": 960.4,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Net turnover (importe neto de la cifra de negocios) de la cuenta de pérdidas y ganancias consolidada: 960.401 miles EUR. El 'Total revenue' de la nota de resultados (976,8) suma además otros ingresos de explotación (16.361 miles).",
+    "facturacion_anterior_meur": 905.5,
+    "resultado_neto_meur": 339.1,
+    "empleados": 1392,
+    "pct_espana": null,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.enagas.es/content/dam/enagas/en/files/accionistas-e-inversores/gobierno-corporativo/junta-general-accionistas/propuestas-documentacion/ccaa-consolidadas-2025-en.pdf",
+        "documento": "2025 Consolidated Annual Financial Statements Enagás, S.A. and Subsidiaries (EN)",
+        "pagina": "PDF p.12 (P&L consolidada: 960.401 / 905.546 miles EUR; beneficio atribuible a la dominante 339.112 miles) y p.31 (total revenue 976.762 / 913.218)"
+      },
+      {
+        "campo": "resultado neto y total revenue (complementaria)",
+        "url": "https://www.enagas.es/content/dam/enagas/en/files/accionistas-e-inversores/informacion-economico-financiera/informes-resultados-presentaciones/presentaciones-para-inversores/NotaCNMVResults2025EN.pdf",
+        "documento": "Nota CNMV Resultados 2025 Enagás",
+        "pagina": "PDF p.4-5 (total revenue 976,8; net profit 339,1)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.enagas.es/content/dam/enagas/en/files/accionistas-e-inversores/gobierno-corporativo/junta-general-accionistas/propuestas-documentacion/ccaa-consolidadas-2025-en.pdf",
+        "documento": "2025 Consolidated Annual Financial Statements Enagás",
+        "pagina": "PDF p.32 (plantilla media por categoría; suma 1.392 vs 1.385 en 2024)"
+      }
+    ],
+    "notas": "La maquetación del PDF desplaza etiquetas: net turnover = 949.060 (regulado) + 11.341 (no regulado) = 960.401 se dedujo por cuadre aritmético con los totales de la nota 2.1.a (976.762 = 960.401 + 16.361 otros ingresos), no por lectura directa de una línea. Resultado neto = atribuible a la dominante 339,1 M EUR (2024: pérdida de 299,3 por venta de Tallgrass). Empleados = plantilla media (suma de categorías). pct_espana null (no desglosado en lo leído). Domicilio: Paseo de los Olmos 19, Madrid."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Acciona Energía",
+    "razon_social": "Corporación Acciona Energías Renovables, S.A.",
+    "sector": "Energías renovables (eólica, fotovoltaica, hidráulica, termosolar)",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "cotizada",
+    "ticker": "ANE",
+    "facturacion_meur": 2925,
+    "tipo_cifra": "cifra_negocios",
+    "tipo_cifra_detalle": "Importe neto de la cifra de negocios de la cuenta de pérdidas y ganancias consolidada (excluye 'Otros ingresos' 1.186, que incluyen rotación de activos).",
+    "facturacion_anterior_meur": 3048,
+    "resultado_neto_meur": 655,
+    "empleados": 3134,
+    "pct_espana": 56.1,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+        "url": "https://www.acciona-energia.com/content/dam/energiacom/accionistas-e-inversores/gobierno-corporativo/junta-general/2026/5-ane-cuentas-anuales-consolidadas-2025.pdf",
+        "documento": "Cuentas anuales consolidadas 2025 Corporación Acciona Energías Renovables",
+        "pagina": "PDF p.12 (INCN 2.925 vs 3.048; resultado atribuible a la sociedad dominante 655 vs 357)"
+      },
+      {
+        "campo": "pct_espana",
+        "url": "https://www.acciona-energia.com/content/dam/energiacom/accionistas-e-inversores/gobierno-corporativo/junta-general/2026/5-ane-cuentas-anuales-consolidadas-2025.pdf",
+        "documento": "Informe de gestión consolidado 2025",
+        "pagina": "PDF p.173 (cifra de negocios España 1.641 de 2.925)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.acciona-energia.com/content/dam/energiacom/accionistas-e-inversores/gobierno-corporativo/junta-general/2026/5-ane-cuentas-anuales-consolidadas-2025.pdf",
+        "documento": "Memoria consolidada 2025",
+        "pagina": "PDF p.107 (plantilla media 3.134; 3.224 en 2024)"
+      }
+    ],
+    "notas": "Resultado neto = atribuible a la sociedad dominante (2024: 357). Empleados = plantilla media. Domicilio: Avenida de la Gran Vía de Hortaleza 1, Madrid (nota 1). Controlada por Acciona, S.A."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "EDP España",
+    "razon_social": "EDP España, S.A.U.",
+    "sector": "Energía (electricidad y gas; grupo EDP en España)",
+    "sede_municipio": "Oviedo",
+    "sede_ccaa": "Principado de Asturias",
+    "propiedad": "filial_extranjera",
+    "ticker": null,
+    "facturacion_meur": null,
+    "tipo_cifra": null,
+    "tipo_cifra_detalle": null,
+    "facturacion_anterior_meur": null,
+    "resultado_neto_meur": null,
+    "empleados": null,
+    "pct_espana": null,
+    "fuentes": [],
+    "notas": "No verificado. No se localizó ningún documento primario con cuentas consolidadas de EDP España S.A.U. (perímetro España) de 2025. Solo aparecen las cuentas de EDP Servicios Financieros España, S.A. (filial financiera, no representativa: https://edp.com/sites/default/files/document/2026-03/EDP_SFE_2025InformeAnual.pdf) y los informes del grupo EDP (Portugal), que reportan por segmento Iberia, no por España. Las cuentas completas estarían en el Registro Mercantil (no consultado). Razón social y sede proceden de conocimiento general, sin verificar en documento. Propiedad: filial de EDP, S.A. (Portugal)."
+  },
+  {
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "nombre": "Disa",
+    "razon_social": "DISA Corporación Petrolífera, S.A.",
+    "sector": "Energía (distribución de combustibles, gas, electricidad, renovables y estaciones de servicio)",
+    "sede_municipio": "Santa Cruz de Tenerife",
+    "sede_ccaa": "Canarias",
+    "propiedad": "familiar",
+    "ticker": null,
+    "facturacion_meur": null,
+    "tipo_cifra": null,
+    "tipo_cifra_detalle": null,
+    "facturacion_anterior_meur": null,
+    "resultado_neto_meur": 176,
+    "empleados": 5307,
+    "pct_espana": null,
+    "fuentes": [
+      {
+        "campo": "resultado_neto_meur",
+        "url": "https://www.disagrupo.es/RSC/EINF/2025/ESTADO_INFORMACION_NO_FINANCIERA.pdf",
+        "documento": "Estado de Información No Financiera 2025 Grupo DISA",
+        "pagina": "PDF p.120 (beneficio atribuido a la sociedad dominante 176 M EUR en 2025; 201 en 2024)"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://www.disagrupo.es/RSC/EINF/2025/ESTADO_INFORMACION_NO_FINANCIERA.pdf",
+        "documento": "Estado de Información No Financiera 2025 Grupo DISA",
+        "pagina": "PDF p.55 (plantilla media Grupo DISA sin subgrupo Damm 5.307; España 3.656; con subgrupo Damm 10.963)"
+      },
+      {
+        "campo": "sede",
+        "url": "https://www.disagrupo.es/RSC/EINF/2025/ESTADO_INFORMACION_NO_FINANCIERA.pdf",
+        "documento": "Estado de Información No Financiera 2025 Grupo DISA",
+        "pagina": "PDF p.7 (domicilio social en Santa Cruz de Tenerife)"
+      }
+    ],
+    "notas": "Facturación null: el EINF no ofrece importe neto de la cifra de negocios y las cuentas consolidadas no se publican en la web (solo Registro Mercantil, no consultado); no se estima. Resultado neto 176 procede del EINF (cifra de la propia empresa, no de cuentas auditadas leídas), atribuible a la dominante. Empleados = plantilla media FTE excluyendo subgrupo Damm (con él, 10.963). Propiedad 'familiar' no verificada en documento leído (no cotiza). El EINF cita DISA Corporación Petrolífera, S.A. como sociedad dominante."
+  }
+]

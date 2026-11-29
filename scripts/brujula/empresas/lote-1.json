@@ -1,0 +1,377 @@
+[
+ {
+  "nombre": "Banco Santander",
+  "razon_social": "Banco Santander, S.A.",
+  "sector": "Banca",
+  "sede_municipio": "Santander",
+  "sede_ccaa": "Cantabria",
+  "propiedad": "cotizada",
+  "ticker": "SAN",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 58670,
+  "tipo_cifra": "margen_bruto",
+  "tipo_cifra_detalle": "Margen bruto consolidado, resultados estatutarios (no ordinarios) 2025",
+  "facturacion_anterior_meur": 58380,
+  "resultado_neto_meur": 14101,
+  "empleados": 198403,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, facturacion_anterior_meur, resultado_neto_meur",
+    "url": "https://www.santander.com/content/dam/santander-com/es/documentos/resultados-trimestrales/2025/4t/rt-4t-2025-informe-financiero-banco-santander-es.pdf",
+    "documento": "Informe financiero 4T 2025 - Resultados estatutarios",
+    "pagina": 4
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.santander.com/content/dam/santander-com/es/documentos/resultados-trimestrales/2025/4t/rt-4t-2025-informe-financiero-banco-santander-es.pdf",
+    "documento": "Informe financiero 4T 2025 - Otros datos",
+    "pagina": 4
+   }
+  ],
+  "notas": "Resultado = beneficio atribuido a la dominante (estatutario). Margen bruto ordinario 2025 = 62.390 M (no usado). Empleados a cierre (31-dic-2025; 206.753 en dic-24). Domicilio social en Santander; sede operativa en Boadilla del Monte (Madrid). pct_espana null: la tabla de segmentos extraida no permitio aislar con fiabilidad el peso de España."
+ },
+ {
+  "nombre": "BBVA",
+  "razon_social": "Banco Bilbao Vizcaya Argentaria, S.A.",
+  "sector": "Banca",
+  "sede_municipio": "Bilbao",
+  "sede_ccaa": "País Vasco",
+  "propiedad": "cotizada",
+  "ticker": "BBVA",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 36931,
+  "tipo_cifra": "margen_bruto",
+  "tipo_cifra_detalle": "Margen bruto consolidado del Grupo BBVA 2025 (euros corrientes)",
+  "facturacion_anterior_meur": 35481,
+  "resultado_neto_meur": 10511,
+  "empleados": 127174,
+  "pct_espana": 27.1,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, anterior, resultado, empleados",
+    "url": "https://accionistaseinversores.bbva.com/wp-content/uploads/2026/02/Informe-Enero-Diciembre-2025_esp.pdf",
+    "documento": "Informe Enero-Diciembre 2025 (Resultados del Grupo)",
+    "pagina": 3
+   },
+   {
+    "campo": "pct_espana",
+    "url": "https://accionistaseinversores.bbva.com/wp-content/uploads/2026/02/Informe-Enero-Diciembre-2025_esp.pdf",
+    "documento": "Informe Enero-Diciembre 2025, tabla por areas de negocio (España margen bruto 10.027)",
+    "pagina": 35
+   }
+  ],
+  "notas": "Resultado = resultado atribuido. Empleados a cierre. pct_espana = 10.027 (margen bruto area España) / 36.931 (Grupo) = 27,1%, calculo propio con cifras del informe; el grafico de composicion del informe muestra 26,7% (probablemente sobre la suma de areas)."
+ },
+ {
+  "nombre": "CaixaBank",
+  "razon_social": "CaixaBank, S.A.",
+  "sector": "Banca",
+  "sede_municipio": "Valencia",
+  "sede_ccaa": "Comunitat Valenciana",
+  "propiedad": "cotizada",
+  "ticker": "CABK",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 16270,
+  "tipo_cifra": "margen_bruto",
+  "tipo_cifra_detalle": "Margen bruto consolidado 2025 (cuenta de resultados formato gestion)",
+  "facturacion_anterior_meur": 15873,
+  "resultado_neto_meur": 5891,
+  "empleados": 47120,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, anterior, resultado_neto_meur",
+    "url": "https://www.caixabank.com/StaticFiles/pdfs/260130_OIR_Informe_Financiero_2025_es.pdf",
+    "documento": "Informe Financiero 2025 - Actividad y Resultados Enero-Diciembre 2025, cuenta de resultados",
+    "pagina": 12
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.caixabank.com/StaticFiles/pdfs/260130_OIR_Informe_Financiero_2025_es.pdf",
+    "documento": "Informe Financiero 2025 - Otros datos",
+    "pagina": 6
+   }
+  ],
+  "notas": "Resultado = atribuido al Grupo. Empleados a cierre (47.120; 46.014 en dic-24); la extraccion del PDF desordena columnas, pero la cifra es coherente con la variacion +1.106 del mismo cuadro. pct_espana null: no hay % España explicito (separa BPI/Portugal). Domicilio social en Valencia."
+ },
+ {
+  "nombre": "Banco Sabadell",
+  "razon_social": "Banco de Sabadell, S.A.",
+  "sector": "Banca",
+  "sede_municipio": "Alicante",
+  "sede_ccaa": "Comunitat Valenciana",
+  "propiedad": "cotizada",
+  "ticker": "SAB",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 6284,
+  "tipo_cifra": "margen_bruto",
+  "tipo_cifra_detalle": "Gross operating income (margen bruto) del Grupo Sabadell incluyendo TSB, cuenta de resultados de gestion",
+  "facturacion_anterior_meur": 6337,
+  "resultado_neto_meur": 1775,
+  "empleados": 18736,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, anterior, resultado, empleados",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bc183c38d-7a65-4c05-a12d-34788d0cf7a6%7D",
+    "documento": "Nota de prensa FY2025 Banco Sabadell (CNMV), 6-feb-2026",
+    "pagina": 8
+   }
+  ],
+  "notas": "Resultado = beneficio neto atribuido (1.775; 1.827 en 2024, -2,8%). Empleados del Grupo a dic-2025 (14.117 sin TSB). Sin TSB el margen bruto seria 4.951 M. Cifras en formato de gestion de la nota de prensa; no contrastadas con cuentas anuales auditadas. pct_espana null: consolida TSB (Reino Unido) y Mexico, desglose geografico no leido."
+ },
+ {
+  "nombre": "Bankinter",
+  "razon_social": "Bankinter, S.A.",
+  "sector": "Banca",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "BKT",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 3047,
+  "tipo_cifra": "margen_bruto",
+  "tipo_cifra_detalle": "Margen bruto consolidado Grupo Bankinter 2025",
+  "facturacion_anterior_meur": 2901,
+  "resultado_neto_meur": 1090,
+  "empleados": null,
+  "pct_espana": 84.1,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, anterior",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bf914fc4a-0b87-4fd5-a075-d41655bffc62%7D",
+    "documento": "Presentacion Resultados 2025 Bankinter (CNMV), 22-ene-2026",
+    "pagina": 14
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B59d1cd53-3c0a-4db9-b171-7e7a1e480de2%7D",
+    "documento": "Nota de prensa resultados 2025 Bankinter (CNMV)",
+    "pagina": 1
+   },
+   {
+    "campo": "pct_espana",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bf914fc4a-0b87-4fd5-a075-d41655bffc62%7D",
+    "documento": "Presentacion Resultados 2025 - Margen bruto España 2.563",
+    "pagina": 22
+   }
+  ],
+  "notas": "Resultado = beneficio neto 1.090 (+14,4%). pct_espana = 2.563/3.047 = 84,1% (calculo propio; Portugal 367, Irlanda 118). empleados null: la memoria anual 2025 muestra el total como contador dinamico no legible (solo desglose 81% España/13% Portugal/5% Irlanda/1% Luxemburgo). Ver https://www.bankinter.com/www/webcorp/swf/memoria2025/gestion-de-personas.html"
+ },
+ {
+  "nombre": "Unicaja",
+  "razon_social": "Unicaja Banco, S.A.",
+  "sector": "Banca",
+  "sede_municipio": "Málaga",
+  "sede_ccaa": "Andalucía",
+  "propiedad": "cotizada",
+  "ticker": "UNI",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 2094.7,
+  "tipo_cifra": "margen_bruto",
+  "tipo_cifra_detalle": "Margen bruto consolidado Grupo Unicaja 2025",
+  "facturacion_anterior_meur": 2040.9,
+  "resultado_neto_meur": 632.4,
+  "empleados": 7281,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "todas",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B7cd02f6c-e9c1-4af7-bc86-b21e3a5b6e31%7D",
+    "documento": "Informe Financiero Enero-Diciembre 2025 Unicaja (CNMV), 3-feb-2026",
+    "pagina": 4
+   }
+  ],
+  "notas": "Resultado = atribuido a la sociedad dominante (632,4; 573,3 en 2024). Empleados a cierre dic-2025 (7.281; 7.508 en dic-24; columnas Dic-25/Sep-25/Dic-24 desordenadas en la extraccion). pct_espana null: no desglosa; actividad esencialmente en España."
+ },
+ {
+  "nombre": "Mapfre",
+  "razon_social": "MAPFRE, S.A.",
+  "sector": "Seguros",
+  "sede_municipio": "Majadahonda",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "MAP",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 29144.7,
+  "tipo_cifra": "primas",
+  "tipo_cifra_detalle": "Primas emitidas y aceptadas totales (contabilidad local homogeneizada), Grupo MAPFRE",
+  "facturacion_anterior_meur": 28121.7,
+  "resultado_neto_meur": 1133,
+  "empleados": null,
+  "pct_espana": 33.0,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, anterior",
+    "url": "https://www.mapfre.com/media/2026/02/informe-actividad-12m2025.pdf",
+    "documento": "Informe de actividad 12M 2025 (Mapfre)",
+    "pagina": 2
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://www.mapfre.com/media/2026/02/informe-actividad-12m2025.pdf",
+    "documento": "Informe de actividad 12M 2025, principales magnitudes NIIF",
+    "pagina": 2
+   },
+   {
+    "campo": "pct_espana",
+    "url": "https://www.mapfre.com/media/2026/02/informe-actividad-12m2025.pdf",
+    "documento": "Informe de actividad 12M 2025 (IBERIA: España 9.622 M primas)",
+    "pagina": 5
+   }
+  ],
+  "notas": "Resultado = resultado neto NIIF 1.133 (968 en 2024); en contabilidad local homogeneizada 1.079 (902). Primas en base local; en NIIF solo se publican ingresos del servicio de seguro 26.352 (25.513). Ingresos totales local 34.501. pct_espana = 9.622/29.145 = 33,0% (calculo propio). empleados null: Informe Consolidado y Personas y Organizacion 2025 dicen solo mas de 30.000; no hay cifra exacta leida (https://www.mapfre.com/media/2026/03/Informe-Consolidado-ESP.pdf)."
+ },
+ {
+  "nombre": "Mutua Madrileña",
+  "razon_social": "Mutua Madrileña Automovilista, Sociedad de Seguros a Prima Fija",
+  "sector": "Seguros",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "mutua",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": null,
+  "tipo_cifra": "primas",
+  "tipo_cifra_detalle": "Volumen de primas devengadas consolidadas del Grupo Mutua (pendiente de verificar)",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": null,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [],
+  "notas": "NO VERIFICADO: grupomutua.es bloquea el acceso automatizado (Cloudflare/403) y no pude leer el informe anual. Valores candidatos de extractos de busqueda del informe anual 2025 (https://www.grupomutua.es/informeanual/2025/pdf/principales-cifras.pdf; https://www.grupomutua.es/informeanual/2025/pdf/cuentas_anuales_completo_2025.pdf), sin leer el documento: primas devengadas consolidadas 9.756 M; beneficio neto atribuido 520,84 M (+14,8%). Plantilla no localizada. Verificar manualmente."
+ },
+ {
+  "nombre": "Catalana Occidente",
+  "razon_social": "Grupo Catalana Occidente, S.A.",
+  "sector": "Seguros",
+  "sede_municipio": "Sant Cugat del Vallès",
+  "sede_ccaa": "Cataluña",
+  "propiedad": "cotizada",
+  "ticker": "GCO",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 5830.6,
+  "tipo_cifra": "primas",
+  "tipo_cifra_detalle": "Primas emitidas (written premiums) consolidadas del Grupo Catalana Occidente",
+  "facturacion_anterior_meur": 5584.8,
+  "resultado_neto_meur": 674.4,
+  "empleados": 8596,
+  "pct_espana": 65.8,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, anterior",
+    "url": "https://www.gco.com/doc/eng/gco/consolidated-annual-report/informe%20financiero%20anual%20gco%20consolidado%202025_eng.pdf",
+    "documento": "Consolidated Annual Financial Report 2025 - Income statement",
+    "pagina": 15
+   },
+   {
+    "campo": "resultado_neto_meur, empleados",
+    "url": "https://www.gco.com/doc/eng/gco/consolidated-annual-report/informe%20financiero%20anual%20gco%20consolidado%202025_eng.pdf",
+    "documento": "Consolidated Annual Financial Report 2025 - Key figures",
+    "pagina": 10
+   },
+   {
+    "campo": "pct_espana",
+    "url": "https://www.gco.com/doc/eng/gco/consolidated-annual-report/informe%20financiero%20anual%20gco%20consolidado%202025_eng.pdf",
+    "documento": "Global Presence - Diversification by countries (Spain 65.8%)",
+    "pagina": 9
+   }
+  ],
+  "notas": "Resultado = attributable profit 674,4 (623,2 en 2024); resultado consolidado total 742,4 incluye minoritarios. Otras medidas: insurance turnover 5.981,4 (5.734,9); total turnover 6.260,4 (5.997,7) incluye Mémora. Empleados = FTE. pct_espana 65,8% del grafico 'Diversification by countries'; la base (probablemente volumen de negocio) no se precisa. Cotizada hasta 5-ene-2026 (OPA de Inocsa); domicilio en Sant Cugat del Vallès segun conocimiento general, no leido en el documento."
+ },
+ {
+  "nombre": "Santalucía",
+  "razon_social": "Santalucía, S.A. Compañía de Seguros y Reaseguros (Grupo Santalucía)",
+  "sector": "Seguros",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "otra",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": null,
+  "tipo_cifra": "primas",
+  "tipo_cifra_detalle": "Primas imputadas consolidadas (pendiente de verificar)",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": null,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [],
+  "notas": "NO VERIFICADO: santalucia.es bloquea descargas automatizadas (Incapsula) y no pude leer el PDF. Valores candidatos de extractos de busqueda del informe de gestion consolidado 2025 (https://www.santalucia.es/documentos_slw4/1574985575434/informe-gestion-2025-consolidado.pdf), sin leer el documento: primas imputadas consolidadas 2.621,4 M (2024: 2.190; +19,7%); ingresos consolidados 3.885,4 M; resultado despues de impuestos 337,1 M (233,4 en 2024) en informe de gestion, 439,1 M en SFCR (otro perimetro); empleos directos 9.708. Propiedad no verificada. Verificar manualmente."
+ },
+ {
+  "nombre": "SegurCaixa Adeslas",
+  "razon_social": "SegurCaixa Adeslas, S.A. de Seguros y Reaseguros",
+  "sector": "Seguros",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "otra",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "individual",
+  "facturacion_meur": null,
+  "tipo_cifra": "primas",
+  "tipo_cifra_detalle": "Primas emitidas (pendiente de verificar)",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": null,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [],
+  "notas": "NO VERIFICADO: segurcaixaadeslas.es (cuentas anuales, dosier de prensa) bloquea el acceso automatizado (Cloudflare/403). Valores candidatos de extractos de busqueda, sin leer el documento: primas ~5.950 M segun el dosier de prensa propio; beneficio neto (IFRS17/9) 560 M segun informe anual de Grupo Mutua; ingresos 2024 5.286 M. Cuentas anuales 2025: https://www.segurcaixaadeslas.es/informacion-corporativa/cuentas-anuales. Propiedad (Mutua Madrileña y CaixaBank/VidaCaixa) y perimetro de las cifras no verificados."
+ },
+ {
+  "nombre": "Abanca",
+  "razon_social": "ABANCA Corporación Bancaria, S.A.",
+  "sector": "Banca",
+  "sede_municipio": "Betanzos",
+  "sede_ccaa": "Galicia",
+  "propiedad": "otra",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 2156.456,
+  "tipo_cifra": "margen_bruto",
+  "tipo_cifra_detalle": "Margen bruto de las cuentas anuales consolidadas del Grupo ABANCA 2025",
+  "facturacion_anterior_meur": 2076.544,
+  "resultado_neto_meur": 902.443,
+  "empleados": 16490,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur, anterior, resultado_neto_meur",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B3b0a55fd-8ec0-431c-b42a-9bc56c9936fe%7D",
+    "documento": "Cuentas anuales consolidadas ABANCA 2025 (CNMV) - cuenta de perdidas y ganancias",
+    "pagina": 12
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7B3b0a55fd-8ec0-431c-b42a-9bc56c9936fe%7D",
+    "documento": "Memoria consolidada 2025 - numero de empleados por categorias",
+    "pagina": 151
+   }
+  ],
+  "notas": "Resultado = atribuido al Grupo (902,443; 1.203,052 en 2024). Empleados = 16.490 a 31-dic-2025 (suma de categorias; media 2025: 16.572); la tabla del PDF sale desordenada, suma calculada a mano. Excluye 9.038 empleados de Nueva Pescanova y 245 del RC Deportivo. Propiedad: no cotiza; accionista de control no verificado en documento leido. pct_espana null: hay Portugal pero sin desglose del margen bruto leido."
+ }
+]

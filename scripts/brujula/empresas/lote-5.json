@@ -1,0 +1,492 @@
+[
+ {
+  "nombre": "Gestamp",
+  "razon_social": "Gestamp Automoción, S.A.",
+  "sector": "Componentes de automoción (estampación y carrocería)",
+  "sede_municipio": "Abadiño",
+  "sede_ccaa": "País Vasco",
+  "propiedad": "cotizada",
+  "ticker": "GEST",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 11348.6,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Revenue (ingresos) de la cuenta de resultados consolidada: 11.348.605 miles EUR",
+  "facturacion_anterior_meur": 12001.0,
+  "resultado_neto_meur": 152.2,
+  "empleados": 42466,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / facturacion_anterior_meur",
+    "url": "https://www.gestamp.com/Gestamp11/media/GestampFiles/Shareholders%20Investors/Economic%20Financial%20information/Annual%20Information/2025/Consolidadas/Cuentas-anuales-Consolidadas-Gestamp-2025-con-informe-_ENG.pdf?ext=.pdf",
+    "documento": "Cuentas anuales consolidadas Gestamp 2025 con informe (EN)",
+    "pagina": "PDF p.14 (cuenta de resultados); p.286 (segmentos: 11.348.605 / 12.000.976)"
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://www.gestamp.com/Gestamp11/media/GestampFiles/Shareholders%20Investors/Economic%20Financial%20information/Annual%20Information/2025/Consolidadas/Cuentas-anuales-Consolidadas-Gestamp-2025-con-informe-_ENG.pdf?ext=.pdf",
+    "documento": "Cuentas anuales consolidadas Gestamp 2025",
+    "pagina": "PDF p.137 (Profit attributable to the Parent 152.207 miles)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.gestamp.com/Gestamp11/media/GestampFiles/Shareholders%20Investors/Economic%20Financial%20information/Annual%20Information/2025/Consolidadas/Cuentas-anuales-Consolidadas-Gestamp-2025-con-informe-_ENG.pdf?ext=.pdf",
+    "documento": "Cuentas anuales consolidadas Gestamp 2025 (informe de sostenibilidad ESRS)",
+    "pagina": "PDF p.443 (consolidated employees total 42.466 en 2025; 43.757 en 2024)"
+   },
+   {
+    "campo": "contraste",
+    "url": "https://www.gestamp.com/Gestamp11/media/GestampFiles/Shareholders%20Investors/General%20Information/Other%20significant%20facts/2026/NP_Gestamp-obtiene-ingresos-de-11-349M%e2%82%ac-en-un-complejo-entorno-de-mercado-en-2025.pdf?ext=.pdf",
+    "documento": "Nota de prensa resultados 2025 Gestamp, 26-02-2026",
+    "pagina": "p.1-2 (ingresos 11.349 M, beneficio neto 152 M, >42.400 empleados)"
+   }
+  ],
+  "notas": "Resultado neto = Profit attributable to the Parent. Empleados = plantilla consolidada a cierre (42.466) del informe de sostenibilidad; la plantilla media por categoría está en la nota de gastos de personal (PDF p.120) pero su total no se leyó completo. Sede: domicilio social Polígono Industrial de Lebario s/n, Abadiño (Bizkaia), según resultados de búsqueda sobre el IAGC y las cuentas individuales (documento no leído íntegro). pct_espana null: Gestamp desglosa ingresos por regiones, no por país."
+ },
+ {
+  "nombre": "CIE Automotive",
+  "razon_social": "CIE Automotive, S.A.",
+  "sector": "Componentes de automoción (multitecnología)",
+  "sede_municipio": "Bilbao",
+  "sede_ccaa": "País Vasco",
+  "propiedad": "cotizada",
+  "ticker": "CIE",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 3958.3,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Importe neto de la cifra de negocio consolidado",
+  "facturacion_anterior_meur": 3960.6,
+  "resultado_neto_meur": 335.8,
+  "empleados": 25891,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior",
+    "url": "https://informeanual.cieautomotive.com/2025/wp-content/uploads/2026/02/INFORME_ANUAL_CIE_AUTOMOTIVE_2025.pdf",
+    "documento": "Informe Anual CIE Automotive 2025",
+    "pagina": "PDF (tabla Importe neto de la cifra de negocio 3.960,6 / 3.958,3; sección Resultados 2025 vs 2024)"
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://informeanual.cieautomotive.com/2025/wp-content/uploads/2026/02/INFORME_ANUAL_CIE_AUTOMOTIVE_2025.pdf",
+    "documento": "Informe Anual CIE Automotive 2025",
+    "pagina": "PDF (beneficio neto 335,8 M; 325,7 M en 2024)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://informeanual.cieautomotive.com/2025/wp-content/uploads/2026/02/INFORME_ANUAL_CIE_AUTOMOTIVE_2025.pdf",
+    "documento": "Informe Anual CIE Automotive 2025",
+    "pagina": "PDF sección Empleados: 'Nuestros 25.891 empleados, distribuidos en 19 países'"
+   },
+   {
+    "campo": "sede_municipio",
+    "url": "https://informeanual.cieautomotive.com/2025/wp-content/uploads/2026/02/INFORME_ANUAL_CIE_AUTOMOTIVE_2025.pdf",
+    "documento": "Informe Anual CIE Automotive 2025",
+    "pagina": "PDF final: Alameda Mazarredo 69, 48009 Bilbao"
+   }
+  ],
+  "notas": "Resultado = beneficio neto reportado en el informe (335,8 M; la prensa da 335,7/336 M); no se confirmó la etiqueta literal 'atribuido a la dominante'. Empleados: cifra del informe, interpretada como plantilla a cierre (no se confirma si es media). pct_espana null: no verificado. Números de página exactos no extraídos (el texto del PDF no conserva la paginación)."
+ },
+ {
+  "nombre": "Grupo Antolin",
+  "razon_social": "Grupo Antolin Irausa, S.A.",
+  "sector": "Componentes de automoción (interiores de vehículo)",
+  "sede_municipio": "Burgos",
+  "sede_ccaa": "Castilla y León",
+  "propiedad": "familiar",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 3725.57,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Ventas consolidadas (Net turnover) según Informe Integrado 2025",
+  "facturacion_anterior_meur": 4190.67,
+  "resultado_neto_meur": -89.12,
+  "empleados": 18620,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior",
+    "url": "https://www.antolin.com/sites/default/files/informe_integrado_antolin_2025.pdf",
+    "documento": "Informe Integrado Antolin 2025",
+    "pagina": "p.16 (Cifras del año: 3.725,57 / 4.190,67)"
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://www.antolin.com/sites/default/files/informe_integrado_antolin_2025.pdf",
+    "documento": "Informe Integrado Antolin 2025",
+    "pagina": "p.16 (Beneficio atribuido -89,12; 2024 -29,02)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.antolin.com/sites/default/files/informe_integrado_antolin_2025.pdf",
+    "documento": "Informe Integrado Antolin 2025",
+    "pagina": "p.9 y p.29 (18.620 personas); p.16 plantilla media consolidada 19.148 (20.202 en 2024)"
+   },
+   {
+    "campo": "contraste",
+    "url": "https://www.antolin.com/es/system/files/20260429_fy2025_results.pdf",
+    "documento": "Presentación resultados FY2025 Antolin (29-04-2026)",
+    "pagina": "p.7 (ventas 4,191 a 3,726; -11,1%)"
+   }
+  ],
+  "notas": "Pérdida neta atribuida: -89,12 M. Empleados = 18.620 (cierre, tabla de cifras); plantilla media 19.148. Grupo familiar (familia Antolín), emisor de bonos, no cotizado. pct_espana null: no desglosado por país en las partes leídas."
+ },
+ {
+  "nombre": "Acerinox",
+  "razon_social": "Acerinox, S.A.",
+  "sector": "Acero inoxidable y aleaciones de alto rendimiento",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "ACX",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 5781.0,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Facturación consolidada del Grupo (importe neto de la cifra de negocios)",
+  "facturacion_anterior_meur": 5413.0,
+  "resultado_neto_meur": -40.1,
+  "empleados": 9139,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior",
+    "url": "https://acerinox.com/export/sites/acerinox/.content/galerias/galeria-descargas/informacion-eco-financiera/informes-trimestrales-doc/Resultados-Ejercicio-2025.pdf",
+    "documento": "Acerinox Resultados Ejercicio 2025",
+    "pagina": "p.4-5 (facturación 5.781 M; 5.413 M en 2024)"
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://acerinox.com/export/sites/acerinox/.content/galerias/galeria-descargas/informacion-eco-financiera/informes-trimestrales-doc/Resultados-Ejercicio-2025.pdf",
+    "documento": "Acerinox Resultados Ejercicio 2025",
+    "pagina": "Cuadro BPA: resultado después de impuestos y minoritarios -40 M (2024: 225 M)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://acerinox.com/export/sites/acerinox/.content/galerias/galeria-descargas/informacion-eco-financiera/informes-trimestrales-doc/Resultados-Ejercicio-2025.pdf",
+    "documento": "Acerinox Resultados Ejercicio 2025",
+    "pagina": "p.4 (Nº empleados al final del periodo: 9.139; 9.293 en 2024)"
+   }
+  ],
+  "notas": "Pérdida neta -40 M tras deterioro de créditos fiscales de 48 M. El decimal -40,1 procede del snippet de búsqueda del Informe de gestión consolidado (-40.074 miles), no leído íntegro. Empleados = a cierre. Sede Madrid no verificada en documento leído en esta sesión. pct_espana null: Acerinox desglosa por división, no por país."
+ },
+ {
+  "nombre": "Amadeus",
+  "razon_social": "Amadeus IT Group, S.A.",
+  "sector": "Tecnología para el sector viajes",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "AMS",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 6517.0,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Group revenue",
+  "facturacion_anterior_meur": 6141.7,
+  "resultado_neto_meur": 1335.6,
+  "empleados": 21470,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior / resultado_neto",
+    "url": "https://amadeus.com/en/newsroom/press-releases/amadeus-fy-2025-results-revenue-growth",
+    "documento": "Amadeus press release FY2025 results",
+    "pagina": "Tabla de resultados (revenue 6.517,0 / 6.141,7; profit 1.335,6)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://amadeus.com/documents/en/global-report-2025/chapters/amadeus-profile-and-corporate-performance.pdf",
+    "documento": "Amadeus Global Report 2025 - Profile and corporate performance",
+    "pagina": "PDF p.2 (Total workforce FTE: 21.470 en 2025; 21.592 en 2024)"
+   },
+   {
+    "campo": "sede",
+    "url": "https://amadeus.com/documents/en/global-report-2025/chapters/amadeus-profile-and-corporate-performance.pdf",
+    "documento": "Amadeus Global Report 2025",
+    "pagina": "PDF p.15 (Headquarters Madrid)"
+   }
+  ],
+  "notas": "Resultado: 'Profit' IFRS (1.335,6 M); la nota no etiqueta explícitamente 'atribuible a la dominante' (el beneficio ajustado es 1.420 M). Empleados = FTE a 31-12-2025 (sociedades participadas al 100%), no plantilla media. pct_espana null: no desglosado."
+ },
+ {
+  "nombre": "Grifols",
+  "razon_social": "Grifols, S.A.",
+  "sector": "Hemoderivados y diagnóstico",
+  "sede_municipio": "Sant Cugat del Vallès",
+  "sede_ccaa": "Cataluña",
+  "propiedad": "cotizada",
+  "ticker": "GRF",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 7524.0,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Net revenue / Revenues consolidados (EUR 7,524 m)",
+  "facturacion_anterior_meur": 7212.0,
+  "resultado_neto_meur": 402.0,
+  "empleados": 23800,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur",
+    "url": "https://www.grifols.com/documents/6155530/8323736/260226-PR-EN.pdf",
+    "documento": "Grifols press release FY2025 (26-02-2026)",
+    "pagina": "p.1"
+   },
+   {
+    "campo": "facturacion_anterior_meur / resultado_neto",
+    "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm",
+    "documento": "Grifols Form 20-F 2025 (estados financieros consolidados)",
+    "pagina": "Cuenta de resultados: Net revenue 7.524 / 7.212; profit attributable to the Parent 402 / 157"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.grifols.com/documents/6155530/8323736/260226-PR-EN.pdf",
+    "documento": "Grifols press release FY2025",
+    "pagina": "p.5 ('more than 23,800 employees')"
+   },
+   {
+    "campo": "sede_municipio",
+    "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm",
+    "documento": "Grifols Form 20-F 2025",
+    "pagina": "Portada y nota 1: Avinguda de la Generalitat 152-158, 08174 Sant Cugat del Vallès"
+   }
+  ],
+  "notas": "Resultado = profit attributable to the Parent (402 M; 157 M en 2024). Empleados = 'más de 23.800' (cifra redondeada de la nota de prensa; no es plantilla media exacta). pct_espana null: no localizado."
+ },
+ {
+  "nombre": "Indra",
+  "razon_social": "Indra Sistemas, S.A.",
+  "sector": "Defensa, tecnología y consultoría",
+  "sede_municipio": "Alcobendas",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "IDR",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 5456.7,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Ingresos (nota de prensa: 5.457 M); importe neto de la cifra de negocios 5.456.652 miles en el Informe de Sostenibilidad",
+  "facturacion_anterior_meur": 4842.9,
+  "resultado_neto_meur": 436.0,
+  "empleados": 62396,
+  "pct_espana": 53.0,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / resultado_neto",
+    "url": "https://www.indragroup.com/cms-content/2026/02/260225-NP-Indra-Group-Resultados-2025-1.pdf",
+    "documento": "Nota de prensa resultados Indra Group 2025 (25-02-2026)",
+    "pagina": "p.1-2 (ingresos 5.457; resultado neto 436 vs 278)"
+   },
+   {
+    "campo": "facturacion_meur (decimal) / anterior",
+    "url": "https://www.indragroup.com/cms-content/2026/02/Informe-de-Sostenibilidad-2025.pdf",
+    "documento": "Informe de Sostenibilidad 2025 Indra",
+    "pagina": "PDF p.25 (importe neto cifra de negocios 5.456.652 / 4.842.857 miles)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.indragroup.com/cms-content/2026/02/Informe-de-Sostenibilidad-2025.pdf",
+    "documento": "Informe de Sostenibilidad 2025 Indra",
+    "pagina": "PDF p.25 (asalariados a 31-12-2025: 62.396; España 37.405)"
+   },
+   {
+    "campo": "pct_espana",
+    "url": "https://www.indragroup.com/cms-content/2026/02/260225-NP-Indra-Group-Resultados-2025-1.pdf",
+    "documento": "Nota de prensa resultados Indra Group 2025",
+    "pagina": "p.8 (España 2.917 M, 53% de las ventas)"
+   }
+  ],
+  "notas": "Resultado neto 436 M (nota de prensa; no se leyó la etiqueta 'atribuible a la dominante'). Empleados = asalariados a cierre. pct_espana = 53% según la propia nota (2.917/5.457). Sede Alcobendas según el Informe de Sostenibilidad (sede corporativa en Alcobendas)."
+ },
+ {
+  "nombre": "Técnicas Reunidas",
+  "razon_social": "Técnicas Reunidas, S.A.",
+  "sector": "Ingeniería y construcción (oil & gas, energía)",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "cotizada",
+  "ticker": "TRE",
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "consolidado",
+  "facturacion_meur": 6465.9,
+  "tipo_cifra": "ingresos",
+  "tipo_cifra_detalle": "Ingresos ordinarios (cuenta de resultados consolidada: 6.465.856 miles EUR)",
+  "facturacion_anterior_meur": 4451.4,
+  "resultado_neto_meur": 156.7,
+  "empleados": 11396,
+  "pct_espana": null,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior / resultado_neto",
+    "url": "https://www.tecnicasreunidas.es/wp-content/uploads/2026/02/CCAACC-TR-2025-finales-AUDITADAS.pdf",
+    "documento": "Cuentas anuales consolidadas TR 2025 auditadas",
+    "pagina": "PDF p.17 (ingresos ordinarios 6.465.856 / 4.451.446; atribuible a accionistas 156.737 / 89.942 miles)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.tecnicasreunidas.es/wp-content/uploads/2026/02/CCAACC-TR-2025-finales-AUDITADAS.pdf",
+    "documento": "Cuentas anuales consolidadas TR 2025, nota 33a",
+    "pagina": "PDF p.92 (plantilla media integración global 11.396; 9.514 en 2024; +1.175 en negocios conjuntos)"
+   },
+   {
+    "campo": "contraste",
+    "url": "https://www.tecnicasreunidas.es/wp-content/uploads/2026/02/Tecnicas-Reunidas-FY-2025-Results-Release-ESP-FINAL.pdf",
+    "documento": "Results Release FY2025 TR (ESP)",
+    "pagina": "p.1-2 (ingresos 6.466; beneficio neto 156)"
+   },
+   {
+    "campo": "sede_municipio",
+    "url": "https://www.tecnicasreunidas.es/wp-content/uploads/2026/02/CCAACC-TR-2025-finales-AUDITADAS.pdf",
+    "documento": "Cuentas anuales consolidadas TR 2025",
+    "pagina": "Nota 1: domicilio Avenida de Burgos 89, Adequa, Madrid"
+   }
+  ],
+  "notas": "Resultado atribuible a accionistas de la sociedad dominante: 156,737 M (resultado del ejercicio 156,416 M). Empleados = plantilla media (integración global) 11.396, excluye 1.175 de negocios conjuntos proporcionales. pct_espana null: no localizado."
+ },
+ {
+  "nombre": "SEAT S.A.",
+  "razon_social": "SEAT, S.A.",
+  "sector": "Fabricación de automóviles (SEAT y CUPRA)",
+  "sede_municipio": "Martorell",
+  "sede_ccaa": "Cataluña",
+  "propiedad": "filial_extranjera",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "individual",
+  "facturacion_meur": 15115.0,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Importe neto de la cifra de negocios de SEAT, S.A. (cuentas individuales, normativa contable española)",
+  "facturacion_anterior_meur": 14577.9,
+  "resultado_neto_meur": 40.9,
+  "empleados": 13058,
+  "pct_espana": 16.2,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior",
+    "url": "https://www.seat.es/content/dam/countries/es/seat-website/sobre-seat/reporte-anual/pdf/informe-anual-2025.pdf",
+    "documento": "Informe Anual SEAT 2025 (incluye cuentas anuales de SEAT, S.A.)",
+    "pagina": "PDF p.92 (ingresos 15.115,0 vs 14.577,9) y p.98 (cuenta de P&G, nota 19)"
+   },
+   {
+    "campo": "resultado_neto_meur",
+    "url": "https://www.seat.es/content/dam/countries/es/seat-website/sobre-seat/reporte-anual/pdf/informe-anual-2025.pdf",
+    "documento": "Informe Anual SEAT 2025",
+    "pagina": "PDF p.92 y p.98-99 (resultado del ejercicio 40,9 M; 522,1 M en 2024)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.seat.es/content/dam/countries/es/seat-website/sobre-seat/reporte-anual/pdf/informe-anual-2025.pdf",
+    "documento": "Informe Anual SEAT 2025, nota de plantilla",
+    "pagina": "PDF p.114 y p.75 (plantilla básica a 31-12-2025: 13.058; 13.384 en 2024)"
+   },
+   {
+    "campo": "pct_espana",
+    "url": "https://www.seat.es/content/dam/countries/es/seat-website/sobre-seat/reporte-anual/pdf/informe-anual-2025.pdf",
+    "documento": "Informe Anual SEAT 2025, nota 19",
+    "pagina": "PDF p.111 (España 2.442,8 M sobre 15.115,0 M)"
+   }
+  ],
+  "notas": "Perímetro individual de SEAT, S.A. (no el consolidado SEAT/CUPRA); filial 100% de Volkswagen AG. Plantilla básica a 31-12 (excluye aprendices y personas en plan de suspensión de contratos). pct_espana = 2.442,8/15.115,0 calculado por nosotros a partir del desglose geográfico de la nota 19."
+ },
+ {
+  "nombre": "Ford España",
+  "razon_social": "Ford España, S.L.",
+  "sector": "Fabricación de automóviles (planta de Almussafes)",
+  "sede_municipio": "Almussafes",
+  "sede_ccaa": "Comunitat Valenciana",
+  "propiedad": "filial_extranjera",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "individual",
+  "facturacion_meur": 4623.6,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "Importe neto de la cifra de negocios (cuentas anuales individuales auditadas): 4.623.587 miles EUR",
+  "facturacion_anterior_meur": 5187.7,
+  "resultado_neto_meur": 69.8,
+  "empleados": 4296,
+  "pct_espana": 40.87,
+  "fuentes": [
+   {
+    "campo": "facturacion_meur / anterior / resultado_neto",
+    "url": "https://www.ford.es/content/dam/guxeu/es/documents/acerca-de-ford/sobre-nosotros/portal-de-transparencia/Cuentas_Anuales_Individuales_2025.pdf",
+    "documento": "Ford España S.L. - Informe de auditoría, cuentas anuales 2025 e informe de gestión (portal de transparencia)",
+    "pagina": "PDF p.10 (INCN 4.623.587 / 5.187.662; resultado del ejercicio 69.831 / 236.347 miles)"
+   },
+   {
+    "campo": "empleados",
+    "url": "https://www.ford.es/content/dam/guxeu/es/documents/acerca-de-ford/sobre-nosotros/portal-de-transparencia/Cuentas_Anuales_Individuales_2025.pdf",
+    "documento": "Ford España S.L. cuentas anuales 2025, memoria",
+    "pagina": "PDF p.66 (plantilla media 2025: 4.296; 4.747 en 2024)"
+   },
+   {
+    "campo": "pct_espana",
+    "url": "https://www.ford.es/content/dam/guxeu/es/documents/acerca-de-ford/sobre-nosotros/portal-de-transparencia/Cuentas_Anuales_Individuales_2025.pdf",
+    "documento": "Ford España S.L. cuentas anuales 2025, memoria",
+    "pagina": "PDF p.63 (distribución geográfica de la cifra de negocios: España 40,87%)"
+   },
+   {
+    "campo": "sede_municipio",
+    "url": "https://www.ford.es/content/dam/guxeu/es/documents/acerca-de-ford/sobre-nosotros/portal-de-transparencia/Cuentas_Anuales_Individuales_2025.pdf",
+    "documento": "Ford España S.L. cuentas anuales 2025",
+    "pagina": "PDF p.14 (domicilio en Factoría Ford, Almussafes)"
+   }
+  ],
+  "notas": "Perímetro individual de Ford España S.L. (filial de Ford Motor Company), no consolidado. Gran parte de la cifra son ventas de vehículos a empresas vinculadas del grupo. Empleados = plantilla media. Coincide con el -11% de cifra de negocios y -70% de resultado descritos en prensa."
+ },
+ {
+  "nombre": "Mercedes-Benz España",
+  "razon_social": "Mercedes-Benz España, S.A.U.",
+  "sector": "Distribución de vehículos y fabricación de furgonetas (Vitoria)",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
+  "propiedad": "filial_extranjera",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "individual",
+  "facturacion_meur": null,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "No verificado",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": null,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [],
+  "notas": "Sin fuente primaria verificable: no se localizaron las cuentas anuales 2025 (búsqueda web; un índice mercantil sólo muestra cuentas 2024 depositadas). Pendiente consultar el Registro Mercantil de Madrid. Sede Madrid sin verificar en documento leído."
+ },
+ {
+  "nombre": "ArcelorMittal España",
+  "razon_social": "ArcelorMittal España, S.A.",
+  "sector": "Siderurgia",
+  "sede_municipio": "Gijón",
+  "sede_ccaa": "Principado de Asturias",
+  "propiedad": "filial_extranjera",
+  "ticker": null,
+  "ejercicio": "2025",
+  "fecha_cierre": "2025-12-31",
+  "perimetro": "individual",
+  "facturacion_meur": null,
+  "tipo_cifra": "cifra_negocios",
+  "tipo_cifra_detalle": "No verificado",
+  "facturacion_anterior_meur": null,
+  "resultado_neto_meur": null,
+  "empleados": null,
+  "pct_espana": null,
+  "fuentes": [],
+  "notas": "Sin fuente primaria verificable del perímetro España: el informe del grupo ArcelorMittal (4Q25 earnings release) es global y no desglosa España. Cuentas de la filial no localizadas. Sede sin verificar."
+ }
+]
