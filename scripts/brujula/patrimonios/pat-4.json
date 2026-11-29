@@ -1,0 +1,757 @@
+[
+  {
+    "empresa": "Meliá Hotels International",
+    "ticker": "MEL",
+    "n_acciones_total": 220400000,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=U1BlcSo4u4AkOLpD4fzFHujx8wC6v9FgbtOeSkLBjg2%2FYgghWEpcfSlLCnf4KP2q",
+      "documento": "Informe Anual de Gobierno Corporativo 2025 de Melia Hotels International (CNMV, aprobado 25/02/2026)",
+      "pagina": "4 (A.1; última modificación del capital 01/09/2020)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Familia Escarrer",
+        "tipo": "familia",
+        "vehiculo": "Hoteles Mallorquines Consolidados, S.L. (24,365%); Hoteles Mallorquines Agrupados, S.L. (11,290%); Hoteles Mallorquines Asociados, S.L. (13,763%); Tulipa Inversiones 2018, S.A. (5,388%, declarada por la herencia yacente de D. Gabriel Escarrer Julià)",
+        "pct_directo": 49.418,
+        "pct_indirecto": 5.388,
+        "pct_total": 54.805,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Gabriel Escarrer Jaume: presidente y consejero delegado (titular directo adicional del 0,4923%, A.3); Mª Mercedes Escarrer Jaume: consejera dominical a propuesta de Hoteles Mallorquines Agrupados",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=U1BlcSo4u4AkOLpD4fzFHujx8wC6v9FgbtOeSkLBjg2%2FYgghWEpcfSlLCnf4KP2q",
+          "documento": "Informe Anual de Gobierno Corporativo 2025 de Melia Hotels International (CNMV, aprobado 25/02/2026)",
+          "pagina": "5-6 (A.2), 7-8 (A.3), 8-10 (A.4), 11 (A.7)"
+        },
+        "notas": "El IAGC lista las 4 sociedades como accionistas significativos (total 54,805%). Las tres Hoteles Mallorquines comunicaron conjuntamente su resultado agregado 'sin que exista ningún socio de control en ninguna de ellas'; el pacto de socios (A.7) lo firmaron D. Gabriel Escarrer Julià, su esposa y sus seis hijos como socios directos o indirectos de las compañías, lo que permite atribuirlas a la familia. Tras fallecer Ana Mª Jaume Vanrell (26/08/2025) las 3 HM pasaron a declarar sus % y la herencia yacente de Gabriel Escarrer Julià (f. 26/11/2024) declara el 5,388% vía Tulipa; el 25/02/2026 Malina Inversiones 2018 comunicó controlar indirectamente ese 5,388% (Malina>Morela>Warta>Tulipa). pct_directo = suma de las 3 HM (49,418); la suma aritmética es 54,806 y el IAGC consigna 54,805. No se identifica a una persona concreta como controladora. Derechos de voto representados en consejo: 49,93%."
+      },
+      {
+        "nombre": "Francisco García Paramés",
+        "tipo": "persona",
+        "vehiculo": "Cobas Asset Management SGIIC (gestora de FI, FIL, FP y SICAV que tienen las acciones); él declara ser accionista del 50% de Esmelle Inversiones, S.L., que controla Santa Comba Gestión, S.L., que controla Cobas AM",
+        "pct_directo": 0.0,
+        "pct_indirecto": 3.138,
+        "pct_total": 3.138,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=U1BlcSo4u4AkOLpD4fzFHujx8wC6v9FgbtOeSkLBjg2%2FYgghWEpcfSlLCnf4KP2q",
+          "documento": "Informe Anual de Gobierno Corporativo 2025 de Melia Hotels International (CNMV, aprobado 25/02/2026)",
+          "pagina": "5-6 (A.2 y observación iii)"
+        },
+        "notas": "Nuevo accionista significativo en 2025. Es un gestor: las acciones están en fondos gestionados por Cobas, no en patrimonio personal; el documento solo indica que posee el 50% de Esmelle Inversiones."
+      }
+    ],
+    "notas_sociedad": "Fuente primaria: IAGC 2025 descargado de cnmv.es (formato libre; la página 1 es la portada). Global Alpha Capital Management Ltd. (9,935%) excluida: gestora/sociedad, el IAGC aclara que no posee acciones en nombre propio. Nacionalidad/residencia: no consta en el documento. El PDF de la web de la sociedad dio 403 (Akamai) pero el mismo IAGC está en la CNMV."
+  },
+  {
+    "empresa": "Prosegur Compañía de Seguridad",
+    "ticker": "PSG",
+    "n_acciones_total": 545026866,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.prosegur.com/dam/jcr:7e8f0f49-42fd-4cfa-b36b-5474d5fd89de/PCS%20-%20IAGC%202025%20(VF).pdf",
+      "documento": "PCS - IAGC 2025 (VF) - Informe Anual de Gobierno Corporativo 2025 de Prosegur Compañía de Seguridad",
+      "pagina": "2 (A.1; última modificación 22/12/2022)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Helena Irene Revoredo Delvecchio",
+        "tipo": "persona",
+        "vehiculo": "Gubel, S.L. (65,09%) y Yirayira International, S.L. (8,04%)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 73.13,
+        "pct_total": 73.13,
+        "n_acciones": 398597015,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Presidente del consejo (consejera dominical, primer nombramiento 30/06/1997)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.prosegur.com/dam/jcr:7e8f0f49-42fd-4cfa-b36b-5474d5fd89de/PCS%20-%20IAGC%202025%20(VF).pdf",
+          "documento": "PCS - IAGC 2025 (VF) - Informe Anual de Gobierno Corporativo 2025 de Prosegur Compañía de Seguridad",
+          "pagina": "2-3 (A.2 y participación indirecta), 12 (C.1.2)"
+        },
+        "notas": "El IAGC indica 398.597.015 acciones = 73,133%. Proactinmo, S.L.U. está controlada por Gubel (relación de arrendamiento, A.5)."
+      },
+      {
+        "nombre": "Mirta María Giesso Cazenave",
+        "tipo": "persona",
+        "vehiculo": "AS Inversiones, S.L.",
+        "pct_directo": 0.37,
+        "pct_indirecto": 6.24,
+        "pct_total": 6.61,
+        "n_acciones": 35997487,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.prosegur.com/dam/jcr:7e8f0f49-42fd-4cfa-b36b-5474d5fd89de/PCS%20-%20IAGC%202025%20(VF).pdf",
+          "documento": "PCS - IAGC 2025 (VF) - Informe Anual de Gobierno Corporativo 2025 de Prosegur Compañía de Seguridad",
+          "pagina": "2-3 (A.2)"
+        },
+        "notas": "1.997.620 acciones directas + 33.999.867 vía AS Inversiones = 35.997.487 (6,61%). Incoherencia interna del IAGC: A.2 da indirecto 6,24% y la tabla de participación indirecta 6,03% para AS Inversiones. No figura entre los consejeros (C.1.2)."
+      }
+    ],
+    "notas_sociedad": "Consejeros con 0,61% (Christian Gut Revoredo) y 0,09% (Pedro Guerrero) no alcanzan el 1%. La web de la sociedad (prosegur.com, participaciones significativas) mostraba Revoredo 73,13% (notificación CNMV 03/05/2024) y Giesso 6,399%, coherente."
+  },
+  {
+    "empresa": "Prosegur Cash",
+    "ticker": "CASH",
+    "n_acciones_total": 1484913487,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.prosegurcash.com/dam/jcr:d0158fae-894e-45af-8f7f-03680cce2c12/PROSEGUR%20CASH%20-%20IAGC%202025%20%5BESP%5D.pdf",
+      "documento": "PROSEGUR CASH - IAGC 2025 [ESP] - Informe Anual de Gobierno Corporativo 2025 de Prosegur Cash, S.A.",
+      "pagina": "2 (A.1; última modificación 07/02/2024)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Helena Irene Revoredo Delvecchio",
+        "tipo": "persona",
+        "vehiculo": "Prosegur Compañía de Seguridad, S.A. (titular directo del 81,45%), a su vez controlada por ella vía Gubel, S.L. y Yirayira International, S.L. (73,13%)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 81.45,
+        "pct_total": 81.45,
+        "n_acciones": 1209492614,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.prosegurcash.com/dam/jcr:d0158fae-894e-45af-8f7f-03680cce2c12/PROSEGUR%20CASH%20-%20IAGC%202025%20%5BESP%5D.pdf",
+          "documento": "PROSEGUR CASH - IAGC 2025 [ESP] - Informe Anual de Gobierno Corporativo 2025 de Prosegur Cash, S.A.",
+          "pagina": "2-3 (A.2)"
+        },
+        "notas": "No aparece como consejera de Prosegur Cash en C.1.2 (presidente: Christian Gut Revoredo, 0,22%, <1%). 1.209.492.614 acciones de Prosegur Cash en manos de Prosegur CS."
+      },
+      {
+        "nombre": "Álvaro Guzmán de Lázaro Mateos",
+        "tipo": "persona",
+        "vehiculo": "Inversiones Azvalor, S.L. > Azvalor Asset Management SGIIC (gestora de los fondos Azvalor que poseen las acciones)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 3.0,
+        "pct_total": 3.0,
+        "n_acciones": null,
+        "fecha_dato": "2025-11-07",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.prosegurcash.com/dam/jcr:d0158fae-894e-45af-8f7f-03680cce2c12/PROSEGUR%20CASH%20-%20IAGC%202025%20%5BESP%5D.pdf",
+          "documento": "PROSEGUR CASH - IAGC 2025 [ESP] - Informe Anual de Gobierno Corporativo 2025 de Prosegur Cash, S.A.",
+          "pagina": "2-3 (A.2)"
+        },
+        "notas": "Notificación CNMV de 07/11/2025. Control de una gestora de fondos; las acciones están en vehículos de inversión colectiva."
+      }
+    ],
+    "notas_sociedad": "Consejeros: Lasanta 0,08% y Gut 0,22% (<1%)."
+  },
+  {
+    "empresa": "Atresmedia Corporación de Medios de Comunicación",
+    "ticker": "A3M",
+    "n_acciones_total": 225732800,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8+drxgOj7pxt5MY8amdHZYUWLGMMDAeVNxCRAwLPil3Xzyzk3",
+      "documento": "Informe Anual de Gobierno Corporativo 2025 de Atresmedia Corporación (CNMV)",
+      "pagina": "2 (A.1; última modificación 31/10/2012)"
+    },
+    "accionistas": [],
+    "notas_sociedad": "A.2 solo lista dos accionistas significativos, ambos sociedades: Grupo Planeta de Agostini, S.L. (41,70% indirecto vía Grupo Pasa Cartera, S.A.U.) y RTL Group (15,10% vía UFA Film und Fernseh). El IAGC no identifica a ninguna persona/familia como titular final, por lo que no se incluye (no se deduce de fuera del documento). Consejeros: todos <1% (total 0,13%; José Creuheras 0,04%). Páginas 2-4."
+  },
+  {
+    "empresa": "Vocento",
+    "ticker": "VOC",
+    "n_acciones_total": 124319743,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+      "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+      "pagina": "2 (A.1; última modificación 26/01/2021)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Francisco García Paramés",
+        "tipo": "persona",
+        "vehiculo": "Fondos gestionados: varios Cobas y AZ Multi Asset (Subfund AZ Multi Asset Bestvalue)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 15.09,
+        "pct_total": 15.09,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+          "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+          "pagina": "2-3 (A.2)"
+        },
+        "notas": "Gestor de fondos; las acciones están en IIC, no en patrimonio personal según el documento."
+      },
+      {
+        "nombre": "Carmen Ybarra Careaga",
+        "tipo": "persona",
+        "vehiculo": "Onchena, S.L. (9,87%)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 9.87,
+        "pct_total": 9.87,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+          "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+          "pagina": "2-3 (A.2), 8 (A.6)"
+        },
+        "notas": "Onchena está controlada por ella; la representa en el consejo Álvaro de Ybarra Zubiría (dominical, 0,46% directo)."
+      },
+      {
+        "nombre": "Familia Aguirre (acción concertada)",
+        "tipo": "familia",
+        "vehiculo": "Titulares: Pilar, Eduardo y Gonzalo Aguirre Alonso-Allende, Mª Isabel Lipperheide, Gonzalo Soto Aguirre y sociedades Belipper, Libasolo, Alborga Uno, Alborga Dos, Mirva, Goaga 1 y Amandrerena 1",
+        "pct_directo": 0.0,
+        "pct_indirecto": 6.42,
+        "pct_total": 6.42,
+        "n_acciones": 7980342,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Gonzalo Soto Aguirre, vicepresidente (consejero dominical), representa al grupo",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+          "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+          "pagina": "3-5 (A.2), 8-9 (A.6), 9 (A.7 pacto parasocial 2014)"
+        },
+        "notas": "Pacto parasocial publicado 23/04/2014: 7.989.012 acciones (6,39%) en origen y 7.980.342 (6,42%) actualmente. Una observación del IAGC cita 6,39% en un párrafo y 6,42% en otro."
+      },
+      {
+        "nombre": "Enrique Ybarra Ybarra",
+        "tipo": "persona",
+        "vehiculo": null,
+        "pct_directo": 6.57,
+        "pct_indirecto": 0.0,
+        "pct_total": 6.57,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Consejero dominical",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+          "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+          "pagina": "2 (A.2), 17 (C.1.2)"
+        },
+        "notas": null
+      },
+      {
+        "nombre": "Jorge Bergareche Busquet",
+        "tipo": "persona",
+        "vehiculo": "Edula, S.L. (1,60%, de la que es socio de control) y derechos de voto de otras sociedades/familiares Bergareche por pacto parasocial (Lumelu 1,60%, Borateepa 1,68%, Trakamay 1,60%, Juan Luis 0,07%, José Mª 0,01%, Eduardo 0,08%)",
+        "pct_directo": 0.07,
+        "pct_indirecto": 6.65,
+        "pct_total": 6.72,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Consejero dominical",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+          "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+          "pagina": "2-5 (A.2 y observaciones), 8-9 (A.6), 17 (C.1.2)"
+        },
+        "notas": "Incluye derechos de voto atribuidos por pacto parasocial con miembros de la familia Bergareche."
+      },
+      {
+        "nombre": "Mezouna, S.L. (accionistas: Ignacio Ybarra Aznar y familiares)",
+        "tipo": "familia",
+        "vehiculo": "Mezouna, S.L.",
+        "pct_directo": 11.08,
+        "pct_indirecto": 0.0,
+        "pct_total": 11.08,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Representada en el consejo por Ignacio Ybarra Aznar, presidente (consejero dominical, 0,33% directo)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+          "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+          "pagina": "2 (A.2), 8-9 (A.6)"
+        },
+        "notas": "BAJA CONFIANZA de atribución: el IAGC dice que Ignacio Ybarra es socio minoritario y miembro y secretario del consejo de Mezouna y que el resto del capital está en manos de familiares, 'sin que ninguna persona ostente el control'. Se incluye como sociedad familiar, no como vehículo de una persona."
+      },
+      {
+        "nombre": "Valjarafe, S.L. (accionistas: Soledad Luca de Tena García-Conde, 50%, y otros no identificados)",
+        "tipo": "familia",
+        "vehiculo": "Valjarafe, S.L.",
+        "pct_directo": 10.14,
+        "pct_indirecto": 0.0,
+        "pct_total": 10.14,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Representada en el consejo por Soledad Luca de Tena García-Conde (consejera dominical, 0,06% directo)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.vocento.com/wp-content/uploads/sites/5/2026/03/IAGC.pdf",
+          "documento": "IAGC 2025 - Informe Anual de Gobierno Corporativo 2025 de Vocento, S.A.",
+          "pagina": "2 (A.2), 9 (A.6)"
+        },
+        "notas": "BAJA CONFIANZA de atribución: el IAGC solo dice que Soledad Luca de Tena ostenta el 50%; el otro 50% no se identifica."
+      }
+    ],
+    "notas_sociedad": "Cobas Selección FI (5,01%) excluido (fondo). Total de derechos de voto representados en el consejo: 51,63%. Páginas 2-9 y 17-18."
+  },
+  {
+    "empresa": "PRISA (Promotora de Informaciones)",
+    "ticker": "PRS",
+    "n_acciones_total": 1349049622,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.prisa.com/uploads/2026/03/iagc-anexo-informe-auditor.pdf",
+      "documento": "IAGC 2025 (iagc-anexo-informe-auditor.pdf) - Informe Anual de Gobierno Corporativo 2025 de Promotora de Informaciones, S.A. (PRISA)",
+      "pagina": "2 (A.1; última modificación 13/11/2025)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Joseph Oughourlian",
+        "tipo": "persona",
+        "vehiculo": "Oviedo Holdings Sarl (23,26%) y Amber Capital Investment Management ICAV - Amber Global Opportunities Fund (6,49%), gestionados por Amber Capital UK, que él controla",
+        "pct_directo": 0.0,
+        "pct_indirecto": 29.75,
+        "pct_total": 29.75,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Presidente del consejo (consejero dominical, primer nombramiento 18/12/2015)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.prisa.com/uploads/2026/03/iagc-anexo-informe-auditor.pdf",
+          "documento": "IAGC 2025 (iagc-anexo-informe-auditor.pdf) - Informe Anual de Gobierno Corporativo 2025 de Promotora de Informaciones, S.A. (PRISA)",
+          "pagina": "3-4 (A.2), 15 (C.1.2)"
+        },
+        "notas": "Titular indirecto vía vehículos gestionados por su gestora Amber Capital."
+      },
+      {
+        "nombre": "Juan Adolfo Utor Martínez",
+        "tipo": "persona",
+        "vehiculo": "Gestión Naviera, S.L. (4,36%), controlada por Consignaciones y Amarras, S.A., que él controla",
+        "pct_directo": 0.0,
+        "pct_indirecto": 4.36,
+        "pct_total": 4.36,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.prisa.com/uploads/2026/03/iagc-anexo-informe-auditor.pdf",
+          "documento": "IAGC 2025 (iagc-anexo-informe-auditor.pdf) - Informe Anual de Gobierno Corporativo 2025 de Promotora de Informaciones, S.A. (PRISA)",
+          "pagina": "3-4 (A.2)"
+        },
+        "notas": "Bajó del 5% durante 2025. No figura entre los consejeros (C.1.2)."
+      }
+    ],
+    "notas_sociedad": "Excluidos por no identificar el documento a una persona: Vivendi 11,19%, Rucandio, S.A. 7,49% (vía Aherlow Inversiones, Rucandio Inversiones SICAV, Promotora de Publicaciones), Global Alconaba 5,44%, Control Empresarial de Capitales 5,24%, Banco Santander 4,76%. Consejeros: Pilar Gil 0,07%, Manuel Polanco 0,01%, Andrés Varela 0,48%, Cuadrado 0,09% (<1%)."
+  },
+  {
+    "empresa": "Aena",
+    "ticker": "AENA",
+    "n_acciones_total": 1500000000,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576873375318&ssbinary=true",
+      "documento": "Bloque C - Annual Corporate Governance Report (ACGR) 2025 de Aena S.M.E., S.A. (Informe de Gestión Consolidado 2025)",
+      "pagina": "3 del PDF (A.1; última modificación 19/06/2025, split 10x1)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Christopher Anthony Hohn",
+        "tipo": "persona",
+        "vehiculo": "TCI Luxembourg S.à r.l. (2,071%) y CIFF Capital UK LP (0,769%) en acciones; The Children's Investment Master Fund (3,416% a través de instrumentos financieros)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 2.841,
+        "pct_total": 6.257,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576873375318&ssbinary=true",
+          "documento": "Bloque C - Annual Corporate Governance Report (ACGR) 2025 de Aena S.M.E., S.A. (Informe de Gestión Consolidado 2025)",
+          "pagina": "4 del PDF (A.2 y detalle de la participación indirecta)"
+        },
+        "notas": "6,257% = 2,841% en acciones + 3,416% vía instrumentos financieros (indirecto). Fondos de inversión que gestiona/controla; el IAGC lo identifica como titular indirecto."
+      }
+    ],
+    "notas_sociedad": "ENAIRE (Estado) 51% y BlackRock 4,193% excluidos. Hohn no es consejero."
+  },
+  {
+    "empresa": "International Consolidated Airlines Group (IAG)",
+    "ticker": "IAG",
+    "n_acciones_total": 4727201147,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.iairgroup.com/media/ipdhlhw4/annual-corporate-governance-report-2025.pdf",
+      "documento": "Annual Corporate Governance Report 2025 de International Consolidated Airlines Group, S.A. (IAG)",
+      "pagina": "103 del PDF (anexo estadístico A.1; última modificación 28/10/2025)"
+    },
+    "accionistas": [],
+    "notas_sociedad": "Significativos en A.2 (p.103): Qatar Airways 24,96%, Capital Research and Management Company 5,03%, BlackRock Inc. 3,44%. Ninguna persona/familia. Consejeros: Javier Ferrán 0,020% y Luis Gallego 0,030% (<1%)."
+  },
+  {
+    "empresa": "Neinor Homes",
+    "ticker": "HOME",
+    "n_acciones_total": 98862691,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.neinorhomes.com/uploads/documentos_contenidos/1721/documento/FINAL-Neinor-IAGC-2025-ESP.pdf",
+      "documento": "FINAL Neinor IAGC 2025 ESP - Informe Anual de Gobierno Corporativo 2025 de Neinor Homes",
+      "pagina": "2 (A.1; última modificación 30/10/2025)"
+    },
+    "accionistas": [],
+    "notas_sociedad": "A.2 (pp. 3-4): Orion European Real Estate Fund V 28,814%, Stoneshield Holding (vía Southern Real Estate Holding II) 18,627%, Welwel Investments Ltd (vía Novatrust Ltd, notificación 08/01/2026) 10,265%. El IAGC no identifica a ninguna persona física detrás. Consejeros: Segal 0,02%, García-Egotxeaga 0,102%, etc. (<1%)."
+  },
+  {
+    "empresa": "Metrovacesa",
+    "ticker": "MVC",
+    "n_acciones_total": 151676341,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://storage.googleapis.com/metrovacesa--web--pro--statics--e7e2/2026/05/94cb3910-iagc-2025_eng.pdf",
+      "documento": "IAGC 2025 (versión inglesa) - Annual Corporate Governance Report 2025 de Metrovacesa, S.A.",
+      "pagina": "2 (A.1; última modificación 11/01/2018)"
+    },
+    "accionistas": [],
+    "notas_sociedad": "A.2 (p.3): Grupo Banco Santander 49,36%, Control Empresarial de Capitales, S.A. de C.V. 21,22% (vía Realia Business), BBVA 20,85%. El IAGC no identifica a una persona física. Consejeros <1% (Vicente Moreno 0,01%). Quasar Investment dejó de ser significativo en 2025."
+  },
+  {
+    "empresa": "Ence Energía y Celulosa",
+    "ticker": "ENC",
+    "n_acciones_total": 246272500,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://ence.es/wp-content/uploads/2026/06/IAGC-2025_vAct.pdf",
+      "documento": "IAGC-2025_vAct.pdf - Informe Anual de Gobierno Corporativo 2025 de Ence Energía y Celulosa",
+      "pagina": "2 (A.1; última modificación 11/05/2017)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Juan Luis Arregui Ciarsolo",
+        "tipo": "persona",
+        "vehiculo": "Retos Operativos XXI, S.L. y Turina 2000, S.L. (29,24%)",
+        "pct_directo": 0.2,
+        "pct_indirecto": 29.24,
+        "pct_total": 29.44,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://ence.es/wp-content/uploads/2026/06/IAGC-2025_vAct.pdf",
+          "documento": "IAGC-2025_vAct.pdf - Informe Anual de Gobierno Corporativo 2025 de Ence Energía y Celulosa",
+          "pagina": "2-3 (A.2 y detalle indirecto)"
+        },
+        "notas": "No figura como consejero (C.1.2); sí lo son Javier, Óscar y Gorka Arregui Abendívar (dominicales; Javier es administrador único de Retos Operativos XXI según A.6, pág. 6)."
+      },
+      {
+        "nombre": "Víctor Urrutia Vallejo",
+        "tipo": "persona",
+        "vehiculo": "Asúa Inversiones, S.L.",
+        "pct_directo": 0.0,
+        "pct_indirecto": 10.0,
+        "pct_total": 10.0,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://ence.es/wp-content/uploads/2026/06/IAGC-2025_vAct.pdf",
+          "documento": "IAGC-2025_vAct.pdf - Informe Anual de Gobierno Corporativo 2025 de Ence Energía y Celulosa",
+          "pagina": "2-3 (A.2 y detalle indirecto)"
+        },
+        "notas": "No consta como consejero."
+      },
+      {
+        "nombre": "José Ignacio Comenge Sánchez-Real",
+        "tipo": "persona",
+        "vehiculo": "Mendibea 2002, S.L.",
+        "pct_directo": 0.0,
+        "pct_indirecto": 6.38,
+        "pct_total": 6.38,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Consejero dominical (primer nombramiento 20/12/2020)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://ence.es/wp-content/uploads/2026/06/IAGC-2025_vAct.pdf",
+          "documento": "IAGC-2025_vAct.pdf - Informe Anual de Gobierno Corporativo 2025 de Ence Energía y Celulosa",
+          "pagina": "2-3 (A.2), 12 (C.1.2)"
+        },
+        "notas": null
+      }
+    ],
+    "notas_sociedad": "Atlas GP Global Holding LLC / Prometheus IV LLC 10,01% excluido (fondo). Consejeros: ninguno >=1% fuera de A.2 (total consejo 0,63% en A.3). A.2 tiene la maquetación desordenada en el PDF; la correspondencia persona-vehículo se contrastó con la tabla de participación indirecta. El archivo es la versión actualizada (vAct, junio 2026)."
+  },
+  {
+    "empresa": "Miquel y Costas & Miquel",
+    "ticker": "MCM",
+    "n_acciones_total": 40000000,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://miquelycostas.com/wp-content/uploads/2026/05/ESP-IGC_A-08020729_2025-2026-04-15-a-vg-en-pw.pdf",
+      "documento": "ESP-IGC_A-08020729_2025 - Informe Anual de Gobierno Corporativo 2025 de Miquel y Costas & Miquel, S.A. (15/04/2026)",
+      "pagina": "2 (A.1; última modificación 19/11/2021)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Jorge Mercader Miró",
+        "tipo": "persona",
+        "vehiculo": "Hacia, S.A. (traspaso de su participación directa a Hacia en 2025 por ampliación de capital)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 18.15,
+        "pct_total": 18.15,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Consejero dominical (primer nombramiento 05/11/1991)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://miquelycostas.com/wp-content/uploads/2026/05/ESP-IGC_A-08020729_2025-2026-04-15-a-vg-en-pw.pdf",
+          "documento": "ESP-IGC_A-08020729_2025 - Informe Anual de Gobierno Corporativo 2025 de Miquel y Costas & Miquel, S.A. (15/04/2026)",
+          "pagina": "2-3 (A.2 y movimientos), 6 (A.6), 11 (C.1.2)"
+        },
+        "notas": "Jorge Mercader Barata (presidente ejecutivo, 0,83% directo) es consejero de Hacia, S.A."
+      },
+      {
+        "nombre": "Álvaro de la Serna Corral",
+        "tipo": "persona",
+        "vehiculo": "Enkidu Inversiones, S.L. (7,57%; es administrador solidario y accionista mayoritario)",
+        "pct_directo": 0.1,
+        "pct_indirecto": 7.57,
+        "pct_total": 7.67,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Consejero dominical (primer nombramiento 28/07/2008)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://miquelycostas.com/wp-content/uploads/2026/05/ESP-IGC_A-08020729_2025-2026-04-15-a-vg-en-pw.pdf",
+          "documento": "ESP-IGC_A-08020729_2025 - Informe Anual de Gobierno Corporativo 2025 de Miquel y Costas & Miquel, S.A. (15/04/2026)",
+          "pagina": "2-3 (A.2), 6 (A.6), 12 (C.1.2)"
+        },
+        "notas": null
+      },
+      {
+        "nombre": "Álvaro Guzmán de Lázaro Mateos",
+        "tipo": "persona",
+        "vehiculo": "Azvalor Asset Management SGIIC, S.A. (gestora)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 3.18,
+        "pct_total": 3.18,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://miquelycostas.com/wp-content/uploads/2026/05/ESP-IGC_A-08020729_2025-2026-04-15-a-vg-en-pw.pdf",
+          "documento": "ESP-IGC_A-08020729_2025 - Informe Anual de Gobierno Corporativo 2025 de Miquel y Costas & Miquel, S.A. (15/04/2026)",
+          "pagina": "2-3 (A.2)"
+        },
+        "notas": "Control de una gestora de fondos."
+      }
+    ],
+    "notas_sociedad": "Excluidas por no identificar a persona: Indumenta Pueri, S.L. 14,65% (vía Global Portfolio Investments), Joanfra, S.A. 7,03% (José Miquel Vacarisas es su consejero y dominical), Agrícola del Sudeste Almeriense 5,38%, Insinger de Beaufort 4,39%. Autocartera 6,08% (2.435.815). Una junta de 18/06/2026 aprobó reducir capital (BORME), posterior al dato. Consejeros: Mercader Barata 0,83%, Miquel Vacarisas 0,38% (<1%)."
+  },
+  {
+    "empresa": "Ercros",
+    "ticker": "ECR",
+    "n_acciones_total": 91436199,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.ercros.es/sites/default/files/content/file/2026/02/27/67/oir-ercros_informe-de-gobierno-corporativo-2025-20260227-esp.pdf",
+      "documento": "Informe de gobierno corporativo 2025 de Ercros, S.A. (27/02/2026)",
+      "pagina": "5 (A.1; última modificación 24/07/2023)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Víctor Manuel Rodríguez Martín",
+        "tipo": "persona",
+        "vehiculo": null,
+        "pct_directo": 6.28,
+        "pct_indirecto": 0.0,
+        "pct_total": 6.28,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.ercros.es/sites/default/files/content/file/2026/02/27/67/oir-ercros_informe-de-gobierno-corporativo-2025-20260227-esp.pdf",
+          "documento": "Informe de gobierno corporativo 2025 de Ercros, S.A. (27/02/2026)",
+          "pagina": "6-7 (A.2 y movimientos)"
+        },
+        "notas": "Incrementó a 6,28% el 25/04/2025. Umbral de comunicación rebajado al 1% por las opas sobre Ercros."
+      },
+      {
+        "nombre": "Joan Casas Galofré",
+        "tipo": "persona",
+        "vehiculo": null,
+        "pct_directo": 6.02,
+        "pct_indirecto": 0.0,
+        "pct_total": 6.02,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Consejero dominical (se representa a sí mismo)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.ercros.es/sites/default/files/content/file/2026/02/27/67/oir-ercros_informe-de-gobierno-corporativo-2025-20260227-esp.pdf",
+          "documento": "Informe de gobierno corporativo 2025 de Ercros, S.A. (27/02/2026)",
+          "pagina": "6 (A.2), 9 (A.4/A.6), 19 (C.1.3)"
+        },
+        "notas": "Vinculación familiar con Montserrat Garcia Pruns y Francesc Xavier Casas Galofré (A.4)."
+      },
+      {
+        "nombre": "Montserrat Garcia Pruns",
+        "tipo": "persona",
+        "vehiculo": null,
+        "pct_directo": 3.61,
+        "pct_indirecto": 0.0,
+        "pct_total": 3.61,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.ercros.es/sites/default/files/content/file/2026/02/27/67/oir-ercros_informe-de-gobierno-corporativo-2025-20260227-esp.pdf",
+          "documento": "Informe de gobierno corporativo 2025 de Ercros, S.A. (27/02/2026)",
+          "pagina": "6 (A.2), 9 (A.4)"
+        },
+        "notas": "Familiar de Joan Casas Galofré según A.4."
+      }
+    ],
+    "notas_sociedad": "Francesc Xavier Casas Galofré (1,17% directo, no consejero) queda fuera de los criterios (<3%). Dimensional Fund Advisors 4,89%, ODDO BHF AIF 1,77% y Santander Small Caps 1,05% son fondos/gestoras. Consejeros Zabalza 0,11% y Roldán 0,00%."
+  },
+  {
+    "empresa": "Talgo",
+    "ticker": "TLGO",
+    "n_acciones_total": 134448449,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.talgo.com/inversores/wp-content/uploads/IGC_A84453075_2025-def.pdf",
+      "documento": "IGC_A84453075_2025-def - Informe Anual de Gobierno Corporativo 2025 de Talgo, S.A.",
+      "pagina": "2 (A.1; ampliación de capital inscrita 02/01/2026, ejecutada 17/12/2025 por SEPI)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Ana Patricia Torrente Blasco",
+        "tipo": "persona",
+        "vehiculo": "Torrblas, S.L.",
+        "pct_directo": 0.0,
+        "pct_indirecto": 5.04,
+        "pct_total": 5.04,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": null,
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.talgo.com/inversores/wp-content/uploads/IGC_A84453075_2025-def.pdf",
+          "documento": "IGC_A84453075_2025-def - Informe Anual de Gobierno Corporativo 2025 de Talgo, S.A.",
+          "pagina": "3 (A.2 y detalle indirecto)"
+        },
+        "notas": "No consta como consejera."
+      }
+    ],
+    "notas_sociedad": "Excluidos: Trilantic Capital Management GP (vía Pegaso) 9,37%, SEPI 7,88%, consorcio vasco (Clerbil, Finkatze, BBK, Caja Vital) 27,419% concertado, y Nueva Compañía de Inversiones, S.A. 3,53% vía Torreal SCR (el IAGC no nombra a persona física). Cambios posteriores al cierre (Sidenor, etc.) no verificados. Páginas 2-4."
+  },
+  {
+    "empresa": "Global Dominion Access",
+    "ticker": "DOM",
+    "n_acciones_total": 151140021,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.dominion-global.com/resultados/IAGC.pdf",
+      "documento": "IAGC.pdf - Informe Anual de Gobierno Corporativo 2025 de Global Dominion Access, S.A.",
+      "pagina": "2 (A.1; última modificación 01/08/2023)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Antonio María Pradera Jáuregui",
+        "tipo": "persona",
+        "vehiculo": "Inversiones Estrategia y Conocimiento Global CYP, S.L. (3,28%) y Grupo Inversiones Inssec, S.L. (2,85%)",
+        "pct_directo": 0.0,
+        "pct_indirecto": 6.13,
+        "pct_total": 6.13,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Presidente del consejo (consejero dominical, primer nombramiento 01/06/1999)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.dominion-global.com/resultados/IAGC.pdf",
+          "documento": "IAGC.pdf - Informe Anual de Gobierno Corporativo 2025 de Global Dominion Access, S.A.",
+          "pagina": "2-3 (A.2 y detalle), 5-6 (A.6), 12 (C.1.2)"
+        },
+        "notas": "Es presidente/consejero delegado de IECG CYP y administrador único de Grupo Inversiones Inssec (A.6). Tras el cierre (23/01/2026) Mahindra vendió su 4,17%; Inssec compró 1.575.489 acciones (~1,04%) pero ese dato es posterior y no se suma."
+      },
+      {
+        "nombre": "Mikel Barandiarán Landín",
+        "tipo": "persona",
+        "vehiculo": "Cartera e Inversiones Blaster, S.L. (5,79%; es apoderado)",
+        "pct_directo": 0.02,
+        "pct_indirecto": 5.79,
+        "pct_total": 5.81,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Consejero delegado (consejero ejecutivo, primer nombramiento 13/07/2001)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.dominion-global.com/resultados/IAGC.pdf",
+          "documento": "IAGC.pdf - Informe Anual de Gobierno Corporativo 2025 de Global Dominion Access, S.A.",
+          "pagina": "2-3 (A.2), 6-7 (A.6), 13 (C.1.2)"
+        },
+        "notas": "Tras el cierre, Blaster compró 1.575.489 acciones (~1,04%) de Mahindra; no sumado."
+      }
+    ],
+    "notas_sociedad": "Excluidos por no identificar a persona: ACEK Desarrollo y Gestión Industrial 15,20% (Juan María Riberas Mera solo figura como representante persona física de uno de sus administradores mancomunados; consejero dominical), Indumenta Pueri 7,25% (vía Global Portfolio Investments), Mahindra & Mahindra 4,17%, Corporación Financiera Alba 5,61%, Elidoza Promoción de Empresas 5,61%, Addvalia Capital 3,00%. El IAGC cita a ACEK vinculada a Pradera por el cargo de administrador único del Instituto Sectorial de Promoción y Gestión de Empresas Dos, S.A. (relación de cargo, no de titularidad). Consejeros: Bergareche 0,06%, Álvarez Aguirre 0,04%."
+  },
+  {
+    "empresa": "Lar España Real Estate SOCIMI (hoy HLRE / Helios RE Socimi)",
+    "ticker": "LRE",
+    "n_acciones_total": 83692969,
+    "fecha_capital": "2023-12-31",
+    "fuente_capital": {
+      "url": "https://hlresocimi.com/wp-content/uploads/2024/02/informe-anual-gobierno-corporativo-2023.pdf",
+      "documento": "Informe Anual de Gobierno Corporativo 2023 de Lar España Real Estate SOCIMI (último disponible)",
+      "pagina": "4 del PDF (A.1; última modificación 15/12/2021)"
+    },
+    "accionistas": [],
+    "notas_sociedad": "YA NO COTIZA EN EL MERCADO CONTINUO: fusionada con Helios RE (participada por Hines 62,5% y Grupo Lar Retail 37,5% según el folleto de BME Scale Up de feb-2025) y trasladada a BME Scale Up. No se obtuvo el IAGC 2024 ni 2025; se usa el último IAGC hallado (ejercicio 2023). En él A.2 (pp.4-5) solo hay sociedades: Vukile Property Fund 25,523%, Grupo Lar Inversiones Inmobiliarias 10,000%, Adamsville, S.L. 5,204%, Brandes 5,005%, BlackRock 3,679%, Utah State Retirement 3,070%; ninguna persona identificada como titular final. Consejeros 0,218% en total. Miguel Pereda Espeso es presidente ejecutivo de Grupo Lar y consejero dominical, pero sin participación personal declarada. Estructura actual no verificada."
+  },
+  {
+    "empresa": "Naturhouse Health",
+    "ticker": "NTH",
+    "n_acciones_total": 60000000,
+    "fecha_capital": "2025-12-31",
+    "fuente_capital": {
+      "url": "https://www.naturhouse.com/wp-content/uploads/2026/04/8.-Informe-Anual-Gobierno-Corporativo-Naturhouse-2025.pdf",
+      "documento": "8.-Informe-Anual-Gobierno-Corporativo-Naturhouse-2025 - IAGC 2025 de Naturhouse Health, S.A.",
+      "pagina": "2 (A.1; última modificación 17/06/2014)"
+    },
+    "accionistas": [
+      {
+        "nombre": "Félix Revuelta Fernández",
+        "tipo": "persona",
+        "vehiculo": "Kiluva, S.A. (72,60%) y Ferev Uno Strategic Plans (5,58%)",
+        "pct_directo": 78.18,
+        "pct_indirecto": 0.0,
+        "pct_total": 78.18,
+        "n_acciones": null,
+        "fecha_dato": "2025-12-31",
+        "rol_en_empresa": "Presidente ejecutivo (vía Kiluva, A.6)",
+        "nacionalidad_o_residencia": null,
+        "fuente": {
+          "url": "https://www.naturhouse.com/wp-content/uploads/2026/04/8.-Informe-Anual-Gobierno-Corporativo-Naturhouse-2025.pdf",
+          "documento": "8.-Informe-Anual-Gobierno-Corporativo-Naturhouse-2025 - IAGC 2025 de Naturhouse Health, S.A.",
+          "pagina": "2 (A.2), 5 (A.6)"
+        },
+        "notas": "Incoherencia del propio IAGC: en A.2 le asigna 78,18% 'directo' y lista aparte Kiluva (72,60%) y Ferev Uno (5,58%), que suman 78,18%; económicamente es participación a través de ambas sociedades. Su familia: Vanesa Revuelta Rodríguez (vicepresidenta, consejera dominical por Kiluva) y Kilian Revuelta Rodríguez (vicepresidente, dominical por Ferev Uno), ambos con 0% declarado."
+      }
+    ],
+    "notas_sociedad": "IAGC 2025 descargado de la web de la sociedad. Consejeros fallecidos en 2024/2025 (Bayón, Castellano) con <1%."
+  }
+]

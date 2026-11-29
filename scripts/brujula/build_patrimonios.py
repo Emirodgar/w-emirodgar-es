@@ -25,6 +25,7 @@ ENT = RAIZ / "scripts/brujula/patrimonios"
 OUT = RAIZ / "brujula/data/patrimonios.json"
 PRECIOS = ENT / "precios.json"
 SIN_RED = "--sin-red" in sys.argv
+MIN_MEUR = 100  # umbral de interés público: no se publican patrimonios bursátiles verificables menores
 
 
 def slug(s):
@@ -66,7 +67,17 @@ def main():
     for p in sorted(ENT.glob("pat-[1-4].json")):
         sociedades += J(p, [])
     no_cot = J(ENT / "pat-5.json", [])
-    alias = J(ENT / "aliases.json", {})  # {"nombre tal como sale": "Nombre canónico"}
+    cur = J(ENT / "curacion.json", {"excluir": [], "ajustes": [], "alias": []})
+
+    def coincide(regla, ticker, nombre):
+        return nombre.startswith(regla["nombre_prefijo"]) and (not regla.get("ticker") or regla["ticker"] == ticker)
+
+    def canonico(nombre):
+        for r in cur["alias"]:
+            if nombre.startswith(r["prefijo"]):
+                return r["canonico"]
+        return nombre
+    excluidos = []
     tickers = {s["ticker"] for s in sociedades if s.get("accionistas") and s.get("ticker")}
     precios = cargar_precios(tickers)
 
@@ -75,8 +86,19 @@ def main():
         t = s.get("ticker")
         pr = precios.get(t) if t else None
         for a in s.get("accionistas", []) or []:
+            regla = next((r for r in cur["excluir"] if coincide(r, t, a["nombre"])), None)
+            if regla:
+                if regla.get("sin_nombre"):  # privacidad: no se publica quién es
+                    excluidos.append({"nombre": "Persona sin mayoría de edad acreditada", "sociedad": s["empresa"], "motivo": regla["motivo"]})
+                else:
+                    excluidos.append({"nombre": a["nombre"], "sociedad": s["empresa"], "motivo": regla["motivo"]})
+                continue
+            ajuste = next((r for r in cur["ajustes"] if coincide(r, t, a["nombre"])), None)
             pct = a.get("pct_total")
-            if pct is None and (a.get("pct_directo") is not None or a.get("pct_indirecto") is not None):
+            if ajuste:
+                pct = ajuste["pct_total"]
+                a = dict(a, notas=((a.get("notas") or "") + " | Ajuste de Brújula: " + ajuste["motivo"]).strip(" |"))
+            if pct is None and not ajuste and (a.get("pct_directo") is not None or a.get("pct_indirecto") is not None):
                 pct = (a.get("pct_directo") or 0) + (a.get("pct_indirecto") or 0)
             fuente = a.get("fuente") or {}
             if pct is None or not s.get("n_acciones_total") or not (fuente.get("url") and (s.get("fuente_capital") or {}).get("url")):
@@ -85,7 +107,10 @@ def main():
             if not pr:
                 avisos.append(f"{a.get('nombre')} en {s['empresa']}: sin precio de mercado ({t})")
                 continue
-            nombre = alias.get(a["nombre"], a["nombre"])
+            if pr["fecha"] < (max(v["fecha"] for v in precios.values() if v)[:8] + "01"):  # precio de otro mes: la sociedad ya no cotiza o no hay dato reciente
+                avisos.append(f"{a.get('nombre')} en {s['empresa']}: precio no reciente ({pr['fecha']}), no se valora")
+                continue
+            nombre = canonico(a["nombre"])
             valor = pct / 100 * s["n_acciones_total"] * pr["precio"] / 1e6
             ysh = pr.get("acciones_yahoo")
             if ysh and abs(ysh / s["n_acciones_total"] - 1) > 0.1:
@@ -104,11 +129,14 @@ def main():
             if a.get("notas"):
                 p["notas"].append(f"{s['empresa']}: {a['notas']}")
 
-    lista = []
+    lista, bajo_umbral = [], 0
     for p in personas.values():
         p["participaciones"].sort(key=lambda x: -x["valor_meur"])
         p["total_meur"] = round(sum(x["valor_meur"] for x in p["participaciones"]), 1)
         p["n_sociedades"] = len(p["participaciones"])
+        if p["total_meur"] < MIN_MEUR:
+            bajo_umbral += 1  # solo se cuenta: no se publica el nombre de quien está por debajo del umbral de interés público
+            continue
         lista.append(p)
     lista.sort(key=lambda x: -x["total_meur"])
     for i, p in enumerate(lista, 1):
@@ -118,13 +146,21 @@ def main():
     # vínculos con no cotizadas (informativo, sin valoración de mercado)
     emp = J(RAIZ / "brujula/data/empresas.json", {"empresas": []})["empresas"]
     por_nombre = {e["nombre"].lower(): e for e in emp}
-    nocot = []
+    nocot, nc_omitidas = [], []
+    cfg_nc = cur.get("no_cotizadas", {})
     for e in no_cot:
+        if e["empresa"] in cfg_nc.get("no_publicar", {}):
+            nc_omitidas.append({"empresa": e["empresa"], "motivo": cfg_nc["no_publicar"][e["empresa"]]})
+            continue
+        if e["empresa"] in cfg_nc.get("sin_valor_contable", []):
+            e = dict(e, valor_contable=None)
+        if e["empresa"] in cfg_nc.get("titulares", {}):
+            e = dict(e, titulares=[dict(t, fuente=(e.get("titulares") or [{}])[0].get("fuente")) for t in cfg_nc["titulares"][e["empresa"]]])
         ref = por_nombre.get(str(e.get("empresa", "")).lower())
         nocot.append({**e, "facturacion_meur": ref["facturacion_meur"] if ref else None, "ejercicio": ref.get("ejercicio") if ref else None,
                       "ficha_empresa": f"/brujula/fichas/gran-empresa/{ref['slug']}/" if ref else None})
         for t in e.get("titulares", []) or []:
-            nombre = alias.get(t["nombre"], t["nombre"])
+            nombre = canonico(t["nombre"])
             if slug(nombre) in personas:
                 personas[slug(nombre)].setdefault("no_cotizadas", []).append({"empresa": e["empresa"], "pct_total": t.get("pct_total"), "vehiculo": t.get("vehiculo"), "fuente": t.get("fuente")})
 
@@ -140,7 +176,13 @@ def main():
         "total_meur": round(sum(p["total_meur"] for p in top), 1),
         "ranking": top,
         "no_cotizadas": nocot,
-        "avisos": avisos,
+        "no_cotizadas_omitidas": nc_omitidas,
+        "criterios_curacion": cur.get("criterios", []),
+        # Transparencia sin señalar a personas concretas: se publica cuántas participaciones se descartaron y por qué (los nombres quedan en curacion.json, en el repositorio)
+        "excluidos_por_motivo": [{"motivo": m, "n": n_} for m, n_ in sorted(__import__("collections").Counter(e["motivo"] for e in excluidos).items(), key=lambda kv: -kv[1])],
+        "n_bajo_umbral": bajo_umbral,
+        "umbral_meur": MIN_MEUR,
+        "avisos": [],  # los avisos internos (nombres de personas sin interés público) solo se imprimen por consola
     }
     for p in top:
         p["no_cotizadas"] = p.get("no_cotizadas", [])

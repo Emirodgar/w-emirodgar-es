@@ -1,0 +1,272 @@
+[
+ {
+  "empresa": "Mercadona",
+  "razon_social": "Mercadona, S.A.",
+  "titulares": [
+   {
+    "nombre": "Juan Roig Alfonso y Hortensia Herrero Chacón",
+    "tipo": "familia",
+    "vehiculo": "Participación directa de los accionistas (no consta vehículo)",
+    "pct_total": null,
+    "fecha_dato": "2026-03-01",
+    "fuente": {
+     "url": "https://www.miciudadreal.es/wp-content/uploads/2026/03/memoria-anual-2025_compressed.pdf",
+     "documento": "Mercadona, Memoria Anual 2025 (copia alojada en miciudadreal.es; URL propia de Mercadona no localizada), cronología 'Trayectoria de Mercadona 1977-2025'",
+     "pagina": "pág. 111 del PDF (110 impresa)"
+    },
+    "notas": "La memoria dice: '1990 Juan Roig y Hortensia Herrero pasan a tener la mayoría del capital'. No da porcentaje; pct_total=null. La fecha_dato es aproximada (publicación de la memoria 2025, marzo 2026), no una fecha de registro accionarial."
+   },
+   {
+    "nombre": "Familia Gómez (Rafael Gómez Gómez y familia)",
+    "tipo": "familia",
+    "vehiculo": null,
+    "pct_total": null,
+    "fecha_dato": "2026-03-01",
+    "fuente": {
+     "url": "https://www.miciudadreal.es/wp-content/uploads/2026/03/memoria-anual-2025_compressed.pdf",
+     "documento": "Mercadona, Memoria Anual 2025",
+     "pagina": "pág. 91 del PDF"
+    },
+    "notas": "La memoria cita a 'la familia Gómez, accionista de Mercadona'. Rafael Gómez figura como vocal del Consejo (pág. 95 PDF). Sin porcentaje. Otros miembros del Consejo con apellido Roig (Carolina, Amparo, Hortensia, Juana, Fernando) constan como consejeros, no como accionistas con %."
+   }
+  ],
+  "valor_contable": {
+   "patrimonio_neto_meur": 10825.864,
+   "ejercicio": "2025",
+   "fuente": {
+    "url": "https://www.miciudadreal.es/wp-content/uploads/2026/03/memoria-anual-2025_compressed.pdf",
+    "documento": "Mercadona, Memoria Anual 2025, 'Balance de situación a 31-12-2025' (patrimonio neto 10.825.864 miles EUR) y gráfico 'Fondos propios 2025: 10.826'",
+    "pagina": "pág. 107 del PDF (balance); pág. 96 (gráfico)"
+   }
+  },
+  "notas_empresa": "Cifra de patrimonio neto CONSOLIDADA Mercadona + Irmádona, 'calculada exclusivamente para esta Memoria' (no son cuentas depositadas en el Registro Mercantil). Valor contable, no valoración de mercado. No se halló documento primario con los porcentajes de cada accionista (el Registro Mercantil no es accesible gratis); no se usó Wikipedia (cita 50/30/9/7 sin fuente)."
+ },
+ {
+  "empresa": "Pontegadea Inversiones",
+  "razon_social": "Pontegadea Inversiones, S.L.",
+  "titulares": [
+   {
+    "nombre": "Amancio Ortega Gaona",
+    "tipo": "persona",
+    "vehiculo": "Pontegadea Inversiones, S.L. (50,010% de Inditex) y Partler Participaciones, S.L.U. (9,284% de Inditex)",
+    "pct_total": null,
+    "fecha_dato": "2026-07-02",
+    "fuente": {
+     "url": "https://www.inditex.com/itxcomweb/es/en/investors/corporate-governance/shareholder-structure",
+     "documento": "Inditex, web corporativa: Shareholder structure (participaciones significativas)",
+     "pagina": "web, sin paginación"
+    },
+    "notas": "Inditex lista a Amancio Ortega Gaona como titular indirecto (sin participación directa) de Pontegadea Inversiones 50,010% y Partler 9,284% (total 59,294% de Inditex). La tabla no tiene fecha propia; la única fecha visible en la página (autocartera) es 2026-07-02, usada solo como referencia. El % de Ortega en la propia Pontegadea Inversiones S.L. no consta en documento primario accesible (sus cuentas no son públicas gratis): pct_total=null."
+   }
+  ],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "Patrimonio neto de Pontegadea no verificado: solo hay cifras de prensa (Forbes España, Bolsamanía, 2025) y no se usan. Las cuentas están en el Registro Mercantil de pago. Sandra Ortega (5,05% de Inditex, sin voto según prensa) no es titular de Pontegadea según lo verificado."
+ },
+ {
+  "empresa": "Mango",
+  "razon_social": "Mango MNG, S.A. (antes Punto Fa, S.L.); matriz: Mango-MNG Holding, S.A.U.",
+  "titulares": [
+   {
+    "nombre": "Familia Andic (herederos de Isak Andic, a través de Punta NA Holding, S.A.)",
+    "tipo": "familia",
+    "vehiculo": "Punta NA Holding, S.A. > Mango-MNG Holding, S.A.U. (95,00% directo de Mango MNG, S.A.)",
+    "pct_total": 95.0,
+    "fecha_dato": "2025-12-30",
+    "fuente": {
+     "url": "https://media.mango.com/is/content/punto/mfg-cuentas-anuales-25-EN",
+     "documento": "Cuentas anuales consolidadas 2025 de Mango MNG, S.A., nota 1 (Punta NA Holding, S.A. como matriz última) y nota 15 (95,00% de Mango-MNG Holding S.A.U.)",
+     "pagina": "págs. 16 y 47 del PDF"
+    },
+    "notas": "Las cuentas no nombran a las personas físicas detrás de Punta NA Holding; el 95% es la participación de Mango-MNG Holding (S.A.U. = socio único, matriz última Punta NA). La atribución a los hijos de Isak Andic (Jonathan, Judith y Sarah) procede de prensa (Fashion United, 2026-04-28) y no se ha verificado en documento primario."
+   },
+   {
+    "nombre": "Toni Ruiz (CEO y presidente del Consejo)",
+    "tipo": "persona",
+    "vehiculo": "Ionian Investments, S.L.U.",
+    "pct_total": 5.0,
+    "fecha_dato": "2025-12-30",
+    "fuente": {
+     "url": "https://media.mango.com/is/content/punto/mfg-cuentas-anuales-25-EN",
+     "documento": "Cuentas anuales consolidadas 2025, nota 15: el 5% restante pertenece a 'uno de los miembros del Consejo'",
+     "pagina": "pág. 47 del PDF"
+    },
+    "notas": "Las cuentas dicen que el 5% restante es de un consejero sin nombrarlo; la memoria anual (https://media.mango.com/is/content/punto/mfg-memoria-anual-MNG-25-EN, pág. 95 del PDF) vincula a Toni Ruiz con Ionian Investments, S.L.U. La identificación del titular del 5% con Ruiz/Ionian es por prensa (Fashion United) y es coherente, pero no está en la misma frase del documento."
+   }
+  ],
+  "valor_contable": {
+   "patrimonio_neto_meur": 684.856,
+   "ejercicio": "2025 (cierre 30-12-2025)",
+   "fuente": {
+    "url": "https://media.mango.com/is/content/punto/mfg-cuentas-anuales-25-EN",
+    "documento": "Cuentas anuales consolidadas 2025 de Mango MNG, S.A., balance consolidado (patrimonio neto 709.716 miles antes de ajustes por valoración; total 684.856 miles)",
+    "pagina": "pág. 11 del PDF"
+   }
+  },
+  "notas_empresa": "Patrimonio neto consolidado total (tras ajustes de valor de -24.860 miles). Mango-MNG Holding S.A.U. no publica cuentas propias accesibles. Solo datos de titularidad profesional."
+ },
+ {
+  "empresa": "Grupo Antolin",
+  "razon_social": "Grupo Antolin-Irausa, S.A.U.",
+  "titulares": [
+   {
+    "nombre": "Familia Antolín (dos ramas, 50% cada una, vía Avot Inversiones, S.L.)",
+    "tipo": "familia",
+    "vehiculo": "Avot Inversiones, S.L. > Grupo Antolin HoldCo S.A. (67,4%) y Castilfalé Gestión S.A.U. (32,6%, vía G.A. HoldCo S.A. y Compañía S.R.C.)",
+    "pct_total": 100.0,
+    "fecha_dato": "2017-04-01",
+    "fuente": {
+     "url": "https://oblible.com/Prospectus/www.oblible.com__XS1598243142.pdf",
+     "documento": "Offering Memorandum, 400 M EUR 3,25% Senior Secured Notes due 2024 de Grupo Antolín-Irausa, S.A., sección 'Shareholders and Certain Transactions'",
+     "pagina": "pág. 146 del PDF (130 impresa); también pág. 27"
+    },
+    "notas": "DATO ANTIGUO (abril 2017), de un folleto de emisión de bonos. Dice que la familia tiene el 100% desde dic-2013 y que Avot Inversiones es 100% de la familia, con dos ramas al 50%. La forma actual 'S.A.U.' (socio único) es coherente con 100% en un solo socio, pero no se halló documento reciente que lo confirme ni nombre las personas."
+   }
+  ],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "No se accedió al informe integrado 2025 (hospedado en sustainabilityreports.com, bloqueado) ni a las cuentas depositadas. Patrimonio neto no verificado; no se usa prensa. Bonos recientes: 250 M EUR 10,375% 2030 (2024)."
+ },
+ {
+  "empresa": "Cosentino",
+  "razon_social": "Cosentino Group, S.A. (no verificado)",
+  "titulares": [],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "No se halló documento primario accesible sobre el accionariado (el EINF 2023 de static.cosentino.com devolvió 404; cuentas solo de pago en Registro Mercantil). Un reportaje de Forbes España (tercero, sin fecha clara) habla de un reparto entre los hermanos Martínez-Cosentino Justo (40/40/20); NO se incorpora por no ser fuente primaria. Titulares y patrimonio neto: null."
+ },
+ {
+  "empresa": "Grupo Barceló",
+  "razon_social": "Barceló Corporación Empresarial, S.A.",
+  "titulares": [],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "Solo confirmado (prensa y informe público país por país en barcelogrupo.com) que Barceló Corporación Empresarial, S.A. es la matriz última del grupo y que lo copresiden Simón Barceló Tous y Simón Pedro Barceló Vadell. No se pudo abrir la memoria anual (PDF >10 MB) ni los documentos base informativos del MARF (devuelven HTML). Porcentajes de la familia y patrimonio neto: null."
+ },
+ {
+  "empresa": "Riu Hotels",
+  "razon_social": "Riu Hotels, S.A. (absorbe a Hotel San Francisco, S.A.)",
+  "titulares": [
+   {
+    "nombre": "Familia Riu",
+    "tipo": "familia",
+    "vehiculo": "Participación directa de la familia (consejo formado por la 4ª generación)",
+    "pct_total": 100.0,
+    "fecha_dato": "2025-04-10",
+    "fuente": {
+     "url": "https://www.riu.com/es/news/fusion-grupo-riu",
+     "documento": "Nota de prensa de RIU: 'El Grupo RIU simplifica su estructura fusionando dos de sus sociedades principales' (10-04-2025)",
+     "pagina": "web, sin paginación"
+    },
+    "notas": "Según la nota, TUI tenía el 49% de Riu Hotels S.A. y vendió en 2021; desde entonces Riu Hotels y Hotel San Francisco son 100% de la familia Riu. La nota de TUI (2021-05-27, tuigroup.com) describe la operación como compra del 49% de TUI en 19 propiedades hoteleras y dice que TUI conserva el 50% de RIUSA II (gestora); hay matiz de redacción entre ambas. No se nombran personas con %."
+   }
+  ],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "Dato de la propia empresa, no de cuentas depositadas. Activos fijos de la sociedad resultante de la fusión: 4.139 M EUR (nota RIU), no es patrimonio neto. RIUSA II (gestora) es 50/50 familia Riu y TUI. Patrimonio neto: null (cuentas no accesibles)."
+ },
+ {
+  "empresa": "Grupo Planeta",
+  "razon_social": "Grupo Planeta (sociedad matriz no verificada)",
+  "titulares": [
+   {
+    "nombre": "Familias accionistas de Grupo Planeta (familia Lara y otras)",
+    "tipo": "familia",
+    "vehiculo": null,
+    "pct_total": null,
+    "fecha_dato": "2015-02-13",
+    "fuente": {
+     "url": "http://planeta.es/sites/default/files/notasdeprensa/150213grupoplanetanota_0.pdf",
+     "documento": "Nota de prensa de Grupo Planeta 'Los accionistas de Grupo Planeta nombran Presidente a José Creuheras' (13-02-2015)",
+     "pagina": "pág. 1"
+    },
+    "notas": "Solo consta que es 'una multinacional de propiedad íntegramente familiar'. Sin porcentajes ni nombres de accionistas. Prensa (Ara) habla de tres ramas al 33% y de la venta del tercio Lara García; no verificado en fuente primaria y no incluido."
+   }
+  ],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "Dato de 2015 y muy genérico. Cuentas no accesibles. Patrimonio neto: null."
+ },
+ {
+  "empresa": "Hijos de Rivera (Estrella Galicia)",
+  "razon_social": "Hijos de Rivera, S.A.U. / Corporación Hijos de Rivera",
+  "titulares": [],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "No se halló documento primario con accionariado ni patrimonio neto (la memoria de impacto positivo 2024 y la página de historia dieron 404 en las URL probadas). Solo prensa (El Español) indica que los socios son descendientes de la familia Rivera, sin %; Ignacio Rivera es presidente ejecutivo. Un anuncio del BORME de 2017 muestra estructura holding (Corporación Hijos de Rivera). Titulares: null."
+ },
+ {
+  "empresa": "Grupo Social ONCE",
+  "razon_social": "ONCE (corporación de derecho público) / Fundación ONCE / Grupo Ilunion, S.L.",
+  "titulares": [],
+  "valor_contable": {
+   "patrimonio_neto_meur": null,
+   "ejercicio": null,
+   "fuente": null
+  },
+  "notas_empresa": "No consta controlante persona física ni familia: la web oficial presenta el Grupo Social ONCE como la suma de ONCE, Fundación ONCE e Ilunion (https://www.once.es/conocenos/grupo-social-once). La página no detalla quién controla cada entidad; que ONCE/Fundación ONCE sean socios de Grupo Ilunion S.L. no se verificó en documento. Patrimonio neto no extraído."
+ },
+ {
+  "empresa": "El Corte Inglés",
+  "razon_social": "El Corte Inglés, S.A.",
+  "titulares": [
+   {
+    "nombre": "Fundación Ramón Areces",
+    "tipo": "persona",
+    "vehiculo": "Fundación (no es persona física ni familia)",
+    "pct_total": 40.04,
+    "fecha_dato": "2023-02-28",
+    "fuente": {
+     "url": "https://dam.elcorteingles.es/espacios/web-corporativa/doc-portal-2026-07-29-cuentas-anuales-2025-es.pdf",
+     "documento": "Informe financiero consolidado El Corte Inglés (40,040% a 28-02-2023 según extracto de búsqueda; documento no abierto: HTTP 403)",
+     "pagina": "pág. no verificada"
+    },
+    "notas": "NO VERIFICADO DIRECTAMENTE: acceso 403 a dam.elcorteingles.es y elcorteingles.es. Prensa (Modaes) indica 40,04% tras la operación Mutua. Se anota por ser fundación, no persona ni familia."
+   },
+   {
+    "nombre": "Cartera de Valores IASA (hermanas Álvarez; Marta Álvarez como mayor accionista individual vía IASA según la empresa)",
+    "tipo": "familia",
+    "vehiculo": "Cartera de Valores IASA, S.L.",
+    "pct_total": 18.401,
+    "fecha_dato": "2023-02-28",
+    "fuente": {
+     "url": "https://dam.elcorteingles.es/espacios/web-corporativa/doc-portal-2026-07-29-cuentas-anuales-2025-es.pdf",
+     "documento": "Informe financiero consolidado (cifra a 28-02-2023 vista solo en extracto de búsqueda)",
+     "pagina": "pág. no verificada"
+    },
+    "notas": "NO VERIFICADO DIRECTAMENTE. Estructura posterior citada por prensa: Corporación Ceslar 9,64% (familia Areces Galán), Cartera Mancor 8,04% (familia García Peña), Primefin (Sheikh Hamad bin Jassim bin Jaber Al Thani) 11,07% o 5,53% según artículo y fecha, Grupo Mutua 8%. No se incluyen como datos por no haber visto el documento primario."
+   }
+  ],
+  "valor_contable": {
+   "patrimonio_neto_meur": 7381.826,
+   "ejercicio": "2025-26 (cierre 28-02-2026)",
+   "fuente": {
+    "url": "https://dam.elcorteingles.es/espacios/web-corporativa/doc-portal-2026-07-29-cuentas-anuales-2025-es.pdf",
+    "documento": "Grupo consolidado El Corte Inglés, Informe financiero 2025: Total patrimonio neto 7.381.826 miles EUR (anterior 7.168.127); formuladas 26-05-2026",
+    "pagina": "pág. no verificada (cifra leída en extracto de búsqueda; PDF no abierto)"
+   }
+  },
+  "notas_empresa": "Los porcentajes accionariales y el patrimonio neto proceden de extractos de búsqueda que citan documentos de la propia empresa; no pude abrir los PDF (403). Conviene revisarlos manualmente. Hay discrepancias entre artículos sobre Primefin."
+ }
+]

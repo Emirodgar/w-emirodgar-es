@@ -1,0 +1,422 @@
+[
+ {
+  "empresa": "Banco Santander",
+  "ticker": "SAN",
+  "n_acciones_total": 14689319502,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.santander.com/content/dam/santander-com/es/documentos/otra-informacion-relevante/2026/02/hr-2026-02-25-informe-anual-de-gobierno-corporativo-del-ejercicio-2025-es.pdf",
+   "documento": "Informe Anual de Gobierno Corporativo 2025 de Banco Santander (HR 25/02/2026)",
+   "pagina": "PDF p.11 (pag. 277 del informe), apartado 2.1 Capital social"
+  },
+  "accionistas": [
+   {
+    "nombre": "Javier Botín-Sanz de Sautuola y O'Shea",
+    "tipo": "persona",
+    "vehiculo": "Directo 0,04% e indirecto 0,17% (CNMV A.3); el total de 1,286% incluye acciones representadas: las de la Fundación Botín que preside y las sindicadas de otros miembros de la familia (incluidas las de Ana Botín)",
+    "pct_directo": 0.04,
+    "pct_indirecto": 0.17,
+    "pct_total": 1.286,
+    "n_acciones": 188924559,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero (vocal, consejero externo no independiente); presidente de la Fundación Botín y presidente del sindicato del pacto parasocial familiar",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.santander.com/content/dam/santander-com/es/documentos/otra-informacion-relevante/2026/02/hr-2026-02-25-informe-anual-de-gobierno-corporativo-del-ejercicio-2025-es.pdf",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 de Banco Santander (HR 25/02/2026)",
+     "pagina": "PDF p.36 (pag. 302), cuadro de participacion de consejeros y nota E; % directo/indirecto en anexo CNMV A.3, PDF p.169; pacto parasocial PDF p.13 (apartado 2.4)"
+    },
+    "notas": "Verificado: 5.519.047 acciones directas + 25.603.839 indirectas + 157.801.673 acciones representadas = 188.924.559 (1,286% del capital). Los % directo/indirecto (0,04/0,17; suma 0,21%) son los del formato CNMV A.3 y excluyen las representadas, por lo que pct_total (1,286) es el total del informe libre. Por derechos propios no alcanza el 1%; se incluye por el total que declara el propio documento. Pacto parasocial de la familia Botín-Sanz de Sautuola y O'Shea (sindicacion de voto, hasta 2056): 110.326.647 acciones = 0,75% del capital a 31/12/2025. Ana Botín (presidenta ejecutiva): 33.846.611 acciones = 0,230% (2.339.639 directas + 31.506.972 indirectas), inferior al 1%, no incluida como entrada propia (PDF p.36)."
+   }
+  ],
+  "notas_sociedad": "Ningun accionista tiene mas del 3% a titulo individual; BlackRock 6,861% (gestor, por cuenta de terceros) y los custodios no son personas fisicas."
+ },
+ {
+  "empresa": "BBVA",
+  "ticker": "BBVA",
+  "n_acciones_total": 5708968700,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAJt48YxB1%2fsomgDDaJqljUDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 13/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A48265169",
+   "pagina": "p.12 (apartado 3.1 Capital Social)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Participaciones significativas a 31/12/2025: solo BlackRock (7,158%) y Capital Research and Management Company (4,968%) (p.13). Consejeros: ninguno >=1% (Torres Vila 0,03%, Genç 0,02%, Salazar Lomelín 0,05%; total consejo 0,11%, p.14). El informe afirma que no hay persona que ejerza control (p.12)."
+ },
+ {
+  "empresa": "CaixaBank",
+  "ticker": "CABK",
+  "n_acciones_total": 7024520689,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://multimedia.caixabank.es/lacaixa/ondemand/criteria/cuentasanuales2025/pdf/esp/03_Gobierno_Corporativo.pdf",
+   "documento": "CaixaBank, Informe de Gestion Consolidado 2025, capitulo 03 Gobierno Corporativo (contiene el IAGC 2025)",
+   "pagina": "p.10 (Informe de Gestion, 'La propiedad')"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Significativos a 31/12/2025: Fundacion Bancaria la Caixa (via Criteria) 31,269%, FROB (via BFA) 18,082%, BlackRock 4,72% (p.11, A.2). Consejeros: ninguno >=1% (Gortazar 0,007% + 0,005% por instrumentos; total consejo 0,013%, A.3). Sin personas/familias que cumplan. El IAGC se presenta dentro del Informe de Gestion consolidado."
+ },
+ {
+  "empresa": "Banco Sabadell",
+  "ticker": "SAB",
+  "n_acciones_total": 5023677732,
+  "fecha_capital": "2025-08-29",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgF3Ir7oQOkth1DB77K8EAxoDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 20/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A08000143",
+   "pagina": "PDF p.167 (pag. 2/49 del modelo CNMV, A.1) y PDF p.19 (apartado 1.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "David Martínez Guzmán",
+    "tipo": "persona",
+    "vehiculo": "Fintech Europe, S.à r.l. (100% de Fintech Investments Ltd., fondo gestionado por Fintech Advisory Inc., propiedad al 100% de D. David Martínez Guzmán)",
+    "pct_directo": 0.0,
+    "pct_indirecto": 3.86,
+    "pct_total": 3.86,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Fue consejero dominical; presento su renuncia el 24/11/2025 (efectos inmediatos); a 31/12/2025 ya no era consejero",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgF3Ir7oQOkth1DB77K8EAxoDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 20/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A08000143",
+     "pagina": "PDF pp.167-168 (A.2, pags. 2-3/49) y PDF p.19 (apartado 1.2, control de Fintech Europe); renuncia PDF p.11"
+    },
+    "notas": "El propio IAGC (p.19) indica que la participacion de Fintech Europe se considera controlada por D. David Martinez Guzman. N de acciones no consta (solo %). Nacionalidad/residencia: el documento no la indica."
+   }
+  ],
+  "notas_sociedad": "Otros significativos: BlackRock 7,23%, Zurich Insurance Group 4,95% (no personas). Consejeros restantes: ninguno >=1% (Oliu Creus 0,16%; total consejo 0,24%, PDF p.168-169). El campo 'numero de derechos de voto' del modelo CNMV aparece truncado (5.023.677); n_acciones_total tomado de 'acciones' y del texto p.19."
+ },
+ {
+  "empresa": "Bankinter",
+  "ticker": "BKT",
+  "n_acciones_total": 898866154,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgP27lfX5TXDfaAJGp%2bxcR3kDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 20/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A28157360",
+   "pagina": "PDF p.148 (pag. 2/48, A.1; ultima modificacion 30/05/2014)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Fernando Masaveu Herrero",
+    "tipo": "persona",
+    "vehiculo": "Corporacion Masaveu, S.A. (5,00%) y otros accionistas vinculados al Grupo Masaveu (0,32%), cuyos derechos de voto controla",
+    "pct_directo": 0.09,
+    "pct_indirecto": 5.23,
+    "pct_total": 5.32,
+    "n_acciones": 47790465,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero externo dominical; vocal de la Comision Ejecutiva; presidente del Grupo Masaveu y presidente ejecutivo de Corporacion Masaveu, S.A.",
+    "nacionalidad_o_residencia": "Espanola (consta en el IAGC: Nacionalidad: Española)",
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgP27lfX5TXDfaAJGp%2bxcR3kDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 20/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A28157360",
+     "pagina": "PDF pp.148-149 (A.2, pags. 2-3/48); nacionalidad y cargo PDF p.47; detalle de acciones PDF p.18"
+    },
+    "notas": "47.790.465 acciones = 776.330 directas + 47.014.135 indirectas (Corporacion Masaveu 44.959.730 + otros vinculados 2.054.405 + resto). El consejero comunico (04/03/2011) que controla los derechos de voto de las sociedades del Grupo Masaveu, sin cambio de titularidad (PDF p.18)."
+   },
+   {
+    "nombre": "Familia Botín-Sanz de Sautuola y Naveda (Alfonso y Marcelino)",
+    "tipo": "familia",
+    "vehiculo": "Cartival, S.A.",
+    "pct_directo": 23.2,
+    "pct_indirecto": 0.0,
+    "pct_total": 23.2,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Alfonso Botin-Sanz de Sautuola y Naveda: vicepresidente ejecutivo, presidente de la Comision Ejecutiva y presidente/consejero delegado de Cartival; Marcelino Botin-Sanz de Sautuola y Naveda: consejero dominical y consejero delegado de Cartival",
+    "nacionalidad_o_residencia": "Marcelino Botin-Sanz de Sautuola y Naveda: Española (IAGC PDF p.46)",
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgP27lfX5TXDfaAJGp%2bxcR3kDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 20/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A28157360",
+     "pagina": "PDF p.148 (A.2) y PDF pp.18, 46, 56, 155 (vinculo de ambos con Cartival)"
+    },
+    "notas": "ATENCION, vinculo NO explicito: el IAGC no dice textualmente que Cartival sea propiedad de la familia; solo que Alfonso es Presidente/Consejero Delegado de Cartival (p.56) y que Marcelino es 'Consejero Delegado del accionista significativo de Bankinter, CARTIVAL, S.A.' y consejero dominical (pp.46, 155). Los derechos de voto de Cartival estan 'representados en el Consejo' (p.18). Titulares finales de Cartival: null (no verificados). A titulo personal Alfonso 0,02% y Marcelino 0,03% (p.18). La condicion de familia se infiere de apellidos y cargos; no esta declarada."
+   }
+  ],
+  "notas_sociedad": "Otros significativos (no personas): BlackRock 5,91%, FMR/Fidelity 3,78%, Lazard 3,03%, Fidelity Intl 1,96%. Consejeros restantes <1% (Dancausa 0,18%)."
+ },
+ {
+  "empresa": "Unicaja",
+  "ticker": "UNI",
+  "n_acciones_total": 2571434468,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAx2NnavO7Egbv5MTC32PVEDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 26/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A93139053",
+   "pagina": "PDF p.168 (pag. 2/52, A.1; ultima modificacion 11/10/2024)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Tomás Olivo López",
+    "tipo": "persona",
+    "vehiculo": "Desarrollos La Coronela, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 9.39,
+    "pct_total": 9.39,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Accionista significativo con consejero dominical propuesto por Desarrollos La Coronela (D. Cesar Bedoya Merino); el no figura como consejero",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAx2NnavO7Egbv5MTC32PVEDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 26/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A93139053",
+     "pagina": "PDF pp.168-169 (A.2 y participacion indirecta) y PDF pp.9, 25"
+    },
+    "notas": "Participacion actualizada a 31/12/2025 segun el registro nominativo de la entidad (PDF p.9). N de acciones no consta. El IAGC no indica nacionalidad/residencia."
+   },
+   {
+    "nombre": "Grupo familiar vinculado a Indumenta Pueri, S.L. (Global Portfolio Investments, S.L.)",
+    "tipo": "familia",
+    "vehiculo": "Indumenta Pueri, S.L. (8,85%) a traves de Global Portfolio Investments, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 8.85,
+    "pct_total": 8.85,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero dominical a propuesta de Global Portfolio Investments, S.L.: D. Rafael Dominguez de la Maza (administrador unico de Global Portfolio Investments y consejero delegado de Indumenta Pueri)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAx2NnavO7Egbv5MTC32PVEDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 26/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A93139053",
+     "pagina": "PDF pp.168-169 (A.2) y PDF pp.10, 27, 178"
+    },
+    "notas": "ATENCION: el IAGC habla de 'sociedades del grupo familiar' (p.27) pero no nombra la familia ni a las personas fisicas titulares finales. Personas fisicas propietarias: null (no verificadas). Incluida por ser vehiculo familiar segun el texto; identificacion del titular persona/familia incompleta."
+   }
+  ],
+  "notas_sociedad": "No personas: Fundacion Bancaria Unicaja 31,22%, Santa Lucia Cia de Seguros 9,56%, Fundacion Bancaria Caja de Ahorros de Asturias 6,89%. Consejeros: todos 0,00% (total 0,01%)."
+ },
+ {
+  "empresa": "Mapfre",
+  "ticker": "MAP",
+  "n_acciones_total": 3079553273,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgDFzWmf4P48pQ8ZWMhm5de0DAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 12/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A08055741",
+   "pagina": "PDF p.200 (pag. 2/50, A.1; ultima modificacion 01/07/2011)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Unico significativo: Fundacion MAPFRE 69,69% via Cartera MAPFRE, S.L.U. (fundacion, no persona/familia). Consejeros: ninguno >=1% (Huertas Mejias 0,02%; total consejo 0,04%; PDF pp.201-202)."
+ },
+ {
+  "empresa": "Grupo Catalana Occidente",
+  "ticker": "GCO",
+  "n_acciones_total": 120000000,
+  "fecha_capital": "2024-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09itxZu25WNdFwa3CD9f5rmMDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 27/02/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-08168064",
+   "pagina": "PDF p.2 (pag. 2/72, A.1; ultima modificacion 25/05/2006)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Familia Serra (grupo de control: CO Sociedad de Gestión y Participación, S.A.)",
+    "tipo": "familia",
+    "vehiculo": "CO Sociedad de Gestion y Participacion, S.A. (via INOC, S.A. 36,94% y La Prevision 96, S.A. 25,09%)",
+    "pct_directo": 0.01,
+    "pct_indirecto": 62.03,
+    "pct_total": 62.04,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": "José María Serra Farré: presidente ejecutivo de INOC, S.A. y consejero de GCO; Jorge Enrich Serra, Hugo Serra Calderón y Daniel Halpern Serra: consejeros delegados mancomunados de CO Sociedad",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09itxZu25WNdFwa3CD9f5rmMDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 27/02/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-08168064",
+     "pagina": "PDF pp.2 y 5 (A.2 y A.6, pags. 2 y 5/72)"
+    },
+    "notas": "ULTIMO DATO DISPONIBLE: IAGC ejercicio 2024 (registrado 27/02/2025), dato a 31/12/2024. GCO dejo de cotizar en enero de 2026 (segun el solicitante) y no consta IAGC 2025 en el listado de la CNMV. ATENCION, vinculo NO explicito: el IAGC no declara que CO Sociedad sea la 'familia Serra'; la relacion con personas se desprende de los cargos del apartado A.6. Directo 0,01% e indirecto 62,03%. N de acciones no consta. Titulares finales: null."
+   },
+   {
+    "nombre": "María Assumpta Soler Serra",
+    "tipo": "persona",
+    "vehiculo": null,
+    "pct_directo": 2.1,
+    "pct_indirecto": 0.0,
+    "pct_total": 2.1,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": "Consejera dominical, nombrada a propuesta de INOC, S.A. (el IAGC aclara que no tiene vinculacion con ese accionista)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09itxZu25WNdFwa3CD9f5rmMDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 27/02/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-08168064",
+     "pagina": "PDF pp.3 y 5 (A.3 y A.6, pags. 3 y 5/72)"
+    },
+    "notas": "Supera el umbral del 1% como consejera. Dato a 31/12/2024 (ultimo disponible). Otros consejeros <1%: Serra Farre 0,47% (0,46 directo + 0,01 indirecto), Serra Calderon 0,10%; total consejo 2,74%."
+   }
+  ],
+  "notas_sociedad": "El cese de cotizacion en enero de 2026 lo indica el solicitante; no verificado con fuente primaria. Se usa el IAGC 2024, el ultimo en CNMV."
+ },
+ {
+  "empresa": "Corporación Financiera Alba",
+  "ticker": "ALB",
+  "n_acciones_total": 60305186,
+  "fecha_capital": "2024-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09p419Bf3svkVMzNbD%2fQUt8UDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 31/03/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28060903",
+   "pagina": "PDF p.2 (pag. 2/74, A.1; ultima modificacion 19/06/2023)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Carlos March Delgado",
+    "tipo": "persona",
+    "vehiculo": "Concepcion de la Lastra Ramos-Paul (0,42%) y Son Daviu, S.L. (0,95%)",
+    "pct_directo": 20.56,
+    "pct_indirecto": 1.37,
+    "pct_total": 21.93,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": "Presidente del consejo y consejero dominical (a 31/12/2024)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09p419Bf3svkVMzNbD%2fQUt8UDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 31/03/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28060903",
+     "pagina": "PDF pp.2-3 (A.2 y participacion indirecta), p.5 (A.4), pp.11-13 (cargos)"
+    },
+    "notas": "IAGC ejercicio 2024 (ultimo disponible). N de acciones no consta. La web de Alba (titular de un comunicado en su portada) indica que Juan March de la Lastra le sustituyo en la presidencia; no verificado en documento primario. Relaciones familiares declaradas en A.4 (p.5): Juan, Carlos y Gloria March Delgado son hermanos; Juan March Delgado es padre de Catalina y Juan March Juan."
+   },
+   {
+    "nombre": "Juan March Delgado",
+    "tipo": "persona",
+    "vehiculo": "Surisla, S.A. (0,77%), M.B. de Inversiones, S.A. (6,29%), Fundacion Juan March (0,63%), Fundacion Instituto Juan March de Estudios e Investigaciones (1,54%)",
+    "pct_directo": 13.12,
+    "pct_indirecto": 9.23,
+    "pct_total": 22.35,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09p419Bf3svkVMzNbD%2fQUt8UDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 31/03/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28060903",
+     "pagina": "PDF pp.2-3 (A.2 y participacion indirecta), p.5 (A.4), pp.11-13 (cargos)"
+    },
+    "notas": "IAGC ejercicio 2024 (ultimo disponible). N de acciones no consta. Su indirecto incluye 2,17% de dos fundaciones cuyo patronato preside (p.2). Relaciones familiares declaradas en A.4 (p.5): Juan, Carlos y Gloria March Delgado son hermanos; Juan March Delgado es padre de Catalina y Juan March Juan."
+   },
+   {
+    "nombre": "Gloria March Delgado",
+    "tipo": "persona",
+    "vehiculo": "Agropecuaria El Aguila, S.A. (0,005%, redondeado a 0,01 en el sistema)",
+    "pct_directo": 3.71,
+    "pct_indirecto": 0.01,
+    "pct_total": 3.72,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09p419Bf3svkVMzNbD%2fQUt8UDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 31/03/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28060903",
+     "pagina": "PDF pp.2-3 (A.2 y participacion indirecta), p.5 (A.4), pp.11-13 (cargos)"
+    },
+    "notas": "IAGC ejercicio 2024 (ultimo disponible). N de acciones no consta. Relaciones familiares declaradas en A.4 (p.5): Juan, Carlos y Gloria March Delgado son hermanos; Juan March Delgado es padre de Catalina y Juan March Juan."
+   },
+   {
+    "nombre": "Catalina March Juan",
+    "tipo": "persona",
+    "vehiculo": null,
+    "pct_directo": 4.64,
+    "pct_indirecto": 0.0,
+    "pct_total": 4.64,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09p419Bf3svkVMzNbD%2fQUt8UDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 31/03/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28060903",
+     "pagina": "PDF pp.2-3 (A.2 y participacion indirecta), p.5 (A.4), pp.11-13 (cargos)"
+    },
+    "notas": "IAGC ejercicio 2024 (ultimo disponible). N de acciones no consta. Edad no consta en el documento; figura como accionista significativa en el IAGC publico (hija de Juan March Delgado, A.4). Comprobar que no es menor antes de publicar. Relaciones familiares declaradas en A.4 (p.5): Juan, Carlos y Gloria March Delgado son hermanos; Juan March Delgado es padre de Catalina y Juan March Juan."
+   },
+   {
+    "nombre": "Juan March Juan",
+    "tipo": "persona",
+    "vehiculo": "Peña Tajada, S.L.",
+    "pct_directo": 3.91,
+    "pct_indirecto": 1.21,
+    "pct_total": 5.12,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": "Consejero dominical y vicepresidente 2o",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09p419Bf3svkVMzNbD%2fQUt8UDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 31/03/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28060903",
+     "pagina": "PDF pp.2-3 (A.2 y participacion indirecta), p.5 (A.4), pp.11-13 (cargos)"
+    },
+    "notas": "IAGC ejercicio 2024 (ultimo disponible). N de acciones no consta. Relaciones familiares declaradas en A.4 (p.5): Juan, Carlos y Gloria March Delgado son hermanos; Juan March Delgado es padre de Catalina y Juan March Juan."
+   },
+   {
+    "nombre": "Juan March de la Lastra",
+    "tipo": "persona",
+    "vehiculo": "Atacampa, S.A.",
+    "pct_directo": 7.64,
+    "pct_indirecto": 1.15,
+    "pct_total": 8.79,
+    "n_acciones": null,
+    "fecha_dato": "2024-12-31",
+    "rol_en_empresa": "Consejero dominical y vicepresidente 1o (a 31/12/2024); representa a Banca March en el consejo; presidente de Banca March",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=wxL%2bRZsDh965xG9u3cJ09p419Bf3svkVMzNbD%2fQUt8UDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2024 (registro CNMV 31/03/2025); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28060903",
+     "pagina": "PDF pp.2-3 (A.2 y participacion indirecta), p.5 (A.4), pp.11-13 (cargos)"
+    },
+    "notas": "IAGC ejercicio 2024 (ultimo disponible). N de acciones no consta. Su 8,79% es a titulo propio; Banca March (15,04%, sociedad) delega en el su representacion. Relaciones familiares declaradas en A.4 (p.5): Juan, Carlos y Gloria March Delgado son hermanos; Juan March Delgado es padre de Catalina y Juan March Juan."
+   }
+  ],
+  "notas_sociedad": "ULTIMO DATO DISPONIBLE: IAGC ejercicio 2024 (registrado 31/03/2025); el listado CNMV no muestra IAGC 2025. La web de Alba publica 'Finalizacion del plazo de aceptacion de la OPA de Exclusion' con fecha 23/04/2025 (solo el titular; oferente, resultado y exclusion no verificados), por lo que la sociedad pudo dejar de cotizar. Banca March, S.A. tiene 15,04% (sociedad; el IAGC no la declara vehiculo de una persona; no incluida). Suma de totales de las 6 personas 66,55%, con posible solape limitado (fundaciones dentro del indirecto de Juan March Delgado). La web de Alba enlaza un anuncio de reduccion de capital de junio de 2026 (no leido): el n de acciones actual puede diferir."
+ },
+ {
+  "empresa": "Merlin Properties",
+  "ticker": "MRL",
+  "n_acciones_total": 563724899,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgKvzVCSCTTpOy5L80hOVhPsDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 26/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A86977790",
+   "pagina": "PDF p.147 (pag. 2/49, A.1; ultima modificacion 24/07/2024)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Significativos: Banco Santander 24,68%, Nortia Capital Investment Holding, S.L. 8,17%, BlackRock 4,63% (PDF p.147). El IAGC no identifica personas fisicas/familia titulares de Nortia (no verificado; no se usa conocimiento externo). Consejeros: ninguno >=1% (Clemente Orrego 0,16%, Ollero Barrera 0,14%; total consejo 0,34%; PDF pp.148-149)."
+ },
+ {
+  "empresa": "Inmobiliaria Colonial",
+  "ticker": "COL",
+  "n_acciones_total": 627344687,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgBYqwREeHEDVN9kb12Rfdz0DAeVNxCRAwLPil3Xzyzk3",
+   "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 26/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28027399",
+   "pagina": "p.2 (A.1, 2/81; ultima modificacion 03/07/2024)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Carlos Fernández González",
+    "tipo": "persona",
+    "vehiculo": "Finaccess Inmobiliaria, S.L. (11,47%) y Finaccess Capital Inversores, S.L. (resto hasta 12,76%; desglose no indicado), controlados via Grupo FarLuca, Grupo Finaccess y Finaccess Capital",
+    "pct_directo": 0.0,
+    "pct_indirecto": 12.76,
+    "pct_total": 12.76,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero dominical; vocal de la Comision Ejecutiva",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgBYqwREeHEDVN9kb12Rfdz0DAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Informe Anual de Gobierno Corporativo ejercicio 2025 (registro CNMV 26/02/2026); listado CNMV: https://www.cnmv.es/portal/Consultas/ee/informaciongobcorp?nif=A-28027399",
+     "pagina": "pp.2-3 (A.2 y detalle indirecto, nota de control), p.38 (Comision Ejecutiva)"
+    },
+    "notas": "El IAGC explica la cadena de control: controla la mayoria de Grupo FarLuca, S.A. de C.V., titular de la mayoria de Grupo Finaccess, que posee el 99,99% de Finaccess Capital, que controla Finaccess Inmobiliaria (57,5%) y Finaccess Capital Inversores (100%). Finaccess Mexico (fondo Latin 10) tiene ademas 0,61% que el documento NO atribuye a el. N de acciones no consta. Nacionalidad/residencia: el documento no la indica."
+   }
+  ],
+  "notas_sociedad": "No personas: Fundacion Bancaria la Caixa 17,32% (via Criteria), Qatar Investment Authority 16,37%, Credit Agricole 3,59%, Alba (Alba Europe) 5,01%. Quaestor Holdings, S.A. 8,07% (p.2): el IAGC no la identifica como vehiculo de persona/familia (solo que su vicepresidente, Manuel Puig Rocha, es consejero dominical en su representacion, p.7 y 5), por lo que no se incluye. Consejeros <1%: Viñolas Serra 0,10%, Brugera Clavero 0,12%."
+ }
+]

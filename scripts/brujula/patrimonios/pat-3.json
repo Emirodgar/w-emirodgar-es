@@ -1,0 +1,810 @@
+[
+ {
+  "empresa": "Industria de Diseño Textil (Inditex)",
+  "ticker": "ITX",
+  "n_acciones_total": 3116652000,
+  "fecha_capital": "2026-01-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgE%2btuWkb44al5HVYLf%2bubLYDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC 2025 (ejercicio cerrado 31/01/2026), registro CNMV 2026036399, 11/03/2026",
+   "pagina": "IAGC p.2/48 (A.1); última modificación 20/07/2000"
+  },
+  "accionistas": [
+   {
+    "nombre": "Amancio Ortega Gaona",
+    "tipo": "persona",
+    "vehiculo": "Pontegadea Inversiones, S.L. (50,01%) y Partler Participaciones, S.L.U. (9,28%)",
+    "pct_directo": 0.0,
+    "pct_indirecto": 59.29,
+    "pct_total": 59.29,
+    "n_acciones": null,
+    "fecha_dato": "2026-01-31",
+    "rol_en_empresa": "Fundador y accionista de control (IAGC); consta como consejero de Pontegadea y Partler en el cuadro de cargos",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgE%2btuWkb44al5HVYLf%2bubLYDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC 2025 (ejercicio cerrado 31/01/2026), registro CNMV 2026036399, 11/03/2026",
+     "pagina": "IAGC p.2/48 (A.1, A.2); p.3/48 (A.3)"
+    },
+    "notas": "La sección de estructura de la propiedad de la memoria indica 59,294%. Pontegadea y Partler ejercen control conjunto según el IAGC."
+   },
+   {
+    "nombre": "Sandra Ortega Mera",
+    "tipo": "persona",
+    "vehiculo": "Rosp Corunna Participaciones Empresariales, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 5.05,
+    "pct_total": 5.05,
+    "n_acciones": null,
+    "fecha_dato": "2026-01-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgE%2btuWkb44al5HVYLf%2bubLYDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC 2025 (ejercicio cerrado 31/01/2026), registro CNMV 2026036399, 11/03/2026",
+     "pagina": "IAGC p.2/48 (A.1, A.2); p.3/48 (A.3)"
+    },
+    "notas": "La memoria indica 5,053%. No figura como consejera en A.3. El IAGC dice que es hija de Amancio Ortega (relación familiar entre titulares significativos)."
+   }
+  ],
+  "notas_sociedad": "Marta Ortega Pérez (presidenta) y Flora Pérez Marcote figuran con 0,00% en A.3; el total de voto representado en el consejo es 59,30%. El ejercicio 2025 cierra el 31/01/2026. n_acciones por accionista no consta en el IAGC."
+ },
+ {
+  "empresa": "Puig Brands",
+  "ticker": "PUIG",
+  "n_acciones_total": 568187026,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://uploads.puig.com/uploads/PUIG_BRANDS_Annual_Corporate_Governance_Report_2025_eng_afaa6e67af.pdf",
+   "documento": "Annual Corporate Governance Report 2025 (EN), ejercicio 31/12/2025",
+   "pagina": "PDF p.10 (A.1): 393.367.348 acc. Clase A (5 votos) + 174.819.678 Clase B (1 voto) = 2.141.656.418 derechos de voto"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Único accionista significativo: Exea Quorum, S.L. (antes Exea Empresarial) con 93,21% de derechos de voto a través de Exea Inversión Empresarial, S.L. (antes Puig, S.L.) (PDF p.14). El IAGC no identifica personas físicas ni familia titulares de Exea Quorum, por lo que no se incluye; estructura familiar SIN VERIFICAR en fuente primaria consultada (habría que mirar folleto de la OPV 2024 o notificaciones CNMV). Los 93,21% son de voto (acciones clase A con 5 votos); el % de capital es menor. Consejeros con acciones, todos <1% (PDF p.16): Marc Puig Guasch 0,159% directo; Manuel Puig Rocha 0,028% indirecto vía Lyskamm 1861, S.L.; resto <=0,004%; total consejo 0,206%. Josep Oliu Creus es presidente de Exea Quorum según el IAGC."
+ },
+ {
+  "empresa": "Distribuidora Internacional de Alimentación (DIA)",
+  "ticker": "DIA",
+  "n_acciones_total": 58058898,
+  "fecha_capital": "2025-09-10",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgL%2fvU1Z%2bjOTLev0G0tEn4loDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC 2025 (ejercicio 31/12/2025), registro CNMV 2026029699",
+   "pagina": "IAGC p.2/72 (A.1); capital 290.294.490 EUR, nominal 5 EUR tras contrasplit"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Único accionista significativo: LetterOne Investment Holdings, S.A. 77,71% indirecto vía L1R Invest1 Holdings S.a r.l. (45.118.954 acciones) (IAGC p.2-4/72). El IAGC no identifica personas físicas propietarias de LetterOne; no se infiere de memoria ni de prensa. Consejeros con participación simbólica: José Wahnon Levy 0,0103%, Gloria Hernández García 0,0083%, Sergio Antonio Ferreira Dias 0,0119%, Luisa Deplazes de Andrade Delgado 0,0126%; total consejo 0,0432%."
+ },
+ {
+  "empresa": "Ebro Foods",
+  "ticker": "EBRO",
+  "n_acciones_total": 153865392,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.ebrofoods.es/wp-content/uploads/informe_anual/informeanual2025/pdf/4-1-0-informe-anual-de-gobierno-corporativo-en.pdf",
+   "documento": "Ebro Foods IAGC 2025 (EN), ejercicio 31/12/2025",
+   "pagina": "IAGC p.2/83 (A.1); última modificación 27/02/2002"
+  },
+  "accionistas": [
+   {
+    "nombre": "José Ignacio Comenge Sánchez-Real",
+    "tipo": "persona",
+    "vehiculo": "Mendibea 2002, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 5.64,
+    "pct_total": 5.64,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero dominical",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.ebrofoods.es/wp-content/uploads/informe_anual/informeanual2025/pdf/4-1-0-informe-anual-de-gobierno-corporativo-en.pdf",
+     "documento": "Ebro Foods IAGC 2025 (EN), ejercicio 31/12/2025",
+     "pagina": "IAGC p.2-3/83 (A.2) y p.8/83 (A.6)"
+    },
+    "notas": "Mendibea 2002 es titular directo del 5,64%; el IAGC dice que Comenge tiene un 73% indirecto de Mendibea."
+   },
+   {
+    "nombre": "Hernández Callejas (Antonio y Félix Hernández Callejas)",
+    "tipo": "familia",
+    "vehiculo": "Hercalianz Investing Group, S.L.",
+    "pct_directo": 10.0,
+    "pct_indirecto": 0.0,
+    "pct_total": 10.0,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Félix Hernández Callejas: consejero nominado por Hercalianz; Antonio Hernández Callejas: consejero",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.ebrofoods.es/wp-content/uploads/informe_anual/informeanual2025/pdf/4-1-0-informe-anual-de-gobierno-corporativo-en.pdf",
+     "documento": "Ebro Foods IAGC 2025 (EN), ejercicio 31/12/2025",
+     "pagina": "IAGC p.2/83 (A.2) y p.7/83 (A.6)"
+    },
+    "notas": "El 10,00% es de Hercalianz (directo). El IAGC dice que Antonio y Félix tienen cada uno 28,67% directo de Hercalianz (57,34% entre ambos); el resto del capital y el parentesco no constan. A título personal tienen 0,00% en Ebro. Etiqueta de familia inferida por apellido, no declarada."
+   },
+   {
+    "nombre": "Blanca Hernández Rodríguez (Grupo Tradifín)",
+    "tipo": "persona",
+    "vehiculo": "Grupo Tradifín, S.L.",
+    "pct_directo": 8.59,
+    "pct_indirecto": 0.0,
+    "pct_total": 8.59,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejera dominical; consejera delegada de Grupo Tradifín",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.ebrofoods.es/wp-content/uploads/informe_anual/informeanual2025/pdf/4-1-0-informe-anual-de-gobierno-corporativo-en.pdf",
+     "documento": "Ebro Foods IAGC 2025 (EN), ejercicio 31/12/2025",
+     "pagina": "IAGC p.2/83 (A.2) y p.7/83 (A.6)"
+    },
+    "notas": "Posee 33,33% directo de Grupo Tradifín (no control mayoritario declarado); el 8,59% es de la sociedad. El resto de socios no consta. Incluida como vehículo parcialmente personal; filtrar si se exige control."
+   }
+  ],
+  "notas_sociedad": "Excluidos por no ser personas: Corporación Financiera Alba (14,52%), Sociedad Anónima Damm / Corporación Económica Delta (11,73%), SEPI / Alimentos y Aceites (10,36%), Artemis (3,66%). Empresas Comerciales e Industriales Valencianas, S.L. (7,89%): el IAGC solo dice que Javier Gómez-Trenor Vergés tiene 12,49% indirecto vía Inversiones Caspatró, sin identificar controlador; no incluida. Demetrio Carceller Arce 0,14% y María Carceller Arce 0,05% (<1%). Total voto de consejeros 5,83%."
+ },
+ {
+  "empresa": "Viscofan",
+  "ticker": "VIS",
+  "n_acciones_total": 46500000,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgO5m%2fdrnQfwiG1%2f6K6T6uXIDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC 2025 (ejercicio 31/12/2025), registro CNMV 2026030302, 26/02/2026",
+   "pagina": "IAGC p.2/90 (A.1); última modificación 25/01/2019"
+  },
+  "accionistas": [
+   {
+    "nombre": "Santiago Domecq Bohórquez",
+    "tipo": "persona",
+    "vehiculo": "Angustias y Sol, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 5.03,
+    "pct_total": 5.03,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero dominical (representa a Angustias y Sol); vocal de la Comisión de Nombramientos, Retribuciones y Sostenibilidad",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgO5m%2fdrnQfwiG1%2f6K6T6uXIDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "Viscofan IAGC 2025",
+     "pagina": "IAGC p.2-3/90 (A.2), p.5/90 (A.6), p.13/90 (perfil)"
+    },
+    "notas": "El IAGC indica que ostenta el 100% del capital de Angustias y Sol, S.L. (administrador único)."
+   }
+  ],
+  "notas_sociedad": "Excluida Corporación Financiera Alba (14,25%) por ser sociedad cotizada. Ningún otro consejero llega a 1% (mayor: José Domingo de Ampuero 0,20%). Total voto consejeros 5,46%. CIF CNMV de Viscofan: A-31065501."
+ },
+ {
+  "empresa": "Vidrala",
+  "ticker": "VID",
+  "n_acciones_total": 35206258,
+  "fecha_capital": "2025-10-23",
+  "fuente_capital": {
+   "url": "https://www.vidrala.com/default/documentos/2299_es-informe_anual_de_gobierno_corporativo.pdf",
+   "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), Vidrala S.A., ejercicio 31/12/2025",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Carlos Delclaux Zulueta",
+    "tipo": "persona",
+    "vehiculo": "Mugarburu, S.L. (7,44%) y Azpilu, S.L. (0,38%)",
+    "pct_directo": 0.0,
+    "pct_indirecto": 7.82,
+    "pct_total": 7.82,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente del Consejo de Administracion (consejero desde 1992; presidente desde 2002 segun perfil del IAGC)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.vidrala.com/default/documentos/2299_es-informe_anual_de_gobierno_corporativo.pdf",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), Vidrala S.A., ejercicio 31/12/2025",
+     "pagina": "2-3 (A.2 y detalle participacion indirecta); cargo en C.1.2 y perfil de consejeros"
+    },
+    "notas": "El IAGC indica que es administrador solidario de Azpilu, S.L. (A.6). Mugarburu, S.L. figura en A.6 con administrador solidario Inigo Errandonea Delclaux (consejero); A.2 la atribuye a Carlos Delclaux Zulueta como titular indirecto."
+   },
+   {
+    "nombre": "Victor Manuel de Noronha Santos Gallo (familia Noronha Gallo)",
+    "tipo": "familia",
+    "vehiculo": "Noronha Gallo S.a r.l.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 3.78,
+    "pct_total": 3.78,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Sin cargo propio; la consejera dominical Rita Maria de Noronha e Mello Santos Gallo (administradora del holding familiar Noronha Gallo S.a r.l., segun el perfil del IAGC) le representa en el consejo",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.vidrala.com/default/documentos/2299_es-informe_anual_de_gobierno_corporativo.pdf",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), Vidrala S.A., ejercicio 31/12/2025",
+     "pagina": "2-3 (A.2 y detalle indirecto); A.6 y perfil de consejeros"
+    },
+    "notas": "El IAGC describe Noronha Gallo S.a r.l. como holding familiar. Nacionalidad del accionista no consta."
+   }
+  ],
+  "entidades_no_clasificadas": [
+   {
+    "nombre": "Urdala 21, S.L.",
+    "pct_directo": 6.24,
+    "nota": "El IAGC no dice de que persona/familia es vehiculo; solo que el consejero dominical Inigo Errandonea Delclaux es su administrador solidario (A.6)."
+   },
+   {
+    "nombre": "Bidaroa, S.L.",
+    "pct_directo": 6.26,
+    "nota": "Sin titular final indicado; A.6 vincula a los consejeros Carlos Delclaux Zulueta y Luis Delclaux Muller con la sociedad como administradores; la tabla es ambigua."
+   },
+   {
+    "nombre": "Beti Alai, S.L.",
+    "pct_directo": 3.39,
+    "nota": "Constituida con aportacion de acciones de la herencia de Fuensanta de la Sota Poveda (A.2 movimientos). Su consejero dominical es Ramon Delclaux de la Sota. No se explicita control familiar."
+   },
+   {
+    "nombre": "Addvalia Capital, S.A.",
+    "pct_directo": 5.68,
+    "nota": "Sociedad de inversion; el consejero dominical Aitor Salegui Escolano es apoderado. No identificada como vehiculo de persona concreta."
+   }
+  ],
+  "notas_sociedad": "Consejeros con participacion inferior al 1% (A.3, p.3-4), excluidos: Eduardo Zavala Ortiz de la Torre 0,99% directo; Maria Virginia Urigüen Villalba 0,64% directo; Ramon Delclaux de la Sota 0,49% directo (ademas de Beti Alai); Luis Delclaux Muller 0,44% indirecto via Baisel, S.L.; Aitor Salegui 0,02%. Total consejo 10,38% (A.3) y 35,75% representado. Porcentajes sobre 35.206.258 acciones tras la ampliacion liberada 1x20 de 2025. Las cuatro sociedades no clasificadas suman 21,57% y probablemente son vehiculos de las familias Delclaux, pero el IAGC no lo afirma, por eso no se atribuyen."
+ },
+ {
+  "empresa": "Fluidra",
+  "ticker": "FDR",
+  "n_acciones_total": null,
+  "fecha_capital": null,
+  "fuente_capital": null,
+  "accionistas": [],
+  "notas_sociedad": "NO VERIFICADO. La web de Fluidra (IAGC 2025 e Informe Financiero Anual 2025) esta protegida con un sistema anti-bots (Incapsula) que devuelve un HTML de bloqueo a curl y a WebFetch; no se intento eludir. Sin PDF accesible no se pudo leer A.1/A.2/A.3. Pistas NO verificadas contra el documento (solo extractos de busqueda del propio sitio fluidra.com): ADBE Partners, S.L. (participada al 25% por cada una de las cuatro familias fundadoras segun el IAGC) adquirio participacion directa el 4/12/2025; Rhone Capital, Schwarzsee 2018 y G3T figuran como accionistas significativos. Rutas a reintentar desde navegador manual: https://www.fluidra.com/wp-content/uploads/2026/03/4.-IGC_A-17728593_2025-SCIIF-ESP-3.pdf y https://www.fluidra.com/wp-content/uploads/2026/03/4.-IAGC_ENG_2025_25.03.2026_CLEAN-SCIIF-ENG-1.pdf (IAGC 2025) y https://www.fluidra.com/es/accionistas/participaciones-significativas-y-autocartera."
+ },
+ {
+  "empresa": "Acerinox",
+  "ticker": "ACX",
+  "n_acciones_total": 249335371,
+  "fecha_capital": "2023-07-26",
+  "fuente_capital": {
+   "url": "https://www.acerinox.com/export/sites/acerinox/es/accionistas-e-inversores/gobierno-corporativo/informe-anual-de-gobierno-corporativo/.galleries/Informes-Anuales-Gobierno-Corporativo/Informe-Anual-de-Gobierno-Corporativo-2025.pdf",
+   "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), Acerinox S.A., ejercicio 31/12/2025",
+   "pagina": "2 (A.1; fecha de ultima modificacion del capital 26/07/2023, cifra vigente a 31/12/2025)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Sin personas/familias que cumplan el criterio. A.2 (p.2-3): Corporacion Financiera Alba 19,29%; Fundacio Privada Daniel Bravo Andreu 5,71% (indirecto via Danimar 1990, S.L.; es una fundacion, excluida por criterio); Covalis Capital LLP 5,00% (gestora, instrumentos financieros); Industrial Development Corporation (I.D.C.) 3,53% (entidad publica, excluida). A.3 (p.3-4): consejeros con participacion minima (Bernardo Velazquez Herreros 0,05%, Carlos Ortega Arias-Paz 0,01%, resto 0,00%), todos <1%, total consejo propio 0,06%. El IAGC no identifica a la fundacion como vehiculo de una persona o familia concreta (el nombre alude al fundador pero el documento no lo establece), por eso no se incluye."
+ },
+ {
+  "empresa": "CIE Automotive",
+  "ticker": "CIE",
+  "n_acciones_total": 119807484,
+  "fecha_capital": "2023-03-30",
+  "fuente_capital": {
+   "url": "https://www.cieautomotive.com/documents/125060/140671/IAGC+2025.pdf/8f127df5-a8c8-acf4-bdd3-8214744c08da?t=1772090989929",
+   "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), CIE Automotive S.A., ejercicio 31/12/2025",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Familia Riberas (via Acek Desarrollo y Gestion Industrial, S.L.)",
+    "tipo": "familia",
+    "vehiculo": "Acek Desarrollo y Gestion Industrial, S.L. (5,93% directo y 10,12% via Risteel Corporation, B.V.)",
+    "pct_directo": 5.93,
+    "pct_indirecto": 10.12,
+    "pct_total": 16.05,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Francisco Jose Riberas Mera y Juan Maria Riberas Mera, consejeros dominicales, representantes personas fisicas de los administradores mancomunados de Acek",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cieautomotive.com/documents/125060/140671/IAGC+2025.pdf/8f127df5-a8c8-acf4-bdd3-8214744c08da?t=1772090989929",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), CIE Automotive S.A., ejercicio 31/12/2025",
+     "pagina": "2-3 (A.2 y detalle indirecto), 6-7 (A.6), C.1.2"
+    },
+    "notas": "El IAGC de CIE identifica a Acek solo por sus administradores. El caracter de holding de la familia Riberas, controlado por Francisco Jose Riberas (via Orilla Asset Management) y Juan Maria Riberas (via Ion-Ion), consta en el IAGC 2025 de Gestamp (A.2 y A.6). Reparto individual no consta."
+   },
+   {
+    "nombre": "Antonio Maria Pradera Jauregui",
+    "tipo": "persona",
+    "vehiculo": "Inversiones, Estrategia y Conocimiento Global CYP, S.L. (5,38%) y Grupo Inversiones Inssec, S.L. (5,38%)",
+    "pct_directo": 0.0,
+    "pct_indirecto": 10.77,
+    "pct_total": 10.77,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente del Consejo de Administracion (dominical, desde 2002)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cieautomotive.com/documents/125060/140671/IAGC+2025.pdf/8f127df5-a8c8-acf4-bdd3-8214744c08da?t=1772090989929",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), CIE Automotive S.A., ejercicio 31/12/2025",
+     "pagina": "2-3 (A.2 y detalle indirecto), 6-7 (A.6), 13-14 (C.1.2)"
+    },
+    "notas": "Presidente y consejero delegado de CYP y administrador unico de Inssec (A.6). La suma de las dos sociedades difiere en 0,01 del total de 10,77 por redondeo."
+   },
+   {
+    "nombre": "Familia Egaña (via Elidoza Promocion de Empresas, S.L.)",
+    "tipo": "familia",
+    "vehiculo": "Elidoza Promocion de Empresas, S.L.",
+    "pct_directo": 10.58,
+    "pct_indirecto": 0.0,
+    "pct_total": 10.58,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Inigo Barea Egaña, consejero dominical, es apoderado de Elidoza",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cieautomotive.com/documents/125060/140671/IAGC+2025.pdf/8f127df5-a8c8-acf4-bdd3-8214744c08da?t=1772090989929",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), CIE Automotive S.A., ejercicio 31/12/2025",
+     "pagina": "2 (A.2), 6-7 (A.6)"
+    },
+    "notas": "El IAGC describe a Elidoza como holding familiar de la familia Egaña. No se nombra a ningun miembro titular concreto."
+   },
+   {
+    "nombre": "Jesus Maria Herrera Barandiaran",
+    "tipo": "persona",
+    "vehiculo": null,
+    "pct_directo": 1.45,
+    "pct_indirecto": 0.0,
+    "pct_total": 1.45,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero Delegado (ejecutivo, desde 2013)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cieautomotive.com/documents/125060/140671/IAGC+2025.pdf/8f127df5-a8c8-acf4-bdd3-8214744c08da?t=1772090989929",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), CIE Automotive S.A., ejercicio 31/12/2025",
+     "pagina": "4 (A.3), 13-14 (C.1.2)"
+    },
+    "notas": "Consejero con >=1%."
+   }
+  ],
+  "entidades_no_clasificadas": [
+   {
+    "nombre": "Addvalia Capital, S.A.",
+    "pct_directo": 6.38,
+    "nota": "Representada en el consejo por Maria Teresa Salegui Arbizu. No identificada como vehiculo de persona concreta."
+   }
+  ],
+  "notas_sociedad": "Excluidos: FMR LLC 7,35%, Corporacion Financiera Alba 13,66%, Mahindra & Mahindra 3,58% (sociedades/fondos). Consejero <1%: Fermin del Rio Sanz de Acedo 0,02%. Total consejo 12,24%."
+ },
+ {
+  "empresa": "Gestamp",
+  "ticker": "GEST",
+  "n_acciones_total": 575514360,
+  "fecha_capital": "2017-03-03",
+  "fuente_capital": {
+   "url": "https://www.gestamp.com/Gestamp11/media/GestampFiles/Shareholders%20Investors/Corporate%20Governance/Corporate%20Reports/2025/2026_02_26-IAGC_ESP.pdf?ext=.pdf",
+   "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), Gestamp Automocion S.A., ejercicio 31/12/2025",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Familia Riberas (Francisco Jose Riberas Mera y Juan Maria Riberas Mera)",
+    "tipo": "familia",
+    "vehiculo": "Acek Desarrollo y Gestion Industrial, S.L. (24,92% directo y 50,10% via Gestamp 2020, S.L.), controlada por Orilla Asset Management, S.L. (F. J. Riberas) e Ion-Ion, S.L. (J. M. Riberas)",
+    "pct_directo": 24.92,
+    "pct_indirecto": 50.1,
+    "pct_total": 75.02,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Francisco Jose Riberas Mera: Presidente ejecutivo; Juan Maria Riberas Mera: Vicepresidente dominical; ambos administradores mancomunados (via sus sociedades) de Acek. Patricia Riberas Lopez: consejera ejecutiva",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.gestamp.com/Gestamp11/media/GestampFiles/Shareholders%20Investors/Corporate%20Governance/Corporate%20Reports/2025/2026_02_26-IAGC_ESP.pdf?ext=.pdf",
+     "documento": "Informe Anual de Gobierno Corporativo 2025 (IAGC), Gestamp Automocion S.A., ejercicio 31/12/2025",
+     "pagina": "2-3 (A.2), 5-6 (A.6), 7 (A.7 pactos)"
+    },
+    "notas": "El IAGC afirma que la Familia Riberas es titular indirecta de la totalidad del capital de Acek. El 75,02% incluye el 50,10% de Gestamp 2020, S.L., participada tambien por Mitsui & Co. (el informe de gestion 2025 de Gestamp reparte 62,498% Acek / 12,525% Mitsui, 75,023% conjunto bajo pacto parasocial). El reparto individual entre los dos hermanos no consta. Cargos tomados del informe de gestion 2025 de Gestamp; pagina exacta de C.1.2 no anotada."
+   }
+  ],
+  "notas_sociedad": "Excluidos: Bilbao Bizkaia Kutxa Fundacion Bancaria 3,00% (fundacion), Mitsui & Co. (sociedad cotizada, ~12,5% via Gestamp 2020). Consejeros <1% (A.3, p.3-4): Pedro Sainz de Baranda Riva 0,02%, Alberto Rodriguez-Fraile Diaz 0,01%, Javier Rodriguez Pellitero 0,003%, Cesar Cernuda Rego 0,004%; total 0,037%. Los hermanos Riberas no aparecen individualmente en A.2: se informa a traves de Acek."
+ },
+ {
+  "empresa": "Tubacex",
+  "ticker": "TUB",
+  "n_acciones_total": 126549251,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://www.tubacex.com/wp-content/uploads/2026/04/Cuentas-anuales-2025-de-Tubacex-SA.pdf",
+   "documento": "Cuentas anuales 2025 de Tubacex SA (nota de capital)",
+   "pagina": "38 del PDF"
+  },
+  "accionistas": [
+   {
+    "nombre": "José María Aristrain de la Cruz",
+    "tipo": "persona",
+    "vehiculo": null,
+    "pct_directo": null,
+    "pct_indirecto": null,
+    "pct_total": 11.0,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.tubacex.com/wp-content/uploads/2026/04/Cuentas-anuales-2025-de-Tubacex-SA.pdf",
+     "documento": "Cuentas anuales 2025 de Tubacex SA (nota de capital)",
+     "pagina": "38 del PDF"
+    },
+    "notas": "Las cuentas dicen que a 31/12/2025 y 2024 poseía una participación del 11% y que no hay otros accionistas por encima del 10%. No desglosa directo/indirecto ni vehículo (las cuentas consolidadas, Audit CCAACC Tubacex 2025 EN p.40, repiten el 11%). Cifra sin decimales. n_acciones no indicado."
+   }
+  ],
+  "notas_sociedad": "No se pudo obtener el IAGC 2025 de Tubacex (no hay PDF independiente localizable; el Informe Anual 2025 no incluye A.2/A.3; cnmv.es da 403). Sin verificar: accionistas entre 3% y 10% y consejeros con >=1% (A.3). El dato de Aristrain procede de la memoria de las cuentas anuales, no del IAGC."
+ },
+ {
+  "empresa": "Indra Sistemas",
+  "ticker": "IDR",
+  "n_acciones_total": 176654402,
+  "fecha_capital": "2017-05-18",
+  "fuente_capital": {
+   "url": "https://www.indragroup.com/cms-content/2026/02/IAGC-2025.pdf",
+   "documento": "IAGC 2025 Indra Sistemas (version espanola), apartados A.1-A.4",
+   "pagina": "2 del PDF (A.1; fecha de última modificación del capital)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Ángel Escribano Ruiz y Javier Escribano Ruiz (familia Escribano)",
+    "tipo": "familia",
+    "vehiculo": "Advanced Engineering and Manufacturing, S.L. (50% cada hermano) -> Escribano Mechanical and Engineering Investments, S.L.U.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 14.3,
+    "pct_total": 14.3,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Ángel Escribano: Presidente Ejecutivo; Javier Escribano: consejero dominical",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.indragroup.com/cms-content/2026/02/IAGC-2025.pdf",
+     "documento": "IAGC 2025 Indra Sistemas (version espanola), apartados A.1-A.4",
+     "pagina": "4-5 (A.2), 6-7 (A.3) y A.4 (relación familiar)"
+    },
+    "notas": "A.2 asigna 14,30% a Advanced Engineering and Manufacturing, S.L.; A.3 atribuye 7,15% indirecto a cada hermano (50% de las participaciones de esa sociedad). Parte de la posición está cubierta por un collar con JPMorgan (22.584.420 acciones subyacentes). A.4 declara que son hermanos."
+   },
+   {
+    "nombre": "Joseph Oughourlian",
+    "tipo": "persona",
+    "vehiculo": "Amber Capital Investment Management ICAV - Amber Global Opportunities Fund y otros fondos gestionados por Amber",
+    "pct_directo": 0.0,
+    "pct_indirecto": 7.24,
+    "pct_total": 7.24,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.indragroup.com/cms-content/2026/02/IAGC-2025.pdf",
+     "documento": "IAGC 2025 Indra Sistemas (version espanola), apartados A.1-A.4",
+     "pagina": "4-5 (A.2 y observaciones)"
+    },
+    "notas": "El IAGC lo nombra como titular indirecto: 6,231% vía el fondo Amber Global Opportunities y 1,008% vía otros fondos gestionados por Amber. Son fondos gestionados (Amber Capital UK LLP ejerce el voto), no se afirma que sea propietario económico. No aparece como consejero en A.3."
+   }
+  ],
+  "notas_sociedad": "No incluidos: Sapa Placencia, S.L. 7,94% (el IAGC no identifica a su titular último), SEPI 28,00%, y gestoras (D. E. Shaw 3,51% nombre de persona pero es gestora, T. Rowe Price 3,05%, Davidson Kempner 1,01%). Consejeros con <1% (Cuevas 0,009, De los Mozos 0,012, Sebastián 0,008, Ángel Escribano 0,0018 directo según A.3). fecha_capital es la de última modificación; los datos de accionistas son a 31/12/2025. El PDF inglés del IAGC es imagen sin texto, se usó el español."
+ },
+ {
+  "empresa": "Amadeus IT Group",
+  "ticker": "AMS",
+  "n_acciones_total": 450499205,
+  "fecha_capital": "2020-04-02",
+  "fuente_capital": {
+   "url": "https://amadeus.com/content/dam/amadeus/corporate/documents/es/investors/2025/governance/corporate-governance-25-es.pdf",
+   "documento": "Informe de Gobierno Corporativo 2025 Amadeus (IAGC), A.1",
+   "pagina": "2"
+  },
+  "accionistas": [],
+  "notas_sociedad": "El IAGC 2025 (A.2, págs. 2-3) solo lista gestoras: CRMC 5,03%, Fidelity International 4,08%, MFS 5,09%, BlackRock 5,49%, Fundsmith 3,02%, Fidelity Funds SICAV 3,05%. A.3 (pág. 4): Luis Maroto Camino 0,05% total y Stephan Gemkow 350 acciones, ambos por debajo de 1%. Sin personas/familias sobre umbral. Datos a 31/12/2025 (la web de capital de amadeus.com muestra 431.571.296 acciones en 2026 tras amortización posterior; el IAGC dice 450.499.205)."
+ },
+ {
+  "empresa": "Telefónica",
+  "ticker": "TEF",
+  "n_acciones_total": 5670161554,
+  "fecha_capital": "2024-05-13",
+  "fuente_capital": {
+   "url": "https://www.telefonica.com/es/wp-content/uploads/sites/4/2026/02/Informe-Anual-Gobierno-Corporativo-2025.pdf",
+   "documento": "Informe Anual de Gobierno Corporativo 2025 Telefónica, A.1",
+   "pagina": "83 del PDF (79 de la memoria)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "A.2 (pág. 83 del PDF) lista SEPI, Criteria Caixa, Public Investment Fund, BBVA y BlackRock (todas entidades); ninguna persona ni familia. A.3 (pág. 84): ningún consejero llega al 1% (Fainé, Murtra, Abril, etc. entre 0,00 y 0,03%; total consejo 0,08%). A.8: no existe persona que ejerza control. Datos a 31/12/2025. La tabla A.2 sale con columnas desalineadas en la extracción, por lo que no se asignan cifras exactas por entidad."
+ },
+ {
+  "empresa": "Grifols",
+  "ticker": "GRF",
+  "n_acciones_total": 687554908,
+  "fecha_capital": "2016-01-04",
+  "fuente_capital": {
+   "url": "https://www.grifols.com/documents/3625622/8357660/IGC_2025_EN.pdf/262cf9cb-0c0d-bfaa-ee0d-856a92b989be?t=1773228764169",
+   "documento": "Annual Corporate Governance Report 2025 Grifols (traduccion inglesa del IAGC)",
+   "pagina": "3 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Familia Grifols (Deria, S.L.)",
+    "tipo": "familia",
+    "vehiculo": "Deria, S.L.",
+    "pct_directo": 15.2,
+    "pct_indirecto": 0.0,
+    "pct_total": 15.2,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Representada en el consejo por Raimon Grifols Roura y Víctor Grifols Deu (CEO conjuntos)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.grifols.com/documents/3625622/8357660/IGC_2025_EN.pdf/262cf9cb-0c0d-bfaa-ee0d-856a92b989be?t=1773228764169",
+     "documento": "Annual Corporate Governance Report 2025 Grifols (traduccion inglesa del IAGC)",
+     "pagina": "3-4 (A.2), 8-11 (A.2 representación y A.6)"
+    },
+    "notas": "% sobre derechos de voto (426.129.798, solo clase A). El IAGC dice que Raimon y Víctor son accionistas sin control de Deria y administradores; no indica el reparto ni quién la controla, ni la llama vehículo familiar; la asociación a la familia se apoya en esos datos y en el parentesco que describe el documento. Subió de 9,195% a 15,204% el 01/08/2025 por fusión con Ralledor Holding Spain, S.L."
+   },
+   {
+    "nombre": "Familia Grifols (Ponder Trade, S.L.)",
+    "tipo": "familia",
+    "vehiculo": "Ponder Trade, S.L.",
+    "pct_directo": 7.09,
+    "pct_indirecto": 0.0,
+    "pct_total": 7.09,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Representada en el consejo por Albert Grifols Coma-Cros (consejero; CEO de Ponder Trade desde 09/2025)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.grifols.com/documents/3625622/8357660/IGC_2025_EN.pdf/262cf9cb-0c0d-bfaa-ee0d-856a92b989be?t=1773228764169",
+     "documento": "Annual Corporate Governance Report 2025 Grifols (traduccion inglesa del IAGC)",
+     "pagina": "3-4 (A.2), A.6 y ficha de consejeros"
+    },
+    "notas": "El IAGC indica que Albert Grifols Coma-Cros es sobrino de Raimon Grifols Roura y primo de Víctor Grifols Deu. No declara los titulares últimos de Ponder Trade; asociarla a la familia es inferencia por parentesco, a validar."
+   },
+   {
+    "nombre": "Marc Andersen",
+    "tipo": "persona",
+    "vehiculo": "Marc P Andersen 2016 Irr Trust -> Flat Footed LLC",
+    "pct_directo": 0.0,
+    "pct_indirecto": 3.13,
+    "pct_total": 3.13,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.grifols.com/documents/3625622/8357660/IGC_2025_EN.pdf/262cf9cb-0c0d-bfaa-ee0d-856a92b989be?t=1773228764169",
+     "documento": "Annual Corporate Governance Report 2025 Grifols (traduccion inglesa del IAGC)",
+     "pagina": "3-4 (A.2)"
+    },
+    "notas": "El IAGC dice que, según lo notificado a la CNMV, Marc Andersen controla el trust que controla Flat Footed LLC. Flat Footed forma parte del grupo de fondos representado en el consejo por Paul S. Herendeen (8,42% conjunto). Inversor institucional/activista."
+   }
+  ],
+  "notas_sociedad": "No incluidos: Scranton Enterprises, B.V. 8,40% (el IAGC no identifica titular último; solo que Raimon Grifols Roura y Tomás Dagá Gelabert son accionistas sin control), Mason Capital 3,17%, Armistice 1,06%, BlackRock (fondos). Consejeros con <1%: Tomás Dagá 0,24%, Víctor Grifols Deu 0,03%, José Ignacio Abia 0,03%, Albert Grifols 0,02%, Raimon Grifols 0,01%. Capital: 687.554.908 acciones (261.425.110 clase B sin voto ordinario); derechos de voto 426.129.798. fecha_capital es la de última modificación."
+ },
+ {
+  "empresa": "Rovi",
+  "ticker": "ROVI",
+  "n_acciones_total": 51235762,
+  "fecha_capital": "2024-09-06",
+  "fuente_capital": {
+   "url": "https://rovi.es/sites/default/files/rovi_-_iagc_2025_sciif_eng_def.pdf",
+   "documento": "IAGC 2025 Rovi (ENG, ejercicio 31/12/2025)",
+   "pagina": "1 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Juan López-Belmonte Encina",
+    "tipo": "persona",
+    "vehiculo": "Norbel Inversiones, S.L.",
+    "pct_directo": null,
+    "pct_indirecto": null,
+    "pct_total": null,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente y consejero delegado (ejecutivo)",
+    "nacionalidad_o_residencia": null,
+    "pct_participacion_en_vehiculo": 33.33,
+    "pct_vehiculo_en_sociedad": 58.19,
+    "fuente": {
+     "url": "https://rovi.es/sites/default/files/rovi_-_iagc_2025_sciif_eng_def.pdf",
+     "documento": "IAGC 2025 Rovi (ENG, ejercicio 31/12/2025)",
+     "pagina": "2 y 6 (A.2, A.6/A.8); cargos en C.1.2-C.1.3"
+    },
+    "notas": "Socio de Norbel con 33,33%. El IAGC dice que Norbel (58,186% de Rovi) pertenece a los tres hermanos (33,33% cada uno) y que ninguno la controla individualmente. No desglosa % directo/indirecto por persona: el equivalente (~19,4%) seria un calculo propio y no se consigna. Participacion directa personal de cada hermano: no figura en A.2/A.3 del IAGC."
+   },
+   {
+    "nombre": "Javier López-Belmonte Encina",
+    "tipo": "persona",
+    "vehiculo": "Norbel Inversiones, S.L.",
+    "pct_directo": null,
+    "pct_indirecto": null,
+    "pct_total": null,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Vicepresidente 1º (ejecutivo; director general de Finanzas)",
+    "nacionalidad_o_residencia": null,
+    "pct_participacion_en_vehiculo": 33.33,
+    "pct_vehiculo_en_sociedad": 58.19,
+    "fuente": {
+     "url": "https://rovi.es/sites/default/files/rovi_-_iagc_2025_sciif_eng_def.pdf",
+     "documento": "IAGC 2025 Rovi (ENG, ejercicio 31/12/2025)",
+     "pagina": "2 y 6 (A.2, A.6/A.8); cargos en C.1.2-C.1.3"
+    },
+    "notas": "Socio de Norbel con 33,33%. Nota: en A.6 el IAGC atribuye a Javier la presidencia/consejero delegado desde 19/01/2022, pero la tabla C.1.2 y su bio indican a Juan como Presidente-CEO; posible errata del documento. El IAGC dice que Norbel (58,186% de Rovi) pertenece a los tres hermanos (33,33% cada uno) y que ninguno la controla individualmente. No desglosa % directo/indirecto por persona: el equivalente (~19,4%) seria un calculo propio y no se consigna. Participacion directa personal de cada hermano: no figura en A.2/A.3 del IAGC."
+   },
+   {
+    "nombre": "Iván Jorge López-Belmonte Encina",
+    "tipo": "persona",
+    "vehiculo": "Norbel Inversiones, S.L.",
+    "pct_directo": null,
+    "pct_indirecto": null,
+    "pct_total": null,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Vicepresidente 2º (ejecutivo; director comercial y de desarrollo)",
+    "nacionalidad_o_residencia": null,
+    "pct_participacion_en_vehiculo": 33.33,
+    "pct_vehiculo_en_sociedad": 58.19,
+    "fuente": {
+     "url": "https://rovi.es/sites/default/files/rovi_-_iagc_2025_sciif_eng_def.pdf",
+     "documento": "IAGC 2025 Rovi (ENG, ejercicio 31/12/2025)",
+     "pagina": "2 y 6 (A.2, A.6/A.8); cargos en C.1.2-C.1.3"
+    },
+    "notas": "Socio de Norbel con 33,33%. El IAGC dice que Norbel (58,186% de Rovi) pertenece a los tres hermanos (33,33% cada uno) y que ninguno la controla individualmente. No desglosa % directo/indirecto por persona: el equivalente (~19,4%) seria un calculo propio y no se consigna. Participacion directa personal de cada hermano: no figura en A.2/A.3 del IAGC."
+   }
+  ],
+  "notas_sociedad": "Fuente: IAGC 2025 en la web de Rovi. A.8: Norbel Inversiones, S.L. ejerce el control. Excluido Indumenta Pueri, S.L. (11,25% total: 9,14% via Global Portfolio Investments, S.L. + 2,11% instrumentos financieros): el IAGC no identifica a ninguna persona/familia detras. Invesco Ltd. (1,38%) es gestora. La consejera Marina del Corral Téllez tiene 0,00% (1.000 acciones) y representa a Norbel."
+ },
+ {
+  "empresa": "PharmaMar",
+  "ticker": "PHM",
+  "n_acciones_total": 18000000,
+  "fecha_capital": "2025-09-04",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=a-78267176",
+   "documento": "IAGC 2025 PharmaMar (registro CNMV 2026030605, 27/02/2026; PDF enlazado desde la ficha CNMV)",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "José María Fernández Sousa-Faro",
+    "tipo": "persona",
+    "vehiculo": "Indirecto a través de su cónyuge Montserrat Andrade Detrell (gananciales)",
+    "pct_directo": 6.2,
+    "pct_indirecto": 5.31,
+    "pct_total": 11.51,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente (ejecutivo)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=a-78267176",
+     "documento": "IAGC 2025 PharmaMar",
+     "pagina": "2-3 (A.2), A.4, C.1.2"
+    },
+    "notas": "El 5,31% indirecto es el que figura a nombre de Montserrat Andrade Detrell; no sumar ambos."
+   },
+   {
+    "nombre": "Montserrat Andrade Detrell",
+    "tipo": "persona",
+    "vehiculo": null,
+    "pct_directo": 5.31,
+    "pct_indirecto": 0.0,
+    "pct_total": 5.31,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejera",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=a-78267176",
+     "documento": "IAGC 2025 PharmaMar",
+     "pagina": "2-3 (A.2), A.4, C.1.2"
+    },
+    "notas": "Casada en gananciales con J.M. Fernández Sousa-Faro (IAGC A.4); su 5,31% ya esta incluido en el indirecto de este. Categoria exacta de consejera no verificada (tabla C.1.2 desordenada en la extraccion)."
+   },
+   {
+    "nombre": "Pedro Fernández Puentes",
+    "tipo": "persona",
+    "vehiculo": "Sampupilo, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 5.1,
+    "pct_total": 5.1,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Vicepresidente (ejecutivo)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=a-78267176",
+     "documento": "IAGC 2025 PharmaMar",
+     "pagina": "2-3 (A.2), C.1.2"
+    },
+    "notas": "Administrador solidario de Sampupilo, S.L. segun el IAGC."
+   },
+   {
+    "nombre": "Sandra Ortega Mera",
+    "tipo": "persona",
+    "vehiculo": "Rosp Corunna Participaciones Empresariales, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 5.15,
+    "pct_total": 5.15,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejera dominical",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=a-78267176",
+     "documento": "IAGC 2025 PharmaMar",
+     "pagina": "2-3 (A.2), C.1.2"
+    },
+    "notas": "Administradora única de Rosp Corunna Participaciones Empresariales, S.L. segun el IAGC."
+   }
+  ],
+  "notas_sociedad": "A.1-A.2 verificados en el IAGC 2025 descargado del enlace de la propia ficha CNMV. Otros consejeros por debajo del 1% (Eduardo Serra Rexach 0,08%, etc.); total consejo 11,60%. El numero de acciones por accionista no consta en el IAGC (solo %); no se calcula."
+ },
+ {
+  "empresa": "Faes Farma",
+  "ticker": "FAE",
+  "n_acciones_total": 316223938,
+  "fecha_capital": "2023-11-20",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-48004360",
+   "documento": "IAGC 2025 Faes Farma (registro CNMV 2026029708, 26/02/2026)",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Ningun accionista persona fisica/familia verificable. A.2 (p.2-3): Alantra Asset Management SGIIC 9,52% (gestora), Indumenta Pueri S.L. 6,41% (via Global Portfolio Investments, S.L.), Asúa Inversiones S.L. 7,05% y Mendibea 2002 S.L. 5,06%; el IAGC no identifica a las personas que las controlan, por lo que no se incluyen. Consejeros (A.3): ninguno llega al 1% (max. Iñigo Zavala 0,82%, Mariano Ucar 0,51%, Gonzalo Fernández de Valderrama 0,47%; total consejo 1,84%). Para identificar titulares finales de Asúa/Mendibea/Indumenta haria falta otra fuente primaria (notificaciones CNMV de participaciones significativas), no consultada."
+ },
+ {
+  "empresa": "Almirall",
+  "ticker": "ALM",
+  "n_acciones_total": 214785198,
+  "fecha_capital": "2025-06-04",
+  "fuente_capital": {
+   "url": "https://www.almirall.es/documents/4257831/4259997/ES%20-%20IAGC%202025.pdf/88366f9b-daaf-eb33-316e-af93d394e9df",
+   "documento": "IAGC 2025 Almirall, S.A.",
+   "pagina": "4 (A1) y 74 (formulario A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Jorge Gallardo Ballart y Antonio Gallardo Ballart (familia Gallardo, accion concertada)",
+    "tipo": "familia",
+    "vehiculo": "Grupo Corporativo Landon, S.L. (15,58% directo; controla Grupo Plafin, S.A.U.) y Grupo Plafin, S.A.U. (44,30% directo)",
+    "pct_directo": null,
+    "pct_indirecto": 59.88,
+    "pct_total": 59.88,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.almirall.es/documents/4257831/4259997/ES%20-%20IAGC%202025.pdf/88366f9b-daaf-eb33-316e-af93d394e9df",
+     "documento": "IAGC 2025 Almirall, S.A.",
+     "pagina": "5 (A2) y 74-75 (formulario A.2, A.7)"
+    },
+    "notas": "El IAGC dice que ambos hermanos son titulares indirectos de practicamente todos los derechos de voto y controlan Landon y Plafin, con pacto parasocial de accion concertada sobre el 59,88%. No desglosa % individual de cada hermano (null). Ninguno figura como consejero en A.3; los consejeros Antonio Gallardo Torrededía (0,0001%) y Carlos Gallardo Piqué (0,0005%) tienen relacion con Plafin/Landon pero estan bajo 1%."
+   }
+  ],
+  "notas_sociedad": "Excluido Norbel Inversiones, S.L. (5,07%): el IAGC de Almirall no identifica a las personas detras (el IAGC de Rovi describe una Norbel Inversiones, S.L. de los hermanos López-Belmonte, pero Almirall no lo confirma; no se asume identidad). 59,88% = 44,30% (Plafin) + 15,58% (Landon directo), con redondeo de la fuente."
+ },
+ {
+  "empresa": "Logista",
+  "ticker": "LOG",
+  "n_acciones_total": 132750000,
+  "fecha_capital": "2014-06-04",
+  "fuente_capital": {
+   "url": "https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/IAGC%202025%20ESP%20completo.pdf",
+   "documento": "IAGC 2025 Logista Integral, S.A. (ejercicio cerrado 30/09/2025)",
+   "pagina": "125 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Fernando María Masaveu Herrero",
+    "tipo": "persona",
+    "vehiculo": "Corporación Masaveu (5,00% detallado)",
+    "pct_directo": 0.01,
+    "pct_indirecto": 5.19,
+    "pct_total": 5.2,
+    "n_acciones": null,
+    "fecha_dato": "2025-09-30",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.logista.com/content/dam/documents/logista-corporate/informe-anual-qrs/es/IAGC%202025%20ESP%20completo.pdf",
+     "documento": "IAGC 2025 Logista Integral, S.A.",
+     "pagina": "125 (A.2); anexo estadistico A-06"
+    },
+    "notas": "El anexo detalla 0,015% directo y 5,186% indirecto (total 5,201%); del indirecto solo se desglosa 5,00% via Corporación Masaveu; el resto (~0,19%) sin vehiculo detallado. No figura como consejero en el IAGC."
+   }
+  ],
+  "notas_sociedad": "Imperial Brands PLC 50,01% y FMR LLC 4,59% excluidos (sociedades). Consejeros con participacion: Luis Isasi 0,01% e Iñigo Meirás 0,16% (bajo 1%); total consejo 0,18%. Fecha de capital: ultima modificacion declarada 04/06/2014."
+ }
+]

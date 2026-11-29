@@ -1,0 +1,595 @@
+[
+ {
+  "empresa": "ACS, Actividades de Construcción y Servicios, S.A.",
+  "ticker": "ACS",
+  "n_acciones_total": 271664594,
+  "fecha_capital": "2024-03-25",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgHM7CA%2f%2bxefRu4tyJoivWNkDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026043241 (25/03/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28004885",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Florentino Pérez Rodríguez",
+    "tipo": "persona",
+    "vehiculo": "Rosan Inversiones, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 14.56,
+    "pct_total": 14.56,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente Ejecutivo (consejero ejecutivo)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgHM7CA%2f%2bxefRu4tyJoivWNkDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026043241 (25/03/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28004885",
+     "pagina": "4 (A.2); cargo p.14 (C.1.3)"
+    },
+    "notas": "Participación indirecta íntegra vía Rosan Inversiones, S.L. según detalle de A.2. El IAGC no da número de acciones. La fecha de capital es la de la última modificación declarada; los datos de A.2 son a cierre de 2025."
+   }
+  ],
+  "notas_sociedad": "Otros significativos que no son personas: Criteria Caixa 9,36% y BlackRock 5,06%. Consejeros con menos de 1% (no incluidos): José Luis del Valle Pérez 0,13%, Pedro José López Jiménez 0,31%, M.ª Soledad Pérez Rodríguez 0,01%. Total consejo 15,01%. En 2025 hubo ampliación y reducción de capital simultáneas sin cambiar el número de acciones."
+ },
+ {
+  "empresa": "Ferrovial SE",
+  "ticker": "FER",
+  "n_acciones_total": 733755372,
+  "fecha_capital": "2025-12-31",
+  "fuente_capital": {
+   "url": "https://static.ferrovial.com/wp-content/uploads/2026/03/30112504/iagc-2025-spa.pdf",
+   "documento": "Informe Anual Integrado 2025 de Ferrovial, Informe de Gobierno Corporativo",
+   "pagina": "26 (apartado 4.2 Capital social)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Rafael del Pino Calvo-Sotelo",
+    "tipo": "persona",
+    "vehiculo": "Rijn Capital SARL (el documento dice que tiene una participación de control en este accionista; no desglosa directo/indirecto)",
+    "pct_directo": null,
+    "pct_indirecto": null,
+    "pct_total": 21.53,
+    "n_acciones": 157986603,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente del Consejo (consejero ejecutivo)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://static.ferrovial.com/wp-content/uploads/2026/03/30112504/iagc-2025-spa.pdf",
+     "documento": "Informe Anual Integrado 2025 de Ferrovial, Informe de Gobierno Corporativo",
+     "pagina": "28 (4.5.1 Accionistas significativos); 6 (Rijn Capital); 13-15 (cargo)"
+    },
+    "notas": "21,53% del capital y de los derechos de voto. Incluye 122.379 unidades asignadas (nota de la tabla). Datos a 31/12/2025 según el registro AFM neerlandés, no según el modelo IAGC de CNMV."
+   },
+   {
+    "nombre": "María del Pino y Calvo-Sotelo",
+    "tipo": "persona",
+    "vehiculo": "Menosmares, S.L. (el documento la identifica como socia mayoritaria y presidenta/consejera delegada de Menosmares, S.L., accionista; no desglosa si la titularidad es directa o vía Menosmares)",
+    "pct_directo": null,
+    "pct_indirecto": null,
+    "pct_total": 8.64,
+    "n_acciones": 63430056,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejera no ejecutiva",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://static.ferrovial.com/wp-content/uploads/2026/03/30112504/iagc-2025-spa.pdf",
+     "documento": "Informe Anual Integrado 2025 de Ferrovial, Informe de Gobierno Corporativo",
+     "pagina": "28 (4.5.1); 7 (Menosmares)"
+    },
+    "notas": "8,64% del capital y de los derechos de voto. El documento indica que no es independiente porque es hermana del Presidente."
+   }
+  ],
+  "notas_sociedad": "Ferrovial ya no es sociedad española (SE neerlandesa); el documento es el Informe Anual Integrado, no un IAGC en formato CNMV. Capital emitido 733.755.372 acciones a 31/12/2025, con 13.129.191 en autocartera. Excluidos TCI Fund Management 10,03% (fondo) y BlackRock 5,06%/4,33%."
+ },
+ {
+  "empresa": "Acciona, S.A.",
+  "ticker": "ANA",
+  "n_acciones_total": 54856653,
+  "fecha_capital": "2019-03-28",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgHYNw93QKp492%2bipMoLq53oDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026030463 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A08001851",
+   "pagina": "6 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Familia Entrecanales (rama Entrecanales Domecq, descendientes de José Entrecanales Ibarra)",
+    "tipo": "familia",
+    "vehiculo": "Wit Europese Investering, B.V.",
+    "pct_directo": 26.83,
+    "pct_indirecto": 0.0,
+    "pct_total": 26.83,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "José Manuel Entrecanales Domecq: consejero ejecutivo y accionista indirecto de WEI (A.6)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgHYNw93QKp492%2bipMoLq53oDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030463 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A08001851",
+     "pagina": "6 (A.2); 10 (A.4); 11 (A.6)"
+    },
+    "notas": "A.4 del IAGC indica relación familiar: los socios indirectos de WEI y de Tussen de Grachten forman parte del grupo familiar de los descendientes de José Entrecanales Ibarra. El IAGC afirma que ninguna de las dos sociedades está controlada por una persona física o jurídica. La asignación a la rama Domecq se basa en A.6 (J.M. Entrecanales Domecq es accionista indirecto de WEI); los porcentajes individuales de los socios no constan. Su participación propia por separado es 0,80% (A.3, <1%)."
+   },
+   {
+    "nombre": "Familia Entrecanales (rama Entrecanales Franco, descendientes de José Entrecanales Ibarra)",
+    "tipo": "familia",
+    "vehiculo": "Tussen de Grachten, B.V.",
+    "pct_directo": 29.02,
+    "pct_indirecto": 0.0,
+    "pct_total": 29.02,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Juan Ignacio Entrecanales Franco: consejero ejecutivo y accionista indirecto de Tussen de Grachten (A.6)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgHYNw93QKp492%2bipMoLq53oDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030463 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A08001851",
+     "pagina": "6 (A.2); 10 (A.4); 11 (A.6)"
+    },
+    "notas": "Igual que la fila anterior. Su participación propia por separado es 0,39% (A.3, <1%). Suma de ambos vehículos 55,85%; el IAGC cita 57,04% representado en el Consejo, que incluye consejeros."
+   }
+  ],
+  "notas_sociedad": "Otros significativos: BlackRock 3,89% y Point72 1,18% (instrumentos). Consejeros con participación propia: J.M. Entrecanales Domecq 0,80%, J.I. Entrecanales Franco 0,39%, Sendagorta y Dancausa 0,003%. En este documento los dos Entrecanales constan como consejeros ejecutivos; no se ha verificado aquí cuál ostenta la presidencia."
+ },
+ {
+  "empresa": "Corporación Acciona Energías Renovables, S.A. (Acciona Energía)",
+  "ticker": "ANE",
+  "n_acciones_total": 324761830,
+  "fecha_capital": "2024-06-21",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgK2DqJRac4e4iTMdjTQa%2bVMDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026030458 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A85483311",
+   "pagina": "6 (A.1)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Sin personas físicas ni familias que cumplan: el accionista significativo es ACCIONA, S.A. con 91,11% (sociedad cotizada; el documento no la presenta como vehículo de una persona). Consejeros con participación mínima: Mateo Alcalá 0,028%, Ezpeleta 0,010%, J.M. Entrecanales Domecq 0,005%, J.I. Entrecanales Franco 0,005%. El control último por las familias Entrecanales pasa por Acciona S.A. (ver fila de Acciona)."
+ },
+ {
+  "empresa": "Sacyr, S.A.",
+  "ticker": "SCYR",
+  "n_acciones_total": 796857798,
+  "fecha_capital": "2025-01-31",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgO9ai4AlG%2fVRxwQ4Xhgm7TsDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026031372 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28013811",
+   "pagina": "10 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "José Manuel Loureda Mantiñán",
+    "tipo": "persona",
+    "vehiculo": "Prilou, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 6.75,
+    "pct_total": 6.75,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero dominical",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgO9ai4AlG%2fVRxwQ4Xhgm7TsDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026031372 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28013811",
+     "pagina": "10-11 (A.2); 30 (cargo)"
+    },
+    "notas": "A.2 recoge 6,75% indirecto a través de Prilou, S.L. (datos CNMV a 31/12/2025). Según las observaciones de A.3, el 7,87% total del consejo incluye este 6,75%."
+   }
+  ],
+  "notas_sociedad": "Excluidos: Disa Corporación Petrolífera 14,60% (sociedad; el IAGC no la liga a una persona concreta), Grupo Corporativo Fuertes 5,92% vía Grupo Empresarial Fuertes (el IAGC solo dice que Tomás Fuertes Fernández es consejero delegado de Grupo Corporativo Fuertes y consejero dominical de Sacyr, p.13 y 30, sin afirmar control: NO verificado como vehículo personal), Rubric Capital 4,43% y Goldman Sachs 3,60%. Consejeros <1%: Manuel Manrique Cecilia 0,94% (0,33 directo + 0,61 indirecto), Demetrio Carceller Arce 0,15%."
+ },
+ {
+  "empresa": "Fomento de Construcciones y Contratas, S.A. (FCC)",
+  "ticker": "FCC",
+  "n_acciones_total": 472994034,
+  "fecha_capital": "2025-07-10",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAWUWDU8CAw0pCMDOcLf2p0DAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026030287 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28037224",
+   "pagina": "2-3 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Familia Slim (a través de Control Empresarial de Capitales, S.A. de C.V.)",
+    "tipo": "familia",
+    "vehiculo": "Control Empresarial de Capitales, S.A. de C.V. (CEC); 9,000% de los derechos a través de Dominum Dirección y Gestión, S.A.",
+    "pct_directo": 60.619,
+    "pct_indirecto": 12.183,
+    "pct_total": 72.802,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "CEC propone consejeros dominicales (entre ellos Carlos Slim Helú y Alejandro Aboumrad González)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAWUWDU8CAw0pCMDOcLf2p0DAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030287 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28037224",
+     "pagina": "3-4 (A.2); 10 (A.8: CEC pertenece a Inmobiliaria Carso, S.A. de C.V., controlada por la familia Slim)"
+    },
+    "notas": "El 72,802% incluye 3,182% de acciones de Esther Koplowitz atribuidas a CEC 'por personas interpuestas' solo a efectos del art. 24.2.B del RD 1362/2007, sin derecho de voto: CEC ostenta en realidad 69,619%. El tramo indirecto (12,183%) incluye el 9,000% vía Dominum. El IAGC dice que CEC pertenece en su integridad a Inmobiliaria Carso, S.A. de C.V., que a su vez está controlada por la familia Slim."
+   },
+   {
+    "nombre": "Carlos Slim Helú",
+    "tipo": "persona",
+    "vehiculo": "Finver Inversiones 2020, S.L.U. (100% de Inmobiliaria AEG, S.A. de C.V., controlada por Slim)",
+    "pct_directo": 0.0,
+    "pct_indirecto": 11.918,
+    "pct_total": 11.918,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero dominical",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAWUWDU8CAw0pCMDOcLf2p0DAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030287 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28037224",
+     "pagina": "5-6 (A.3 y observaciones); 58 (C.1.38: notificación CNMV 27/10/2025)"
+    },
+    "notas": "Participación distinta de la de CEC (en A.2/A.3 se suman por separado). El IAGC no indica nacionalidad ni residencia de Slim ni de la familia; solo describe su trayectoria empresarial en México, por lo que se deja null. CEC es una S.A. de C.V. (forma societaria mexicana)."
+   },
+   {
+    "nombre": "Esther Koplowitz Romero de Juseu",
+    "tipo": "persona",
+    "vehiculo": null,
+    "pct_directo": 3.218,
+    "pct_indirecto": 0.001,
+    "pct_total": 3.218,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejera dominical; vicepresidenta primera",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgAWUWDU8CAw0pCMDOcLf2p0DAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030287 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28037224",
+     "pagina": "5 (A.3); 25 (perfil); 4 (nota CEC)"
+    },
+    "notas": "A.3 muestra 3,218% directo y 0,001% indirecto con total 3,218% (redondeo). La nota de CEC cifra 15.055.266 acciones = 3,182% 'por personas interpuestas'. Sus hijas Esther Alcocer Koplowitz (0,100%), Alicia (0,083%) y Carmen Alcocer Koplowitz (0,129%) son consejeras con <1%, no incluidas."
+   }
+  ],
+  "notas_sociedad": "El listado CNMV de FCC muestra además un registro 'Ampliación del IAGC' (26/02/2026); se usó el IAGC registrado 2026030287. Consejeros <1%: Aboumrad González 0,078%, Kuri Kaufman 0,123%. Total consejo 15,787%; representado en el consejo 85,4%."
+ },
+ {
+  "empresa": "Técnicas Reunidas, S.A.",
+  "ticker": "TRE",
+  "n_acciones_total": 80301265,
+  "fecha_capital": "2023-05-08",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgM9uK1u%2bbXfIpfNCruv5PMQDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026030418 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28092583",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Familia Lladó (Araltec, S.L., vía Araltec Corporación, S.L.U.)",
+    "tipo": "familia",
+    "vehiculo": "Araltec, S.L. / Araltec Corporación, S.L.U.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 32.39,
+    "pct_total": 32.39,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Juan Lladó Arburúa: consejero ejecutivo; José Manuel Lladó Arburúa: consejero dominical; ambos propuestos por Araltec (A.6)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgM9uK1u%2bbXfIpfNCruv5PMQDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030418 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28092583",
+     "pagina": "2-3 (A.2 y movimientos); 5-6 (A.6)"
+    },
+    "notas": "VERIFICACIÓN PARCIAL: el IAGC 2025 no declara quién controla Araltec. Solo dice que el 28/02/2025 se comunicó a la CNMV el reparto de la herencia de José Lladó Fernández-Urrutia, 'por la que Araltec continúa siendo titular indirecto del 32,392%', y que los Lladó Arburúa son consejeros vinculados a Araltec. El carácter de vehículo familiar se deduce de esto, no de una declaración expresa de control."
+   },
+   {
+    "nombre": "Pilar Arburúa Aspiunza",
+    "tipo": "persona",
+    "vehiculo": "Aragonesas Promoción de Obras y Construcciones, S.L.U.",
+    "pct_directo": 0.07,
+    "pct_indirecto": 5.16,
+    "pct_total": 5.23,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgM9uK1u%2bbXfIpfNCruv5PMQDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030418 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28092583",
+     "pagina": "2-3 (A.2); 3 (movimientos: 5,234% tras el reparto de herencia)"
+    },
+    "notas": "Pasa a ser titular del 5,234% tras el reparto de la herencia de José Lladó Fernández-Urrutia (comunicado a CNMV el 28/02/2025). No figura como consejera en las tablas revisadas (rol null)."
+   }
+  ],
+  "notas_sociedad": "Excluidos fondos y gestoras: JPMorgan AM 3,70%, Moneta 3,14%, Wellington 3,09%, Wellington Strategic European Equity Long/Short Master Fund 1,01%. Consejeros: Sánchez-Asiaín 0,01%, Andrade 0,01%, Bonet 0,02%."
+ },
+ {
+  "empresa": "Elecnor, S.A.",
+  "ticker": "ENO",
+  "n_acciones_total": 87000000,
+  "fecha_capital": "2009-05-20",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgIK7%2fpB7R7b2oydouMfLKkkDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026029743 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-48027056",
+   "pagina": "3 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Grupos familiares fundadores de Elecnor (vehículo Cantiles XXI, S.L.)",
+    "tipo": "familia",
+    "vehiculo": "Cantiles XXI, S.L.",
+    "pct_directo": 52.759,
+    "pct_indirecto": 0.0,
+    "pct_total": 52.759,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Representada en el Consejo por nueve consejeros dominicales (entre otros Jaime Real de Asúa Arteche, Ignacio Prado Rey-Baltar, Joaquín Gómez de Olea Mendaro como presidente de Cantiles, Miguel Cervera Earle, Cristóbal González de Aguilar, Juan Landecho Sarabia)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgIK7%2fpB7R7b2oydouMfLKkkDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026029743 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-48027056",
+     "pagina": "4 (A.2); 6 (observaciones); 7 (A.6); 114 (recomendación 16)"
+    },
+    "notas": "VERIFICACIÓN PARCIAL: el IAGC (p.114) dice que Cantiles XXI da 'una representación lo más amplia y diversa posible de los Grupos Familiares' fundadores, pero no nombra a las personas titulares ni su % dentro de Cantiles (no consta). Se incluye como vehículo familiar según el propio documento; no hay una persona o familia concreta identificada."
+   }
+  ],
+  "notas_sociedad": "Consejeros con participación propia, todos <1%: Miguel Morenés Giles 0,925%, Santiago León Domecq 0,711%, Ignacio Prado Rey-Baltar 0,464%, resto menores. Total consejo 2,852%; representado en el consejo 55,611%."
+ },
+ {
+  "empresa": "Solaria Energía y Medio Ambiente, S.A.",
+  "ticker": "SLR",
+  "n_acciones_total": 124950876,
+  "fecha_capital": "2018-07-13",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgNx%2fkh%2fHsfC5ax4d4TKOuvIDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026031500 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A83511501",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Enrique Díaz-Tejeiro Gutiérrez",
+    "tipo": "persona",
+    "vehiculo": "Tulpenfeld, S.L.",
+    "pct_directo": 0.64,
+    "pct_indirecto": 12.86,
+    "pct_total": 13.5,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente del Consejo (consejero dominical)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgNx%2fkh%2fHsfC5ax4d4TKOuvIDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026031500 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A83511501",
+     "pagina": "2-3 (A.2); 12 y 14 (cargo)"
+    },
+    "notas": "El IAGC indica 'escisión del holding familiar DTL; las acciones se reparten entre los miembros de la familia' (p.4)."
+   },
+   {
+    "nombre": "José Arturo Díaz-Tejeiro Larrañaga",
+    "tipo": "persona",
+    "vehiculo": "Corporación Arditel, S.L.U.",
+    "pct_directo": 1.24,
+    "pct_indirecto": 7.57,
+    "pct_total": 8.8,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Consejero Delegado (consejero ejecutivo)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgNx%2fkh%2fHsfC5ax4d4TKOuvIDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026031500 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A83511501",
+     "pagina": "2-3 (A.2); 12-13 (cargo)"
+    },
+    "notas": "La suma de tramos da 8,81 y el documento publica 8,80 (redondeo); se recoge el total publicado."
+   },
+   {
+    "nombre": "Miguel Díaz-Tejeiro Larrañaga",
+    "tipo": "persona",
+    "vehiculo": "Inversiones Miditel, S.L.U.",
+    "pct_directo": 1.2,
+    "pct_indirecto": 6.53,
+    "pct_total": 7.73,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgNx%2fkh%2fHsfC5ax4d4TKOuvIDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026031500 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A83511501",
+     "pagina": "2-3 (A.2)"
+    },
+    "notas": "No figura entre los consejeros del IAGC 2025 (rol null)."
+   },
+   {
+    "nombre": "Enrique Díaz-Tejeiro Larrañaga",
+    "tipo": "persona",
+    "vehiculo": "Maydon Inversiones 2007, S.L.",
+    "pct_directo": 0.05,
+    "pct_indirecto": 6.33,
+    "pct_total": 6.39,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgNx%2fkh%2fHsfC5ax4d4TKOuvIDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026031500 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A83511501",
+     "pagina": "3 (A.2)"
+    },
+    "notas": "No figura entre los consejeros del IAGC 2025 (rol null). Total 6,39 frente a suma 6,38 (redondeo)."
+   }
+  ],
+  "notas_sociedad": "Excluidos fondos y bancos: Stoneshield Holding 9,46% (nuevo accionista con consejero), Morgan Stanley 4,65%, JPMorgan 3,54%, BlackRock 3,35%, Natixis/Mirova 3,00%, Goldman Sachs 3,07%. Consejeros <1%: M.ª Dolores Larrañaga Horna 0,16% (dominical), Azpilicueta 0,06%, Abad 0,04%."
+ },
+ {
+  "empresa": "Naturgy Energy Group, S.A.",
+  "ticker": "NTGY",
+  "n_acciones_total": 969613801,
+  "fecha_capital": "2020-07-21",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgC%2fRftEfB7k%2fKx6VlGUS%2bkwDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026028199 (24/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A08015497",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Sin personas físicas ni familias con >=3% ni consejeros >=1%. Significativos: Criteria Caixa 26,00%, IFM 15,50%, CVC (Rioja) 13,80%, BlackRock/GIP 12,62%, Corporación Financiera Alba 5,01% (sociedad cotizada, no incluida), Sonatrach 4,10%. Mayor consejero: Reynés Massanet 0,008%."
+ },
+ {
+  "empresa": "Iberdrola, S.A.",
+  "ticker": "IBE",
+  "n_acciones_total": 6681227377,
+  "fecha_capital": "2025-07-23",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgPVdrHI7nnRy2lMGk3NKrwoDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026031442 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-48010615",
+   "pagina": "200 del PDF (A.1)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Sin personas físicas ni familias con >=3%: Qatar Investment Authority 6,98% (Estado) y BlackRock 6,03%. Consejeros: José Ignacio Sánchez Galán 0,21% (menos de 1%); total consejo 0,24%. A.2/A.3: PDF p.200-202."
+ },
+ {
+  "empresa": "Repsol, S.A.",
+  "ticker": "REP",
+  "n_acciones_total": 1105374336,
+  "fecha_capital": "2025-12-12",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgKwWBL%2bAFVhBtN5c0X9A5YIDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026025989 (19/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A78374725",
+   "pagina": "92 del PDF (A.1)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Único accionista significativo: BlackRock 7,18%. Ningún consejero con participación reseñable (A.3, PDF p.93)."
+ },
+ {
+  "empresa": "Endesa, S.A.",
+  "ticker": "ELE",
+  "n_acciones_total": 1058752117,
+  "fecha_capital": "1999-10-01",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgB91SKB%2bDUzkvyc%2foivI3xoDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026028170 (24/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28023430",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [],
+  "notas_sociedad": "Único accionista significativo: Enel S.p.A. 70,10% (sociedad cotizada). Consejeros: Flavio Cattaneo 0,06% (0,05% vía Essecieffe Investment S.R.L.), el resto ~0%."
+ },
+ {
+  "empresa": "Redeia Corporación, S.A.",
+  "ticker": "RED",
+  "n_acciones_total": 541080000,
+  "fecha_capital": "2016-07-11",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgLiF7wJDMkapeck9U3ATu6MDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026029707 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-78003662",
+   "pagina": "226 del PDF (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Amancio Ortega Gaona",
+    "tipo": "persona",
+    "vehiculo": "Pontegadea Inversiones, S.L.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 5.0,
+    "pct_total": 5.0,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgLiF7wJDMkapeck9U3ATu6MDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026029707 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-78003662",
+     "pagina": "226 del PDF (A.2)"
+    },
+    "notas": "No es consejero (no aparece en A.3). Datos a 31/12/2025."
+   }
+  ],
+  "notas_sociedad": "Excluidos: SEPI 20,00% (Estado) y BlackRock 5,23%. A.3 (PDF p.227): sin consejeros con participación."
+ },
+ {
+  "empresa": "Enagás, S.A.",
+  "ticker": "ENG",
+  "n_acciones_total": 261990074,
+  "fecha_capital": "2019-12-20",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgPZwIBVkthkJtLr%2fJLN0wSMDAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026024595 (17/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28294726",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Amancio Ortega Gaona",
+    "tipo": "persona",
+    "vehiculo": "Partler Participaciones, S.L.U. (100% de Partler 2006, S.L., de la que Ortega posee el 99,99%)",
+    "pct_directo": 0.0,
+    "pct_indirecto": 5.0,
+    "pct_total": 5.0,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgPZwIBVkthkJtLr%2fJLN0wSMDAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026024595 (17/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A-28294726",
+     "pagina": "2-3 (A.2 y movimientos)"
+    },
+    "notas": "El IAGC indica que Ortega es titular directo del 99,99% de Partler 2006, S.L., que posee el 100% de Partler Participaciones, S.L.U. Nota: la tabla A.2 lista Partler Participaciones como titular directo del 5,00% y el detalle indirecto aparece con las columnas invertidas. No es consejero."
+   }
+  ],
+  "notas_sociedad": "Excluidos: SEPI 5,00%, BlackRock 7,43%, Bank of America 3,61%, Barclays 3,08%. Consejeros: Arturo Gonzalo Aizpiri 0,12% y Antonio Llardén Carratalá 0,04%."
+ },
+ {
+  "empresa": "Cellnex Telecom, S.A.",
+  "ticker": "CLNX",
+  "n_acciones_total": 682410971,
+  "fecha_capital": "2025-11-20",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgDtqaTXvt6X38UHYuIYvvs8DAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026030485 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A64907306",
+   "pagina": "127 del PDF (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Christopher Anthony Hohn",
+    "tipo": "persona",
+    "vehiculo": "CIFF Capital UK LP y TCI Luxembourg S.à r.l.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 10.15,
+    "pct_total": 10.15,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": null,
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgDtqaTXvt6X38UHYuIYvvs8DAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026030485 (27/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A64907306",
+     "pagina": "127 del PDF (A.2)"
+    },
+    "notas": "TCI Luxembourg figura aparte en A.2 con 8,34% directo (dentro del 10,15% de Hohn). El IAGC lo cita como titular indirecto vía CIFF Capital UK LP y TCI Luxembourg; no indica nacionalidad ni residencia. No es consejero."
+   }
+  ],
+  "notas_sociedad": "Excluidos: Edizione S.p.A. 10,25% (el IAGC no la identifica como vehículo de una persona o familia concreta), GIC 7,03%, CPP Investment Board 4,66%, BlackRock 4,94%, Dodge & Cox 3,28%. Consejeros ~0% (Luis Mañas 0,01%)."
+ },
+ {
+  "empresa": "Audax Renovables, S.A.",
+  "ticker": "ADX",
+  "n_acciones_total": 453430779,
+  "fecha_capital": "2024-03-01",
+  "fuente_capital": {
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgDIGKlDbDQ1UF73im%2b8VS24DAeVNxCRAwLPil3Xzyzk3",
+   "documento": "IAGC ejercicio 2025, registro CNMV 2026029672 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A62338827",
+   "pagina": "2 (A.1)"
+  },
+  "accionistas": [
+   {
+    "nombre": "Francisco José Elías Navarro",
+    "tipo": "persona",
+    "vehiculo": "Excelsior Times, S.L.U. (socio único) y, a través de ella, Eléctrica Nuriel, S.L.U.",
+    "pct_directo": 0.0,
+    "pct_indirecto": 76.66,
+    "pct_total": 76.66,
+    "n_acciones": null,
+    "fecha_dato": "2025-12-31",
+    "rol_en_empresa": "Presidente del Consejo de Administración (consejero ejecutivo)",
+    "nacionalidad_o_residencia": null,
+    "fuente": {
+     "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=48H0ghu5pdctx0Q8%2bdrxgDIGKlDbDQ1UF73im%2b8VS24DAeVNxCRAwLPil3Xzyzk3",
+     "documento": "IAGC ejercicio 2025, registro CNMV 2026029672 (26/02/2026); listado: https://www.cnmv.es/portal/consultas/ee/informaciongobcorp?nif=A62338827",
+     "pagina": "3 (A.2 y nota); 11-12 (cargo)"
+    },
+    "notas": "76,66% de derechos de voto, incluidos votos adicionales por lealtad (15,07 puntos de ese porcentaje). El IAGC precisa que su participación en el capital es 72,52% (71,09% vía Eléctrica Nuriel y 1,43% vía Excelsior Times). Capital 453.430.779 acciones; total de derechos de voto con lealtad 533.907.180."
+   }
+  ],
+  "notas_sociedad": "Global Portfolio Investments, S.L. 6,13%: el IAGC no identifica a ninguna persona detrás (no verificado). Consejero Josep Maria Echarri Torres 0,52% indirecto (<1%, no incluido)."
+ }
+]

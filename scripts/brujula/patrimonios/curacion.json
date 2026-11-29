@@ -1,0 +1,76 @@
+{
+  "criterios": [
+    "Solo se publica una persona o familia si el informe de gobierno corporativo (IAGC) o la CNMV la nombra como titular o controlante de la participación.",
+    "No se valoran gestores de fondos ni activistas: sus acciones están en vehículos de inversión gestionados, no en patrimonio propio.",
+    "No se publican personas cuya mayoría de edad no consta y sin cargo público; no se suman participaciones ya incluidas en otra (doble cómputo).",
+    "Si el IAGC distingue derechos de voto y capital, se valora por capital; si da el porcentaje de la persona en el vehículo, se prorratea.",
+    "Umbral de interés público: solo entran en el ranking patrimonios bursátiles verificables de al menos 100 millones de euros."
+  ],
+  "no_cotizadas": {
+    "no_publicar": {
+      "El Corte Inglés": "Cifras no verificadas directamente en documento de la empresa",
+      "Pontegadea Inversiones": "Sin cifras propias verificables; la participación de su titular en Inditex ya figura en el ranking",
+      "Cosentino": "Sin titulares ni cifras verificables en documentos accesibles",
+      "Grupo Barceló": "Sin titulares ni cifras verificables en documentos accesibles",
+      "Hijos de Rivera (Estrella Galicia)": "Sin titulares ni cifras verificables en documentos accesibles",
+      "Grupo Social ONCE": "No consta controlante persona o familia",
+      "Grupo Antolin": "El único dato localizado es de 2017: demasiado antiguo para publicarlo",
+      "Grupo Planeta": "Solo consta que es de propiedad familiar, sin titulares ni porcentajes verificables"
+    },
+    "sin_valor_contable": ["Mercadona"],
+    "titulares": {
+      "Mercadona": [{"nombre": "Juan Roig Alfonso y Hortensia Herrero Chacón (mayoría del capital según la memoria; sin porcentajes)", "tipo": "persona", "pct_total": null}],
+      "Mango": [{"nombre": "Punta NA Holding, S.A. (matriz última; las cuentas no identifican a las personas físicas)", "tipo": "sociedad", "pct_total": 95.0}]
+    }
+  },
+  "excluir": [
+    {"nombre_prefijo": "Christopher", "motivo": "Gestor de fondos (TCI): las acciones están en fondos gestionados, no en patrimonio propio"},
+    {"nombre_prefijo": "Joseph Oughourlian", "motivo": "Gestor de fondos (Amber Capital): las acciones están en fondos gestionados, no en patrimonio propio"},
+    {"nombre_prefijo": "Francisco García Paramés", "motivo": "Gestor de fondos: las acciones están en fondos gestionados, no en patrimonio propio"},
+    {"nombre_prefijo": "Álvaro Guzmán de Lázaro", "motivo": "Gestor de fondos (Azvalor): las acciones están en vehículos gestionados, no en patrimonio propio"},
+    {"ticker": "PRS", "nombre_prefijo": "Juan Adolfo Utor", "motivo": "El capital social del informe (1.349 millones de acciones) no cuadra con el mercado (134,5 millones): pendiente de aclarar antes de valorar"},
+    {"nombre_prefijo": "Marc Andersen", "motivo": "Inversor activista a través de un trust: titularidad final no acreditada como patrimonio personal"},
+    {"nombre_prefijo": "Catalina March Juan", "sin_nombre": true, "motivo": "No consta su mayoría de edad en el documento y no tiene cargo público"},
+    {"nombre_prefijo": "Javier Botín", "motivo": "El 1,286% declarado incluye acciones representadas (fundación y sindicato familiar); a título propio no llega al 1%"},
+    {"nombre_prefijo": "Familia Botín-Sanz", "motivo": "El IAGC no dice que Cartival sea propiedad de la familia; solo que dos hermanos ocupan cargos en ella"},
+    {"nombre_prefijo": "Grupo familiar vinculado a Indumenta", "motivo": "El IAGC no nombra a la familia ni a los titulares finales"},
+    {"nombre_prefijo": "Familia Serra", "motivo": "Vínculo deducido de cargos, no de una declaración de titularidad; la sociedad ya no cotiza"},
+    {"nombre_prefijo": "Mezouna", "motivo": "Atribución de baja confianza: el IAGC no identifica quién la controla"},
+    {"nombre_prefijo": "Valjarafe", "motivo": "Atribución de baja confianza: solo se identifica al 50% de sus socios"},
+    {"nombre_prefijo": "Jorge Bergareche", "motivo": "El porcentaje incluye derechos de voto atribuidos por pacto parasocial, no acciones propias"},
+    {"nombre_prefijo": "Grupos familiares fundadores", "motivo": "El IAGC no nombra a ninguna persona detrás de Cantiles XXI"},
+    {"nombre_prefijo": "Familia Lladó", "motivo": "Verificación parcial: el IAGC no declara quién controla Araltec"},
+    {"nombre_prefijo": "Familia Grifols", "motivo": "El IAGC no indica porcentajes ni control de las personas en Deria y Ponder Trade"},
+    {"nombre_prefijo": "Hernández Callejas", "motivo": "Cada hermano posee el 28,67% de Hercalianz sin control declarado: no se atribuye el 10% completo"},
+    {"nombre_prefijo": "Blanca Hernández", "motivo": "Posee el 33,33% de Grupo Tradifín sin control declarado: no se atribuye el 8,59% completo"},
+    {"nombre_prefijo": "Montserrat Andrade", "motivo": "Su 5,31% ya está incluido en el bloque de José María Fernández Sousa-Faro (doble cómputo)"},
+    {"ticker": "CASH", "nombre_prefijo": "Helena Irene Revoredo", "motivo": "La participación en Prosegur Cash la tiene Prosegur (cotizada): ya está en el valor de su 73% de Prosegur (doble cómputo)"}
+  ],
+  "ajustes": [
+    {"ticker": "FCC", "nombre_prefijo": "Familia Slim", "pct_total": 69.619, "motivo": "El IAGC indica que el 72,802% incluye 3,182% de acciones de otra accionista atribuidas por personas interpuestas; su participación real es 69,619%"},
+    {"ticker": "ADX", "nombre_prefijo": "Francisco José Elías", "pct_total": 72.52, "motivo": "Se valora por capital (72,52%), no por derechos de voto (76,66%, que incluyen votos por lealtad)"},
+    {"ticker": "EBRO", "nombre_prefijo": "José Ignacio Comenge", "pct_total": 4.117, "motivo": "El IAGC indica que posee el 73% de Mendibea 2002 (5,64% x 73%)"},
+    {"ticker": "ENC", "nombre_prefijo": "José Ignacio Comenge", "pct_total": 4.657, "motivo": "El IAGC indica que posee el 73% de Mendibea 2002 (6,38% x 73%)"},
+    {"ticker": "ROVI", "nombre_prefijo": "Juan López-Belmonte", "pct_total": 19.395, "motivo": "Norbel Inversiones tiene el 58,186% de Rovi y cada uno de los tres hermanos el 33,33% de Norbel"},
+    {"ticker": "ROVI", "nombre_prefijo": "Javier López-Belmonte", "pct_total": 19.395, "motivo": "Norbel Inversiones tiene el 58,186% de Rovi y cada uno de los tres hermanos el 33,33% de Norbel"},
+    {"ticker": "ROVI", "nombre_prefijo": "Iván Jorge López-Belmonte", "pct_total": 19.395, "motivo": "Norbel Inversiones tiene el 58,186% de Rovi y cada uno de los tres hermanos el 33,33% de Norbel"}
+  ],
+  "alias": [
+    {"prefijo": "Familia Entrecanales", "canonico": "Familia Entrecanales"},
+    {"prefijo": "Carlos Slim", "canonico": "Familia Slim"},
+    {"prefijo": "Familia Slim", "canonico": "Familia Slim"},
+    {"prefijo": "Familia Riberas", "canonico": "Familia Riberas"},
+    {"prefijo": "Familia Aguirre", "canonico": "Familia Aguirre"},
+    {"prefijo": "Jorge Gallardo", "canonico": "Familia Gallardo Ballart"},
+    {"prefijo": "Familia Egaña", "canonico": "Familia Egaña"},
+    {"prefijo": "Ángel Escribano", "canonico": "Familia Escribano"},
+    {"prefijo": "Fernando María Masaveu", "canonico": "Fernando Masaveu Herrero"},
+    {"prefijo": "Fernando Masaveu", "canonico": "Fernando Masaveu Herrero"},
+    {"prefijo": "José Ignacio Comenge", "canonico": "José Ignacio Comenge Sánchez-Real"},
+    {"prefijo": "Antonio María Pradera", "canonico": "Antonio María Pradera Jáuregui"},
+    {"prefijo": "Antonio Maria Pradera", "canonico": "Antonio María Pradera Jáuregui"},
+    {"prefijo": "Helena Irene Revoredo", "canonico": "Helena Revoredo Delvecchio"},
+    {"prefijo": "Victor Manuel de Noronha", "canonico": "Familia Noronha Gallo"},
+    {"prefijo": "Víctor Manuel de Noronha", "canonico": "Familia Noronha Gallo"}
+  ]
+}
