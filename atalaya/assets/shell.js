@@ -59,7 +59,7 @@
   function pie() {
     var pf = document.createElement('footer');
     pf.className = 'pf';
-    pf.innerHTML = '<a href="/atalaya/fichas/">Fichas</a><a href="/atalaya/privacidad/">Privacidad</a>';
+    pf.innerHTML = '<a href="/atalaya/fichas/">Fichas</a><a href="/atalaya/autor/">Autor</a><a href="/atalaya/privacidad/">Privacidad</a>';
     document.body.appendChild(pf);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pie); else pie();
