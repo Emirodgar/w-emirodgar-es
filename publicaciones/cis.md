@@ -17,6 +17,8 @@ permalink: cis
 El **Centro de Investigaciones Sociológicas** (CIS) es un organismo público español, adscrito al Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, cuyo fin es el estudio científico de la sociedad española.
 Sus orígenes se remontan al 3 de enero de 1963 y en la actualidad cuenta con algo más de 80 empleados y un presupuesto de más de 10 millones.
 
+Si quieres ver sus barómetros mes a mes y compararlos con el resto de sondeos, los tienes en el [panel del CIS de Atalaya](https://emirodgar.es/atalaya/cis/).
+
 ## Barómetro abril 2024
 
 Los últimos datos publicados por el CIS que dirige José Félix Tezanos, otorgan al PP una intención de voto del 26,1%, un resultado que está 7,7 puntos porcentuales por debajo del promedio del resto de [encuestas de intención de voto](https://emirodgar.es/encuestas-intencion-voto) hasta la fecha.

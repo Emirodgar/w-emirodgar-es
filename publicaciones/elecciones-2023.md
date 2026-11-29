@@ -106,6 +106,8 @@ También está disponible el [análisis por Comunidad Autónoma](https://emirodg
 
 ## Evolución elecciones generales en España
 
+Para ver el reparto de escaños por provincia en las últimas generales, usa la herramienta de [Ley d'Hondt de Atalaya](https://emirodgar.es/atalaya/ley-dhont/); y para ver a los diputados de cada legislatura, el [Congreso](https://emirodgar.es/atalaya/congreso/).
+
 ### Votantes y porcentaje de participación
 
 En la siguiente imagen tenemos una forma clara de ver cómo ha evolucionado el compromiso electoral de la ciudadanía en España desde 1977 hasta 2023.

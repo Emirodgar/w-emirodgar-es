@@ -126,6 +126,8 @@ En el Senado concurren seis formaciones. Cada candidato va con sus dos suplentes
 
 ## Dónde seguir las elecciones
 
+Cada candidatura, con su foto y su cobertura en prensa, está en [Políticos de Atalaya](https://emirodgar.es/atalaya/politicos/), y puedes ver a los parlamentarios actuales en el [Congreso](https://emirodgar.es/atalaya/congreso/) y el [Senado](https://emirodgar.es/atalaya/senado/).
+
 Si buscas algo más que los nombres, en el [hub de elecciones](https://emirodgar.es/elecciones/) tienes el panel con el calendario, la media de encuestas, el comparador de programas, el [test de afinidad](https://emirodgar.es/a-quien-votar/) y la guía para [votar por correo](https://emirodgar.es/como-votar-por-correo/). Y para el contexto general de la convocatoria, mi opinión en [elecciones del 29N, un país al revés](https://emirodgar.es/elecciones-29n-pais-al-reves).
 
 *Fuente de los nombres y del orden de las listas, Tribuna de Salamanca (3 de noviembre de 2026). Para cualquier duda, el texto oficial es el publicado en el BOE.*

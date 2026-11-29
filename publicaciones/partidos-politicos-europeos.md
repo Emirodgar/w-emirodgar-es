@@ -49,4 +49,6 @@ En el Parlamento Europeo, los eurodiputados se agrupan por [afinidad ideológica
 
 No hay representación española en los grupos **Identidad y Democracia (ID)** ni **Europa de las Naciones Soberanas (ESN)**.
 
+Puedes ver quiénes son hoy los eurodiputados españoles, dónde se votó a cada partido y el histórico de legislaturas en el [panel del Parlamento Europeo de Atalaya](https://emirodgar.es/atalaya/europarlamento/).
+
 Para repasar el significado de cada corriente ideológica mencionada en este artículo, puedes consultar nuestro [glosario político](https://emirodgar.es/glosario-politico).

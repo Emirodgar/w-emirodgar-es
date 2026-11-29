@@ -19,7 +19,7 @@ El panorama demoscópico español durante 2025 ha experimentado una evolución n
 
 ## Evolución del Centro de Investigaciones Sociológicas (CIS)
 
-Los siguientes datos han sido obtenidos de las diferentes publicaciones del [CIS](https://emirodgar.es/cis).
+Los siguientes datos han sido obtenidos de las diferentes publicaciones del [CIS](https://emirodgar.es/cis). Para seguir su evolución actualizada, consulta el [panel del CIS de Atalaya](https://emirodgar.es/atalaya/cis/).
 
 ### Datos Mensuales del CIS 2025
 
@@ -74,6 +74,8 @@ El **bloque de derecha (PP + Vox)** ha experimentado un fortalecimiento consider
 La fragmentación del espacio de izquierdas también se refleja en los datos: Podemos mantiene entre el 3,7% y el 5,4% del voto, consolidando su separación de Sumar. Se Acabó La Fiesta (SALF), el partido de Alvise Pérez, oscila entre el 1% y el 2,5%, mostrando cierta estabilización tras su irrupción inicial, aunque su primer test autonómico en [Aragón](https://emirodgar.es/analisis-salf-elecciones) dejó claro lo difícil que resulta convertir ese apoyo en escaños.
 
 ## Perspectivas electorales y proyección de escaños
+
+Si quieres calcular la media ponderada de las encuestas y su rango de resultados, puedes hacerlo con la herramienta de [encuestas de Atalaya](https://emirodgar.es/atalaya/encuestas/).
 
 Las encuestas con proyección de escaños coinciden en otorgar al PP entre 145 y 158 diputados, cifras que le acercarían significativamente a la mayoría absoluta (176 escaños). El PSOE se situaría entre 104 y 110 escaños, perdiendo entre 10 y 17 diputados respecto a su [resultado de 2023](https://emirodgar.es/elecciones-generales).
 

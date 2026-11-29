@@ -27,6 +27,8 @@ Estos datos reflejan una participación significativa en los comicios, con más 
 
 ## Resultados por Comunidad Autónoma
 
+Para ver cómo se reparten los escaños por provincia en las últimas generales, usa la herramienta de [Ley d'Hondt de Atalaya](https://emirodgar.es/atalaya/ley-dhont/); y para ver a los diputados elegidos, el [mapa del Congreso](https://emirodgar.es/atalaya/congreso/).
+
 Para entender mejor cada una de las corrientes recogidas en la columna de ideología, puedes consultar nuestro repaso de las [ideologías políticas en España](https://emirodgar.es/ideologias-politicas).
 
 | Comunidad Autónoma        | Partido más votado (2023) | Ideología principal                          |

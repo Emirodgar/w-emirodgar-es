@@ -15,6 +15,8 @@ permalink: cv-politicos
 
 En España contamos -dentro del Portal de Transparencia- con el [currículum vitae de los altos cargos del gobierno](https://transparencia.gob.es/transparencia/transparencia_Home/index/PublicidadActiva/AltosCargos/Curriculums-de-Altos-Cargos.html). Me ha parecido interesante llevar a cabo un análisis de las formaciones académicas de los políticos españoles durante la última década para conocer si ha existido evolución o cambio y de qué manera se pueden asociar ciertas carreras con partidos políticos.
 
+Si quieres conocer a quien gobierna y a quien se presenta en cada provincia, con su foto y su trayectoria, tienes las fichas en [Políticos de Atalaya](https://emirodgar.es/atalaya/politicos/). Para ver a los diputados concretos, el [mapa del Congreso](https://emirodgar.es/atalaya/congreso/) y el [del Senado](https://emirodgar.es/atalaya/senado/).
+
 ## Del pupitre al Congreso: Así ha cambiado la formación de los políticos españoles (2004-2025)
 
 Durante las dos últimas décadas la **trayectoria formativa de los dirigentes españoles** se ha convertido en objeto de escrutinio público. Este análisis se ha basado en los siguientes puntos:
