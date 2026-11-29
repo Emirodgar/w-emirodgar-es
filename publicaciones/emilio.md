@@ -15,7 +15,7 @@ date_modified: 2026-11-29
 
 *Actualizado el 29 de noviembre de 2026*
 
-Soy **Ingeniero Informático**, nací en Salamanca, tengo 40 años y trabajo como **Director SEO en Smartup**, una agencia internacional de marketing digital. Llevo más de {{ "now" | date: "%Y" | minus: 2007 }} años entre SEO, analítica web y datos, doy clases en universidades y escribo sobre cómo la tecnología puede mejorar lo público.
+Soy **Ingeniero Informático**, nací en Salamanca, tengo 40 años y trabajo como **Director Adjunto de Producción en Smartup**, agencia internacional especializada en data-driven growth, automatización de procesos, inteligencia artificial aplicada al negocio y transformación digital. Llevo más de {{ "now" | date: "%Y" | minus: 2007 }} años entre SEO, analítica web y datos, doy clases en universidades y escribo sobre cómo la tecnología puede mejorar lo público.
 
 <img class="sobre-mi-foto" src="/assets/images/emirodgar-firma.jpg" alt="Emilio Rodríguez García" width="160" height="160">
 
@@ -34,7 +34,7 @@ Puedes echar un vistazo a las [ideas (pruebas de concepto)](https://emirodgar.es
 ## Evolución SEO
 
 <p>Tras más de 6 años como <a href="https://emirodgar.com/consultor-seo">consultor SEO</a> en Traffic4U pasé a dirigir el departamento SEO de la agencia internacional Internet Advantage, con sede en España y Holanda.
-Actualmente, con más de {{ "now" | date: "%Y" | minus: 2007 }} años en el sector, trabajo como Director SEO en la agencia de marketing digital, Smartup, posicionando proyectos en España, Portugal, Colombia, Venezuela y México.</p>
+Actualmente, con más de {{ "now" | date: "%Y" | minus: 2007 }} años en el sector, trabajo como Director Adjunto de Producción en la agencia Smartup, posicionando proyectos en España, Portugal, Colombia, Venezuela y México.</p>
 
 ## Experiencia como docente
 
@@ -71,7 +71,7 @@ Actualmente doy clases en el **Máster de Marketing Digital** de la Universidad 
 ## Trayectoria profesional
 
 <ul>
-  <li>Desde el <code>2018</code> - Director SEO y analítica web en <strong>Smartup</strong>  / +90 empleados</li>
+  <li>Desde el <code>2018</code> - Director Adjunto de Producción (antes Director SEO y analítica web) en <strong>Smartup</strong>  / +90 empleados</li>
   <li><code>2015</code> - Director SEO en <strong>Internet Advantage</strong>  / +50 empleados</li>
   <li><code>2012</code> - Consultor SEO en <strong>Internet Advantage</strong>  / +50 empleados</li>
   <li><code>2011</code> - Consultor SEO homologado por <strong>ICEX España</strong></li>
