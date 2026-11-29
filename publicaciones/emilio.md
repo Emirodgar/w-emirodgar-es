@@ -16,7 +16,7 @@ permalink: emilio
 
 *Actualizado el 29 de noviembre de 2026*
 
-Soy **Ingeniero Informático**, nací en Salamanca, tengo 40 años y trabajo como **Director SEO en Smartup**, una agencia internacional de marketing digital. Llevo más de 19 años entre SEO, analítica web y datos, doy clases en universidades y escribo sobre cómo la tecnología puede mejorar lo público.
+Soy **Ingeniero Informático**, nací en Salamanca, tengo 40 años y trabajo como **Director SEO en Smartup**, una agencia internacional de marketing digital. Llevo más de {{ "now" | date: "%Y" | minus: 2007 }} años entre SEO, analítica web y datos, doy clases en universidades y escribo sobre cómo la tecnología puede mejorar lo público.
 
 Mi interés por la política nace de la convicción de que la **transformación digital** puede fortalecer las instituciones, mejorar [la eficiencia de la administración pública](https://emirodgar.es/ia-en-la-administracion-publica) y acercar la gestión a la ciudadanía. La **inteligencia artificial** automatiza tareas repetitivas y libera tiempo de los empleados públicos, y el **análisis de datos** permite formular políticas basadas en evidencia, anticipar tendencias y optimizar recursos.
 
@@ -33,7 +33,7 @@ Puedes echar un vistazo a las [ideas (pruebas de concepto)](https://emirodgar.es
 ## Evolución SEO
 
 <p>Tras más de 6 años como <a href="https://emirodgar.com/consultor-seo">consultor SEO</a> en Traffic4U pasé a dirigir el departamento SEO de la agencia internacional Internet Advantage, con sede en España y Holanda.
-Actualmente, con más de 19 años en el sector, trabajo como Director SEO en la agencia de marketing digital, Smartup, posicionando proyectos en España, Portugal, Colombia, Venezuela y México.</p>
+Actualmente, con más de {{ "now" | date: "%Y" | minus: 2007 }} años en el sector, trabajo como Director SEO en la agencia de marketing digital, Smartup, posicionando proyectos en España, Portugal, Colombia, Venezuela y México.</p>
 
 ## Experiencia como docente
 
