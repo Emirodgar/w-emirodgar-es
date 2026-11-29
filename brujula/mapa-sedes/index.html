@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa de sedes (maqueta) | Brújula</title>
+<meta name="description" content="Maqueta del mapa de sedes de grandes empresas y fortunas de España.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css?v=2">
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+</head>
+<body data-page="mapa-sedes">
+<script src="/brujula/assets/shell.js?v=4"></script>
+<header class="top"><h1><em>Mapa de sedes</em> · Dónde están las empresas y las grandes fortunas</h1><span class="meta">Maqueta</span></header>
+<div class="maqueta"><b>Maqueta</b><span>Maqueta: sedes tomadas del ranking de Empresas (algunas sin verificar); cada fortuna se ubica por la sede de su principal participación.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="split"><section class="card"><h2><span>Sedes <em>centrales</em></span><div class="tabs" id="capas" role="group" aria-label="Capas"></div></h2><div class="mapwrap"><div id="mapa" class="mapa alto" role="img" aria-label="Mapa de España con las sedes"></div><div class="leyenda"><b style="color:#e8ebf3">Leyenda</b><br><span style="color:#f5b942">●</span> Empresa (tamaño = facturación)<br><span style="color:#60a5fa">●</span> Fortuna (tamaño = patrimonio bursátil)</div></div></section><div style="display:grid;gap:10px;align-content:start"><section class="card"><h2><span>Facturación <em>por comunidad</em></span></h2><div class="body" id="ccaa"></div></section><section class="card"><h2><span>Municipios</span></h2><div class="body"><ul class="lista" id="muni"></ul></div></section></div></div>
+<p class="note">Esta página es una maqueta para decidir el diseño del panel. Ninguna cifra es real ni verificada; cuando el panel se construya, cada dato llevará su fuente y su fecha como en el resto de Brújula.</p>
+<script src="/brujula/assets/maquetas.js?v=3"></script>
+</body>
+</html>

@@ -42,3 +42,27 @@ table.t td a{text-decoration:none;color:var(--txt);font-weight:500}table.t td a:
 .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--acc)}
 .cmp{display:grid;grid-template-columns:110px 1fr 70px;gap:8px;align-items:center;padding:5px 0;font-size:13px}
 .cmp small{color:var(--mut)}
+
+/* Maquetas: aviso, mapas y rejillas de los paneles futuros */
+.maqueta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 16px;background:#2a2108;border-bottom:1px solid #6b5420;color:#f5d58a;font-size:12.5px}
+.maqueta b{font-family:var(--mono);letter-spacing:.1em;text-transform:uppercase;font-size:11px;color:#f5b942}
+.mapwrap{position:relative}
+.mapwrap .leaflet-container{background:#0a0f1c;font-family:inherit}
+.mapa{height:560px}
+.mapa.alto{height:640px}
+.leyenda{position:absolute;z-index:500;left:10px;bottom:10px;background:rgba(13,19,34,.92);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:11.5px;color:var(--mut);max-width:240px}
+.leyenda .esc{height:10px;border-radius:5px;margin:4px 0 2px}
+.leyenda .rng{display:flex;justify-content:space-between;font-family:var(--mono)}
+.ficha-mapa{padding:12px 14px;min-height:150px}
+.ficha-mapa h3{font-size:16px;margin-bottom:6px}
+.ficha-mapa dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:13px}
+.ficha-mapa dt{color:var(--mut)}.ficha-mapa dd{font-family:var(--mono);text-align:right}
+.tip{background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:6px;box-shadow:0 4px 18px rgba(0,0,0,.5);font-size:12px;padding:6px 8px}
+.leaflet-tooltip.tip:before{display:none}
+.split{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:10px;padding:10px 16px}
+@media (max-width:1000px){.split{grid-template-columns:minmax(0,1fr)}.mapa,.mapa.alto{height:440px}}
+.sel{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+.pill.bad{color:var(--bad);border-color:var(--bad)}
+.lista{list-style:none;max-height:320px;overflow:auto}
+.lista li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.lista li span:last-child{font-family:var(--mono);color:var(--mut)}

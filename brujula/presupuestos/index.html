@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Presupuestos (maqueta) | Brújula</title>
+<meta name="description" content="Maqueta del panel de los Presupuestos Generales del Estado: ingresos, gastos, déficit y reparto por política.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css?v=2">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="presupuestos">
+<script src="/brujula/assets/shell.js?v=4"></script>
+<header class="top"><h1><em>Presupuestos</em> · Presupuestos Generales del Estado y su evolución</h1><span class="meta">Maqueta</span></header>
+<div class="maqueta"><b>Maqueta</b><span>Datos de muestra, no reales: sirven para definir el diseño del panel.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid"><section class="card"><h2><span>Ingresos y gastos <em>en el tiempo</em> (mil M€)</span></h2><div class="body"><div class="chart" style="height:340px"><canvas id="evo" role="img" aria-label="Gráfico evo"></canvas></div></div></section><section class="card"><h2><span>Reparto del gasto <em>por política</em> (mil M€)</span></h2><div class="body"><div class="chart" style="height:340px"><canvas id="apil" role="img" aria-label="Gráfico apil"></canvas></div></div></section></div><div class="grid"><section class="card"><h2><span>Gasto de 2026 <em>por política</em></span></h2><div class="body" id="actual"></div></section><section class="card"><h2><span>Saldo <em>por ejercicio</em> (mil M€)</span></h2><div class="scroll"><table class="t"><thead><tr><th>Año</th><th>Ingresos</th><th>Gastos</th><th>Saldo</th><th>Estado</th></tr></thead><tbody id="tbp"></tbody></table></div></section></div>
+<p class="note">Esta página es una maqueta para decidir el diseño del panel. Ninguna cifra es real ni verificada; cuando el panel se construya, cada dato llevará su fuente y su fecha como en el resto de Brújula.</p>
+<script src="/brujula/assets/maquetas.js?v=3"></script>
+</body>
+</html>

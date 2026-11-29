@@ -1,14 +1,25 @@
-/* Menú lateral de Brújula: una sola fuente de verdad para todas las páginas. */
+/* Menú lateral de Brújula: una sola fuente de verdad para todas las páginas.
+   Cada entrada: [nombre, ruta, icono, esMaqueta]. Una cadena suelta es el título de un grupo. */
 (function () {
   var KEY = 'brujula-menu', root = document.documentElement;
   var I = function (d) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + d + '</svg>'; };
   var ITEMS = [
+    'Mercados',
     ['Panel', '/brujula/', I('<rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/>')],
     ['Macro', '/brujula/macro/', I('<path d="M3 20h18M6 20v-6M11 20V8M16 20v-9M21 20V4"/>')],
     ['IBEX 35', '/brujula/ibex/', I('<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>')],
     ['Bancos', '/brujula/bancos/', I('<path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M3 10l9-6 9 6z"/>')],
+    'Empresas y poder',
     ['Empresas', '/brujula/empresas/', I('<path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/>')],
-    ['Patrimonios', '/brujula/patrimonios/', I('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 7v6M14.5 9.5h5"/>')]
+    ['Patrimonios', '/brujula/patrimonios/', I('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 7v6M14.5 9.5h5"/>')],
+    ['Mapa de sedes', '/brujula/mapa-sedes/', I('<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'), true],
+    'Estado',
+    ['Presupuestos', '/brujula/presupuestos/', I('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>'), true],
+    ['Pensiones', '/brujula/pensiones/', I('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'), true],
+    ['Ayudas', '/brujula/ayudas/', I('<path d="M12 21s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.4-8 11-8 11z"/>'), true],
+    ['Sindicatos', '/brujula/sindicatos/', I('<path d="M3 20c0-3.2 2.7-5.5 6-5.5s6 2.300 6 5.500M9 11.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM17 11a3 3 0 1 0 0-6M18 14.700c2 .6 3.500 2.300 3.500 5.300"/>'), true],
+    'Territorio',
+    ['Territorios', '/brujula/territorios/', I('<path d="M4 7l5-3 6 3 5-3v13l-5 3-6-3-5 3z"/><path d="M9 4v13M15 7v13"/>'), true]
   ];
   var small = window.matchMedia && matchMedia('(max-width:700px)').matches, saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
@@ -21,9 +32,15 @@
     '<div class="sb-foot"><button class="sb-tog" type="button" aria-expanded="true">' + I('<path d="M15 6l-6 6 6 6"/>') + '<span class="lb">Contraer menú</span></button></div>';
   var ul = nav.querySelector('ul');
   ITEMS.forEach(function (it) {
-    var cur = it[1] === '/brujula/' ? path === '/brujula/' : path.indexOf(it[1]) === 0;
     var li = document.createElement('li');
-    li.innerHTML = '<a href="' + it[1] + '" title="' + it[0] + '"' + (cur ? ' aria-current="page"' : '') + '>' + it[2] + '<span class="lb">' + it[0] + '</span></a>';
+    if (typeof it === 'string') {
+      li.className = 'sb-grp'; li.setAttribute('role', 'presentation');
+      li.innerHTML = '<span class="lb">' + it + '</span><hr>';
+      ul.appendChild(li); return;
+    }
+    var cur = it[1] === '/brujula/' ? path === '/brujula/' : path.indexOf(it[1]) === 0;
+    li.innerHTML = '<a href="' + it[1] + '" title="' + it[0] + (it[3] ? ' (maqueta)' : '') + '"' + (cur ? ' aria-current="page"' : '') + '>' + it[2] +
+      '<span class="lb">' + it[0] + '</span>' + (it[3] ? '<em class="mk lb">maqueta</em>' : '') + '</a>';
     ul.appendChild(li);
   });
   var tog = nav.querySelector('.sb-tog');
@@ -37,7 +54,7 @@
     root.classList.toggle('sb-c');
     try { localStorage.setItem(KEY, root.classList.contains('sb-c') ? 'c' : 'o'); } catch (e) {}
     sync();
-    window.dispatchEvent(new Event('resize')); // para que Chart.js recalcule su tamaño
+    window.dispatchEvent(new Event('resize')); // para que Chart.js y Leaflet recalculen su tamaño
     setTimeout(function () { window.dispatchEvent(new Event('resize')); }, 250);
   });
   document.body.insertBefore(nav, document.body.firstChild);

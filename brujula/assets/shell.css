@@ -33,3 +33,12 @@ html.sb-c .lb,html.sb-c .sb-brand span{display:none}
 *::-webkit-scrollbar-thumb{background:#2a3858;border-radius:8px;border:2px solid transparent;background-clip:content-box}
 *::-webkit-scrollbar-thumb:hover{background:#f5b942;background-clip:content-box;border:2px solid transparent}
 *::-webkit-scrollbar-corner{background:transparent}
+
+/* Grupos del menú y marca de maqueta */
+.sb-grp{padding:14px 13px 4px;color:#5d6a86;font:600 10.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.sb-grp hr{display:none;border:0;border-top:1px solid #1c2740;margin:2px 0}
+html.sb-c .sb-grp{padding:8px 13px 0}
+html.sb-c .sb-grp .lb{display:none}
+html.sb-c .sb-grp hr{display:block}
+.mk{margin-left:auto;font-style:normal;font:600 9.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:#f5b942;border:1px solid #6b5420;border-radius:9px;padding:3px 6px}
+.sb-list a[aria-current=page] .mk{color:#2a1c02;border-color:#8a6a1c}
