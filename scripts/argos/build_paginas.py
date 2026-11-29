@@ -3,7 +3,7 @@
 import os
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'argos')
-V = '1'
+V = '2'
 
 HEAD = '''<!DOCTYPE html>
 <html lang="es">

@@ -5,8 +5,8 @@
   const n = (v, d = 0) => { if (v === null || v === undefined || isNaN(v)) return '–'; NF[d] = NF[d] || new Intl.NumberFormat('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d }); return NF[d].format(v); };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
-  const COL = { acc: '#22d3ee', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740', amber: '#f5b942', violet: '#a78bfa', orange: '#fb923c', pink: '#f472b6' };
-  const PAL = ['#22d3ee', '#f5b942', '#34d399', '#f87171', '#a78bfa', '#fb923c', '#60a5fa', '#f472b6', '#a3e635', '#94a3b8'];
+  const COL = { acc: '#818cf8', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740', amber: '#f5b942', violet: '#a78bfa', orange: '#fb923c', pink: '#f472b6' };
+  const PAL = ['#818cf8', '#f5b942', '#34d399', '#f87171', '#a78bfa', '#fb923c', '#60a5fa', '#f472b6', '#a3e635', '#94a3b8'];
   const charts = {};
   const hex = c => [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)];
   const mezcla = (c1, c2, t) => { const a = hex(c1), b = hex(c2); t = Math.max(0, Math.min(1, t)); return 'rgb(' + [0, 1, 2].map(i => Math.round(a[i] + (b[i] - a[i]) * t)).join(',') + ')'; };
@@ -97,8 +97,8 @@
       const c = pal(Math.min(1, t)), k = (j * w + i) * 4; img.data[k] = c[0]; img.data[k + 1] = c[1]; img.data[k + 2] = c[2]; img.data[k + 3] = 255;
     }
     x.putImageData(img, 0, 0);
-    x.strokeStyle = '#22d3ee'; x.lineWidth = 1.5; x.strokeRect(w / 2 - ax * 1.6, h / 2 - ay * 1.5, ax * 3.2, ay * 3);
-    x.fillStyle = '#22d3ee'; x.font = '10px JetBrains Mono, monospace'; x.fillText(tipo.slice(0, 26) + ' ' + temp + ' °C', 6, 12);
+    x.strokeStyle = '#818cf8'; x.lineWidth = 1.5; x.strokeRect(w / 2 - ax * 1.6, h / 2 - ay * 1.5, ax * 3.2, ay * 3);
+    x.fillStyle = '#818cf8'; x.font = '10px JetBrains Mono, monospace'; x.fillText(tipo.slice(0, 26) + ' ' + temp + ' °C', 6, 12);
   }
 
   /* ================= Centro de mando ================= */
@@ -115,7 +115,7 @@
     const g3 = L.layerGroup(inc.map(c => icono(c.lat, c.lon, COL.orange, 'di', '<b>' + esc(c.n) + '</b><br>' + c.ha + ' ha · ' + c.medios + ' medios', true)));
     const g4 = L.layerGroup(crit.map(c => icono(c.lat, c.lon, COL.pink, 'sq', '<b>' + esc(c.activo) + '</b><br>' + esc(c.hallazgo))));
     chips('chips', [{ t: 'Drones', color: COL.acc, g: g1, n: fl.length }, { t: 'Búsquedas', color: COL.bad, g: g2, n: act.length }, { t: 'Incendios', color: COL.orange, g: g3, n: inc.length }, { t: 'Hallazgos críticos', color: COL.pink, g: g4, n: crit.length }], m);
-    leyenda('<b style="color:#e8ebf3">Leyenda</b><br><span style="color:#22d3ee">▲</span> Dron en vuelo · <span style="color:#8e9ab3">▲</span> en tierra<br><span style="color:#f87171">●</span> Búsqueda · <span style="color:#fb923c">◆</span> Incendio · <span style="color:#f472b6">■</span> Hallazgo');
+    leyenda('<b style="color:#e8ebf3">Leyenda</b><br><span style="color:#818cf8">▲</span> Dron en vuelo · <span style="color:#8e9ab3">▲</span> en tierra<br><span style="color:#f87171">●</span> Búsqueda · <span style="color:#fb923c">◆</span> Incendio · <span style="color:#f472b6">■</span> Hallazgo');
     const ev = [['13:42', 'ARG-014 detecta firma térmica compatible con persona', 'Caso D-2611-0417 · Candeleda', 'bad'], ['13:36', 'Nuevo nido de Vespa velutina a 18 m de altura', 'Gijón · prioridad alta', 'warn'],
       ['13:21', 'Foco activo en Las Médulas: 140 ha, viento 31 km/h NO', 'Cuadrilla + 2 helicópteros', 'bad'], ['13:08', 'Punto caliente en aislador de línea de 400 kV', 'Tramo Almaraz–Guadalupe', 'warn'],
       ['12:55', 'Aforo estimado del Metropolitano supera el 100 %', 'Densidad 4,8 pers./m² en grada sur', 'warn'], ['12:40', 'Parcela P0132: cultivo detectado ≠ declarado en la PAC', 'Remitida a inspección', ''],
@@ -124,13 +124,13 @@
     $('#feed').innerHTML = ev.map(e => '<li><span class="hora">' + e[0] + '</span><span><b>' + esc(e[1]) + '</b><br><small>' + esc(e[2]) + '</small></span><i class="pt ' + e[3] + '"></i></li>').join('');
     chartBase();
     chart('c1', { type: 'bar', data: { labels: F.misiones_tipo.map(x => x.tipo), datasets: [{ data: F.misiones_tipo.map(x => x.n), backgroundColor: COL.acc }] }, options: { indexAxis: 'y', plugins: noleg } });
-    chart('c2', { type: 'bar', data: { labels: F.horas_mes.map(x => x.mes), datasets: [{ label: 'Horas de vuelo', data: F.horas_mes.map(x => x.horas), backgroundColor: 'rgba(34,211,238,.65)' }] }, options: { plugins: noleg } });
+    chart('c2', { type: 'bar', data: { labels: F.horas_mes.map(x => x.mes), datasets: [{ label: 'Horas de vuelo', data: F.horas_mes.map(x => x.horas), backgroundColor: 'rgba(129,140,248,.65)' }] }, options: { plugins: noleg } });
     const est = {}; fl.forEach(x => est[x.estado] = (est[x.estado] || 0) + 1);
     chart('c3', { type: 'doughnut', data: { labels: Object.keys(est), datasets: [{ data: Object.values(est), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: leg } });
   }
 
   /* ================= Mapa de recursos ================= */
-  const TIPOS = { '112': ['Centros 112', '#22d3ee', 'ci'], UME: ['UME', '#f5b942', 'di'], naval: ['Bases navales', '#60a5fa', 'sq'], aerea: ['Bases aéreas', '#a78bfa', 'tr'], helipuerto: ['Helipuertos', '#f472b6', 'ci'],
+  const TIPOS = { '112': ['Centros 112', '#818cf8', 'ci'], UME: ['UME', '#f5b942', 'di'], naval: ['Bases navales', '#60a5fa', 'sq'], aerea: ['Bases aéreas', '#a78bfa', 'tr'], helipuerto: ['Helipuertos', '#f472b6', 'ci'],
     pista: ['Pistas y bases de helicópteros', '#fb923c', 'tr'], policia: ['Policía Nacional / local', '#fde047', 'sq'], gc: ['Guardia Civil', '#34d399', 'sq'], bomberos: ['Bomberos', '#f87171', 'di'] };
   function recursos(d) {
     const R = d[0].recursos, c = {}; R.forEach(r => c[r.t] = (c[r.t] || 0) + 1);
@@ -188,12 +188,12 @@
     const gc = L.layerGroup().addTo(m);
     function celdas(modo) {
       gc.clearLayers();
-      cel.forEach(c => { const v = modo === 'cob' ? c.cob : c.prob, col = modo === 'cob' ? mezcla('#0a0f1c', '#22d3ee', v / 100) : mezcla('#0a0f1c', '#f43f5e', v / 100);
+      cel.forEach(c => { const v = modo === 'cob' ? c.cob : c.prob, col = modo === 'cob' ? mezcla('#0a0f1c', '#818cf8', v / 100) : mezcla('#0a0f1c', '#f43f5e', v / 100);
         tip(L.rectangle([[c.lat - .0021, c.lon - .00275], [c.lat + .0021, c.lon + .00275]], { weight: .4, color: '#0a0f1c', fillColor: col, fillOpacity: .62 }), modo === 'cob' ? 'Cobertura del barrido: ' + c.cob + ' %' : 'Probabilidad de presencia: ' + c.prob + ' %').addTo(gc); });
-      leyenda('<b style="color:#e8ebf3">' + (modo === 'cob' ? 'Cobertura del barrido' : 'Probabilidad de presencia') + '</b><div class="esc" style="background:linear-gradient(90deg,#0a0f1c,' + (modo === 'cob' ? '#22d3ee' : '#f43f5e') + ')"></div><div class="rng"><span>0 %</span><span>100 %</span></div>' + (modo === 'prob' ? 'Modelo de comportamiento + terreno + última posición conocida' : 'Celdas de 450 × 460 m con huella de vuelo'));
+      leyenda('<b style="color:#e8ebf3">' + (modo === 'cob' ? 'Cobertura del barrido' : 'Probabilidad de presencia') + '</b><div class="esc" style="background:linear-gradient(90deg,#0a0f1c,' + (modo === 'cob' ? '#818cf8' : '#f43f5e') + ')"></div><div class="rng"><span>0 %</span><span>100 %</span></div>' + (modo === 'prob' ? 'Modelo de comportamiento + terreno + última posición conocida' : 'Celdas de 450 × 460 m con huella de vuelo'));
     }
     tabs('capas', [['cob', 'Cobertura'], ['prob', 'Probabilidad']], celdas);
-    const gr = L.layerGroup([L.polyline(D.rutas_vuelo[0], { color: '#22d3ee', weight: 1.5, dashArray: '5 4', opacity: .8 }), icono(D.ultima_posicion.lat, D.ultima_posicion.lon, '#fde047', 'di', '<b>Última posición conocida</b><br>' + D.ultima_posicion.hora)]).addTo(m);
+    const gr = L.layerGroup([L.polyline(D.rutas_vuelo[0], { color: '#818cf8', weight: 1.5, dashArray: '5 4', opacity: .8 }), icono(D.ultima_posicion.lat, D.ultima_posicion.lon, '#fde047', 'di', '<b>Última posición conocida</b><br>' + D.ultima_posicion.hora)]).addTo(m);
     const gd = L.layerGroup(D.detecciones.map(x => { const p = /Persona/.test(x.tipo); return dot(x.lat, x.lon, p ? COL.bad : COL.mut, p ? 9 : 5, '<b>' + x.id + ' · ' + esc(x.tipo) + '</b><br>Confianza ' + n(x.conf * 100) + ' %', p ? { weight: 2, color: '#fff' } : {}).on('click', () => det(x)); })).addTo(m);
     chips('chips', [{ t: 'Detecciones térmicas', color: COL.bad, g: gd, n: D.detecciones.length }, { t: 'Ruta de vuelo y última posición', color: '#fde047', g: gr }], m);
     function det(x) {
@@ -343,7 +343,7 @@
     leyenda('<b style="color:#e8ebf3">Riesgo</b><br><span style="color:#34d399">●</span> Bajo · <span style="color:#f5b942">●</span> Medio · <span style="color:#f87171">●</span> Alto<br>Tamaño = asistentes estimados');
     tabla('tabla', [['Evento', x => '<b>' + esc(x.n) + '</b>'], ['Tipo', x => esc(x.tipo)], ['Estimado', x => n(x.estimado)], ['Aforo', x => n(x.aforo)], ['Ocupación', x => barra(x.estimado / x.aforo * 100, 110, x.estimado > x.aforo ? COL.bad : COL.acc) + ' %'], ['Densidad', x => x.densidad + ' pers./m²'], ['Drones', x => x.dron], ['Riesgo', x => pill(x.riesgo, x.riesgo === 'Alto' ? 'bad' : x.riesgo === 'Medio' ? 'warn' : 'ok')]], ev.slice().sort((a, b) => b.estimado / b.aforo - a.estimado / a.aforo));
     chartBase();
-    chart('c1', { type: 'line', data: { labels: E.flujo.map(x => x.h), datasets: [{ label: 'Personas por minuto (entrada)', data: E.flujo.map(x => x.v), borderColor: COL.acc, backgroundColor: 'rgba(34,211,238,.15)', fill: true, tension: .35, pointRadius: 0 }] }, options: { plugins: noleg } });
+    chart('c1', { type: 'line', data: { labels: E.flujo.map(x => x.h), datasets: [{ label: 'Personas por minuto (entrada)', data: E.flujo.map(x => x.v), borderColor: COL.acc, backgroundColor: 'rgba(129,140,248,.15)', fill: true, tension: .35, pointRadius: 0 }] }, options: { plugins: noleg } });
   }
 
   /* ---------- arranque ---------- */
