@@ -4,22 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pensiones (maqueta) | Brújula</title>
-<meta name="description" content="Maqueta del panel de pensiones: gasto, pensión media por comunidad, revalorización y proyección.">
+<meta name="description" content="Maqueta del panel de pensiones: gasto, cotizantes, pirámide de población y proyección.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/brujula/assets/shell.css">
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
-<link rel="stylesheet" href="/brujula/assets/brujula.css?v=2">
+<link rel="stylesheet" href="/brujula/assets/brujula.css?v=3">
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="pensiones">
 <script src="/brujula/assets/shell.js?v=4"></script>
-<header class="top"><h1><em>Pensiones</em> · Gasto, tipos y evolución</h1><span class="meta">Maqueta</span></header>
+<header class="top"><h1><em>Pensiones</em> · Gasto, cotizantes y envejecimiento</h1><span class="meta">Maqueta</span></header>
 <div class="maqueta"><b>Maqueta</b><span>Datos de muestra, no reales: sirven para definir el diseño del panel.</span></div>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid"><section class="card"><h2><span>Gasto en pensiones <em>y peso en el PIB</em></span></h2><div class="body"><div class="chart" style="height:340px"><canvas id="gasto" role="img" aria-label="Gráfico gasto"></canvas></div></div></section><section class="card"><h2><span>Pensiones <em>por tipo</em> (millones)</span></h2><div class="body"><div class="chart" style="height:340px"><canvas id="tipo" role="img" aria-label="Gráfico tipo"></canvas></div></div></section></div><div class="grid"><section class="card"><h2><span>Pensión media de jubilación <em>por comunidad</em> (€/mes)</span></h2><div class="body"><div class="chart" style="height:440px"><canvas id="ccaa" role="img" aria-label="Gráfico ccaa"></canvas></div></div></section><div style="display:grid;gap:10px;align-content:start"><section class="card"><h2><span>Revalorización <em>anual</em> (%)</span></h2><div class="body"><div class="chart" style="height:200px"><canvas id="reval" role="img" aria-label="Gráfico reval"></canvas></div></div></section><section class="card"><h2><span>Proyección <em>a 2050</em> (gasto, % PIB)</span></h2><div class="body"><div class="chart" style="height:200px"><canvas id="proy" role="img" aria-label="Gráfico proy"></canvas></div></div></section></div></div>
+<div class="grid"><section class="card"><h2><span>Cotizantes <em>frente a pensiones</em> y gobierno de cada momento</span></h2><div class="body"><div class="chart" style="height:360px"><canvas id="cotiz" role="img" aria-label="Gráfico cotiz"></canvas></div></div><div class="gobleg" id="gob-cotiz"></div></section><section class="card"><h2><span>Pirámide de población <em>y su evolución</em></span><div class="tabs" id="piratabs" role="group" aria-label="Año"></div></h2><div class="body"><div class="chart" style="height:360px"><canvas id="pira" role="img" aria-label="Gráfico pira"></canvas></div></div><div class="kpichips" id="pirakpi"></div></section></div><div class="grid"><section class="card"><h2><span>Gasto en pensiones <em>y peso en el PIB</em></span></h2><div class="body"><div class="chart" style="height:340px"><canvas id="gasto" role="img" aria-label="Gráfico gasto"></canvas></div></div></section><section class="card"><h2><span>Pensiones <em>por tipo</em> (millones)</span></h2><div class="body"><div class="chart" style="height:340px"><canvas id="tipo" role="img" aria-label="Gráfico tipo"></canvas></div></div></section></div><div class="grid"><section class="card"><h2><span>Pensión media de jubilación <em>por comunidad</em> (€/mes)</span></h2><div class="body"><div class="chart" style="height:520px"><canvas id="ccaa" role="img" aria-label="Gráfico ccaa"></canvas></div></div></section><div style="display:grid;gap:10px;align-content:start"><section class="card"><h2><span>Revalorización <em>anual</em> (%)</span></h2><div class="body"><div class="chart" style="height:190px"><canvas id="reval" role="img" aria-label="Gráfico reval"></canvas></div></div></section><section class="card"><h2><span>Proyección <em>a 2050</em> (gasto, % PIB)</span></h2><div class="body"><div class="chart" style="height:190px"><canvas id="proy" role="img" aria-label="Gráfico proy"></canvas></div></div></section><section class="card"><h2><span>Ratio de <em>dependencia</em> (65+ / 16-64, %)</span></h2><div class="body"><div class="chart" style="height:190px"><canvas id="dep" role="img" aria-label="Gráfico dep"></canvas></div></div></section></div></div>
 <p class="note">Esta página es una maqueta para decidir el diseño del panel. Ninguna cifra es real ni verificada; cuando el panel se construya, cada dato llevará su fuente y su fecha como en el resto de Brújula.</p>
-<script src="/brujula/assets/maquetas.js?v=3"></script>
+<script src="/brujula/assets/maquetas.js?v=5"></script>
 </body>
 </html>

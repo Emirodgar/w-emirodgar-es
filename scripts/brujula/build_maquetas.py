@@ -131,7 +131,91 @@ ayudas = {
         {"nombre": "Ayuda por nacimiento o adopción", "organismo": "Seguridad Social", "destinatario": "Particulares", "cuantia": "1.000 €", "plazo": "Permanente", "estado": "Permanente"},
         {"nombre": "Investigación aplicada en salud", "organismo": "Ciencia e Innovación", "destinatario": "Entidades y ONG", "cuantia": "Hasta 400.000 €", "plazo": "2026-10-30", "estado": "Cerrada"}],
 }
-guardar("muestra.json", {"aviso": "DATOS DE MUESTRA: ilustrativos, no reales", "pensiones": pensiones, "sindicatos": sind, "presupuestos": presup, "ayudas": ayudas,
+# ---- Gobiernos por fechas (presidentes y partidos de atalaya/data/gobiernos.json; las fechas de relevo en el año se afinan a mano)
+GOB = json.loads((RAIZ / "atalaya/data/gobiernos.json").read_text(encoding="utf8"))
+RELEVO = {2004: 2004.3, 2011: 2011.95, 2018: 2018.45}  # toma de posesión (decimal del año): abr-2004, dic-2011, jun-2018
+gobiernos = []
+for per in GOB["periodos"]:
+    if per["hasta"] is not None and per["hasta"] < 2004:
+        continue
+    gobiernos.append({"presidente": per["presidente"], "partido": per["partido"], "desde": RELEVO.get(per["desde"], per["desde"]), "hasta": RELEVO.get(per["hasta"], per["hasta"]) if per["hasta"] else 2100,
+                      "color": GOB["colorPartido"].get(per["partido"], "#94a3b8")})
+gobiernos[-1]["nota"] = "Gobierno de coalición con Unidas Podemos (2020-2023) y con Sumar (desde 2023)"
+
+A = list(range(2004, 2027))  # series largas 2004-2026
+# Sindicatos: afiliación, subvenciones públicas y huelgas por año (MUESTRA)
+sind["afiliacion"] = [{"anio": a, "ccoo": c, "ugt": u} for a, c, u in zip(A,
+    [960, 990, 1010, 1040, 1050, 1030, 1000, 980, 950, 930, 920, 940, 960, 975, 990, 1000, 985, 1005, 1030, 1050, 1070, 1090, 1110],
+    [850, 870, 890, 920, 930, 910, 880, 860, 840, 830, 830, 845, 860, 880, 895, 905, 890, 915, 940, 955, 970, 985, 1000])]
+SUB = {"CCOO": [38, 40, 42, 45, 48, 46, 44, 40, 30, 26, 25, 28, 30, 32, 34, 36, 38, 40, 41, 42, 42.5, 43, 44],
+       "UGT": [36, 38, 40, 43, 46, 44, 42, 38, 28, 24, 23, 26, 28, 30, 32, 34, 36, 38, 39, 39.5, 40, 40.5, 41],
+       "USO": [5, 5.3, 5.6, 6, 6.3, 6, 5.8, 5.3, 4, 3.5, 3.4, 3.8, 4, 4.3, 4.6, 4.9, 5.2, 5.5, 5.7, 5.9, 6, 6.1, 6.2],
+       "Otros": [8, 8.5, 9, 9.5, 10, 9.5, 9, 8.5, 6.5, 5.5, 5.3, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.3, 9.6, 9.8, 10, 10.2]}
+NH = [690, 700, 780, 710, 760, 920, 990, 1010, 1100, 1050, 810, 770, 750, 800, 880, 850, 530, 640, 780, 830, 860, 880, 870]
+JP = [1600, 900, 700, 1100, 1300, 1500, 6700, 2300, 8800, 1700, 1500, 1100, 900, 1100, 1500, 1200, 700, 900, 1000, 1200, 1300, 1100, 1000]
+PA = [900, 520, 420, 640, 760, 830, 3200, 1100, 4300, 900, 780, 610, 500, 600, 780, 640, 400, 470, 560, 640, 700, 610, 560]
+sind["subvenciones"] = [{"anio": a, **{k: v[i] for k, v in SUB.items()}, "total": round(sum(v[i] for v in SUB.values()), 1)} for i, a in enumerate(A)]
+sind["huelgas"] = [{"anio": a, "n_huelgas": NH[i], "jornadas_perdidas_miles": JP[i], "participantes_miles": PA[i], "general": a in (2010, 2012)} for i, a in enumerate(A)]
+
+# Ayudas: evolución de lo concedido por destinatario (MUESTRA, 2012-2026)
+AY = list(range(2012, 2027))
+ayudas["evolucion"] = {"anios": AY, "series": [
+    {"destinatario": "Particulares", "valores": [6200, 6000, 6100, 6400, 6700, 7000, 7400, 7900, 11800, 12500, 13200, 13500, 13900, 14100, 14200]},
+    {"destinatario": "Empresas", "valores": [4200, 4100, 4300, 4600, 4900, 5200, 5600, 6000, 9800, 12200, 13500, 12800, 12200, 12000, 11800]},
+    {"destinatario": "Autónomos", "valores": [800, 780, 820, 900, 980, 1050, 1150, 1250, 3400, 2800, 2500, 2900, 3000, 3050, 3100]},
+    {"destinatario": "Entidades y ONG", "valores": [2800, 2700, 2800, 3000, 3200, 3400, 3600, 3900, 4300, 4800, 5300, 5200, 5250, 5200, 5200]},
+    {"destinatario": "Administraciones", "valores": [1800, 1700, 1800, 2000, 2200, 2400, 2600, 2800, 3500, 4000, 4500, 4300, 4250, 4200, 4200]}]}
+
+# Pensiones: cotizantes y pirámide de población (MUESTRA)
+TOTAL = [17.0, 17.8, 18.6, 19.2, 19.1, 18.0, 17.7, 17.5, 17.0, 16.5, 16.9, 17.5, 18.1, 18.7, 19.0, 19.6, 19.2, 19.8, 20.5, 21.0, 21.6, 22.0, 22.5]
+AUTO = [3.0, 3.1, 3.2, 3.3, 3.3, 3.1, 3.1, 3.1, 3.1, 3.1, 3.1, 3.2, 3.2, 3.3, 3.3, 3.3, 3.2, 3.3, 3.3, 3.3, 3.4, 3.4, 3.4]
+PENS = [8.0, 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 9.0, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9, 10.0, 10.15, 10.3]
+pensiones["cotizantes"] = [{"anio": a, "asalariados": round(TOTAL[i] - AUTO[i], 2), "autonomos": AUTO[i], "total": TOTAL[i], "pensiones": PENS[i], "ratio": round(TOTAL[i] / PENS[i], 2)} for i, a in enumerate(A)]
+GR = ["0-4", "5-9", "10-14", "15-19", "20-24", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65-69", "70-74", "75-79", "80-84", "85+"]
+H0 = [960, 1150, 1330, 1290, 1200, 1330, 1480, 1690, 1930, 2000, 1990, 1850, 1590, 1280, 1050, 790, 560, 420]
+M0 = [910, 1090, 1260, 1220, 1160, 1330, 1500, 1720, 1940, 2040, 2040, 1950, 1720, 1450, 1220, 980, 810, 800]
+SURV = [0.995] * 12 + [0.975, 0.96, 0.93, 0.88, 0.78]  # supervivencia a 5 años por grupo de origen (muestra)
+
+
+def piramide(anio):
+    k = (anio - 2025) // 5
+    res = []
+    for base, nac in ((H0, 880), (M0, 830)):
+        v = list(base)
+        for paso in range(k):  # cada paso son 5 años: todo el mundo sube un grupo y nacen menos
+            nv = [0.0] * 18
+            for i in range(1, 18):
+                nv[i] = v[i - 1] * SURV[i - 1]
+            nv[17] += v[17] * 0.55
+            for i in range(3, 9):  # entrada de inmigrantes en edades activas (muestra)
+                nv[i] *= 1.07
+            nv[0] = nac * (0.97 ** (paso + 1))
+            v = nv
+        res.append([round(x) for x in v])
+    return res
+
+
+def ratio_dep(h, m):
+    pob = [h[i] + m[i] for i in range(18)]
+    activos = pob[3] * 0.8 + sum(pob[4:13])
+    mayores = sum(pob[13:])
+    return round(mayores / activos * 100, 1), round(mayores / sum(pob) * 100, 1)
+
+
+pens_piramide = {"grupos": GR, "anios": []}
+for y in (2025, 2035, 2050):
+    h, m = piramide(y)
+    d, p65 = ratio_dep(h, m)
+    pens_piramide["anios"].append({"anio": y, "hombres": h, "mujeres": m, "ratio_dependencia": d, "pct_65": p65, "poblacion_miles": sum(h) + sum(m)})
+pensiones["piramide"] = pens_piramide
+pensiones["dependencia"] = [{"anio": a, "ratio": r} for a, r in zip(range(2005, 2061, 5), [24.3, 25.4, 27.0, 28.2, 28.8, 34.0, 41.2, 48.0, 55.0, 61.6, 63.5, 64.0])]
+
+# Inicio: cotizantes, empresas y paro a largo plazo (MUESTRA; cifras aproximadas)
+EMPR = [1.10, 1.14, 1.19, 1.22, 1.20, 1.14, 1.12, 1.10, 1.08, 1.06, 1.07, 1.10, 1.13, 1.16, 1.19, 1.20, 1.14, 1.17, 1.20, 1.22, 1.25, 1.28, 1.30]
+PARO = [10.6, 9.2, 8.5, 8.3, 11.3, 18.0, 20.1, 21.6, 25.2, 26.1, 24.4, 22.1, 19.6, 17.2, 15.3, 14.1, 15.5, 14.8, 12.9, 12.2, 11.3, 10.4, 10.1]
+inicio = {"anios": A, "asalariados": [round(TOTAL[i] - AUTO[i], 2) for i in range(len(A))], "autonomos": AUTO, "empresas": EMPR, "paro": PARO}
+
+guardar("muestra.json", {"aviso": "DATOS DE MUESTRA: ilustrativos, no reales", "gobiernos": gobiernos, "inicio": inicio, "pensiones": pensiones, "sindicatos": sind, "presupuestos": presup, "ayudas": ayudas,
                          "territorios": {"total_ingresos_meur": tot_i, "total_gasto_meur": tot_g, "ccaa": terr}})
 
 # ------------------------------------------------------------------ Sedes (empresas y fortunas): empresas.json + patrimonios.json reales (sedes sin verificar del todo)
