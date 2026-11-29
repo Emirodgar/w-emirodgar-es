@@ -10,7 +10,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/brujula/assets/shell.css">
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
-<link rel="stylesheet" href="/brujula/assets/brujula.css?v=3">
+<link rel="stylesheet" href="/brujula/assets/brujula.css?v=4">
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="panel">
@@ -30,16 +30,18 @@
   <section class="card"><h2><span>Variación diaria por <em>sector</em></span></h2><div class="body" id="sectores"></div></section>
 </div>
 <div class="maqueta" id="largoplazo" style="margin-top:12px"><b>Muestra</b><span>Gráficos de largo plazo con datos de muestra, no reales: sirven para definir el diseño de esta sección. El resto del panel usa datos reales.</span></div>
+<div class="kpis" id="kpis-muestra" style="padding-bottom:0"></div>
 <div class="gobleg" id="gob-inicio" style="padding-top:10px"></div>
 <div class="grid">
   <section class="card"><h2><span>Cotizantes <em>a la Seguridad Social</em></span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-cot" role="img" aria-label="Cotizantes por año: asalariados y autónomos"></canvas></div></div></section>
   <section class="card"><h2><span>Número de <em>empresas</em> con asalariados</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-emp" role="img" aria-label="Empresas con asalariados por año"></canvas></div></div></section>
 </div>
-<div class="grid one">
-  <section class="card"><h2><span>Tasa de <em>paro</em> (EPA) a largo plazo</span></h2><div class="body"><div class="chart" style="height:280px"><canvas id="ic-paro" role="img" aria-label="Tasa de paro por año"></canvas></div></div></section>
+<div class="grid">
+  <section class="card"><h2><span>Tasa de <em>paro</em> (EPA) a largo plazo</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-paro" role="img" aria-label="Tasa de paro por año"></canvas></div></div></section>
+  <section class="card"><h2><span>Deuda <em>y déficit</em> públicos</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-deuda" role="img" aria-label="Deuda pública y déficit por año"></canvas></div></div></section>
 </div>
 <p class="note">Datos de INE, BCE, Eurostat, Banco de España y Yahoo Finance (cierre diario). Cada cifra enlaza a una <a href="/brujula/fichas/">ficha</a> con su fuente y fecha; cómo se obtiene todo está en la <a href="/brujula/fichas/metodologia/">metodología</a>. Información divulgativa: no constituye asesoramiento financiero ni recomendación de inversión.</p>
 <script src="/brujula/assets/app.js?v=4"></script>
-<script src="/brujula/assets/maquetas.js?v=5"></script>
+<script src="/brujula/assets/maquetas.js?v=7"></script>
 </body>
 </html>

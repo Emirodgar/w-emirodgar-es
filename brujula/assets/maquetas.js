@@ -127,6 +127,41 @@
     }).join('');
   }
 
+  function presupuestosExtra(p) {
+    var D = p.deuda, S = D.serie, F = D.flujo;
+    chartG('deuda', { data: { labels: S.map(function (x) { return x.anio; }), datasets: [
+      { type: 'line', label: 'Deuda pública (% del PIB)', data: S.map(function (x) { return x.deuda_pib; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 1.5, yAxisID: 'y', order: 1 },
+      { type: 'bar', label: 'Déficit (% del PIB; negativo = superávit)', data: S.map(function (x) { return -x.deficit_pib; }), backgroundColor: S.map(function (x) { return x.deficit_pib >= 0 ? 'rgba(52,211,153,.75)' : 'rgba(251,146,60,.7)'; }), yAxisID: 'y1', order: 2 }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', min: 20, max: 130, title: { display: true, text: 'deuda, % del PIB' } }, y1: { position: 'right', min: -4, max: 14, grid: { drawOnChartArea: false }, title: { display: true, text: 'déficit, % del PIB' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    chartG('interes', { data: { labels: S.map(function (x) { return x.anio; }), datasets: [
+      { type: 'bar', label: 'Intereses (mil M€)', data: S.map(function (x) { return x.intereses_meur / 1000; }), backgroundColor: 'rgba(248,113,113,.6)', yAxisID: 'y' },
+      { type: 'line', label: '% de los ingresos públicos', data: S.map(function (x) { return x.intereses_pct_ingresos; }), borderColor: COL.acc, backgroundColor: COL.acc, tension: .25, pointRadius: 1.5, yAxisID: 'y1' }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'mil M€' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '% de los ingresos' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    chartG('aumento', { type: 'bar', data: { labels: D.aumento.map(function (x) { return x.anio; }), datasets: [
+      { label: 'Déficit primario (antes de intereses)', data: D.aumento.map(function (x) { return x.primario; }), backgroundColor: COL.blue },
+      { label: 'Intereses de la deuda', data: D.aumento.map(function (x) { return x.intereses; }), backgroundColor: COL.bad }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'mil M€ (por encima de 0: se crea deuda; por debajo: se reduce)' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    ['gob-deuda', 'gob-interes', 'gob-aumento'].forEach(function (id) { leyendaGob(id, 2004); });
+    chart('flujo', { type: 'bar', data: { labels: ['Cómo se financia', 'En qué se gasta'], datasets: F.financiacion.map(function (x, i) { return { label: x.concepto, data: [x.pct, null], backgroundColor: [COL.ok, COL.bad][i] }; })
+      .concat(F.gasto.map(function (x, i) { return { label: x.politica, data: [null, x.pct], backgroundColor: PAL[i % PAL.length] }; })) },
+      options: { indexAxis: 'y', scales: { x: { stacked: true, max: 100, ticks: { callback: function (v) { return v + ' %'; } } }, y: { stacked: true } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } }, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.x, 1) + ' %'; } } } } } });
+    var deudaNueva = F.financiacion[1].pct, interes = F.gasto.filter(function (x) { return x.politica.indexOf('Intereses') === 0; })[0].pct;
+    $('#frase').innerHTML = 'De cada 100 € que gastan las administraciones en ' + F.anio + ', <b>' + n(deudaNueva, 1) + ' €</b> se financian con deuda nueva y <b>' + n(interes, 1) + ' €</b> se van en pagar los intereses de la deuda anterior.';
+    chart('admin', { type: 'bar', data: { labels: D.por_administracion.map(function (x) { return x.admin; }), datasets: [{ label: '% del PIB', data: D.por_administracion.map(function (x) { return x.pct_pib; }), backgroundColor: COL.acc }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
+    chart('tenedores', { type: 'doughnut', data: { labels: D.tenedores.map(function (x) { return x.tenedor; }), datasets: [{ data: D.tenedores.map(function (x) { return x.pct; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } } } } });
+    chart('uso', { type: 'bar', data: { labels: D.uso_gasto.map(function (x) { return x.uso; }), datasets: [{ label: '% del gasto', data: D.uso_gasto.map(function (x) { return x.pct; }), backgroundColor: [COL.blue, COL.ok, COL.acc, COL.bad, COL.mut] }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
+  }
+
+  function pensionesFinan(p) {
+    var f = p.financiacion;
+    chartG('finan', { data: { labels: f.anios, datasets: [
+      { type: 'bar', label: 'Cotizaciones sociales (mil M€)', data: f.cotizaciones, backgroundColor: COL.ok, stack: 'a', yAxisID: 'y' },
+      { type: 'bar', label: 'Transferencias del Estado (mil M€)', data: f.transferencias, backgroundColor: COL.bad, stack: 'a', yAxisID: 'y' },
+      { type: 'line', label: 'Fondo de reserva (mil M€)', data: f.fondo_reserva, borderColor: COL.acc, backgroundColor: COL.acc, tension: .25, pointRadius: 2, yAxisID: 'y1' }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, position: 'left', title: { display: true, text: 'mil M€' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Fondo de reserva (mil M€)' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    leyendaGob('gob-finan', 2012);
+  }
+
   function inicioLargo(m) {
     GOB = m.gobiernos; chartBase();
     var I = m.inicio;
@@ -139,11 +174,16 @@
     chartG('ic-paro', { type: 'line', data: { labels: I.anios, datasets: [{ label: 'Tasa de paro EPA (%)', data: I.paro, borderColor: COL.bad, backgroundColor: 'rgba(248,113,113,.15)', fill: true, tension: .25, pointRadius: 1.5 }] },
       options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false } }, scales: { y: { title: { display: true, text: '% de la población activa' } } } } });
     leyendaGob('gob-inicio', 2004);
+    $('#kpis-muestra').innerHTML = I.kpis.map(function (k) { return '<div class="kpi"><span>' + esc(k.etiqueta) + '</span><b>' + esc(k.valor) + '</b><small>' + esc(k.nota) + '</small></div>'; }).join('');
+    chartG('ic-deuda', { data: { labels: I.anios, datasets: [
+      { type: 'line', label: 'Deuda pública (% del PIB)', data: I.deuda_pib, borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 1.5, yAxisID: 'y', order: 1 },
+      { type: 'bar', label: 'Déficit (% del PIB; negativo = superávit)', data: I.deficit_pib.map(function (v) { return -v; }), backgroundColor: I.deficit_pib.map(function (v) { return v >= 0 ? 'rgba(52,211,153,.75)' : 'rgba(251,146,60,.7)'; }), yAxisID: 'y1', order: 2 }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', min: 20, max: 130, title: { display: true, text: 'deuda, % del PIB' } }, y1: { position: 'right', min: -4, max: 14, grid: { drawOnChartArea: false }, title: { display: true, text: 'déficit, % del PIB' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
   }
 
   /* ================= Pensiones ================= */
   function pensiones(m) {
-    GOB = m.gobiernos; var p = m.pensiones; kpis(p.kpis); chartBase(); pensionesExtra(p);
+    GOB = m.gobiernos; var p = m.pensiones; kpis(p.kpis); chartBase(); pensionesExtra(p); pensionesFinan(p);
     chart('gasto', { data: { labels: p.evolucion.map(function (x) { return x.anio; }), datasets: [
       { type: 'bar', label: 'Gasto (M€)', data: p.evolucion.map(function (x) { return x.gasto_meur; }), backgroundColor: 'rgba(245,185,66,.55)', yAxisID: 'y' },
       { type: 'line', label: '% del PIB', data: p.evolucion.map(function (x) { return x.pct_pib; }), borderColor: COL.blue, backgroundColor: COL.blue, yAxisID: 'y1', tension: .25, pointRadius: 2 }] },
@@ -170,7 +210,7 @@
 
   /* ================= Presupuestos ================= */
   function presupuestos(m) {
-    var p = m.presupuestos; kpis(p.kpis); chartBase();
+    GOB = m.gobiernos; var p = m.presupuestos; kpis(p.kpis); chartBase(); presupuestosExtra(p);
     chart('evo', { type: 'line', data: { labels: p.evolucion.map(function (x) { return x.anio + (x.prorrogado ? ' (prorr.)' : ''); }), datasets: [
       { label: 'Ingresos (mil M€)', data: p.evolucion.map(function (x) { return x.ingresos; }), borderColor: COL.ok, backgroundColor: COL.ok, tension: .25, pointRadius: 2 },
       { label: 'Gastos (mil M€)', data: p.evolucion.map(function (x) { return x.gastos; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 2 }] }, options: { interaction: { mode: 'index', intersect: false } } });
@@ -246,7 +286,10 @@
     gasto_meur: { t: 'Gasto (M€)', f: function (v) { return n(v) + ' M€'; }, div: false },
     saldo_meur: { t: 'Saldo: aporta (+) o recibe (−) (M€)', f: function (v) { return sg(v) + ' M€'; }, div: true },
     ingresos_pc: { t: 'Ingresos por habitante (€)', f: function (v) { return n(v) + ' €'; }, div: false },
-    gasto_pc: { t: 'Gasto por habitante (€)', f: function (v) { return n(v) + ' €'; }, div: false }
+    gasto_pc: { t: 'Gasto por habitante (€)', f: function (v) { return n(v) + ' €'; }, div: false },
+    deuda_pct_pib: { t: 'Deuda regional (% del PIB)', f: function (v) { return n(v, 1) + ' %'; }, div: false },
+    deuda_meur: { t: 'Deuda en euros (M€)', f: function (v) { return n(v) + ' M€'; }, div: false },
+    deuda_pc: { t: 'Deuda por habitante (€)', f: function (v) { return n(v) + ' €'; }, div: false }
   };
   function territorios(m, geo) {
     var T = m.territorios, por = {}; T.ccaa.forEach(function (c) { por[c.ccaa] = c; });
@@ -277,7 +320,7 @@
     }
     function detalle(c) {
       $('#det').innerHTML = '<h3>' + esc(c.ccaa) + '</h3><dl><dt>Población</dt><dd>' + n(c.poblacion_miles) + ' mil</dd><dt>Ingresos</dt><dd>' + n(c.ingresos_meur) + ' M€</dd><dt>Gasto</dt><dd>' + n(c.gasto_meur) + ' M€</dd>' +
-        '<dt>Saldo</dt><dd class="' + cls(c.saldo_meur) + '">' + sg(c.saldo_meur) + ' M€</dd><dt>Aporta al conjunto</dt><dd>' + n(c.aportacion_pct, 1) + ' %</dd><dt>Recibe del conjunto</dt><dd>' + n(c.recepcion_pct, 1) + ' %</dd><dt>Ingresos por habitante</dt><dd>' + n(c.ingresos_pc) + ' €</dd><dt>Gasto por habitante</dt><dd>' + n(c.gasto_pc) + ' €</dd></dl>';
+        '<dt>Saldo</dt><dd class="' + cls(c.saldo_meur) + '">' + sg(c.saldo_meur) + ' M€</dd><dt>Aporta al conjunto</dt><dd>' + n(c.aportacion_pct, 1) + ' %</dd><dt>Recibe del conjunto</dt><dd>' + n(c.recepcion_pct, 1) + ' %</dd><dt>Ingresos por habitante</dt><dd>' + n(c.ingresos_pc) + ' €</dd><dt>Gasto por habitante</dt><dd>' + n(c.gasto_pc) + ' €</dd><dt>Deuda</dt><dd>' + n(c.deuda_meur) + ' M€ (' + n(c.deuda_pct_pib, 1) + ' % del PIB)</dd><dt>Deuda por habitante</dt><dd>' + n(c.deuda_pc) + ' €</dd></dl>';
       chart('pol', { type: 'doughnut', data: { labels: c.gasto_por_politica.map(function (x) { return x.politica; }), datasets: [{ data: c.gasto_por_politica.map(function (x) { return x.meur; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'right', labels: { boxWidth: 10, font: { size: 10 } } } } } });
     }
     chartBase();

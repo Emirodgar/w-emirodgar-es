@@ -215,6 +215,45 @@ EMPR = [1.10, 1.14, 1.19, 1.22, 1.20, 1.14, 1.12, 1.10, 1.08, 1.06, 1.07, 1.10, 
 PARO = [10.6, 9.2, 8.5, 8.3, 11.3, 18.0, 20.1, 21.6, 25.2, 26.1, 24.4, 22.1, 19.6, 17.2, 15.3, 14.1, 15.5, 14.8, 12.9, 12.2, 11.3, 10.4, 10.1]
 inicio = {"anios": A, "asalariados": [round(TOTAL[i] - AUTO[i], 2) for i in range(len(A))], "autonomos": AUTO, "empresas": EMPR, "paro": PARO}
 
+# ---- Deuda y déficit (MUESTRA, AAPP; cifras aproximadas e ilustrativas)
+PIB = [930, 1000, 1080, 1160, 1200, 1160, 1170, 1160, 1140, 1140, 1160, 1200, 1250, 1310, 1360, 1400, 1280, 1390, 1490, 1600, 1680, 1770, 1870]  # mil M€
+DEUDA_PIB = [45.0, 42.3, 38.9, 35.8, 39.7, 53.3, 60.5, 69.9, 90.0, 95.5, 100.7, 99.3, 99.2, 98.6, 97.6, 98.2, 120.4, 118.3, 111.6, 107.7, 102.8, 101.7, 100.5]
+DEFICIT_PIB = [-0.3, 1.0, 2.0, 1.9, -4.6, -11.3, -9.5, -9.7, -11.0, -7.5, -6.2, -5.3, -4.3, -3.1, -2.6, -3.1, -10.1, -6.7, -4.7, -3.5, -3.2, -2.8, -2.5]
+INTERESES = [17, 18, 19, 20, 20, 20, 23, 26, 28, 35, 35, 33, 32, 31, 31, 31, 29, 31, 33, 39, 41, 42, 44]  # mil M€
+deuda = [round(p * d / 100) for p, d in zip(PIB, DEUDA_PIB)]
+deficit = [round(-d * p / 100, 1) for d, p in zip(DEFICIT_PIB, PIB)]  # mil M€ (positivo = déficit)
+aumento = [{"anio": a, "primario": round(deficit[i] - INTERESES[i], 1), "intereses": INTERESES[i], "total": deficit[i]} for i, a in enumerate(A)]  # deuda nueva = déficit
+presup["deuda"] = {
+    "serie": [{"anio": a, "deuda_pib": DEUDA_PIB[i], "deficit_pib": DEFICIT_PIB[i], "deuda_meur": deuda[i] * 1000, "intereses_meur": INTERESES[i] * 1000, "intereses_pct_ingresos": round(INTERESES[i] / (0.4 * PIB[i]) * 100, 1)} for i, a in enumerate(A)],
+    "aumento": aumento,
+    "flujo": {"anio": 2026, "financiacion": [{"concepto": "Ingresos", "pct": 94.1}, {"concepto": "Deuda nueva (déficit)", "pct": 5.9}],
+              "gasto": [{"politica": "Pensiones", "pct": 27.0}, {"politica": "Sanidad", "pct": 14.0}, {"politica": "Educación", "pct": 10.0}, {"politica": "Servicios sociales y empleo", "pct": 11.0},
+                        {"politica": "Infraestructuras y transporte", "pct": 7.0}, {"politica": "Seguridad y justicia", "pct": 6.0}, {"politica": "Intereses de la deuda", "pct": 5.5}, {"politica": "Otros", "pct": 19.5}]},
+    "por_administracion": [{"admin": "Estado", "pct_pib": 71.5}, {"admin": "Comunidades autónomas", "pct_pib": 22.0}, {"admin": "Seguridad Social", "pct_pib": 5.2}, {"admin": "Corporaciones locales", "pct_pib": 1.8}],
+    "tenedores": [{"tenedor": "No residentes", "pct": 38}, {"tenedor": "Eurosistema (Banco de España y BCE)", "pct": 22}, {"tenedor": "Fondos, seguros y otros residentes", "pct": 18}, {"tenedor": "Bancos residentes", "pct": 14}, {"tenedor": "Hogares y empresas", "pct": 8}],
+    "uso_gasto": [{"uso": "Prestaciones y transferencias", "pct": 58.0}, {"uso": "Personal y gasto de funcionamiento", "pct": 26.0}, {"uso": "Inversión pública", "pct": 5.5}, {"uso": "Intereses de la deuda", "pct": 5.5}, {"uso": "Otros", "pct": 5.0}]}
+presup["kpis"] = [{"etiqueta": "Deuda pública", "valor": "100,5 % del PIB", "nota": "≈ 1.880 mil M€ · muestra"}, {"etiqueta": "Déficit (AAPP)", "valor": "−2,5 % del PIB", "nota": "≈ 47 mil M€ · muestra"},
+                  {"etiqueta": "Intereses de la deuda", "valor": "44.000 M€", "nota": "5,9 % de los ingresos · muestra"}, {"etiqueta": "Gasto del Estado (PGE)", "valor": "590.000 M€", "nota": "2026 · muestra"},
+                  {"etiqueta": "Ingresos del Estado (PGE)", "valor": "570.000 M€", "nota": "2026 · muestra"}]
+presup["actual"] = [x if x["politica"] != "Intereses de la deuda" else {"politica": x["politica"], "meur": 44000} for x in presup["actual"]]
+presup["por_politica"]["series"] = [s if s["politica"] != "Intereses de la deuda" else {"politica": s["politica"], "valores": [38, 32, 31, 39, 44]} for s in presup["por_politica"]["series"]]
+# Territorios: deuda por comunidad (muestra)
+DEUDA_REG = {"Comunitat Valenciana": 41, "Cataluña": 31, "Castilla-La Mancha": 34, "Illes Balears": 24, "Región de Murcia": 33, "Cantabria": 22, "Aragón": 21, "Andalucía": 21, "Principado de Asturias": 19,
+             "Castilla y León": 17, "Galicia": 14, "Extremadura": 22, "Comunidad de Madrid": 13, "Canarias": 15, "La Rioja": 17, "Navarra": 12, "País Vasco": 11, "Ceuta": 5, "Melilla": 6}
+for t in terr:
+    pib_c = POB[t["ccaa"]] * 24000 * IDX[t["ccaa"]] / 1000  # M€ (muestra)
+    t["deuda_pct_pib"] = DEUDA_REG[t["ccaa"]]
+    t["deuda_meur"] = round(pib_c * DEUDA_REG[t["ccaa"]] / 100)
+    t["deuda_pc"] = round(t["deuda_meur"] * 1000 / POB[t["ccaa"]])
+# Pensiones: de dónde sale el dinero y el Fondo de reserva (muestra)
+pensiones["financiacion"] = {"anios": AY, "cotizaciones": [100, 101, 102, 105, 110, 115, 120, 126, 125, 138, 150, 160, 168, 176, 184],
+                             "transferencias": [3, 5, 8, 11, 16, 16, 12, 14, 35, 28, 30, 32, 34, 36, 38], "fondo_reserva": [63, 53, 40, 32, 15, 8, 8, 2, 2, 2.1, 2.1, 2.1, 2.7, 3.3, 3.8]}
+# Inicio: deuda y déficit a largo plazo (muestra)
+inicio["deuda_pib"] = DEUDA_PIB
+inicio["deficit_pib"] = DEFICIT_PIB
+inicio["kpis"] = [{"etiqueta": "Deuda pública", "valor": "100,5 % del PIB", "nota": "Muestra"}, {"etiqueta": "Déficit público", "valor": "−2,5 % del PIB", "nota": "Muestra"},
+                  {"etiqueta": "Intereses de la deuda", "valor": "44.000 M€", "nota": "5,9 % de los ingresos · muestra"}]
+
 guardar("muestra.json", {"aviso": "DATOS DE MUESTRA: ilustrativos, no reales", "gobiernos": gobiernos, "inicio": inicio, "pensiones": pensiones, "sindicatos": sind, "presupuestos": presup, "ayudas": ayudas,
                          "territorios": {"total_ingresos_meur": tot_i, "total_gasto_meur": tot_g, "ccaa": terr}})
 
