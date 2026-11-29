@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brújula | Inteligencia económica de España</title>
+<meta name="description" content="Brújula: macroeconomía de España, IBEX 35, bancos y poder empresarial con la fuente de cada dato. Un panel para decidir con cifras oficiales.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="panel">
+<script src="/brujula/assets/shell.js?v=1"></script>
+<header class="top"><h1><em>Brújula</em> · Inteligencia económica de España</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid">
+  <section class="card"><h2><span>Evolución <em>12 meses</em></span><div class="tabs" id="evoTabs" role="group" aria-label="Indicador"></div></h2><div class="body"><div class="chart"><canvas id="evo" role="img" aria-label="Evolución mensual del indicador seleccionado"></canvas></div></div></section>
+  <section class="card"><h2><span>España vs <em>eurozona</em></span></h2><div class="body" id="vsEuro"></div></section>
+</div>
+<div class="grid">
+  <section class="card"><h2><span>Lectura <em>macro</em></span><a class="pill" href="/brujula/macro/">Ver Macro</a></h2><p class="resumen" id="resumen"></p></section>
+  <section class="card"><h2><span>IBEX 35 · <em>mayores movimientos</em></span><a class="pill" href="/brujula/ibex/">Ver IBEX</a></h2><div class="body"><table class="t" id="movers"></table></div></section>
+</div>
+<div class="grid one">
+  <section class="card"><h2><span>Variación diaria por <em>sector</em></span></h2><div class="body" id="sectores"></div></section>
+</div>
+<p class="note">Datos de INE, BCE, Eurostat, Banco de España y Yahoo Finance (cierre diario). Cada cifra enlaza a una <a href="/brujula/fichas/">ficha</a> con su fuente y fecha; cómo se obtiene todo está en la <a href="/brujula/fichas/metodologia/">metodología</a>. Información divulgativa: no constituye asesoramiento financiero ni recomendación de inversión.</p>
+<script src="/brujula/assets/app.js?v=1"></script>
+</body>
+</html>

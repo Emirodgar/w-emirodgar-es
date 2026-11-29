@@ -1,0 +1,292 @@
+#!/usr/bin/env python3
+"""Brújula: genera fichas estáticas, rastreables e indexables, pensadas para que buscadores y asistentes de IA
+puedan citarlas: respuesta directa en el primer párrafo, tabla de datos clave, fuente y fecha, bloque «Cómo citar»,
+JSON-LD (Article, BreadcrumbList, FAQPage, Dataset/Corporation) y enlace a los datos abiertos.
+
+Solo usa datos del repositorio (brujula/data/*.json, generados por build_datos.py). Nunca inventa cifras.
+
+Salida: brujula/fichas/index.html, metodologia/, indicador/<slug>/, empresa/<slug>/, sitemap.xml
+Uso (raíz del repo): python3 scripts/brujula/build_fichas.py
+"""
+import json
+import re
+import unicodedata
+from datetime import datetime, timezone
+from html import escape as E
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[2]
+D = RAIZ / "brujula/data"
+OUT = RAIZ / "brujula/fichas"
+BASE = "https://emirodgar.es"
+HOY = datetime.now(timezone.utc)
+FECHA = HOY.strftime("%Y-%m-%d")
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+AUTOR = {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}
+
+
+def J(p):
+    return json.loads(Path(p).read_text(encoding="utf8"))
+
+
+def fecha_es(iso):
+    d = datetime.fromisoformat(iso[:10])
+    return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def nf(x, d=2):
+    s = f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    return s
+
+
+def sg(x, d=2):
+    return ("+" if x > 0 else "") + nf(x, d)
+
+
+CSS = """body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:820px;margin:0 auto;padding:24px 16px 64px;color:#1b2330;background:#fff}
+h1{font-size:30px;line-height:1.2;margin:.2em 0 .4em}h2{font-size:21px;margin:1.6em 0 .4em;border-top:1px solid #e3e8ef;padding-top:1em}
+.ans{background:#fff7e0;border-left:4px solid #d99a00;padding:14px 16px;border-radius:6px;font-size:18px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:.6em 0}th,td{border:1px solid #d9e0ea;padding:6px 8px;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#f4f6fa}
+.meta,.src{color:#5b6778;font-size:14px}a{color:#9a6200}nav.bc{font-size:14px;color:#5b6778}.warn{background:#f1f4f9;border-left:4px solid #5b6778;padding:10px 14px;border-radius:6px;font-size:15px}
+li{margin:.3em 0}table{display:block;max-width:100%;overflow-x:auto}thead th{white-space:nowrap}main,h1{overflow-wrap:anywhere}details{margin:.5em 0}summary{cursor:pointer;font-weight:600}
+.cite{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#f4f6fa;padding:10px 12px;border-radius:6px}
+@media (prefers-color-scheme:dark){body{background:#0d1322;color:#e8ebf3}h2{border-color:#1c2740}.ans{background:#2a2108}th{background:#121a2e}th,td{border-color:#243150}.meta,.src,nav.bc{color:#98a3bb}a{color:#f5b942}.warn,.cite{background:#121a2e}}"""
+
+NOAS = "Información divulgativa elaborada con datos públicos; no constituye asesoramiento financiero ni una recomendación de inversión."
+PAGINAS = []  # (ruta, fecha) para el sitemap
+
+
+def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article"):
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    pie = (f'Elaborado por <a href="{BASE}/sobre-mi">Emilio Rodríguez García</a> con el panel <a href="/brujula/">Brújula</a>. '
+           f'Última actualización: {fecha_es(FECHA)}. {NOAS} <a href="/brujula/fichas/metodologia/">Metodología y fuentes</a>.')
+    html = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(titulo)}</title>
+<meta name="description" content="{E(desc)}">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="{tipo}"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Emirodgar · Brújula">
+<meta property="og:title" content="{E(titulo)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
+<style>{CSS}</style>
+</head>
+<body>
+<nav class="bc" aria-label="Migas de pan">{bc}</nav>
+<main>
+<h1>{E(h1)}</h1>
+{cuerpo}
+</main>
+<footer class="src"><p>{pie}</p></footer>
+</body>
+</html>
+"""
+    d = OUT / ruta.rstrip("/")
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(html, encoding="utf8")
+    PAGINAS.append(ruta)
+
+
+def migas(*partes):
+    base = [("Brújula", "/brujula/"), ("Fichas", "/brujula/fichas/")] + list(partes)
+    html = " › ".join(f'<a href="{u}">{E(t)}</a>' if u else E(t) for t, u in base)
+    ld = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+          "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t, **({"item": BASE + u} if u else {})} for i, (t, u) in enumerate(base)]}
+    return html, ld
+
+
+def articulo(url, headline, desc, about):
+    return {"@context": "https://schema.org", "@type": "Article", "headline": headline, "description": desc, "inLanguage": "es",
+            "datePublished": FECHA, "dateModified": FECHA, "author": AUTOR, "publisher": AUTOR, "mainEntityOfPage": url, "about": about}
+
+
+def faq_ld(pares):
+    return {"@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in pares]}
+
+
+def faq_html(pares):
+    return "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(q)}</summary><p>{a}</p></details>" for q, a in pares)
+
+
+def cita(titulo, ruta, fecha_dato):
+    return (f'<h2>Cómo citar esta ficha</h2><p class="cite">Rodríguez García, E. (Brújula). «{E(titulo)}». emirodgar.es/brujula/fichas/{ruta} '
+            f'(datos a {E(fecha_dato)}; ficha actualizada el {fecha_es(FECHA)}).</p>')
+
+
+# ------------------------------------------------------------------ Indicadores macro
+macro = J(D / "macro.json")
+ibex = J(D / "ibex.json")
+HIST_KEY = {"ipc": "ipc", "prima": "primaRiesgo", "bce": "tiposBCE", "euribor": "euribor", "fed": "fed", "pib": "pib", "paro": "paro"}
+FUENTE_KEY = {"ipc": "ipc", "prima": "primaRiesgo", "bce": "tiposBCE", "euribor": "euribor", "fed": "fed", "pib": "pib", "paro": "paro"}
+FUENTE_CORTA = {"ipc": "INE (IPC, avance)", "prima": "Trading Economics y prensa económica; serie mensual aproximada, no cifra oficial", "bce": "Banco Central Europeo",
+                "euribor": "EMMI, a través de agregadores (media mensual)", "fed": "Reserva Federal de EE. UU.", "pib": "INE (Contabilidad Nacional Trimestral)",
+                "paro": "INE (Encuesta de Población Activa)"}
+COMP_KEY ={"ipc": "ipc", "pib": "pib", "paro": "paro"}
+PREGUNTA = {
+    "ipc": ("¿Cuál es la inflación en España?", "¿Cómo está la inflación en España ahora mismo?"),
+    "prima": ("¿Cuál es la prima de riesgo de España?", "¿Cómo está la prima de riesgo de España?"),
+    "bce": ("¿En qué tipo están los tipos de interés del BCE?", "¿Cuál es el tipo de interés del BCE?"),
+    "euribor": ("¿Cuánto está el Euríbor a 12 meses?", "¿Cuál es el Euríbor a 12 meses?"),
+    "fed": ("¿Cuál es el tipo de interés de la Reserva Federal?", "¿En qué tipo está la Reserva Federal?"),
+    "pib": ("¿Cuánto crece la economía española?", "¿Cuánto crece el PIB de España?"),
+    "paro": ("¿Cuál es la tasa de paro en España?", "¿Cuál es la tasa de paro de España?"),
+}
+unidad = lambda i: "pb" if i["unit"] == "pb" else "%"
+
+
+def valor(i):
+    return f"{nf(i['currentValue'], 0 if i['unit'] == 'pb' else 2)} {'puntos básicos' if i['unit'] == 'pb' else '%'}"
+
+
+def ficha_indicador(i):
+    slug = i["slug"]
+    ruta = f"indicador/{slug}/"
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    h1, q2 = PREGUNTA[i["id"]]
+    hk = HIST_KEY[i["id"]]
+    hist = [(x["month"], x.get(hk)) for x in macro["historico"] if x.get(hk) is not None]
+    comp = next((c for c in macro["comparativa"] if c["id"] == COMP_KEY.get(i["id"])), None)
+    fuente = macro["fuentes"].get(FUENTE_KEY[i["id"]], "")
+    cambio = f"{sg(i['change'], 0 if i['unit'] == 'pb' else 2)} {unidad(i)}"
+    resp = (f"{i['description']}: <b>{valor(i)}</b> ({E(i['changeLabel'])}: {cambio}). Datos a {E(macro['actualizado'])}. Fuente: {E(FUENTE_CORTA[i['id']])}.")
+    filas = [("Valor actual", valor(i)), ("Variación", f"{cambio} · {i['changeLabel']}"), ("Descripción", i["description"])]
+    if i.get("target") is not None:
+        filas.append(("Referencia", f"{nf(i['target'], 0 if i['unit'] == 'pb' else 1)} {unidad(i)}"))
+    tabla = "<table><tbody>" + "".join(f"<tr><td>{E(a)}</td><td style='text-align:left'>{E(b)}</td></tr>" for a, b in filas) + "</tbody></table>"
+    ht = "<table><thead><tr><th>Mes</th><th>Valor</th></tr></thead><tbody>" + "".join(f"<tr><td>{E(m)}</td><td>{nf(v, 0 if i['unit'] == 'pb' else 2)} {unidad(i)}</td></tr>" for m, v in hist) + "</tbody></table>"
+    cuerpo = f'<p class="meta">Datos a {E(macro["actualizado"])} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p><h2>Datos clave</h2>{tabla}'
+    if comp:
+        mejor = (comp["valorEspana"] >= comp["valorZonaEuro"]) == comp["mejorSiMayor"]
+        cuerpo += (f"<h2>España frente a la eurozona</h2><p>{E(comp['title'])} ({E(comp['periodo'])}): España {nf(comp['valorEspana'], 1)} % frente a "
+                   f"{nf(comp['valorZonaEuro'], 1)} % de la eurozona, una situación {'más favorable' if mejor else 'menos favorable'} que la media europea. Fuente: Eurostat.</p>")
+    cuerpo += f"<h2>Evolución mensual</h2>{ht}<h2>Fuente y método</h2><p>{E(fuente)}</p>"
+    pares = [(q2, resp)]
+    if hist and len(hist) > 1:
+        mx = max(hist, key=lambda x: x[1]); mn = min(hist, key=lambda x: x[1])
+        pares.append((f"¿Cuál ha sido el máximo y el mínimo en los últimos {len(hist)} meses?",
+                      f"Entre {hist[0][0]} y {hist[-1][0]}, el máximo fue {nf(mx[1], 0 if i['unit'] == 'pb' else 2)} {unidad(i)} ({E(mx[0])}) y el mínimo {nf(mn[1], 0 if i['unit'] == 'pb' else 2)} {unidad(i)} ({E(mn[0])})."))
+    cuerpo += faq_html(pares)
+    cuerpo += cita(h1, ruta, macro["actualizado"])
+    cuerpo += '<h2>Datos abiertos</h2><p>Serie completa en formato JSON: <a href="/brujula/data/macro.json">/brujula/data/macro.json</a>. Cita con atribución a Brújula y a la fuente original.</p>'
+    bc, bcl = migas(("Indicadores macro", "/brujula/fichas/#macro"), (i["title"], None))
+    desc = f"{i['description']}: {valor(i)}. Evolución mensual, comparación con la eurozona y fuente oficial."
+    dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": i["title"] + " en España", "description": desc, "inLanguage": "es",
+               "creator": AUTOR, "dateModified": FECHA, "url": url, "spatialCoverage": "España",
+               "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/brujula/data/macro.json"}}
+    ld = [articulo(url, h1, desc, "Economía de España"), bcl, faq_ld(pares), dataset]
+    pagina(ruta, f"{h1} Dato actual y evolución | Brújula", desc, h1, cuerpo, ld, bc)
+
+
+# ------------------------------------------------------------------ Empresas del IBEX
+EST = {"oportunidad": "en caída profunda con señales de giro (cribado técnico de Brújula)",
+       "vigilancia": "en caída profunda, sin señales de giro suficientes (cribado técnico de Brújula)",
+       "normal": "sin señal en el cribado técnico de Brújula"}
+
+
+def ficha_empresa(e, ranking, medias):
+    ruta = f"empresa/{e['slug']}/"
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    fd = fecha_es(ibex["fechaDatos"])
+    h1 = f"¿Cuánto cotiza {e['nombre']} y cómo le va en bolsa?"
+    pos = ranking[e["ticker"]]
+    media_sec = medias[e["sector"]]
+    resp = (f"{e['nombre']} (ticker {e['ticker']}, sector {E(e['sector'])}) cerró el {fd} a <b>{nf(e['precio'])} €</b>: {sg(e['d1'])} % en la sesión, "
+            f"{sg(e['ytd'], 1)} % en lo que va de año y {sg(e['a1'], 1)} % en 12 meses. Cotiza un {nf(abs(e['caida']), 1)} % por debajo de su máximo de 52 semanas. "
+            f"Fuente: Yahoo Finance (cierre diario), indicadores calculados por Brújula.")
+    filas = [("Precio de cierre", f"{nf(e['precio'])} €"), ("1 día", f"{sg(e['d1'])} %"), ("1 mes", f"{sg(e['m1'])} %"), ("6 meses", f"{sg(e['m6'])} %"),
+             ("En el año", f"{sg(e['ytd'], 1)} %"), ("12 meses", f"{sg(e['a1'], 1)} %"), ("Distancia al máximo de 52 semanas", f"{nf(e['caida'], 1)} %"),
+             ("RSI (14 sesiones)", nf(e["rsi"], 1)), ("Media móvil 50 sesiones", f"{nf(e['sma50'])} €"), ("Media móvil 200 sesiones", f"{nf(e['sma200'])} €"),
+             ("Posición por rentabilidad anual en el IBEX", f"{pos} de 35"), ("Sector", e["sector"])]
+    tabla = "<table><tbody>" + "".join(f"<tr><td>{E(a)}</td><td style='text-align:left'>{E(b)}</td></tr>" for a, b in filas) + "</tbody></table>"
+    ix = ibex["indice"]
+    ctx = (f"<h2>Frente al mercado y a su sector</h2><p>En lo que va de año, {E(e['nombre'])} acumula {sg(e['ytd'], 1)} % frente a {sg(ix['ytd'], 1)} % del IBEX 35 y "
+           f"{sg(media_sec['ytd'], 1)} % de media de las {media_sec['n']} empresas del sector {E(e['sector'])} en el índice. En 12 meses: {sg(e['a1'], 1)} % frente a {sg(ix['a1'], 1)} % del IBEX.</p>")
+    senal = (f"<h2>Cribado técnico de Brújula</h2><p>Estado: {EST[e['estado']]}. El cribado marca las empresas que han caído al menos un 25 % desde su máximo de 52 semanas "
+             f"y busca las primeras señales de giro (mínimo reciente, rebote, RSI, medias móviles). Es una herramienta de análisis técnico, <b>no una recomendación de compra ni de venta</b>.</p>")
+    pares = [(f"¿A cuánto cotiza {e['nombre']}?", resp),
+             (f"¿Cuánto ha subido o bajado {e['nombre']} este año?", f"{E(e['nombre'])} acumula {sg(e['ytd'], 1)} % en el año según el cierre del {fd} (IBEX 35: {sg(ix['ytd'], 1)} %). Fuente: Yahoo Finance.")]
+    cuerpo = (f'<p class="meta">Cierre del {fd} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p><h2>Datos clave</h2>{tabla}{ctx}{senal}'
+              f'{faq_html(pares)}{cita(h1, ruta, ibex["fechaDatos"])}'
+              '<h2>Datos abiertos</h2><p>Todas las empresas del IBEX en JSON: <a href="/brujula/data/ibex.json">/brujula/data/ibex.json</a>.</p>')
+    bc, bcl = migas(("Empresas del IBEX 35", "/brujula/fichas/#ibex"), (e["nombre"], None))
+    desc = f"{e['nombre']} ({e['ticker']}) cotiza a {nf(e['precio'])} €: {sg(e['ytd'], 1)} % en el año y {sg(e['a1'], 1)} % en 12 meses. Comparativa con el IBEX 35 y su sector."
+    corp = {"@context": "https://schema.org", "@type": "Corporation", "name": e["nombre"], "tickerSymbol": f"BME:{e['ticker']}", "industry": e["sector"], "url": url}
+    ld = [articulo(url, h1, desc, {"@type": "Corporation", "name": e["nombre"], "tickerSymbol": f"BME:{e['ticker']}"}), bcl, faq_ld(pares), corp]
+    pagina(ruta, f"{e['nombre']} ({e['ticker']}): cotización, rentabilidad y tendencia | Brújula", desc, h1, cuerpo, ld, bc)
+
+
+# ------------------------------------------------------------------ Metodología e índice
+def metodologia():
+    ruta = "metodologia/"
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    fu = macro["fuentes"]
+    lista = "".join(f"<li><b>{E(t)}</b>: {E(fu[k])}</li>" for k, t in
+                    [("ipc", "Inflación (IPC)"), ("primaRiesgo", "Prima de riesgo"), ("tiposBCE", "Tipos del BCE"), ("euribor", "Euríbor"), ("fed", "Reserva Federal"),
+                     ("pib", "PIB"), ("paro", "Paro (EPA)")] if k in fu)
+    cuerpo = f"""<p class="meta">Actualizado el {fecha_es(FECHA)}</p>
+<p class="ans">Brújula solo publica cifras con fuente identificable y fecha. Los indicadores macro proceden de organismos oficiales (INE, BCE, Eurostat, Reserva Federal) y las cotizaciones del IBEX 35 de Yahoo Finance; todo lo demás se calcula a partir de ahí y se explica en esta página.</p>
+<h2>Indicadores macroeconómicos</h2><ul>{lista}</ul>
+<p>La comparación con la eurozona usa Eurostat (inflación armonizada, PIB y paro armonizado), que puede diferir del dato nacional por la metodología. Los datos macro se revisan a mano contra la fuente oficial en cada actualización.</p>
+<h2>IBEX 35 y empresas</h2>
+<p>Precios de cierre diario de Yahoo Finance. Brújula calcula las variaciones a 1 día, 1 mes, 6 meses, en el año y a 12 meses; la distancia al máximo de 52 semanas; el RSI de 14 sesiones y las medias móviles de 50 y 200 sesiones. El workflow se ejecuta cada día hábil tras el cierre y no vuelve a escribir una sesión ya procesada.</p>
+<p>El <b>cribado técnico</b> marca como «vigilancia» las empresas con una caída de al menos el 25 % desde su máximo de 52 semanas, mantenida durante meses y bajo su media de 200 sesiones; y como «giro» las que además muestran señales de rebote (mínimo reciente, RSI recuperado desde sobreventa, precio sobre su media de 20 sesiones). Es una herramienta de análisis técnico, no una recomendación.</p>
+<p>La composición del IBEX 35 se revisa cuando el comité de BME la modifica (junio y diciembre).</p>
+<h2>Límites</h2><ul>
+<li>Las cotizaciones son de cierre, no en tiempo real, y pueden tener retrasos o errores de la fuente.</li>
+<li>Un dato macro «preliminar» o «avance» puede revisarse; la ficha lo indica cuando es así.</li>
+<li>{NOAS}</li></ul>
+<h2>Datos abiertos y cómo citar</h2>
+<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a> e <a href="/brujula/data/ibex.json">ibex.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
+<h2>Autor</h2><p><a href="{BASE}/sobre-mi">Emilio Rodríguez García</a>.</p>"""
+    bc, bcl = migas(("Metodología", None))
+    desc = "De dónde sale cada dato de Brújula, cómo se calculan los indicadores del IBEX 35 y qué límites tiene."
+    pagina(ruta, "Metodología y fuentes de Brújula: de dónde sale cada dato", desc, "Metodología y fuentes de Brújula", cuerpo,
+           [articulo(url, "Metodología y fuentes de Brújula", desc, "Brújula"), bcl], bc)
+
+
+def indice():
+    ind = "".join(f'<li><a href="/brujula/fichas/indicador/{i["slug"]}/">{E(PREGUNTA[i["id"]][0])}</a> — {E(i["title"])}: {valor(i)}</li>' for i in macro["indicadores"])
+    emp = "".join(f'<li><a href="/brujula/fichas/empresa/{e["slug"]}/">{E(e["nombre"])}</a> ({E(e["ticker"])}) — {E(e["sector"])}</li>' for e in sorted(ibex["empresas"], key=lambda x: x["nombre"]))
+    cuerpo = (f'<p class="ans">Fichas de Brújula con la cifra, su fecha y su fuente: {len(macro["indicadores"])} indicadores macroeconómicos de España y las {len(ibex["empresas"])} empresas del IBEX 35.</p>'
+              f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul><h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
+              '<h2>Cómo se elaboran</h2><p>Consulta la <a href="/brujula/fichas/metodologia/">metodología y fuentes</a>.</p>')
+    bc = '<a href="/brujula/">Brújula</a> › Fichas'
+    desc = "Fichas de indicadores macro de España y empresas del IBEX 35 con fuente y fecha de cada dato."
+    url = f"{BASE}/brujula/fichas/"
+    bcl = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Brújula", "item": f"{BASE}/brujula/"}, {"@type": "ListItem", "position": 2, "name": "Fichas"}]}
+    pagina("", "Fichas de Brújula: macroeconomía de España e IBEX 35", desc, "Fichas de Brújula", cuerpo, [articulo(url, "Fichas de Brújula", desc, "Economía de España"), bcl], bc)
+
+
+def sitemap():
+    urls = [f"{BASE}/brujula/fichas/{r}" for r in PAGINAS]
+    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+        f"<url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    (OUT / "sitemap.xml").write_text(xml, encoding="utf8")
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    orden = sorted(ibex["empresas"], key=lambda e: -e["ytd"])
+    ranking = {e["ticker"]: i + 1 for i, e in enumerate(orden)}
+    medias = {}
+    for s in {e["sector"] for e in ibex["empresas"]}:
+        l = [e["ytd"] for e in ibex["empresas"] if e["sector"] == s]
+        medias[s] = {"ytd": sum(l) / len(l), "n": len(l)}
+    for i in macro["indicadores"]:
+        ficha_indicador(i)
+    for e in ibex["empresas"]:
+        ficha_empresa(e, ranking, medias)
+    metodologia()
+    indice()
+    sitemap()
+    print(f"{len(PAGINAS)} fichas generadas en {OUT}")
+
+
+if __name__ == "__main__":
+    main()

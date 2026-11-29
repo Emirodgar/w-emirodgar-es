@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bancos | Brújula</title>
+<meta name="description" content="Los bancos del IBEX 35 con su evolución bursátil y el contexto de tipos de interés (BCE, Euríbor) que condiciona su negocio.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/bancos/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="bancos">
+<script src="/brujula/assets/shell.js?v=1"></script>
+<header class="top"><h1><em>Bancos</em> · Banca cotizada y tipos</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid">
+  <section class="card"><h2><span>Rentabilidad bursátil <em>por banco</em></span></h2><div class="body"><div class="chart"><canvas id="cmp" role="img" aria-label="Rentabilidad en el año y a 12 meses de cada banco del IBEX"></canvas></div></div></section>
+  <section class="card"><h2><span>Cotización</span></h2><div class="scroll"><table class="t"><thead><tr><th>Banco</th><th>Precio €</th><th>1 día</th><th>1 mes</th><th>6 meses</th><th>Año</th><th>12 meses</th><th>Desde máx.</th><th>Tendencia</th></tr></thead><tbody id="tb"></tbody></table></div></section>
+</div>
+<p class="note">Por ahora solo se muestran los bancos cotizados del IBEX 35. Las métricas de solvencia (CET1), morosidad y rentabilidad (ROE) del Banco de España y la EBA se incorporarán en la siguiente fase, siempre con fuente y fecha. Información divulgativa; no es asesoramiento financiero. Ver <a href="/brujula/fichas/metodologia/">metodología</a>.</p>
+<script src="/brujula/assets/app.js?v=1"></script>
+</body>
+</html>
