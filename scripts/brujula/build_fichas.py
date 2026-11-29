@@ -291,6 +291,61 @@ def ficha_gran_empresa(e):
     pagina(ruta, f"¿Cuánto factura {n_}? Facturación {ej}, resultado y plantilla | Brújula", desc, h1, cuerpo, ld, bc)
 
 
+# ------------------------------------------------------------------ Patrimonio bursátil de personas y familias
+PAT = J(D / "patrimonios.json") if (D / "patrimonios.json").exists() else None
+
+
+def ficha_persona(p):
+    ruta = f"persona/{p['slug']}/"
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    n_ = p["nombre"]
+    h1 = f"¿Cuánto vale el patrimonio bursátil verificable de {n_}?"
+    ps = p["participaciones"]
+    mayor = ps[0]
+    fp = fecha_es(PAT["fecha_precios"])
+    resp = (f"Las participaciones de {E(n_)} en {p['n_sociedades']} sociedad{'es' if p['n_sociedades'] != 1 else ''} cotizada{'s' if p['n_sociedades'] != 1 else ''} española{'s' if p['n_sociedades'] != 1 else ''} "
+            f"valían <b>{nf(p['total_meur'], 0)} millones de euros</b> al cierre del {fp}. La mayor es {E(mayor['empresa'])} ({nf(mayor['pct'], 2)} % de los derechos de voto, {nf(mayor['valor_meur'], 0)} M€). "
+            f"Ocupa el puesto {p['rank']} de {PAT['n_ranking']} en el ranking de Brújula. Es un mínimo verificable, no la fortuna total: no incluye empresas no cotizadas, inmuebles ni liquidez.")
+    filas = "".join(
+        f"<tr><td>{E(x['empresa'])}</td><td>{E(x.get('ticker') or '–')}</td><td>{nf(x['pct'], 2)} %</td><td style='text-align:left'>{E(x.get('vehiculo') or 'Directa')}</td>"
+        f"<td>{nf(x['valor_meur'], 0)}</td><td>{E(x.get('fecha_dato') or '–')}</td></tr>" for x in ps)
+    tabla = ("<table><thead><tr><th>Sociedad</th><th>Ticker</th><th>% voto</th><th>Vehículo</th><th>Valor M€</th><th>Fecha del %</th></tr></thead><tbody>" + filas
+             + f"<tr><td><b>Total</b></td><td></td><td></td><td></td><td><b>{nf(p['total_meur'], 0)}</b></td><td></td></tr></tbody></table>")
+    fu = "".join(
+        f'<li>{E(x["empresa"])}: <a href="{E(x["fuente"]["url"])}" rel="nofollow noopener">{E(x["fuente"].get("documento") or x["fuente"]["url"])}</a>'
+        f'{", p. " + E(str(x["fuente"]["pagina"])) if x["fuente"].get("pagina") else ""} (participación); '
+        + (f'<a href="{E(x["fuente_capital"]["url"])}" rel="nofollow noopener">{E(x["fuente_capital"].get("documento") or "capital social")}</a> (acciones del capital)' if (x.get("fuente_capital") or {}).get("url") else "capital social")
+        + f"; precio de cierre {nf(x['precio'], 2)} € ({E(x['fecha_precio'])}), Yahoo Finance.</li>"
+        for x in ps if url_ok((x.get("fuente") or {}).get("url")))
+    cuerpo = (f'<p class="meta">Precios a {fp} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p>'
+              f'<p class="warn"><b>Cómo leer esta cifra.</b> Valor = % de derechos de voto × acciones del capital × precio de cierre. Los porcentajes tienen la fecha que figura en la tabla y pueden haber cambiado después. '
+              'No es una valoración del patrimonio total de la persona ni una recomendación de inversión.</p>'
+              f'<h2>Participaciones en sociedades cotizadas</h2>{tabla}')
+    if p.get("roles"):
+        cuerpo += "<h2>Cargos públicos en esas sociedades</h2><ul>" + "".join(f"<li>{E(r['empresa'])}: {E(r['rol'])}</li>" for r in p["roles"]) + "</ul>"
+    if p.get("nacionalidad_o_residencia"):
+        cuerpo += f"<p>Dato recogido en la documentación oficial: {E(p['nacionalidad_o_residencia'])}.</p>"
+    if p.get("no_cotizadas"):
+        cuerpo += ("<h2>Otras participaciones sin valoración de mercado</h2><ul>" + "".join(
+            f"<li>{E(x['empresa'])}{' (' + nf(x['pct_total'], 1) + ' %)' if x.get('pct_total') is not None else ''}{', a través de ' + E(x['vehiculo']) if x.get('vehiculo') else ''}</li>" for x in p["no_cotizadas"])
+            + "</ul><p>No se suman al total porque no cotizan y no hay un precio de mercado verificable.</p>")
+    if p.get("notas"):
+        cuerpo += "<h2>Notas sobre los datos</h2><ul>" + "".join(f"<li>{E(x)}</li>" for x in p["notas"]) + "</ul>"
+    cuerpo += f"<h2>Fuentes</h2><ul>{fu}</ul>"
+    pares = [(h1, resp),
+             (f"¿Cuál es la mayor participación de {n_}?", f"La mayor participación bursátil verificable de {E(n_)} es la de {E(mayor['empresa'])}: {nf(mayor['pct'], 2)} % de los derechos de voto, valorada en {nf(mayor['valor_meur'], 0)} millones de euros al cierre del {fp}."),
+             ("¿Es esta la fortuna total?", "No. Es el patrimonio bursátil verificable: solo suma participaciones en sociedades cotizadas españolas con su documento oficial. No incluye empresas no cotizadas, inmuebles ni liquidez.")]
+    cuerpo += faq_html(pares) + cita(h1, ruta, f"precios a {PAT['fecha_precios']}")
+    cuerpo += ('<h2>Rectificación</h2><p>Si detectas un error en alguna cifra o en una fecha, puedes solicitar su revisión a través de la <a href="' + BASE + '/sobre-mi">página del autor</a>; '
+               'se corregirá con la fuente oficial. Brújula solo publica tenencias accionariales y cargos públicos, no datos de vida privada.</p>'
+               '<h2>Datos abiertos</h2><p>Ranking completo en JSON: <a href="/brujula/data/patrimonios.json">/brujula/data/patrimonios.json</a>.</p>')
+    bc, bcl = migas(("Patrimonios", "/brujula/fichas/#patrimonios"), (n_, None))
+    desc = f"Patrimonio bursátil verificable de {n_}: {nf(p['total_meur'], 0)} millones de euros en {p['n_sociedades']} cotizadas españolas. Participaciones, fechas y documentos oficiales."
+    sujeto = {"@type": "Organization" if p.get("tipo") == "familia" else "Person", "name": n_}
+    ld = [articulo(url, h1, desc, sujeto), bcl, faq_ld(pares), {"@context": "https://schema.org", **sujeto, "url": url, "description": f"Accionista en sociedades cotizadas españolas: {', '.join(x['empresa'] for x in ps)}."}]
+    pagina(ruta, f"{n_}: patrimonio bursátil verificable y participaciones en cotizadas | Brújula", desc, h1, cuerpo, ld, bc)
+
+
 # ------------------------------------------------------------------ Metodología e índice
 def metodologia():
     ruta = "metodologia/"
@@ -309,6 +364,8 @@ def metodologia():
 <p>La composición del IBEX 35 se revisa cuando el comité de BME la modifica (junio y diciembre).</p>
 <h2>Grandes empresas por facturación</h2>
 <p>El ranking de grandes empresas es propio y <b>no es exhaustivo</b>: se parte de una lista de empresas candidatas y solo entran las que tienen la facturación respaldada por un documento oficial, por lo que puede haber grandes empresas todavía sin incorporar y su puesto es relativo al conjunto publicado. Se ordena por la facturación consolidada del último ejercicio cerrado, tomada del informe anual, las cuentas anuales o la nota de resultados de cada empresa, con la URL del documento en su ficha (y se indica si la cifra procede de una nota de resultados y no de las cuentas auditadas). Una cifra que solo aparece en medios de comunicación, o que es provisional, no se publica. No se copian rankings de terceros. La cifra es la línea de ventas totales del grupo (cifra de negocios o ingresos); en bancos se usa el margen bruto y en aseguradoras las primas, por lo que no son estrictamente comparables y la ficha indica siempre el tipo de cifra. En filiales de multinacionales se usa el perímetro España publicado. Si una cifra no se puede verificar en un documento, no se publica: la empresa queda fuera del ranking y consta como excluida en los datos abiertos. Los ejercicios no coinciden siempre con el año natural (por ejemplo, Inditex y El Corte Inglés cierran en enero y febrero), y cada ficha indica el ejercicio y su fecha de cierre.</p>
+<h2>Patrimonio bursátil de personas y familias</h2>
+<p>El ranking de patrimonios es un <b>mínimo verificable</b>, no una lista de las mayores fortunas. Para cada persona o familia se suman sus participaciones en sociedades cotizadas españolas: porcentaje de derechos de voto (directos e indirectos) que figura en el informe anual de gobierno corporativo o en la CNMV, multiplicado por el número de acciones del capital social y por el precio de cierre del último día disponible. Cada participación enlaza con su documento y su fecha. No incluye empresas no cotizadas, inmuebles, liquidez ni deudas, por lo que puede infravalorar mucho los patrimonios con peso fuera de bolsa; los titulares de grandes empresas no cotizadas se listan aparte, sin valoración. Brújula no copia rankings de riqueza de terceros (Forbes, Bloomberg u otros) y no estima valoraciones por múltiplos. Solo se publican tenencias accionariales y cargos públicos, nunca datos de vida privada, y cualquier error puede comunicarse para su corrección.</p>
 <h2>Límites</h2><ul>
 <li>Las cotizaciones son de cierre, no en tiempo real, y pueden tener retrasos o errores de la fuente.</li>
 <li>Un dato macro «preliminar» o «avance» puede revisarse; la ficha lo indica cuando es así.</li>
@@ -329,6 +386,8 @@ def indice():
               f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul><h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
               + (('<h2 id="empresas">Grandes empresas por facturación</h2><ul>' + "".join(
                   f'<li>{e["rank"]}. <a href="/brujula/fichas/gran-empresa/{e["slug"]}/">{E(e["nombre"])}</a> — {nf(e["facturacion_meur"], 0)} M€ ({E(e.get("ejercicio", ""))})</li>' for e in GE["empresas"]) + "</ul>") if GE else "")
+              + (('<h2 id="patrimonios">Patrimonio bursátil de personas y familias</h2><ul>' + "".join(
+                  f'<li>{p["rank"]}. <a href="/brujula/fichas/persona/{p["slug"]}/">{E(p["nombre"])}</a> — {nf(p["total_meur"], 0)} M€</li>' for p in PAT["ranking"]) + "</ul>") if PAT else "")
               +
               '<h2>Cómo se elaboran</h2><p>Consulta la <a href="/brujula/fichas/metodologia/">metodología y fuentes</a>.</p>')
     bc = '<a href="/brujula/">Brújula</a> › Fichas'
@@ -361,6 +420,9 @@ def main():
     if GE:
         for e in GE["empresas"]:
             ficha_gran_empresa(e)
+    if PAT:
+        for p in PAT["ranking"]:
+            ficha_persona(p)
     metodologia()
     indice()
     sitemap()

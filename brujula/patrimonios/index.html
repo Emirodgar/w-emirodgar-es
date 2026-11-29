@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patrimonios | Brújula</title>
+<meta name="description" content="Patrimonio bursátil verificable de las personas y familias con mayores participaciones en sociedades cotizadas españolas, con el documento y la fecha de cada participación. Es un mínimo verificable, no la fortuna total.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/patrimonios/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="patrimonios">
+<script src="/brujula/assets/shell.js?v=3"></script>
+<header class="top"><h1><em>Patrimonios</em> · Patrimonio bursátil verificable</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid">
+  <section class="card"><h2><span>Patrimonio bursátil de las <em>15 mayores</em> (M€)</span></h2><div class="body"><div class="chart" style="height:420px"><canvas id="top15" role="img" aria-label="Patrimonio bursátil verificable de las 15 mayores participaciones"></canvas></div></div></section>
+  <section class="card"><h2><span>En qué <em>sociedades</em> está</span></h2><div class="body"><div class="chart" style="height:420px"><canvas id="reparto" role="img" aria-label="Reparto del patrimonio bursátil por sociedad"></canvas></div></div></section>
+</div>
+<div class="grid one"><section class="card"><h2><span>Ranking de personas y familias</span></h2><div class="scroll"><table class="t"><thead id="th"></thead><tbody id="tb"></tbody></table></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Titulares de grandes <em>no cotizadas</em> · sin valoración de mercado</span></h2><div class="scroll"><table class="t"><thead><tr><th>Empresa</th><th>Titular</th><th>Participación</th><th>Facturación M€</th><th>Patrimonio neto contable M€</th></tr></thead><tbody id="nc"></tbody></table></div></section></div>
+<p class="note" id="nota"></p>
+<script src="/brujula/assets/app.js?v=4"></script>
+</body>
+</html>

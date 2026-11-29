@@ -7,7 +7,8 @@
     ['Macro', '/brujula/macro/', I('<path d="M3 20h18M6 20v-6M11 20V8M16 20v-9M21 20V4"/>')],
     ['IBEX 35', '/brujula/ibex/', I('<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>')],
     ['Bancos', '/brujula/bancos/', I('<path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M3 10l9-6 9 6z"/>')],
-    ['Empresas', '/brujula/empresas/', I('<path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/>')]
+    ['Empresas', '/brujula/empresas/', I('<path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/>')],
+    ['Patrimonios', '/brujula/patrimonios/', I('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 7v6M14.5 9.5h5"/>')]
   ];
   var small = window.matchMedia && matchMedia('(max-width:700px)').matches, saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}

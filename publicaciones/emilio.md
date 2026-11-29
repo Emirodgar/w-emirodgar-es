@@ -8,15 +8,16 @@ sitemap: 1
 feed: 1
 schema: ProfilePage
 permalink: emilio
+date_modified: 2026-11-29
 ---
-
-<img class="sobre-mi-foto" src="/assets/images/emirodgar-firma.jpg" alt="Emilio Rodríguez García" width="160" height="160">
 
 # Sobre mí
 
 *Actualizado el 29 de noviembre de 2026*
 
 Soy **Ingeniero Informático**, nací en Salamanca, tengo 40 años y trabajo como **Director SEO en Smartup**, una agencia internacional de marketing digital. Llevo más de {{ "now" | date: "%Y" | minus: 2007 }} años entre SEO, analítica web y datos, doy clases en universidades y escribo sobre cómo la tecnología puede mejorar lo público.
+
+<img class="sobre-mi-foto" src="/assets/images/emirodgar-firma.jpg" alt="Emilio Rodríguez García" width="160" height="160">
 
 Mi interés por la política nace de la convicción de que la **transformación digital** puede fortalecer las instituciones, mejorar [la eficiencia de la administración pública](https://emirodgar.es/ia-en-la-administracion-publica) y acercar la gestión a la ciudadanía. La **inteligencia artificial** automatiza tareas repetitivas y libera tiempo de los empleados públicos, y el **análisis de datos** permite formular políticas basadas en evidencia, anticipar tendencias y optimizar recursos.
 

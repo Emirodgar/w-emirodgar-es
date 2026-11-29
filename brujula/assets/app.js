@@ -229,14 +229,58 @@
     $('#nota').innerHTML = esc(d.criterio) + ' Cada cifra enlaza, en su <a href="/brujula/fichas/">ficha</a>, con el documento original. Información divulgativa; no es asesoramiento financiero. Ver <a href="/brujula/fichas/metodologia/">metodología</a>.';
   }
 
+  /* ---------- Patrimonios ---------- */
+  function patrimoniosPage(d) {
+    var r = d.ranking;
+    $('#fecha').textContent = 'Precios de cierre: ' + d.fecha_precios + ' · ' + r.length + ' personas y familias';
+    $('#kpis').innerHTML =
+      '<div class="kpi"><span>Personas y familias</span><b>' + r.length + '</b><small>de ' + d.n_sociedades_revisadas + ' cotizadas revisadas</small></div>' +
+      '<div class="kpi"><span>Patrimonio bursátil conjunto</span><b>' + n(d.total_meur / 1000, 1) + ' mil M€</b><small>Mínimo verificable, no fortuna total</small></div>' +
+      '<div class="kpi"><span>Mayor patrimonio bursátil</span><b>' + n(r[0].total_meur / 1000, 1) + ' mil M€</b><small>' + esc(r[0].nombre) + '</small></div>' +
+      '<div class="kpi"><span>Peso de las 10 primeras</span><b>' + n(r.slice(0, 10).reduce(function (a, x) { return a + x.total_meur; }, 0) / d.total_meur * 100, 1) + ' %</b><small>Sobre el total del ranking</small></div>';
+    chartBase();
+    var t = r.slice(0, 15);
+    new Chart($('#top15'), { type: 'bar', data: { labels: t.map(function (x) { return x.nombre; }), datasets: [{ label: 'M€', data: t.map(function (x) { return x.total_meur; }), backgroundColor: COL.acc }] },
+      options: { indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false } } } });
+    var por = {};
+    r.forEach(function (x) { x.participaciones.forEach(function (p) { por[p.empresa] = (por[p.empresa] || 0) + p.valor_meur; }); });
+    var ks = Object.keys(por).sort(function (a, b) { return por[b] - por[a]; });
+    var top = ks.slice(0, 11), resto = ks.slice(11).reduce(function (a, k) { return a + por[k]; }, 0);
+    new Chart($('#reparto'), { type: 'doughnut', data: { labels: top.concat(resto ? ['Otras'] : []), datasets: [{ data: top.map(function (k) { return Math.round(por[k]); }).concat(resto ? [Math.round(resto)] : []), backgroundColor: PAL.concat(['#475569']), borderColor: '#0d1322' }] },
+      options: { maintainAspectRatio: false, plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
+    var st = { key: 'rank', dir: 1 };
+    var COLS = [['rank', '#'], ['nombre', 'Persona / familia'], ['tipo', 'Tipo'], ['principal', 'Principal participación'], ['pct', '% voto'], ['n_sociedades', 'Cotizadas'], ['total_meur', 'Patrimonio bursátil M€']];
+    r.forEach(function (x) { x.principal = x.participaciones[0].empresa; x.pct = x.participaciones[0].pct; });
+    function pintar() {
+      var l = r.slice().sort(function (a, b) { var x = a[st.key], y = b[st.key]; return (typeof x === 'string' ? x.localeCompare(y, 'es') : x - y) * st.dir; });
+      $('#th').innerHTML = '<tr>' + COLS.map(function (c) { return '<th tabindex="0" data-k="' + c[0] + '" aria-sort="' + (st.key === c[0] ? (st.dir > 0 ? 'ascending' : 'descending') : 'none') + '">' + c[1] + '</th>'; }).join('') + '</tr>';
+      $('#tb').innerHTML = l.map(function (x) {
+        return '<tr><td>' + x.rank + '</td><td><a href="/brujula/fichas/persona/' + x.slug + '/">' + esc(x.nombre) + '</a></td><td>' + esc(x.tipo === 'familia' ? 'Familia' : 'Persona') + '</td><td>' + esc(x.principal) + '</td><td>' + n(x.pct, 2) + ' %</td><td>' + x.n_sociedades + '</td><td>' + n(x.total_meur, 0) + '</td></tr>';
+      }).join('');
+      $('#th').querySelectorAll('th[data-k]').forEach(function (th) {
+        function ord() { var k = th.getAttribute('data-k'); st.dir = st.key === k ? -st.dir : (k === 'rank' || k === 'nombre' || k === 'tipo' || k === 'principal' ? 1 : -1); st.key = k; pintar(); }
+        th.onclick = ord; th.onkeydown = function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); ord(); } };
+      });
+    }
+    pintar();
+    $('#nc').innerHTML = (d.no_cotizadas || []).map(function (e) {
+      var tit = (e.titulares || []).map(function (t) { return esc(t.nombre); }).join('; ') || '–';
+      var pct = (e.titulares || []).map(function (t) { return t.pct_total === null || t.pct_total === undefined ? '–' : n(t.pct_total, 1) + ' %'; }).join('; ') || '–';
+      var pn = e.valor_contable && e.valor_contable.patrimonio_neto_meur !== null && e.valor_contable.patrimonio_neto_meur !== undefined ? n(e.valor_contable.patrimonio_neto_meur, 0) + ' (' + esc(e.valor_contable.ejercicio || '') + ')' : '–';
+      return '<tr><td>' + (e.ficha_empresa ? '<a href="' + e.ficha_empresa + '">' + esc(e.empresa) + '</a>' : esc(e.empresa)) + '</td><td>' + tit + '</td><td>' + pct + '</td><td>' + (e.facturacion_meur ? n(e.facturacion_meur, 0) : '–') + '</td><td>' + pn + '</td></tr>';
+    }).join('');
+    $('#nota').innerHTML = esc(d.criterio) + ' Cada participación enlaza, en la <a href="/brujula/fichas/">ficha</a>, con su documento. Información divulgativa con datos públicos; no es asesoramiento financiero. Ver <a href="/brujula/fichas/metodologia/">metodología</a>.';
+  }
+
   var page = document.body.getAttribute('data-page');
-  var need = { panel: ['macro', 'ibex'], macro: ['macro'], ibex: ['ibex'], bancos: ['macro', 'ibex'], empresas: ['empresas'] }[page] || [];
+  var need = { patrimonios: ['patrimonios'], panel: ['macro', 'ibex'], macro: ['macro'], ibex: ['ibex'], bancos: ['macro', 'ibex'], empresas: ['empresas'] }[page] || [];
   Promise.all(need.map(function (k) { return get('/brujula/data/' + k + '.json'); })).then(function (d) {
     if (page === 'panel') panel(d[0], d[1]);
     else if (page === 'macro') macroPage(d[0]);
     else if (page === 'ibex') ibexPage(d[0]);
     else if (page === 'bancos') bancosPage(d[0], d[1]);
     else if (page === 'empresas') empresasPage(d[0]);
+    else if (page === 'patrimonios') patrimoniosPage(d[0]);
   }).catch(function (e) {
     var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; }
   });
