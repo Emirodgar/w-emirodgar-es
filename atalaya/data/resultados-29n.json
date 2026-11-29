@@ -1,0 +1,36 @@
+{
+ "id": "congreso-2026-11-29",
+ "nombre": "Elecciones generales · 29 de noviembre de 2026",
+ "estado": "provisional",
+ "escrutado_pct": 99.60,
+ "corte": "2026-11-30T00:22:00+01:00",
+ "capturado": "2026-11-30",
+ "aviso": "Recuento provisional al 99,60 % escrutado, anterior a la proclamación de la Junta Electoral Central. Sustituir por los datos de Interior (build_interior.py + resultados_a_panel.py) cuando se descarguen. Los votos y porcentajes difieren en centésimas entre fuentes; no se ha podido reconciliar la base (válidos o emitidos).",
+ "fuentes": [
+  "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
+  "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/",
+  "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026"
+ ],
+ "participacion": 79.53,
+ "participacion_2023": 70.4,
+ "mayoria_absoluta": 176,
+ "congreso": {
+  "PP": {"escanos": 132, "votos": 9170857, "pct": 32.53},
+  "PSOE": {"escanos": 116, "votos": 8137246, "pct": 28.87},
+  "VOX": {"escanos": 52, "votos": 4535735, "pct": 16.09},
+  "ERC": {"escanos": 11, "votos": 846623, "pct": 3.00},
+  "SUMAR": {"escanos": 10, "votos": 1431347, "pct": 5.07, "nota": "Frente Amplio (incluye Sumar)"},
+  "BILDU": {"escanos": 7, "votos": 514281, "pct": 1.82},
+  "JUNTS": {"escanos": 5, "votos": 427804, "pct": 1.51},
+  "ADELANTE": {"escanos": 4, "votos": 538706, "pct": 1.91, "nota": "Adelante Andalucía"},
+  "COMPROMIS": {"escanos": 3, "votos": 394976, "pct": 1.40},
+  "BNG": {"escanos": 3, "votos": 286286, "pct": 1.01},
+  "PNV": {"escanos": 3, "votos": 257067, "pct": 0.91},
+  "CC": {"escanos": 2, "votos": 125452, "pct": 0.44},
+  "UPN": {"escanos": 2, "votos": 118540, "pct": 0.42, "nota": "UPN-PP"},
+  "SALF": {"escanos": 0, "votos": 460092, "pct": 1.63},
+  "PODEMOS": {"escanos": 0, "votos": 91185, "pct": 0.32, "nota": "Dato de Wikipedia (99,50 %); no aparece en el panel de The Objective"}
+ },
+ "total_escanos": 350,
+ "bloque_derecha": {"PP": 132, "VOX": 52, "UPN": 2, "total": 186}
+}

@@ -60,6 +60,10 @@ td.n,th.n{text-align:right;font-family:var(--mono)}
 
 <main class="grid">
   <div>
+    <section class="card" id="cDes" hidden>
+      <h2><span>Desviación del CIS frente al resultado del 29N</span><span id="des-sub"></span></h2>
+      <div class="body tw" id="des"></div>
+    </section>
     <section class="card">
       <h2><span>Estimación de voto del CIS</span><span id="est-sub"></span></h2>
       <div class="body"><div class="cv"><canvas id="cv" role="img" aria-label="Estimación de voto del CIS por barómetro"></canvas></div><p class="note" id="est-nt"></p></div>
@@ -87,7 +91,7 @@ td.n,th.n{text-align:right;font-family:var(--mono)}
 var $=function(id){return document.getElementById(id)};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 var f1=function(x){return x==null?'—':x.toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1})};
-var sg=function(x){return (x>0?'+':x<0?'−':'')+Math.abs(x).toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1})};
+var sg=function(x){return (x>=0.05?'+':x<=-0.05?'−':'')+Math.abs(x).toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1})};
 var COL={PSOE:'#ef4444',PP:'#3b9cff',Vox:'#7ac943','Sumar / Frente Amplio':'#d6246e',Podemos:'#9b59d0'};
 // Barómetro del CIS: nombre del partido en cada mes -> clave estable
 function key(n){n=n.toLowerCase();if(/^psoe/.test(n))return 'PSOE';if(/^pp$/.test(n))return 'PP';if(/^vox$/.test(n))return 'Vox';if(/sumar|frente amplio/.test(n)&&!/ampli|aram/.test(n))return 'Sumar / Frente Amplio';if(/^podemos$/.test(n))return 'Podemos';return null}
@@ -110,6 +114,21 @@ Promise.all([
   $('aviso').textContent=D.aviso+' La estimación del CIS usa un modelo propio y puede diferir de la de otras encuestadoras: Atalaya la muestra aparte y la excluye de su media de encuestas.';
   kpis();grafico();problemas();confianza();brecha();
 }).catch(function(){$('kpis').innerHTML='<p class="empty">No se pudieron leer los datos del CIS.</p>'});
+
+/* Desviación del CIS frente al resultado del 29N (data/precision_29n.json, generado por scripts/atalaya/precision_29n.py) */
+fetch('../data/precision_29n.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(P){
+  if(!P||!P.cis||!P.cis.detalle_barometro.length)return;
+  var cl=function(x){return x>0.05?'neg':x<-0.05?'pos':'neu'};
+  var det=P.cis.detalle_barometro,enc=P.cis.encuestas||[],u=enc[0];
+  var h='<table><thead><tr><th>Partido</th><th class="n">CIS</th><th class="n">Resultado</th><th class="n">Desviación</th></tr></thead><tbody>';
+  det.forEach(function(d){h+='<tr><td>'+esc(d.partido)+'</td><td class="n">'+f1(d.cis)+'</td><td class="n">'+f1(d.resultado)+'</td><td class="n '+cl(d.desviacion)+'">'+sg(d.desviacion)+'</td></tr>'});
+  h+='</tbody></table>';
+  if(u)h+='<p class="note"><b>Error medio del último barómetro</b> ('+esc(P.cis.barometro)+', PP, PSOE, Vox, Sumar y Podemos): <b>'+f1(u.error_medio)+' pt</b>; mayor desvío: '+f1(u.error_max)+' pt (PP). '
+    +'Barómetros anteriores: '+enc.slice(1).map(function(e){return e.fecha+' → '+f1(e.error_medio)+' pt'}).join(' · ')+'. '
+    +'La mejor encuesta privada, '+esc(P.mejor.empresa)+' ('+P.mejor.fecha+'), se quedó en '+f1(P.mejor.error_medio)+' pt.</p>';
+  h+='<p class="note">Desviación = estimación del CIS − resultado (positivo: el CIS sobrestimó al partido). '+(P.resultado_estado==='provisional'?'Resultado provisional al '+f1(P.escrutado_pct)+' % escrutado; se recalcula con el dato oficial. ':'')+esc(P.cis.nota||'')+'</p>';
+  $('des').innerHTML=h;$('des-sub').textContent='resultado a '+f1(P.escrutado_pct)+' % escrutado';$('cDes').hidden=false;
+}).catch(function(){});
 
 function ultimo(){return D.barometros[D.barometros.length-1]}
 function previo(){return D.barometros[D.barometros.length-2]}
