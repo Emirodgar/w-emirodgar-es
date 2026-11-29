@@ -237,3 +237,5 @@ a.hub-card:hover strong{text-decoration-color:var(--sg-heading)}
 .sidebar-wrapper .avatar:hover{filter:grayscale(0)}
 .sg-post img.sobre-mi-foto{display:block;width:160px;height:160px;margin:0 auto 24px;border-radius:50% !important;object-fit:cover;filter:grayscale(1);transition:filter .3s}
 .sg-post img.sobre-mi-foto:hover{filter:grayscale(0)}
+.sg-post img.sobre-mi-img{display:block;width:100%;max-width:640px;height:auto;margin:32px auto 0;filter:grayscale(1);transition:filter .3s}
+.sg-post img.sobre-mi-img:hover{filter:grayscale(0)}

@@ -14,42 +14,35 @@ permalink: emilio
 
 # Sobre mí
 
-*Actualizado el 25 de noviembre de 2026*
+*Actualizado el 29 de noviembre de 2026*
 
-La inteligencia artificial (IA) está transformando radicalmente la manera en que operan las administraciones públicas. Desde la optimización de procesos burocráticos hasta la mejora en la toma de decisiones estratégicas, la IA se ha convertido en un aliado clave para la modernización del sector.
+Soy **Ingeniero Informático**, nací en Salamanca, tengo 40 años y trabajo como **Director SEO en Smartup**, una agencia internacional de marketing digital. Llevo más de 19 años entre SEO, analítica web y datos, doy clases en universidades y escribo sobre cómo la tecnología puede mejorar lo público.
 
-Una de las principales ventajas de la digitalización en el sector público es la **automatización de tareas repetitivas**. Esto no solo permite a los funcionarios enfocarse en labores de mayor valor añadido, sino que también **reduce tiempos de espera y mejora la eficiencia operativa**.
+Mi interés por la política nace de la convicción de que la **transformación digital** puede fortalecer las instituciones, mejorar [la eficiencia de la administración pública](https://emirodgar.es/ia-en-la-administracion-publica) y acercar la gestión a la ciudadanía. La **inteligencia artificial** automatiza tareas repetitivas y libera tiempo de los empleados públicos, y el **análisis de datos** permite formular políticas basadas en evidencia, anticipar tendencias y optimizar recursos.
 
-El análisis de datos, por otro lado, desempeña un papel fundamental en la **formulación de políticas públicas basadas en evidencia**. Mediante la recopilación y procesamiento de grandes volúmenes de información, los gobiernos pueden anticipar tendencias, optimizar recursos y ofrecer soluciones más efectivas a las necesidades ciudadanas.
-
-Te puedo contar que nací en Salamanca, tengo 40 años, estudié Ingeniería Informática y actualmente trabajo como Director SEO en la agencia internacional Smartup.
-
-Mi interés por la política nace de la convicción de que la **transformación digital** puede fortalecer las instituciones, mejorar [la eficiencia de la administración pública](https://emirodgar.es/ia-en-la-administracion-publica) y acercar la gestión a la ciudadanía. La aplicación de **datos e inteligencia artificial** en este ámbito no solo impulsa la transparencia y la innovación, sino que también abre la puerta a una toma de decisiones más informada y orientada al bien común. Puedes echar un vistazo a las [ideas (pruebas de concepto)](https://emirodgar.es/proyectos) que he ido publicando a lo largo del tiempo.
+Puedes echar un vistazo a las [ideas (pruebas de concepto)](https://emirodgar.es/proyectos) que he ido publicando a lo largo del tiempo.
 
 ## Mi trayectoria
-
-Mi nombre es **Emilio Rodríguez García** y me acerqué al maravilloso mundo del SEO en 2008.
 
 <p>Al mismo tiempo que estudiaba la carrera (<strong><a href="https://emirodgar.com/ingeniero-informatico">Ingeniería Informática Superior</a></strong>) obtuve dos becas de la Universidad Pontificia de Salamanca y la fundación Caja Duero para desarrollar aplicaciones I+D sobre tecnología móvil. Tras esto, trabajé como analista web en RENFE.</p>
 
 <p>Al encontrar una gran motivación en el desarrollo de estrategias digitales, algo que inicié con mis proyectos personales en 2007, comencé a trabajar como consultor SEO en Traffic4u en el año 2009. Continué mi formación en este sector cursando el <strong>Máster en Desarrollo de Sistemas para el Comercio Electrónico</strong> de la Universidad de Salamanca y obteniendo las certificaciones de <strong>Google Analytics</strong>, <strong>MobileExperts</strong> y <strong>Webtrekk</strong>.</p>
 
-<p>También he colaborado como profesor en los centros de negocios de C2B (Campus 2 Business) y Foro Economía Digital. He sido ponente en los eventos Ecommbrunch, SearchCongress y <a href="/congreso-cylesmarketing-2024-salamanca">CyLesMarketing</a> y jurado en los Premios Nacionales eCommerce.</p>
+<p>He sido ponente en los eventos Ecommbrunch, SearchCongress y <a href="/congreso-cylesmarketing-2024-salamanca">CyLesMarketing</a> y jurado en los Premios Nacionales eCommerce.</p>
 
 ## Evolución SEO
 
 <p>Tras más de 6 años como <a href="https://emirodgar.com/consultor-seo">consultor SEO</a> en Traffic4U pasé a dirigir el departamento SEO de la agencia internacional Internet Advantage, con sede en España y Holanda.
-Actualmente, con más de 15 años en el sector, trabajo como Director SEO en la agencia de marketing digital, Smartup, posicionando proyectos en España, Portugal, Colombia, Venezuela y México.</p>
-
-<p>Compagino este trabajo dando clases en el programa <strong>Big Data y Business Intelligence</strong> de la Universidad de Deusto, en el <strong>Máster de Marketing Digital</strong> de la Universidad de Salamanca, en el <strong>Máster Universitario en Marketing Digital</strong> de UNIR  y como asesor homologado de <strong>ICEX España</strong> (Instituto Español de Comercio Exterior).</p>
+Actualmente, con más de 19 años en el sector, trabajo como Director SEO en la agencia de marketing digital, Smartup, posicionando proyectos en España, Portugal, Colombia, Venezuela y México.</p>
 
 ## Experiencia como docente
 
 He compaginado mi trabajo principal dando clases en el **Programa de Tecnologías de Big Data** de la Universidad de Deusto. También he estado al frente del módulo de Transformación Digital del MBA de la escuela de negocios de C2B y he sido profesor de analítica web en el máster en Dirección Ecommerce de Foro Economía Digital.
 
-También he colaborado impartiendo *masterclass* de analítica de datos en los másteres de Marketing Digital de la Universidad de Salamanca y la Universidad Pontificia de Salamanca, y en el programa experto de IA para marketing de Brain & Code.
+Actualmente doy clases en el **Máster de Marketing Digital** de la Universidad de Salamanca y en el **Máster Universitario en Marketing Digital** de UNIR, y soy asesor homologado de **ICEX España** (Instituto Español de Comercio Exterior). También he colaborado impartiendo *masterclass* de analítica de datos en los másteres de Marketing Digital de la Universidad Pontificia de Salamanca y en el programa experto de IA para marketing de Brain & Code.
 
-Mi publicación más vista hasta la fecha ha sido *Cómo la Transformación Digital me ayudó a pagar la hipoteca de mi casa*.
+<img class="sobre-mi-img" src="/images/emilio-parque-cientifico-usal.webp" alt="Emilio Rodríguez en el Parque Científico de la Universidad de Salamanca" width="814" height="676" loading="lazy">
+<em>En el Parque Científico de la Universidad de Salamanca.</em>
 
 ## Experiencia SEO
 
@@ -82,9 +75,13 @@ Mi publicación más vista hasta la fecha ha sido *Cómo la Transformación Digi
   <li><code>2012</code> - Consultor SEO en <strong>Internet Advantage</strong>  / +50 empleados</li>
   <li><code>2011</code> - Consultor SEO homologado por <strong>ICEX España</strong></li>
   <li><code>2009</code> - Consultor SEO en <strong>Traffic4U</strong>  / +100 empleados</li>
+  <li><code>2008</code> - <code>2009</code> - Analista programador en <strong>Indra</strong></li>
 </ul>
 
 ## Ponencias y clases
+
+<img class="sobre-mi-img" src="/images/evento-impacto-ia-avila-mesa-redonda.webp" alt="Mesa redonda sobre inteligencia artificial en Ávila, noviembre de 2026" width="1223" height="624" loading="lazy">
+<em>Mesa redonda sobre IA en empresas y administraciones, Ávila (noviembre de 2026).</em>
 
 <ul>
   <li><code>Noviembre 2026</code> - Tribuna Eventos - Mesa redonda / <a href="/evento-impacto-ia-empresas-administraciones-avila">El impacto de la Inteligencia Artificial en las empresas y las administraciones</a> (23 de noviembre, Ávila). Participo junto a Luis Collado (Google España), Juan Zafra (CEPYME) y la periodista Sara Martín como moderadora, con Cristina Sanchidrián Blázquez (Junta de Castilla y León) y Miguel López-Valverde Argüeso (Comunidad de Madrid).</li>
