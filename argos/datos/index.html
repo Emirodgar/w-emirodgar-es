@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qué captura un dron | Argos</title>
+<meta name="description" content="Catálogo de sensores de un dron, los datos que producen, los paneles que alimentan y el marco legal en España.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/argos/assets/shell.css?v=1">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/argos/assets/argos.css?v=1">
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+</head>
+<body data-page="datos">
+<script src="/argos/assets/shell.js?v=1"></script>
+<header class="top"><h1><em>Argos</em> · Qué datos se pueden extraer de un dron</h1><span class="meta">Maqueta · datos ficticios</span></header>
+<div class="maqueta"><b>Maqueta</b><span>Todos los datos son inventados y las ubicaciones de infraestructuras, aproximadas. Sirve para decidir qué paneles construir y con qué fuentes reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis"><div class="kpi"><span>Sensores</span><b>6</b><small>tipos de carga útil</small></div><div class="kpi"><span>Familias de datos</span><b>9</b><small>del vídeo a la telemetría</small></div><div class="kpi"><span>Paneles</span><b>10</b><small>de esta maqueta</small></div></div>
+
+<div class="flujo"><span>1 · Captura</span><i>→</i><span>2 · Georreferenciación</span><i>→</i><span>3 · Detección con IA</span><i>→</i><span>4 · Verificación humana</span><i>→</i><span class="f">5 · Panel y alerta</span></div>
+<div class="cat"><section class="card"><h2><span>Cámara visible (RGB)</span></h2><div class="body"><span class="tag">vídeo 4K</span><span class="tag">foto 20-45 MP</span><span class="tag">ortomosaico</span><ul><li>Fotogrametría: modelos 3D y ortofotos de escenas, parcelas y edificios (centimétrica).</li><li>Detección de vehículos, embarcaciones, personas, nidos, vertederos y obras ilegales.</li><li>Cambio entre dos pasadas: qué ha aparecido o desaparecido en un lugar.</li><li>Lectura de matrículas solo con base legal y autorización específica.</li></ul></div></section><section class="card"><h2><span>Cámara térmica (infrarrojo)</span></h2><div class="body"><span class="tag">radiométrica</span><span class="tag">640 × 512</span><ul><li>Personas y animales de noche o bajo la copa: desaparecidos, fauna, cazadores.</li><li>Focos de incendio y puntos calientes en tendidos, subestaciones, paneles solares y cuadros eléctricos.</li><li>Fugas de calor en edificios, nidos de Vespa velutina (la colonia calienta el nido), animales atropellados.</li></ul></div></section><section class="card"><h2><span>Multiespectral e hiperespectral</span></h2><div class="body"><span class="tag">NDVI</span><span class="tag">borde rojo</span><span class="tag">NIR</span><ul><li>Vigor de la vegetación (NDVI), estrés hídrico, plagas y enfermedades antes de que se vean.</li><li>Cultivo real frente al declarado en la PAC; cultivos ilícitos (cannabis) y parcelas abandonadas.</li><li>Riesgo de incendio por humedad del combustible vegetal.</li><li>Calidad del agua: algas, vertidos, turbidez.</li></ul></div></section><section class="card"><h2><span>LiDAR</span></h2><div class="body"><span class="tag">nube de puntos</span><span class="tag">3D</span><ul><li>Modelo digital del terreno bajo la vegetación: fosas, caminos ocultos, yacimientos, deslizamientos.</li><li>Altura de árboles y distancia a conductores en líneas eléctricas (poda preventiva).</li><li>Volumen de acopios, canteras y vertederos.</li><li>Cartografía de escenas de accidente o de crimen con precisión de centímetros.</li></ul></div></section><section class="card"><h2><span>Sensores de gas y atmósfera</span></h2><div class="body"><span class="tag">óptico de gas</span><span class="tag">CH4</span><span class="tag">CO2</span><ul><li>Fugas de metano en gasoductos y vertederos.</li><li>Nube tóxica o humo tras un accidente químico o incendio industrial.</li><li>Calidad del aire sobre núcleos urbanos y polígonos.</li></ul></div></section><section class="card"><h2><span>Telemetría y comunicaciones</span></h2><div class="body"><span class="tag">GNSS</span><span class="tag">IMU</span><span class="tag">enlace</span><ul><li>Posición, altura, velocidad, rumbo, batería, señal y satélites: base del panel de flota.</li><li>Registro de vuelo para trazabilidad legal y análisis posterior.</li><li>Detección de interferencias de GNSS y de enlace (inhibidores, jamming).</li><li>Identificación remota (Remote ID) y estado del espacio aéreo.</li></ul></div></section></div>
+<div class="grid"><section class="card"><h2><span>Datos que se <em>podrían extraer</em></span></h2><div class="body"><ul>
+<li><b>Personas:</b> siluetas térmicas, trayectorias, conteo de multitudes, densidad. No identidades.</li>
+<li><b>Vehículos y embarcaciones:</b> tipo, color, posición y movimiento; matrículas solo con base legal.</li>
+<li><b>Territorio:</b> cultivos, vegetación, humedad, quemado, deslizamientos, ocupaciones ilegales.</li>
+<li><b>Infraestructuras:</b> defectos, deformaciones, puntos calientes, invasión de la vegetación.</li>
+<li><b>Fauna y plagas:</b> nidos de Vespa velutina, fauna en carretera, procesionaria, mortandad.</li>
+<li><b>Emergencias:</b> perímetros de incendio, nivel de inundación, daños tras terremoto o DANA.</li>
+<li><b>Escenas:</b> modelos 3D de siniestros y de escenas del crimen.</li>
+<li><b>Entorno:</b> viento, temperatura, humedad y presión medidos en vuelo.</li>
+<li><b>Operación:</b> horas, baterías, mantenimiento, cumplimiento de espacios aéreos.</li></ul></div></section><section class="card"><h2><span>Más paneles <em>que añadiría</em></span></h2><div class="body"><ul>
+<li><b>Inundaciones y DANA:</b> cota de agua, cauces desbordados y cortes de carreteras sobre datos de las confederaciones hidrográficas.</li>
+<li><b>Costas y mar:</b> vertidos, embarcaciones sin identificar, ocupación de dominio público, búsqueda en el mar con Salvamento Marítimo.</li>
+<li><b>Fronteras y puertos:</b> vigilancia perimetral de Ceuta, Melilla y costas, con tráfico marítimo (AIS).</li>
+<li><b>Escenas de accidente:</b> cartografiado 3D en 10 minutos para reabrir antes la vía.</li>
+<li><b>Antidrón:</b> detección y registro de drones no autorizados cerca de aeropuertos y cárceles.</li>
+<li><b>Seguridad vial:</b> puntos negros, adelantamientos peligrosos, aforos de vía.</li>
+<li><b>Prisiones y paquetes:</b> vigilancia de perímetros y detección de entrega de objetos por drones.</li>
+<li><b>Sismos y volcanes:</b> daños y deformación del terreno (La Palma, Canarias).</li>
+<li><b>Alerta temprana:</b> aviso a 112 y Protección Civil a partir de AEMET y de los sensores del dron.</li></ul></div></section></div>
+<div class="warnbox"><b>Marco legal a revisar antes de construir nada real.</b> La operación de drones en España se rige por el Reglamento europeo 2019/947 y el Real Decreto 1036/2017, con AESA y ENAIRE como referentes; las zonas de vuelo restringido se consultan en ENAIRE Drones. El tratamiento de imágenes de personas depende del Reglamento (UE) 2016/679 y de la Ley Orgánica 7/2021 para fines policiales, y el uso de videovigilancia por las Fuerzas y Cuerpos de Seguridad, de la Ley Orgánica 4/1997. El Reglamento europeo de IA limita la identificación biométrica en espacios públicos. Todo esto exige confirmación del área jurídica del organismo que use el sistema.</div>
+<p class="note">Esta página resume las capacidades técnicas habituales de drones profesionales; no describe un producto concreto.</p>
+<script src="/argos/assets/argos.js?v=1"></script>
+</body>
+</html>

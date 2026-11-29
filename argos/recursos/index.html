@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa de recursos | Argos</title>
+<meta name="description" content="Maqueta del mapa con centros 112, UME, bases navales y aéreas, helipuertos, comisarías, Guardia Civil y bomberos.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/argos/assets/shell.css?v=1">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/argos/assets/argos.css?v=1">
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+</head>
+<body data-page="recursos">
+<script src="/argos/assets/shell.js?v=1"></script>
+<header class="top"><h1><em>Argos</em> · Mapa de recursos de emergencia y seguridad</h1><span class="meta">Maqueta · datos ficticios</span></header>
+<div class="maqueta"><b>Maqueta</b><span>Todos los datos son inventados y las ubicaciones de infraestructuras, aproximadas. Sirve para decidir qué paneles construir y con qué fuentes reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="split"><section class="card"><h2><span>Recursos <em>de emergencia</em></span></h2><div class="mapwrap"><div id="mapa" class="mapa alto" role="img" aria-label="Mapa de de emergencia"></div><div class="leyenda" id="ley"></div></div><div class="chips" id="chips"></div></section><div class="col"><section class="card"><h2><span>Qué hay <em>cerca</em></span></h2><div class="ficha-mapa" id="det"></div></section><section class="card"><h2><span>Recursos <em>por tipo</em></span></h2><div class="body"><div class="chart" style="height:290px"><canvas id="c1" role="img" aria-label="Recursos por tipo"></canvas></div></div></section></div></div>
+<p class="note">Ubicaciones aproximadas y nombres de ejemplo. Para el panel real: directorios de 112 autonómicos, Ministerio de Defensa, Interior, AENA, Salvamento Marítimo y OpenStreetMap (amenity=police, aeroway=helipad).</p>
+<script src="/argos/assets/argos.js?v=1"></script>
+</body>
+</html>
