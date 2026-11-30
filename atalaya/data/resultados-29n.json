@@ -1,11 +1,11 @@
 {
  "id": "congreso-2026-11-29",
  "nombre": "Elecciones generales · 29 de noviembre de 2026",
- "estado": "final",
- "escrutado_pct": 100.0,
+ "estado": "provisional",
+ "escrutado_pct": 99.60,
  "corte": "2026-11-30T00:22:00+01:00",
  "capturado": "2026-11-30",
- "aviso": "Resultados finales publicados por la Junta Electoral Central. Datos consolidados del 29 de noviembre de 2026.",
+ "aviso": "Recuento provisional al 99,60 % escrutado, anterior a la proclamación de la Junta Electoral Central. Sustituir por los datos de Interior (build_interior.py + resultados_a_panel.py) cuando se descarguen. Los votos y porcentajes difieren en centésimas entre fuentes; no se ha podido reconciliar la base (válidos o emitidos).",
  "fuentes": [
   "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
   "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/",
