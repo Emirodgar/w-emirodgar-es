@@ -369,6 +369,24 @@
     $('#ayudasRecibidas').innerHTML = i.ayudas_sociales.map(function (a) { return fila([esc(a.tipo), n(a.meur_año) + ' M€', n(a.beneficiarios_miles) + ' mil']); }).join('');
   };
 
+  /* ================= Economía Sumergida ================= */
+  window.economiaSumergidaPage = function (es) {
+    GOB = es.gobiernos || { gobiernos: [] }; var g = (es && es.gobiernos) ? es : arguments[1] || { gobiernos: [] }; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(es.kpis);
+    chartG('evoDineroIlicito', { data: { labels: es.evolucion.map(function (x) { return x.anio; }), datasets: [
+      { type: 'bar', label: 'Dinero ilícito (mil M€)', data: es.evolucion.map(function (x) { return x.ilicito_meur / 1000; }), backgroundColor: 'rgba(248,113,113,.6)', yAxisID: 'y' },
+      { type: 'line', label: '% del PIB', data: es.evolucion.map(function (x) { return x.pct_pib; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 1.5, yAxisID: 'y1' }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'mil M€' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '% del PIB' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    leyendaGob('gobleg', 2004);
+    chart('desglose', { type: 'doughnut', data: { labels: es.desglose.map(function (x) { return x.tipo; }), datasets: [{ data: es.desglose.map(function (x) { return x.pct; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12, font: { size: 10 } } } } } });
+    chartG('transido', { data: { labels: es.transido.map(function (x) { return x.anio; }), datasets: [
+      { type: 'bar', label: 'Se queda en España (mil M€)', data: es.transido.map(function (x) { return x.queda_meur / 1000; }), backgroundColor: 'rgba(52,211,153,.6)', stack: 'a', yAxisID: 'y' },
+      { type: 'bar', label: 'Sale del país / tránsido (mil M€)', data: es.transido.map(function (x) { return x.sale_meur / 1000; }), backgroundColor: 'rgba(248,113,113,.6)', stack: 'a', yAxisID: 'y' }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, position: 'left', title: { display: true, text: 'mil M€' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    $('#comparativa').innerHTML = es.comparativa.map(function (c) { return fila([esc(c.pais), n(c.pct_min, 1) + '–' + n(c.pct_max, 1) + ' %', c.meur === '–' ? '–' : n(c.meur)]); }).join('');
+    $('#tipos').innerHTML = es.tipos.map(function (t) { return fila([esc(t.tipo), n(t.meur), n(t.pct, 1) + ' %', n(t.sale_pct) + ' %']); }).join('');
+    $('#regiones').innerHTML = es.regiones.map(function (r) { return fila([esc(r.ccaa), n(r.ilicito_meur), n(r.pct_poblacion, 1) + ' %']); }).join('');
+  };
+
   /* ================= Energía ================= */
   window.energiaPage = function (e) {
     GOB = e.gobiernos || { gobiernos: [] }; var g = (e && e.gobiernos) ? e : arguments[1] || { gobiernos: [] }; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(e.kpis);
@@ -425,11 +443,11 @@
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], trabajadores: ['muestra'], inmigracion: ['muestra', 'espana'], energia: ['muestra'], vivienda: ['muestra', 'espana'] }[page] || [];
+  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], trabajadores: ['muestra'], inmigracion: ['muestra', 'espana'], 'economia-sumergida': ['muestra'], energia: ['muestra'], vivienda: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
     if (page === 'pensiones') pensiones(d[0]); else if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
     else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
-    else if (page === 'trabajadores') window.trabajadoresPage(d[0]); else if (page === 'inmigracion') window.inmigracionPage(d[0], d[1]); else if (page === 'energia') window.energiaPage(d[0]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
+    else if (page === 'trabajadores') window.trabajadoresPage(d[0]); else if (page === 'inmigracion') window.inmigracionPage(d[0], d[1]); else if (page === 'economia-sumergida') window.economiaSumergidaPage(d[0]); else if (page === 'energia') window.energiaPage(d[0]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economía Sumergida | Brújula</title>
+<meta name="description" content="Dinero ilícito en España: estimación anual, desglose por tipo, dinero que sale del país. Datos de muestra para definir el diseño.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/economia-sumergida/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="economia-sumergida">
+<script src="/brujula/assets/shell.js?v=8"></script>
+<header class="top"><h1><em>Economía Sumergida</em> · Dinero ilícito y no declarado</h1><span class="meta" id="fecha"></span></header>
+<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid one"><section class="card"><h2><span>Dinero ilícito generado <em>anualmente</em></span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evoDineroIlicito" role="img" aria-label="Evolución del dinero ilícito generado en España"></canvas></div></div></section></div>
+<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
+<div class="grid"><section class="card"><h2><span>Desglose por <em>tipo</em> (% del dinero ilícito)</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="desglose" role="img" aria-label="Distribución del dinero ilícito por tipo"></canvas></div></div></section><section class="card"><h2><span>Dinero que se queda en <em>España</em> vs sale</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="transido" role="img" aria-label="Dinero ilícito que permanece en España versus sale del país"></canvas></div></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Comparativa internacional <em>dinero ilícito</em> (% PIB)</span></h2><div class="body"><table class="t"><thead><tr><th>País</th><th>% del PIB (rango)</th><th>M€ anuales (estimado)</th></tr></thead><tbody id="comparativa"></tbody></table></div></section></div>
+<div class="grid"><section class="card"><h2><span>Dinero ilícito por <em>tipo y origen</em></span></h2><div class="body"><table class="t"><thead><tr><th>Tipo de ilícito</th><th>M€ anuales</th><th>% del total</th><th>% que sale de España</th></tr></thead><tbody id="tipos"></tbody></table></div></section><section class="card"><h2><span>Regiones con mayor <em>dinero ilícito</em></span></h2><div class="body"><table class="t"><thead><tr><th>Comunidad Autónoma</th><th>M€ anuales</th><th>% de población</th></tr></thead><tbody id="regiones"></tbody></table></div></section></div>
+<p class="note" style="margin-top:12px">Fuente: Órgano Centralizado de Prevención (Notarios), Policía Nacional, UNODC. Datos de muestra para visualizar el diseño.</p>
+<script src="/brujula/assets/maquetas.js?v=11"></script>
+<script>
+if (document.body.dataset.page === 'economia-sumergida') {
+  fetch('/brujula/data/maquetas/muestra.json')
+    .then(r => r.json())
+    .then(d => window.economiaSumergidaPage && window.economiaSumergidaPage(d.economia_sumergida || {}))
+    .catch(e => document.getElementById('err').textContent = e.message);
+}
+</script>
+</body>
+</html>

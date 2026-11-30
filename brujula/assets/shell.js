@@ -18,6 +18,7 @@
     ['Pensiones', '/brujula/pensiones/', I('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'), true],
     ['Ayudas', '/brujula/ayudas/', I('<path d="M12 21s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.4-8 11-8 11z"/>'), true],
     ['Sindicatos', '/brujula/sindicatos/', I('<path d="M3 20c0-3.2 2.7-5.5 6-5.5s6 2.300 6 5.500M9 11.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM17 11a3 3 0 1 0 0-6M18 14.700c2 .6 3.500 2.300 3.500 5.300"/>'), true],
+    ['Economía Sumergida', '/brujula/economia-sumergida/', I('<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15h4v4h-4zm0-5h4v3h-4zm0-5h4v3h-4z"/>'), true],
     ['Trabajadores', '/brujula/trabajadores/', I('<path d="M11 11a2 2 0 1 1 4 0 2 2 0 0 1-4 0zM7 14s1.5-1.5 5-1.5 5 1.5 5 1.5M5 20h14a2 2 0 0 0 2-2v-2M3 20h2a2 2 0 0 0 2-2v-2"/>'), true],
     ['Vivienda', '/brujula/vivienda/', I('<path d="M3 12l9-9 9 9M5 10v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-11M9 15h6v6H9z"/>'), true],
     ['Energía', '/brujula/energia/', I('<path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>'), true],
