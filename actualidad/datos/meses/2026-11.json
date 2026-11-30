@@ -1135,7 +1135,7 @@
         "titulo": "Las lágrimas de Marc Márquez durante el anuncio de su retirada: \"El único que lo sabía era mi hermano Álex\"",
         "url": "https://www.elmundo.es/deportes/motociclismo/2026/11/27/6b09a1a7e9cf4ad0358b457f-video.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-11-28",
@@ -1162,6 +1162,48 @@
         "medio": "El Mundo",
         "titulo": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023",
         "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-11-30",
+      "edicion": "2026-11-30",
+      "titulo": "Alberto Núñez Feijóo gana las elecciones generales",
+      "categoria": "Política",
+      "descripcion": "El Partido Popular, liderado por Alberto Núñez Feijóo, obtiene la victoria en las elecciones generales, lo que le permitiría formar gobierno con el apoyo de Vox.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Joaquín Manso: \"España entierra el sanchismo y confía el cambio político a Alberto Núñez Feijóo\"",
+        "url": "https://www.elmundo.es/espana/2026/11/30/6b0cc126e9cf4a93058b458a-video.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-11-30",
+      "edicion": "2026-11-30",
+      "titulo": "Pedro Sánchez dimite como líder del PSOE",
+      "categoria": "Política",
+      "descripcion": "Pedro Sánchez anuncia su dimisión como secretario general del PSOE y su decisión de no recoger su acta de diputado tras los resultados de las elecciones generales.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Pedro Sánchez dimite como líder del PSOE y no recogerá su acta de diputado",
+        "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d51abfdddff9b428b4583.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-11-30",
+      "edicion": "2026-11-30",
+      "titulo": "Jordi Pujol Ferrusola condenado a 16 años de cárcel",
+      "categoria": "Política",
+      "descripcion": "La Audiencia Nacional condena al hijo mayor del expresidente catalán Jordi Pujol a 16 años de prisión por cinco delitos fiscales, aunque descarta la asociación ilícita.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "La Audiencia ve \"sospechas de corrupción\" en las cuentas de los Pujol en Andorra pero rechaza la asociación ilícita y solo condena a dos por fraude fiscal",
+        "url": "https://www.elmundo.es/espana/2026/11/30/6b0d76ebfc6c83d4518b45a7.html"
       },
       "destacado": false
     }
