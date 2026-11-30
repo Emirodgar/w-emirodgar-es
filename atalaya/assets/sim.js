@@ -4,7 +4,7 @@
   var COL = {}; PARTIES.forEach(function (p) { COL[p[0]] = p[1]; });
   var POS = { Vox: 9, PP: 7, Otros: 5, PSOE: 3.5, Sumar: 2, Podemos: 1.5 };   // eje ideológico 0-10 (supuesto del modelo)
   var ID2P = { PP: 'PP', PSOE: 'PSOE', VOX: 'Vox', SUMAR: 'Sumar', PODEMOS: 'Podemos' };
-  var YEARS = [2011, 2015, 2019, 2023], CAPITAL = '37274';
+  var YEARS = [2011, 2015, 2019, 2023, 2026], CAPITAL = '37274';
 
   function rng(seed) { var a = seed >>> 0; return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
