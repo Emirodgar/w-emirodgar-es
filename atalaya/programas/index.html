@@ -52,6 +52,13 @@ a{color:inherit}button,select,input,textarea{font:inherit;color:inherit}
 .vista button{background:var(--panel2);border:0;border-right:1px solid var(--line);padding:8px 14px;cursor:pointer;color:var(--mut)}.vista button:last-child{border:0}.vista button.on{background:var(--acc);color:#04222a;font-weight:600}
 .cita.lit:before{content:"«"}.cita.lit:after{content:"»"}
 .det{font-size:12px;color:var(--mut);margin-top:4px}
+.lemgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:12px}
+.lem{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:8px;padding:12px 14px;min-width:0}
+.lh{display:flex;align-items:center;gap:8px;margin-bottom:8px}.lg{width:28px;height:28px;object-fit:contain;background:#fff;border-radius:4px;padding:2px;flex:none}.lg.ph{background:var(--c);opacity:.5}
+.ls{font-weight:700;font-size:13px}.le{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--mut)}
+.lt{font-size:19px;font-weight:700;line-height:1.25;color:var(--c);filter:brightness(1.35);overflow-wrap:anywhere}.lt:before{content:"«"}.lt:after{content:"»"}
+.words{padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px}.wd{background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:3px 10px}.wd b{color:var(--acc)}
+.pend summary{padding:12px 14px;cursor:pointer}.pend ul{padding:0 14px 10px 32px;color:var(--mut);font-size:13px}
 @media (max-width:800px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.vista{width:100%}.vista button{flex:1;padding:8px 6px}.pcol{border-right:0;border-bottom:1px solid var(--line)}.tools input{min-width:0;flex:1}}
 </style>
 </head>
@@ -65,7 +72,7 @@ a{color:inherit}button,select,input,textarea{font:inherit;color:inherit}
 <main class="wrap">
   <div class="kp" id="kp"></div>
   <p class="note" id="aviso"></p>
-  <div class="vista" role="group" aria-label="Vista"><button data-v="pos" class="on">Posiciones sobre temas</button><button data-v="prom">Promesas de los programas</button></div>
+  <div class="vista" role="group" aria-label="Vista"><button data-v="pos" class="on">Posiciones sobre temas</button><button data-v="prom">Promesas de los programas</button><button data-v="lem">Lemas de campaña</button></div>
   <div class="tools">
     <input id="q" type="search" placeholder="Buscar en las propuestas…" aria-label="Buscar en las propuestas">
     <select id="ft" aria-label="Tema"><option value="">Todos los temas</option></select>
@@ -86,7 +93,7 @@ var norm=function(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCas
 var KEY='atalaya-seguimiento-v1';
 var POS={favor:'A favor',contra:'En contra',matizada:'Matizada',sin_posicion:'Sin posición'};
 var EST={sin_evidencia:'Sin evidencia',en_curso:'En curso',cumplida:'Cumplida',parcial:'Parcial',incumplida:'Incumplida'};
-var D,PR=null,view='pos',SEG={},SHARED={};
+var D,PR=null,LEM=null,PCOL={},view='pos',SEG={},SHARED={};
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(SEG))}catch(e){alert('No se pudo guardar en este navegador. Exporta el seguimiento para no perderlo.')}}
 function get(k){return SEG[k]||SHARED[k]||{estado:'sin_evidencia',url:'',nota:''}}
@@ -95,9 +102,11 @@ function fecha(f){if(!f)return '';var m=f.split('-'),M=['ene','feb','mar','abr',
 Promise.all([
   fetch('../data/programas.json').then(function(r){return r.json()}),
   fetch('../data/seguimiento.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}),
-  fetch('../data/promesas.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null})
+  fetch('../data/promesas.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+  fetch('../data/lemas.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+  fetch('/elecciones-espana/data/2026-11-29/partidos.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null})
 ]).then(function(a){
-  D=a[0];SHARED=(a[1]&&a[1].seguimiento)||{};SEG=load();PR=a[2];
+  D=a[0];SHARED=(a[1]&&a[1].seguimiento)||{};SEG=load();PR=a[2];LEM=a[3];PCOL={};((a[4]&&a[4].partidos)||[]).forEach(function(p){PCOL[p.id]=p.color});
   $('aviso').innerHTML='<b>Cómo leerlo.</b> Las posiciones salen de programas anteriores, votaciones y declaraciones recientes, con la fuente enlazada; los programas de 2026 aún no se han publicado y pueden cambiarlas. El <b>seguimiento de cumplimiento es manual</b>: Atalaya no lo calcula ni lo da por bueno sin una evidencia enlazada (BOE, ley aprobada, dato oficial). Datos actualizados el '+esc(D.actualizado)+'. Las promesas de los programas completos se extraen con cita literal y página (pestaña «Promesas de los programas»); los programas de 2026 se añadirán cuando se publiquen.';
   $('ft').innerHTML+=D.temas.map(function(t){return '<option>'+esc(t)+'</option>'}).join('');
   $('fp').innerHTML+=D.partidos.map(function(p){return '<option value="'+p.id+'">'+esc(p.siglas)+'</option>'}).join('');
@@ -106,6 +115,7 @@ Promise.all([
 
 function render(){
   if(view==='prom'){renderProm();return}
+  if(view==='lem'){renderLem();return}
   var q=norm($('q').value.trim()),ft=$('ft').value,fp=$('fp').value,fs=$('fs').value;
   var parts=D.partidos.filter(function(p){return !fp||p.id===fp});
   var ls=D.afirmaciones.filter(function(a){
@@ -178,14 +188,55 @@ function renderProm(){
 }
 function cambiarVista(v){
   view=v;document.querySelectorAll('.vista button').forEach(function(b){b.classList.toggle('on',b.dataset.v===v)});
+  if(v==='lem'){initLem();render();return}
+  $('fp').innerHTML='<option value="">Todos los partidos</option>'+D.partidos.map(function(p){return '<option value="'+p.id+'">'+esc(p.siglas)+'</option>'}).join('');
   var temas=v==='prom'?Array.from(new Set(((PR&&PR.promesas)||[]).map(function(x){return x.tema}))).sort():D.temas;
   $('ft').innerHTML='<option value="">Todos los temas</option>'+temas.map(function(t){return '<option>'+esc(t)+'</option>'}).join('');
-  $('fs').hidden=v==='prom';$('fm').hidden=v!=='prom';
+  $('fs').hidden=v!=='pos';$('fm').hidden=v!=='prom';
   $('q').placeholder=v==='prom'?'Buscar en las promesas…':'Buscar en las propuestas…';
   render();
 }
 document.querySelectorAll('.vista button').forEach(function(b){b.onclick=function(){cambiarVista(b.dataset.v)}});
 ['q','ft','fp','fs','fm'].forEach(function(id){$(id).addEventListener('input',render)});
+var STOP=norm('a al algo con de del el en es esa ese eso la las lo los más mas me mi mis muy no nos o para por que se si sin su sus un una uno y ya ha han hay le les te tu tus como esta este esto son ser').split(' ');
+var MAXWORDS=9;
+function pc(id){return PCOL[id]||(D.partidos.filter(function(p){return p.id===id})[0]||{}).color||'#475569'}
+function fechaL(f){var m=f.split('-'),M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];return (m[2]?+m[2]+' ':'')+M[+m[1]-1]+' '+m[0]}
+function initLem(){
+  var L=(LEM&&LEM.lemas)||[],ps=LEM&&LEM.partidos||{};
+  var ids=Array.from(new Set(L.map(function(x){return x.partido})));
+  $('fp').innerHTML='<option value="">Todos los partidos</option>'+ids.map(function(i){return '<option value="'+esc(i)+'">'+esc((ps[i]&&ps[i].siglas)||i)+'</option>'}).join('');
+  var els=Array.from(new Set(L.map(function(x){return x.eleccion}))).sort().reverse();
+  $('ft').innerHTML='<option value="">Todas las elecciones</option>'+els.map(function(e){return '<option value="'+esc(e)+'">'+esc(fechaL(e))+'</option>'}).join('');
+  $('fs').hidden=true;$('fm').hidden=true;$('q').placeholder='Buscar en los lemas…';
+}
+function palabras(ls){
+  var c={},orig={};ls.forEach(function(x){var seen={},raw=x.lema.toLowerCase().replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/);raw.forEach(function(r){var w=norm(r);if(w.length>2&&STOP.indexOf(w)<0&&!seen[w]){seen[w]=1;c[w]=(c[w]||0)+1;orig[w]=orig[w]||r}})});
+  return Object.keys(c).filter(function(w){return c[w]>1}).sort(function(a,b){return c[b]-c[a]||(a<b?-1:1)}).slice(0,MAXWORDS).map(function(w){return [orig[w],c[w]]});
+}
+function renderLem(){
+  var L=(LEM&&LEM.lemas)||[],ps=LEM&&LEM.partidos||{};
+  if(!L.length){$('kp').innerHTML='';$('out').innerHTML='<div class="empty">Todavía no hay lemas cargados.</div>';return}
+  var q=norm($('q').value.trim()),fe=$('ft').value,fp=$('fp').value;
+  var ls=L.filter(function(x){return (!fe||x.eleccion===fe)&&(!fp||x.partido===fp)&&(!q||norm(x.lema+' '+(x.candidato||'')+' '+x.partido).indexOf(q)>=0)}).sort(function(a,b){return a.eleccion<b.eleccion?1:a.eleccion>b.eleccion?-1:0});
+  var np=new Set(L.map(function(x){return x.partido})).size,ne=new Set(L.map(function(x){return x.eleccion})).size;
+  $('kp').innerHTML=[[L.length,'Lemas verificados'],[np,'Partidos'],[ne,'Elecciones'],[(LEM.pendientes||[]).length,'Pendientes de verificar']].map(function(k){return '<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'}).join('');
+  var h='<p class="note"><b>Cómo leerlo.</b> '+esc(LEM.nota||'')+' Actualizado el '+esc(LEM.actualizado||'')+'.</p>';
+  var pal=palabras(ls);
+  if(pal.length&&ls.length>3)h+='<article class="card"><div class="ch"><div class="tema">Análisis</div><h2>Palabras que se repiten en los lemas filtrados</h2><div class="sum">Número de lemas distintos en que aparece cada palabra (sin artículos ni preposiciones). Recuento automático, sin interpretación.</div></div><div class="words">'+pal.map(function(w){return '<span class="wd"><b>'+esc(w[0])+'</b> '+w[1]+'</span>'}).join('')+'</div></article>';
+  h+='<div class="lemgrid">'+ls.map(function(x){
+    var p=ps[x.partido]||{},c=pc(x.partido),logo=p.logo?'<img class="lg" src="'+esc(p.logo)+'" alt="Logo de '+esc(p.siglas||x.partido)+'" loading="lazy">':'<span class="lg ph" aria-hidden="true"></span>';
+    return '<article class="lem" style="--c:'+esc(c)+'"><div class="lh">'+logo+'<span class="ls">'+esc(p.siglas||x.partido)+'</span><span class="le">'+esc(fechaL(x.eleccion))+'</span></div>'+
+      '<blockquote class="lt" lang="'+esc(x.idioma||'es')+'">'+esc(x.lema)+'</blockquote>'+
+      '<div class="det">'+esc(x.ambito||'')+(x.candidato?' · '+esc(x.candidato):'')+(x.tipo&&x.tipo!=='campaña'?' · '+esc(x.tipo):'')+(x.idioma&&x.idioma!=='es'?' · '+esc(x.idioma):'')+(x.estado==='obsoleto'?' · obsoleto':'')+'</div>'+
+      '<div class="fte"><a href="'+esc(x.fuente)+'" target="_blank" rel="noopener">Fuente</a> · confianza '+esc(x.confianza||'')+'</div></article>';
+  }).join('')+'</div>';
+  var pe=(LEM.pendientes||[]).filter(function(x){return (!fp||x.partido===fp)&&(!fe||x.eleccion===fe)});
+  if(pe.length)h+='<details class="card pend"><summary>Pendientes de verificar ('+pe.length+')</summary><ul>'+pe.map(function(x){return '<li><b>'+esc(x.partido)+'</b> · '+esc(x.eleccion)+': '+esc(x.motivo)+'</li>'}).join('')+'</ul></details>';
+  var lic=Object.keys(ps).filter(function(i){return ps[i].logo});
+  if(lic.length)h+='<details class="card pend"><summary>Licencias de los logos</summary><ul>'+lic.map(function(i){var p=ps[i];return '<li><b>'+esc(p.siglas)+'</b>: '+esc(p.logo_licencia||'')+(p.logo_autor?' · '+esc(p.logo_autor):'')+' · <a href="'+esc(p.logo_fuente)+'" target="_blank" rel="noopener">Commons</a></li>'}).join('')+'</ul><p class="det" style="padding:0 14px 10px">Los logos son marcas de sus titulares; se muestran solo con fines informativos.</p></details>';
+  $('out').innerHTML=h;
+}
 $('exp').onclick=function(){
   var m=Object.assign({},SHARED,SEG),o={};Object.keys(m).forEach(function(k){if(m[k].estado!=='sin_evidencia'||m[k].url||m[k].nota)o[k]=m[k]});
   var blob=new Blob([JSON.stringify({seguimiento:o},null,1)],{type:'application/json'}),a=document.createElement('a');
