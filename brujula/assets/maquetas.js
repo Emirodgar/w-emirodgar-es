@@ -369,6 +369,29 @@
     $('#ayudasRecibidas').innerHTML = i.ayudas_sociales.map(function (a) { return fila([esc(a.tipo), n(a.meur_año) + ' M€', n(a.beneficiarios_miles) + ' mil']); }).join('');
   };
 
+  /* ================= Energía ================= */
+  window.energiaPage = function (e) {
+    GOB = e.gobiernos || { gobiernos: [] }; var g = (e && e.gobiernos) ? e : arguments[1] || { gobiernos: [] }; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(e.kpis);
+    chart('mix', { type: 'doughnut', data: { labels: e.mix.map(function (x) { return x.fuente; }), datasets: [{ data: e.mix.map(function (x) { return x.pct; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
+    chartG('renovables', { type: 'line', data: { labels: e.renovables.map(function (x) { return x.anio; }), datasets: [{ label: 'Energía renovable (%)', data: e.renovables.map(function (x) { return x.pct; }), borderColor: COL.ok, backgroundColor: 'rgba(52,211,153,.15)', fill: true, tension: .25, pointRadius: 1.5 }] },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false } }, scales: { y: { title: { display: true, text: '% de la energía total' } } } } });
+    chartG('independencia', { data: { labels: e.independencia.map(function (x) { return x.anio; }), datasets: [
+      { type: 'line', label: 'Independencia energética (%)', data: e.independencia.map(function (x) { return x.independencia_pct; }), borderColor: COL.ok, backgroundColor: COL.ok, tension: .25, pointRadius: 1.5, yAxisID: 'y', order: 1 },
+      { type: 'bar', label: 'Precio electricidad (€/MWh)', data: e.independencia.map(function (x) { return x.precio_electricidad; }), backgroundColor: 'rgba(96,165,250,.5)', yAxisID: 'y1', order: 2 },
+      { type: 'bar', label: 'Precio gas (€/MWh)', data: e.independencia.map(function (x) { return x.precio_gas; }), backgroundColor: 'rgba(251,146,60,.5)', yAxisID: 'y1', order: 2 }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'Independencia (%)' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Precio energético (€/MWh)' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    leyendaGob('gobleg', 2004);
+    $('#produccion').innerHTML = e.produccion.map(function (p) { return fila([esc(p.fuente), n(p.gwh), n(p.pct, 1) + ' %', '<span class="' + cls(p.cambio_yoy) + '">' + sg(p.cambio_yoy, 1) + ' %</span>']); }).join('');
+    $('#preciosccaa').innerHTML = e.precios_ccaa.map(function (c) { return fila([esc(c.ccaa), n(c.precio_mwh), '<span class="' + cls(c.cambio_yoy) + '">+' + n(c.cambio_yoy, 1) + ' %</span>']); }).join('');
+    var E = e.emisiones; chart('emisiones', { type: 'bar', data: { labels: E.map(function (x) { return x.anio; }), datasets: [
+      { label: 'Electricidad', data: E.map(function (x) { return x.electricity; }), backgroundColor: COL.blue },
+      { label: 'Transporte', data: E.map(function (x) { return x.transport; }), backgroundColor: COL.ok },
+      { label: 'Industria', data: E.map(function (x) { return x.industry; }), backgroundColor: COL.orange },
+      { label: 'Calefacción', data: E.map(function (x) { return x.heating; }), backgroundColor: COL.bad },
+      { label: 'Otro', data: E.map(function (x) { return x.other; }), backgroundColor: COL.mut }] },
+      options: { scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'MtCO₂e' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+  };
+
   /* ================= Vivienda ================= */
   window.viviendaPage = function (v, geo) {
     GOB = v.gobiernos || { gobiernos: [] }; var g = (v && v.gobiernos) ? v : (arguments[2] || { gobiernos: [] }); GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(v.kpis);
@@ -402,11 +425,11 @@
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], trabajadores: ['muestra'], inmigracion: ['muestra', 'espana'], vivienda: ['muestra', 'espana'] }[page] || [];
+  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], trabajadores: ['muestra'], inmigracion: ['muestra', 'espana'], energia: ['muestra'], vivienda: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
     if (page === 'pensiones') pensiones(d[0]); else if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
     else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
-    else if (page === 'trabajadores') window.trabajadoresPage(d[0]); else if (page === 'inmigracion') window.inmigracionPage(d[0], d[1]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
+    else if (page === 'trabajadores') window.trabajadoresPage(d[0]); else if (page === 'inmigracion') window.inmigracionPage(d[0], d[1]); else if (page === 'energia') window.energiaPage(d[0]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();

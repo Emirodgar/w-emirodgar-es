@@ -20,9 +20,13 @@
     ['Sindicatos', '/brujula/sindicatos/', I('<path d="M3 20c0-3.2 2.7-5.5 6-5.5s6 2.300 6 5.500M9 11.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM17 11a3 3 0 1 0 0-6M18 14.700c2 .6 3.500 2.300 3.500 5.300"/>'), true],
     ['Trabajadores', '/brujula/trabajadores/', I('<path d="M11 11a2 2 0 1 1 4 0 2 2 0 0 1-4 0zM7 14s1.5-1.5 5-1.5 5 1.5 5 1.5M5 20h14a2 2 0 0 0 2-2v-2M3 20h2a2 2 0 0 0 2-2v-2"/>'), true],
     ['Vivienda', '/brujula/vivienda/', I('<path d="M3 12l9-9 9 9M5 10v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-11M9 15h6v6H9z"/>'), true],
+    ['Energía', '/brujula/energia/', I('<path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>'), true],
+    ['Educación', '/brujula/educacion/', I('<path d="M4 6h16M4 6L12 2l8 4M4 6v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6M9 10h6M9 14h6"/>'), true],
     'Territorio',
     ['Territorios', '/brujula/territorios/', I('<path d="M4 7l5-3 6 3 5-3v13l-5 3-6-3-5 3z"/><path d="M9 4v13M15 7v13"/>'), true],
-    ['Inmigración', '/brujula/inmigracion/', I('<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3m0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22"/>'), true]
+    ['Inmigración', '/brujula/inmigracion/', I('<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3m0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22"/>'), true],
+    'Internacional',
+    ['Comparativas', '/brujula/comparativas/', I('<path d="M3 12h18M3 6h18M3 18h18M9 9v6M12 9v6M15 9v6"/>'), true]
   ];
   var small = window.matchMedia && matchMedia('(max-width:700px)').matches, saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
