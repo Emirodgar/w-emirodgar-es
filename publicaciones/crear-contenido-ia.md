@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2025-06-30
+date_modified: 2026-11-30
 folder: ia
 permalink: crear-contenido-ia
 ---
@@ -54,6 +55,19 @@ La inteligencia artificial ha revolucionado la creación de contenidos, pero el 
 - **Comienza cada artículo con una promesa clara y concreta**: ¿Qué aprenderá o resolverá el lector?
 - **Utiliza subtítulos descriptivos y listas** para facilitar la lectura escaneada.
 - **Incluye llamadas a la acción** relevantes y naturales, invitando al lector a profundizar, comentar o compartir.
+
+---
+
+## Imágenes con IA sin el «look IA»
+
+Con las imágenes pasa lo mismo que con los textos. La facilidad para generarlas ha traído creaciones demasiado perfectas, iluminaciones exageradas, composiciones espectaculares y la tendencia a convertir cualquier encargo en algo grandilocuente. En su [guía práctica sobre generación de imágenes con IA](https://danielball.com/notes/ai_image_generation.html), Daniel Ball propone varias pautas que me parecen muy útiles:
+
+- **Describe cómo se habría hecho la imagen, no cómo quieres que impresione.** Posición de la cámara, tipo de luz, encuadre, materiales, técnica de impresión. Palabras como «impresionante», «hiperrealista» u «8K» empujan al modelo directamente hacia la estética de IA.
+- **Trabaja con restricciones concretas.** Dónde va cada elemento, qué queda fuera y qué zonas necesitan espacio vacío.
+- **Genera varias alternativas y compáralas.** Dos o tres variantes del mismo prompt pueden salir muy distintas. No te quedes con la primera.
+- **Combina herramientas.** Deja que la IA explore lo creativo y usa software convencional para lo que exige precisión: textos y tipografías, medidas, colores corporativos y la composición final.
+
+El problema visual de la IA ya no son tanto los errores evidentes, como las manos con seis dedos, sino la falta de criterio estético. Y el criterio, como en los textos, sigue siendo cosa nuestra.
 
 ---
 

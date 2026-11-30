@@ -41,6 +41,8 @@ Frente a tanto dato de ataques reales, vale la pena remarcar lo que la investiga
 
 Aquí está la parte que menos se cuenta de esta historia: España debía haber transpuesto la directiva europea **NIS2** —que obliga a las entidades esenciales e importantes de sectores críticos a implantar gestión de riesgos, notificar incidentes en plazos concretos y responder a nivel de dirección, con sanciones de hasta **10 millones de euros**— antes del **17 de octubre de 2024**. Ese plazo se cumplió sin ley aprobada. El Consejo de Ministros aprobó el anteproyecto en enero de 2025, pero a mediados de 2026 la Ley de Coordinación y Gobernanza de la Ciberseguridad seguía en tramitación, sin publicarse en el BOE. La Comisión Europea ya ha enviado dos requerimientos formales, el segundo en mayo de 2026 exigiendo la transposición "con urgencia", el paso previo a llevar a España ante el Tribunal de Justicia de la UE.
 
+Y el margen para reaccionar se acorta: con la IA, entre que se publica una vulnerabilidad y que se explota de forma masiva ya pueden pasar minutos, como explico en [la IA cierra la ventana del defensor](https://emirodgar.es/ia-ciberseguridad-ventana-defensor).
+
 Mientras esa ley no entre en vigor, buena parte de la obligación de notificar incidentes a organismos como INCIBE o el CCN-CERT sigue dependiendo más de la buena voluntad y la reputación de cada organización que de una obligación legal exigible con sanción real detrás. Eso significa que las cifras que sí conocemos —122.223 incidentes, un 43% más de ataques a infraestructura crítica, el tercer puesto mundial en el ranking del CNI— son, casi con toda seguridad, un suelo, no un techo, del volumen de ataques que se están produciendo de verdad.
 
 ## Datos reales, transparencia parcial

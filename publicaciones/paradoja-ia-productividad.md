@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-03-05
+date_modified: 2026-11-30
 folder: ia
 permalink: la-paradoja-de-la-inteligencia-artificial-y-la-productividad
 ---
@@ -151,6 +152,12 @@ Todo indica que sí.
 La adopción de la IA está creciendo rápido, pero **el uso profundo sigue siendo limitado**. Muchas empresas están experimentando, probando herramientas o formando a sus equipos. Las que ya han dado ese salto organizativo son las que empiezan a definirse como [empresas IA first](https://emirodgar.es/empresas-ia-first).
 Eso es normal y nos ofrece la oportunidad de seguir creciendo y aprendiendo de esta gran tecnología.
 
+Los datos de la Oficina del Censo de Estados Unidos lo confirman. Su encuesta periódica a empresas (Business Trends and Outlook Survey, BTOS), que [comentó Simon Willison](https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/), muestra que el uso de IA sigue creciendo y lo hace en empresas de todos los tamaños. En octubre de 2026, alrededor del **40,7%** de las empresas con 250 o más empleados declara usar IA en alguna función de negocio, frente al **33,5%** de las de 100 a 249 trabajadores, el **27,9%** de las de 50 a 99 y el **23,3%** de las más pequeñas, de uno a cuatro empleados. La adopción sube, pero la distancia entre grandes y pequeñas sigue siendo considerable: casi el doble.
+
+Dos matices antes de usar estas cifras. Son una media móvil de varias oleadas de la encuesta, y la pregunta cambió de redacción a finales de 2025 (de usar IA "para producir bienes o servicios" a usarla "en cualquier función de negocio"), así que las series de antes y después no son del todo comparables. Y desde el 19 de octubre de 2026, por una orden ejecutiva, el cuestionario ya no habla de inteligencia artificial sino de "Super Intelligence" (SI). El dato de octubre todavía usa la redacción anterior.
+
+La brecha por tamaño es la parte que más me interesa. Si las pymes adoptan más despacio, las ganancias de productividad, cuando lleguen, se concentrarán primero en las grandes. Y en un país de pymes como España eso no es un detalle menor.
+
 La historia de la tecnología sugiere que **el verdadero impacto llega cuando dejamos de ver la herramienta como novedad y empezamos a reconstruir el sistema alrededor de ella**.
 
 Con la electricidad pasó.  
@@ -209,3 +216,4 @@ Para borradores, resúmenes de documentos que ya conoces, organizar ideas y tare
 - Dell'Acqua et al., *Navigating the Jagged Technological Frontier*, Harvard Business School Working Paper 24-013.
 - METR, [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) (julio de 2025).
 - BetterUp Labs y Stanford Social Media Lab, [Workslop](https://www.betterup.com/workslop) (septiembre de 2025).
+- Simon Willison, [The U.S. Census Bureau and "Super Intelligence"](https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/) (2 de noviembre de 2026), sobre los datos de la Business Trends and Outlook Survey de la Oficina del Censo de EE. UU.

@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2025-04-30
-date_modified: 2026-11-18
+date_modified: 2026-11-30
 folder: formacion
 permalink: peligros-ia
 ---
@@ -47,5 +47,9 @@ Otro peligro creciente es la discriminación algorítmica. Las IA no son imparci
 ## 6. Autonomía y toma de decisiones en manos de máquinas
 
 El desarrollo de [vehículos autónomos](https://emirodgar.es/coches-autonomos), drones y otros sistemas de IA que toman decisiones de manera independiente también plantea riesgos. Si bien estos sistemas están diseñados para ser más eficientes y seguros, todavía existen preocupaciones sobre su capacidad para manejar situaciones
+
+## 7. Ataques más rápidos que las defensas
+
+La IA también acelera los ciberataques: entre que se publica una vulnerabilidad y que alguien la explota a gran escala ya pueden pasar minutos. Lo explico, junto con la carta de Hinton, Bengio y más de 400 científicos que pide mantener desconectados los modelos con capacidad de ciberataque, en [la IA cierra la ventana del defensor](https://emirodgar.es/ia-ciberseguridad-ventana-defensor).
 
 **Te puede interesar:** [de la inteligencia biológica a la artificial](https://emirodgar.es/inteligencia-biologica-artificial).

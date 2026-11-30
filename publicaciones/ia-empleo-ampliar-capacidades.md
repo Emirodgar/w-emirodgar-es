@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-11-22
+date_modified: 2026-11-30
 folder: ia
 permalink: ia-empleo-ampliar-capacidades
 ---
@@ -27,6 +28,10 @@ Delegar a ciegas el razonamiento en agentes autónomos tiene un coste que no apa
 
 Un [artículo en arXiv](https://arxiv.org/html/2608.23642v1) sobre agentes apunta a una consecuencia concreta: cuanta más autonomía se da al agente, peor posicionada queda la persona para supervisarlo. La evidencia es todavía joven y parte de ella son preprints, así que conviene leerla con cautela. Aun así, la lógica se entiende. Un equipo que deja de practicar el razonamiento pierde la capacidad de juzgar si el agente se equivoca, y ya vimos que [los modelos se equivocan con mucha seguridad](https://emirodgar.es/bucle-aprendizaje-ia).
 
+Hay un dato que apunta en la misma dirección y que no es un preprint. Una [investigación de Microsoft Research y Carnegie Mellon](https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/), presentada en CHI 2025 y basada en una encuesta a 319 trabajadores del conocimiento con 936 casos reales de uso, encontró que quienes más confiaban en las respuestas de la IA declaraban ejercer menos pensamiento crítico. Quienes más confiaban en sus propias capacidades, en cambio, estaban más dispuestos a revisar, contrastar y cuestionar los resultados. Es autodeclarado, no medido, y no sorprende. Pero no por eso deja de importar.
+
+Importa sobre todo ahora que tanto se habla de mantener a la persona dentro del proceso de decisión (*human in the loop*). La supervisión humana pierde buena parte de su valor cuando quien supervisa confía más en la máquina que en su propio criterio. La IA ayuda a trabajar más rápido y a quitarse tareas repetitivas, pero también nos acostumbra a aceptar respuestas porque están bien escritas y parecen razonables. Creo que una de las competencias clave de esta década será precisamente esa: usar sistemas cada vez más capaces sin renunciar a discrepar de ellos.
+
 ## Pensamiento crítico y humanidades
 
 Cuando la información y las respuestas automáticas sobran, lo escaso es formular la pregunta correcta y evaluar si una respuesta fluida es verdadera. Mi apuesta es que el mercado pedirá cada vez más perfiles con sólida formación en pensamiento crítico y en habilidades humanas, y que la mera destreza técnica de programación pesará menos que ahora. Es una apuesta, no un dato: no tengo cifras de demanda que la respalden.
@@ -45,3 +50,4 @@ Sustituir es lo que sale por defecto. Ampliar hay que decidirlo.
 - Addy Osmani, [Critical thinking when agents do the work](https://x.com/addyosmani/article/2117512471930167377). Atribuye el término "cognitive surrender" a Steven Shaw y Gideon Nave (Wharton).
 - Resumen de Wharton Executive Education, [Thinking Fast, Slow, Artificially](https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/05/thinking-fast-slow-and-artificially/).
 - [AI Agents Push Humans Out of the Loop](https://arxiv.org/html/2608.23642v1), arXiv.
+- Lee, Sarkar, Tankelevitch et al., [The Impact of Generative AI on Critical Thinking](https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/), Microsoft Research y Carnegie Mellon, CHI 2025.

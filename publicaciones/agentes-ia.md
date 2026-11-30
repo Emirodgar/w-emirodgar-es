@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-10
-date_modified: 2026-11-18
+date_modified: 2026-11-30
 folder: ia
 permalink: agentes-de-ia
 ---
@@ -84,6 +84,16 @@ La fuga bancaria es solo el ejemplo más vistoso. Malte Landwehr, consultor de b
 - **Empleo.** Los centros de llamadas, la negociación (concesionarios, inmobiliarias) y las compras B2B de bienes estándar pasarían a ser conversaciones entre agentes. Como contrapartida, aparecerían oficios nuevos como la experiencia de agente (AX, el equivalente a la UX) y las relaciones con agentes.
 
 La conclusión práctica para una empresa es incómoda: Landwehr cree que bloquear a los agentes saldrá caro, y dejar que compren sin condiciones también puede serlo. Dos caminos ya a la vista: el [pleito entre Amazon y Perplexity](https://emirodgar.es/navegadores-ia), que apuesta por el bloqueo, y el de Walmart, que fija permisos y límites de gasto, y que explicamos en esa misma publicación.
+
+## ¿Una empresa sin nadie al timón?
+
+La pregunta de quién responde ya ha llegado al derecho de sociedades. Delaware, el estado donde están constituidas buena parte de las grandes compañías de EE. UU., [estudia una figura nueva, las Artificial Intelligence Companies (AIC)](https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/): empresas cuyas operaciones del día a día las gestionarían agentes de IA.
+
+- **Qué podrían hacer.** Según el borrador, estas entidades podrían firmar contratos, administrar bienes, asumir obligaciones y demandar o ser demandadas, sin que una persona dirija sus operaciones diarias.
+- **En qué punto está.** No es ley. La propuesta plantea empezar con un entorno de pruebas (sandbox) de 30 meses.
+- **Quién responde.** Es la parte delicada. El propietario humano que financie la empresa quedaría protegido frente a las consecuencias de las decisiones de la IA, con excepciones como el fraude o una capitalización insuficiente.
+
+Es la misma lógica de responsabilidad limitada que ya tienen las sociedades, aplicada a un gestor que no es una persona. Me parece relevante por lo que dice de hacia dónde vamos: si el riesgo de los agentes era quién responde cuando se equivocan, esta propuesta contesta "la empresa, hasta donde llegue su capital". Habrá que ver cómo se fija ese capital mínimo y quién comprueba que el agente no se sale de lo permitido, porque de eso depende que la protección sea razonable o un escudo cómodo.
 
 ## Qué significa esto para una empresa
 
