@@ -73,16 +73,18 @@ def main():
     prov = {}
     for pc, p in sorted(base.items()):
         v, esc, part, censo = parsear(bajar(pc, idx[pc], cache))
-        if pc in ESCANOS_OVERRIDE:
+        ov = pc in ESCANOS_OVERRIDE and esc < 100   # con la captura al 100 % ya trae el reparto final
+        if ov:
             for k in v: v[k][1] = ESCANOS_OVERRIDE[pc][0].get(k, 0)
         validos = sum(x[0] for x in v.values())
         prov[pc] = {"n": p["n"], "censo": censo, "votantes": round(part / 100 * censo), "validos": validos, "blanco": 0, "nulos": 0, "escrutado": esc,
-                    **({"escrutado_escanos": ESCANOS_OVERRIDE[pc][1]} if pc in ESCANOS_OVERRIDE else {}),
+                    **({"escrutado_escanos": ESCANOS_OVERRIDE[pc][1]} if ov else {}),
                     "v": {k: v[k] for k in sorted(v, key=lambda k: -v[k][0])}}
     total = sum(x[1] for p in prov.values() for x in p["v"].values())
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     SALIDA.write_text(json.dumps({"eleccion": "congreso-2026-11", "provisional": True,
-        "aviso": "Provisional: capturas de The Objective de la noche del 29N (escrutado por provincia en cada una). Sin votos en blanco ni nulos. No es el dato oficial de Interior.",
+        "aviso": "Provisional: capturas de The Objective (escrutado por provincia en cada una). Sin votos en blanco ni nulos. No es el dato oficial de Interior.",
+        "capturado": time.strftime("%Y-%m-%d"),
         "fuente": "https://theobjective.com/elecciones-generales/provincias/", "prov": prov}, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
     print("Escaños sumados:", total, "| escrutado mínimo:", min(p["escrutado"] for p in prov.values()))
 

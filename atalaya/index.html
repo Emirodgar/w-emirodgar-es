@@ -404,7 +404,7 @@ function legend(){
     return;
   }
   if(mode==='mun')h='<div>Partido más votado en las municipales de mayo de 2023 (por municipio; entra el nivel de municipio al abrir una provincia).</div><div style="margin-top:4px">Más opaco = mayor ventaja.</div>';
-  else if(mode==='winner'||mode==='winner23')h=PARTIES.filter(p=>['PP','PSOE','Vox'].includes(p[0])).map(p=>`<div><span class="sw" style="background:${p[1]}"></span>${p[0]}</div>`).join('')+'<div style="margin-top:4px">Más opaco = mayor ventaja.</div>'+(mode==='winner'?'<div style="margin-top:4px">Generales del 29N de 2026, por provincia: resultado <b>provisional</b> (capturas de la noche electoral). Los municipios aún muestran 2023; pulsa «Ganador 2023» para el histórico.</div>':'<div style="margin-top:4px">Generales de julio de 2023 (Ministerio del Interior).</div>');
+  else if(mode==='winner'||mode==='winner23')h=PARTIES.filter(p=>['PP','PSOE','Vox'].includes(p[0])).map(p=>`<div><span class="sw" style="background:${p[1]}"></span>${p[0]}</div>`).join('')+'<div style="margin-top:4px">Más opaco = mayor ventaja.</div>'+(mode==='winner'?'<div style="margin-top:4px">Generales del 29N de 2026, por provincia: resultado <b>provisional</b> (capturas de The Objective del 30-11, ≥99,9 % escrutado por provincia; pendiente del escrutinio oficial). Los municipios aún muestran 2023; pulsa «Ganador 2023» para el histórico.</div>':'<div style="margin-top:4px">Generales de julio de 2023 (Ministerio del Interior).</div>');
   else{
     const s=mode==='vol'?VOLR:mode==='risk'?RISKR:SENTR;
     const e=mode==='vol'?['Estable','Muy volátil']:mode==='risk'?['Seguro','Alarma']:['Negativo','Positivo'];
