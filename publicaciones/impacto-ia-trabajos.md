@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2025-09-01
+date_modified: 2026-11-30
 folder: ia
 permalink: impacto-ia-trabajos
 ---
@@ -64,6 +65,12 @@ Buena parte de la conversación sobre IA y empleo se centra en cuántos puestos 
 Y hay un matiz que conviene no olvidar: nos gusta pensar que nuestras capacidades son fruto solo del esfuerzo individual, pero buena parte de lo que sabemos procede de otras personas, de alguien que nos enseñó, nos corrigió o nos abrió una puerta. Un artículo de The New York Times pone el foco en esa idea: quienes progresan mejor suelen **pedir ayuda antes y mejor**. Pedir apoyo no implica falta de capacidad; muchas veces es reconocer antes los límites propios y aprovechar el conocimiento que ya existe en el entorno. Mentores, colegas, expertos o equipos complementarios reducen errores, contrastan decisiones y dan más criterio. Saber pedir ayuda sin convertirla en dependencia importa más de lo que imaginamos, también cuando la ayuda es una herramienta de IA.
 
 ---
+
+## Los estudiantes ya lo están notando
+
+Las matrículas empiezan a reflejarlo. Según el [informe preliminar de otoño de 2026 del National Student Clearinghouse](https://www.studentclearinghouse.org/news/total-higher-ed-enrollment-holds-steady-in-preliminary-fall-enrollment-trends-report/) (29 de octubre), las matrículas en informática y ciencias de la información han caído un **12,4%** en los grados universitarios de cuatro años y un **10,4%** en posgrado en Estados Unidos. Llama la atención porque la matrícula universitaria total se mantiene estable y otras áreas, como las de salud, siguen creciendo.
+
+La explicación probablemente no sea única, y los datos no demuestran que la IA sea la causa. Pero las herramientas de IA ya escriben código, detectan errores y automatizan tareas que antes hacían los programadores más jóvenes, justo el perfil del que habla el estudio de Stanford. Y eso obliga a revisar una idea que dimos por sentada durante décadas: que dominar una habilidad técnica concreta garantizaba una ventaja profesional duradera. Si hasta la informática, la gran carrera de futuro de los últimos años, empieza a perder atractivo, ¿qué otras carreras tendrán que replantear lo que ofrecen?
 
 ## Acciones urgentes para evitar el "futuro sin ascensor"
 

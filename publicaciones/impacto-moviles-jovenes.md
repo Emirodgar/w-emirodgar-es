@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-10-12
+date_modified: 2026-11-30
 folder: analisis
 permalink: impacto-moviles-jovenes
 ---
@@ -111,6 +112,7 @@ No creo que la respuesta sea retirar el smartphone, igual que no retiramos el co
 - **Poner el móvil fuera de juego en los momentos que importan**: comidas, clases, noche.
 - **Priorizar el tiempo en persona**. Quedar con amigos ya no es algo que ocurre solo; hay que proponérselo y ponerlo en el calendario. Ayuda tener un [tercer espacio](https://emirodgar.es/tercer-espacio-mentidero-digital) fijo, un sitio al que ir siempre y encontrar a los mismos.
 - **Quitarle importancia a las redes**. No hace falta ser viral para tener amigos ni para ser alguien.
+- **Fijarse en lo que hacen quienes fabrican la tecnología**. Un [reportaje de The Guardian](https://www.theguardian.com/us-news/ng-interactive/2026/oct/27/silicon-valley-schools-education-tech) cuenta cómo familias vinculadas a Google, Netflix o Facebook eligen colegios donde mandan los libros, la escritura a mano, el juego al aire libre y el trato personal. En San Francisco, algunos de estos colegios privados, como los Waldorf, cuestan entre 40.000 y 60.000 dólares al año. Que quien mejor conoce las pantallas pague tanto por alejar de ellas a sus hijos dice bastante. También que limitar las pantallas empieza a ser un privilegio de quien puede pagarlo.
 - **Medir lo que pasa**. Proyectos como [FARO](https://emirodgar.es/faro-monitorizacion-salud-mental/) apuntan a monitorizar la salud mental en redes con datos y no con intuiciones.
 
 ---

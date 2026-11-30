@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-10
-date_modified: 2026-11-26
+date_modified: 2026-11-30
 folder: ia
 permalink: deepfakes-desinformacion-ia
 ---
@@ -45,6 +45,18 @@ Aquí es donde entra el [Reglamento Europeo de IA (AI Act)](https://emirodgar.es
 La manipulación política no necesita un vídeo falso. Desde octubre de 2025, Meta y Google no aceptan anuncios políticos en la UE por el reglamento de transparencia, y la IA abarata la producción de contenido. El resultado, según [La Vanguardia](https://www.lavanguardia.com/politica/20261108/11678632/como-partidos-infiltran-algoritmo.html), es que parte de la propaganda llega ya disfrazada: de la mano de creadores que se presentan como independientes, o de cuentas con aspecto de canal de noticias o de iniciativa ciudadana que en realidad alimentan los partidos. Iago Moreno, del Future of Technology Institute, habla de tres anillos: infraestructura gobernada desde los partidos, creadores satélite a los que se cuida durante toda la legislatura y perfiles afines que operan en las mismas campañas. Son testimonios de profesionales del sector, no una auditoría, pero describen un problema real: el seguidor casi nunca puede saber si detrás hay un acuerdo.
 
 Y hay un segundo nivel que ya vimos con el GEO. Ricardo Baeza-Yates, de la Universitat Pompeu Fabra, apunta que fabricar información falsa es ahora más fácil y barato, y eso sesga lo que encuentran después los chatbots: intoxicar deja de ser solo un modo de engañar a las personas y pasa a ser también una forma de contaminar la fuente de la IA que luego responderá a esas personas. Lo explicamos en [cómo la IA ya recomienda partidos y por qué los partidos quieren influirla](https://emirodgar.es/geo).
+
+### Tres formas de desinformar sin mentir en una noticia
+
+Durante años hemos asociado la desinformación con noticias falsas, fotos manipuladas y, más recientemente, deepfakes. Pero hay técnicas que no necesitan nada de eso:
+
+- **Pseudomedios** que imitan la apariencia del periodismo para colar relatos interesados.
+- **Reclamaciones fraudulentas de derechos de autor** para que desaparezcan informaciones verdaderas.
+- **Conversaciones fabricadas**: redes coordinadas de bots que publican, comentan y amplifican mensajes hasta crear una ilusión de consenso social.
+
+El contexto técnico favorece la tercera. Según el [informe Bad Bot de Thales Imperva de 2026](https://cpl.thalesgroup.com/sites/default/files/content/campaigns/badbot/2026-thales-bad-bot-report.pdf), el tráfico automatizado fue el **53% del tráfico web en 2025**. No todo es desinformación, ni mucho menos: buena parte son rastreadores legítimos, como contamos en las [huellas digitales de los robots](https://emirodgar.es/huellas-digitales-robots). Pero da una idea del terreno.
+
+Es lo que se ha llamado la teoría del "Internet muerto". Creo que la gran amenaza para la confianza pública quizá no sea acabar creyendo algo falso, sino perder la capacidad de distinguir qué parte de lo que leemos es auténtica, cuál se ha seleccionado deliberadamente y cuál se ha fabricado para nosotros.
 
 ## No hace falta un vídeo: basta una estadística falsa
 

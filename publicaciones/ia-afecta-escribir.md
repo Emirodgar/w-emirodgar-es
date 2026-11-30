@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-03-05
+date_modified: 2026-11-30
 folder: ia
 permalink: por-que-cada-vez-escribimos-y-leemos-frases-mas-cortas
 ---
@@ -115,6 +116,16 @@ Hay un dato reciente que encaja con todo esto. El investigador Louis Abraham ana
 Una descripción de *pull request* no es literatura, pero sí comunicación profesional: explica qué se ha cambiado, por qué importa y qué debe revisar otra persona. Si miles de equipos aceptan texto generado sin editar, la documentación se vuelve **intercambiable, vaga y menos fiable**. La IA no solo automatiza la producción: también **homogeneiza la voz**.
 
 No es que vayamos a escribir peor de golpe, sino que todos podemos acabar sonando un poco igual. Si las redes sociales nos dividieron, quizá la IA acabe uniéndonos, aunque sea en el estilo.
+
+## ¿Volvemos a una cultura oral?
+
+Hay otra forma de leer todo esto, menos alarmista. Durante siglos hemos construido la educación sobre una idea: leer, escribir y estudiar textos eran la vía principal de acceso al conocimiento. La escuela, la universidad y buena parte de nuestras instituciones se organizaron así. Y el texto está perdiendo parte de esa posición privilegiada.
+
+No es la primera vez que una tecnología cambia la forma de pensar. El helenista Eric Havelock explicó en [*Prefacio a Platón*](https://www.hup.harvard.edu/books/9780674699069) (1963) que uno de los grandes cambios intelectuales de la Grecia antigua fue la llegada de la escritura como tecnología para conservar información. Antes, el conocimiento se transmitía de forma oral, con relatos, conversación y memoria colectiva. La *Ilíada* y la *Odisea* salen precisamente de esa [tradición oral](https://curiosity.lib.harvard.edu/milman-parry-collection-of-oral-literature/about/collection-overview).
+
+Décadas después, el jesuita [Walter J. Ong](https://es.wikipedia.org/wiki/Walter_J._Ong) desarrolló la idea en *Oralidad y escritura* (1982). Para Ong, las tecnologías de comunicación condicionan cómo pensamos: la cultura escrita favoreció una relación individual e introspectiva con el conocimiento, mientras que las culturas orales aprendían escuchando, interactuando y compartiendo la experiencia.
+
+Hoy aprendemos cada vez más conversando, escuchando, viendo demostraciones y hablando con sistemas que responden al instante. El conocimiento circula fragmentado, cambia constantemente y se construye en intercambios sucesivos. En cierto sentido, estamos recuperando prácticas anteriores a la hegemonía del libro. No sé si eso es peor; sí sé que la escuela sigue diseñada para el mundo del libro.
 
 ## ¿Qué podemos hacer como lectores?
 

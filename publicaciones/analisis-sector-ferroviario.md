@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-01-21
-date_modified: 2026-11-09
+date_modified: 2026-11-30
 folder: analisis
 permalink: analisis-sector-ferroviario
 ---
@@ -340,6 +340,10 @@ La caída de inversión bajo Rajoy (2011-2018) creó un déficit de mantenimient
 Un hallazgo crítico es que **la inversión por sí no garantiza seguridad**. Los períodos de inversión alta (Zapatero) y de recuperación inversora (Sánchez) han experimentado tanto accidentes catastróficos como incidentes sistémicos, sugiriendo que deficiencias de gobernanza institucional, supervisión técnica y mantenimiento de sistemas de seguridad redundantes son factores independientes de, aunque correlacionados con, inversión.
 
 > El accidente de Angrois (2013), bajo un gobierno de austeridad, fue consecuencia de desactivación deliberada de sistemas de seguridad (ERTMS) por presiones operacionales, no por falta de fondos. Los recientes accidentes de Adamuz y Urda (2026), bajo un gobierno de máxima inversión histórica, sugieren que aumentar circulaciones sin incremento proporcional de revisión de seguridad sistémica genera vulnerabilidades emergentes.
+
+Aquí ayuda una idea del psicólogo británico [James Reason](https://www.bmj.com/content/320/7237/768). Solemos explicar los errores mirando a la última persona que intervino: el maquinista, el controlador, el técnico de turno. Reason proponía otra cosa: un error humano rara vez se entiende sin analizar el sistema en el que ocurre. La equivocación individual suele ser el último eslabón de una cadena de problemas acumulados, como procedimientos confusos, información incompleta, exceso de trabajo, supervisión insuficiente o protecciones que no funcionaron como debían. Eso no elimina la responsabilidad personal, pero obliga a ampliar la mirada.
+
+La investigación sobre [organizaciones de alta fiabilidad](https://pubmed.ncbi.nlm.nih.gov/40752939/), las que operan en entornos complejos y peligrosos como el transporte, la energía o los hospitales, apunta a hábitos comunes: prestan atención a los pequeños fallos, observan cómo se trabaja de verdad, desconfían de las explicaciones demasiado sencillas, escuchan a quien tiene experiencia directa y se preparan para recuperarse cuando algo sale mal. Por eso, tras un accidente, la pregunta útil no es solo quién se equivocó, sino qué condiciones permitieron que esa equivocación llegara tan lejos.
 
 ### Demanda de viajeros vs. Infraestructura: Desequilibrio creciente
 

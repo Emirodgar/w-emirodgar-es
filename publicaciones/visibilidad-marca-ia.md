@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-15
-date_modified: 2026-11-10
+date_modified: 2026-11-30
 folder: ia
 permalink: visibilidad-marca-ia
 ---
@@ -46,6 +46,10 @@ Lo relevante de este ecosistema de herramientas no es que exista, sino la veloci
 ## Un nuevo factor: la publicidad dentro de ChatGPT
 
 La medición de visibilidad en IA va a tener que distinguir entre presencia orgánica y presencia pagada. OpenAI ha llevado **ChatGPT Ads a Europa, incluida España**, con acceso de autoservicio mediante Ads Manager en 31 mercados. Los anuncios solo se muestran en los planes Free y Go, van etiquetados y separados de las respuestas, y la compañía asegura que no influyen en ellas. Para quien mida share of model, esto añade una capa: una cosa es que ChatGPT te recomiende y otra que pagues por aparecer, y los informes deberían separar ambas. Además, con ChatGPT designado como motor de búsqueda de muy gran tamaño bajo la DSA, esa publicidad deberá poder auditarse.
+
+¿Funcionan esos anuncios? Por ahora, los datos dicen que bastante menos que los de Google. Un [estudio de Maximilian Kaiser (WU Viena) y Christian Schulze (Frankfurt School)](https://ecommerceresearch.org/chatgpt-ads/), con 1.898 tiendas online que suman 16.000 millones de dólares de facturación anual y 60 semanas de datos, calcula que una visita procedente de anuncios de ChatGPT genera **0,89 dólares** de ingresos, frente a **2,45 dólares** de una visita de Google Ads (tráfico de EE. UU.). Es el peor resultado entre los grandes canales que analizan. Y estiman que la llegada de los anuncios ha reducido entre un **6% y un 8%** el tráfico orgánico que ChatGPT envía a las tiendas, aunque su intervalo de confianza incluye el cero, así que esa caída aún no es concluyente. Es un preprint en revisión, no un estudio publicado.
+
+La lectura que hago es esta: cuanto más intenta monetizar la conversación, más arriesga el valor de la conversación que quiere monetizar. Google demostró que buscar información podía ser un negocio extraordinario. ChatGPT todavía tiene que demostrar que responderla se puede financiar igual. Para quien mide visibilidad, es un argumento más para no mezclar lo pagado con lo orgánico.
 
 ## Hacia un "Search Console" de ChatGPT: la medición propia de OpenAI
 

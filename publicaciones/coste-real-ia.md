@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-11-22
+date_modified: 2026-11-30
 folder: ia
 permalink: coste-real-ia
 ---
@@ -24,6 +25,8 @@ A eso se suman costes menos visibles:
 - **Integración con sistemas heredados**, que casi nunca están preparados para conectarse con una IA.
 - **Mantenimiento** de lo que se construye, porque los modelos cambian y lo que funcionaba deja de hacerlo.
 - **Dependencia del proveedor.** Si todo tu flujo de trabajo depende de un modelo ajeno, el precio lo marca otro. De ahí el valor de [una pasarela agnóstica como Parley](https://emirodgar.es/parley-ia-institucional-mit).
+
+Y el coste acaba llegando también al usuario final: en la App Store, la principal queja de las reseñas negativas ya son [las suscripciones y los precios](https://emirodgar.es/app-store-ia-suscripciones), por delante de los fallos.
 
 ## Coste humano
 
