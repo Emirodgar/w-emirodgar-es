@@ -306,7 +306,7 @@ const FOC={alarm:{col:'#f87171',lab:'En alarma (riesgo ≥ 60)',test:a=>a.risk>=
 let map,provLayer,munLayer,chart;
 const cache={};
 /* ---------- resultados reales 2023 (Ministerio del Interior) sobre el modelo ---------- */
-let RCIRC=null,RC26=null;const RMUN={},RMUNI={},RMUNP={};
+let RCIRC=null,RC26=null;const RMUN={},RMUNI={},RMUNP={},RM26={};
 const YEARS_P=[...YEARS,2026];   // 2026 solo existe a nivel de provincia y es provisional (data/resultados/congreso-2026-11)
 /* 29N de 2026: resultado provisional por provincia (capturas de The Objective); se añade a la analisis sin tocar el modelo de 2023 */
 function add26(c,a){
@@ -404,7 +404,7 @@ function legend(){
     return;
   }
   if(mode==='mun')h='<div>Partido más votado en las municipales de mayo de 2023 (por municipio; entra el nivel de municipio al abrir una provincia).</div><div style="margin-top:4px">Más opaco = mayor ventaja.</div>';
-  else if(mode==='winner'||mode==='winner23')h=PARTIES.filter(p=>['PP','PSOE','Vox'].includes(p[0])).map(p=>`<div><span class="sw" style="background:${p[1]}"></span>${p[0]}</div>`).join('')+'<div style="margin-top:4px">Más opaco = mayor ventaja.</div>'+(mode==='winner'?'<div style="margin-top:4px">Generales del 29N de 2026, por provincia: resultado <b>provisional</b> (capturas de The Objective del 30-11, ≥99,9 % escrutado por provincia; pendiente del escrutinio oficial). Los municipios aún muestran 2023; pulsa «Ganador 2023» para el histórico.</div>':'<div style="margin-top:4px">Generales de julio de 2023 (Ministerio del Interior).</div>');
+  else if(mode==='winner'||mode==='winner23')h=PARTIES.filter(p=>['PP','PSOE','Vox'].includes(p[0])).map(p=>`<div><span class="sw" style="background:${p[1]}"></span>${p[0]}</div>`).join('')+'<div style="margin-top:4px">Más opaco = mayor ventaja.</div>'+(mode==='winner'?'<div style="margin-top:4px">Generales del 29N de 2026, por provincia: resultado <b>provisional</b> (capturas de The Objective del 30-11, ≥99,9 % escrutado por provincia; pendiente del escrutinio oficial). Municipios: mapa de El Mundo (noche electoral, 99,23 % escrutado); Madrid, Barcelona, Valencia y Sevilla siguen en 2023. Pulsa «Ganador 2023» para el histórico.</div>':'<div style="margin-top:4px">Generales de julio de 2023 (Ministerio del Interior).</div>');
   else{
     const s=mode==='vol'?VOLR:mode==='risk'?RISKR:SENTR;
     const e=mode==='vol'?['Estable','Muy volátil']:mode==='risk'?['Seguro','Alarma']:['Negativo','Positivo'];
@@ -431,6 +431,10 @@ async function loadProv(pc){
     if(t)RMUNI[c]={top:ord.slice(0,5).map(k=>[sg(k),+(m.v[k]/t*100).toFixed(1)]),w:sg(ord[0]),margin:+((m.v[ord[0]]-(ord[1]?m.v[ord[1]]:0))/t*100).toFixed(1),part:m.censo?+(m.votantes/m.censo*100).toFixed(1):null}}
   cache[pc].features.forEach(f=>{const c=f.properties.c;if(MA[c])return;const m=RMUN[pc].mun[c],sm=simulate(c);
     MA[c]=m&&Object.keys(m.v).length?realAnalysis(sm,m.v,{part:m.censo?+(m.votantes/m.censo*100).toFixed(1):null,votantes:m.votantes,validos:m.validos}):analyse(sm)});
+  /* 29N por municipio: mapa de El Mundo (noche electoral, solo los cuatro primeros en %); sin datos en Madrid, Barcelona, Valencia y Sevilla */
+  if(!RM26[pc])RM26[pc]=await fetch(`data/resultados/congreso-2026-11/mun/${pc}.json`).then(r=>r.ok?r.json():{mun:{}}).catch(()=>({mun:{}}));
+  for(const c in RM26[pc].mun){const r=RM26[pc].mun[c],a=MA[c];if(!a||a.r26)continue;
+    a.r26={winner:sg(r.top[0][0]),margin:r.margin,top:r.top.map(([k,p])=>[sg(k),p]),part:null,seats:{},esc:RM26[pc].escrutado,src:'El Mundo',mun:true}}
   return cache[pc];
 }
 async function openProvince(pc,mun){
@@ -543,7 +547,7 @@ function real26Block(a){
   const top=r.top.map(([k,p])=>`<span style="color:${regCol(k)};font-weight:600">${esc(k)}</span> ${f1(p).replace('.',',')}%`).join(' · ');
   const seats=Object.keys(r.seats).length?`<div class="sub" style="margin-top:4px">Escaños Congreso: ${Object.entries(r.seats).sort((x,y)=>y[1]-x[1]).map(([k,n])=>`${esc(k)} ${n}`).join(' · ')}</div>`:'';
   const inc=r.esc<99?`<div class="sub" style="margin-top:4px;color:var(--warn)">Votos al ${f1(r.esc).replace('.',',')} % escrutado en la captura: el resultado puede cambiar.</div>`:'';
-  return `<div class="brief" style="margin-top:10px"><small>RESULTADO PROVISIONAL · CONGRESO, 29 NOVIEMBRE 2026 (The Objective, ${f1(r.esc).replace('.',',')} % escrutado)</small>${top}${r.part!=null?` · participación ${f1(r.part).replace('.',',')}%`:''}${seats}${inc}</div>`;
+  return `<div class="brief" style="margin-top:10px"><small>RESULTADO PROVISIONAL · CONGRESO, 29 NOVIEMBRE 2026 (${r.src||'The Objective'}, ${f1(r.esc).replace('.',',')} % escrutado${r.mun?' en España; cuatro partidos más votados':''})</small>${top}${r.part!=null?` · participación ${f1(r.part).replace('.',',')}%`:''}${seats}${inc}</div>`;
 }
 function realBlock(a){
   if(!a.real)return '';
