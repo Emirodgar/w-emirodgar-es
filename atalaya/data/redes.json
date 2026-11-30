@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:01:13+00:00",
+ "actualizado": "2026-11-30T22:46:03+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -85,20 +85,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 16,
+   "mensajes_archivados": 17,
    "primero": "2026-11-16",
-   "ultimo": "2026-11-29",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 14,
-    "mensajes": 16,
+    "dias": 15,
+    "mensajes": 17,
     "por_dia": 1.1,
-    "vistas_total": 41239,
-    "vistas_mediana": 1758,
+    "vistas_total": 43003,
+    "vistas_mediana": 1761,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 16
+     "vídeo": 17
     },
     "reenviados": 0,
     "serie": [
@@ -149,10 +149,23 @@
      {
       "f": "2026-11-29",
       "n": 1
+     },
+     {
+      "f": "2026-11-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-30T10:08:11+00:00",
+     "t": "🎙 Roda de premsa - 30.11.2026",
+     "u": "https://www.youtube.com/watch?v=u6l8paH2xQQ",
+     "v": 1764,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-11-29T16:09:34+00:00",
      "t": "Nit electoral · 29.11.2026",
@@ -188,15 +201,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-24T03:49:02+00:00",
-     "t": "🎙 Roda de premsa - 23.11.2026",
-     "u": "https://www.youtube.com/watch?v=7whLC2IOre4",
-     "v": 1447,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -209,22 +213,22 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 23,
+   "mensajes_archivados": 38,
    "primero": "2026-11-26",
-   "ultimo": "2026-11-29",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 4,
-    "mensajes": 23,
-    "por_dia": 5.8,
-    "vistas_total": 33015,
-    "vistas_mediana": 659,
+    "dias": 5,
+    "mensajes": 38,
+    "por_dia": 7.6,
+    "vistas_total": 90630,
+    "vistas_mediana": 502,
     "vistas_por_seguidor": null,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 23
+     "vídeo": 38
     },
     "reenviados": 0,
     "serie": [
@@ -238,52 +242,56 @@
      },
      {
       "f": "2026-11-29",
-      "n": 8
+      "n": 13
+     },
+     {
+      "f": "2026-11-30",
+      "n": 10
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-11-29T15:49:07+00:00",
-     "t": "Mobilizazio herritar orokorrerako deia. Euskal Herriak gaur frogatuko du antifaxista dela!",
-     "u": "https://www.youtube.com/watch?v=3AWZ-n70nU8",
-     "v": 48,
+     "f": "2026-11-30T19:51:21+00:00",
+     "t": "Frente a sus inviernos, nosotros y nosotras ya estamos sembrando primaveras",
+     "u": "https://www.youtube.com/watch?v=oYby9iIiEas",
+     "v": 2263,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-29T15:47:08+00:00",
-     "t": "Levantaremos la voz de la esperanza y la hostenidad. Euskal Herria demostrará que es antifascista",
-     "u": "https://www.youtube.com/watch?v=ud00qCN6Ks8",
-     "v": 424,
+     "f": "2026-11-30T19:37:08+00:00",
+     "t": "Somos la primera fuerza en Hego Euskal Herria, con 514.000 votos",
+     "u": "https://www.youtube.com/watch?v=lgRLJv-EiP0",
+     "v": 1313,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-29T15:45:44+00:00",
-     "t": "Euskal Herria no va a fallar y va a estar a la altura del momento histórico",
-     "u": "https://www.youtube.com/watch?v=YeMA_rvYC8Y",
-     "v": 53,
+     "f": "2026-11-30T19:21:17+00:00",
+     "t": "Toca construir un bloque con un programa común frente a las políticas reaccionarias",
+     "u": "https://www.youtube.com/watch?v=oUSxdTXzr2w",
+     "v": 3613,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-29T14:44:41+00:00",
-     "t": "POSIBLE EGIN | Emaitzen lehen balorazioa Bilbotik",
-     "u": "https://www.youtube.com/watch?v=3ibpuMmH37g",
-     "v": 0,
+     "f": "2026-11-30T19:09:33+00:00",
+     "t": "En Hego Euskal Herria, el bloque reaccionario es una minoría insignificante",
+     "u": "https://www.youtube.com/watch?v=x0b3U_RKDa0",
+     "v": 1129,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-29T10:59:16+00:00",
-     "t": "Declaraciones de OSKAR MATUTE tras haber depositado su voto en las elecciones del 29N",
-     "u": "https://www.youtube.com/watch?v=xdIdD0h1acI",
-     "v": 5503,
+     "f": "2026-11-30T18:45:39+00:00",
+     "t": "Neguaren aurrean, euskal udaberria loratzea da gure lana",
+     "u": "https://www.youtube.com/watch?v=I62ii_UW1m4",
+     "v": 72,
      "fmt": [
       "vídeo"
      ]
@@ -299,20 +307,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 16,
+   "mensajes_archivados": 18,
    "primero": "2026-11-26",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 4,
-    "mensajes": 16,
-    "por_dia": 4.0,
-    "vistas_total": 4358,
-    "vistas_mediana": 141,
+    "dias": 5,
+    "mensajes": 18,
+    "por_dia": 3.6,
+    "vistas_total": 5115,
+    "vistas_mediana": 144,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 16
+     "vídeo": 18
     },
     "reenviados": 0,
     "serie": [
@@ -327,10 +335,36 @@
      {
       "f": "2026-11-28",
       "n": 2
+     },
+     {
+      "f": "2026-11-29",
+      "n": 1
+     },
+     {
+      "f": "2026-11-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-30T12:42:51+00:00",
+     "t": "Joseba Díez Antxustegiri elkarrizketa Euskadi Irratian",
+     "u": "https://www.youtube.com/watch?v=nr9I2tFV9bQ",
+     "v": 0,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-29T21:56:17+00:00",
+     "t": "EAJk euskal herritarron konfiantza berreskuratzeko lan egiteko konpromisoa hartu du",
+     "u": "https://www.youtube.com/watch?v=0AcZ2BWwePw",
+     "v": 757,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-11-28T20:16:38+00:00",
      "t": "Hauteskunde Gaua zuzenean Sabin Etxetik",
@@ -357,24 +391,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-27T22:23:02+00:00",
-     "t": "Donostia - Ekitaldi politikoa",
-     "u": "https://www.youtube.com/watch?v=VizD6teoZFQ",
-     "v": 148,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-11-27T22:23:02+00:00",
-     "t": "Gorka Urtaran - Bilbo - Porque ayer lo hiciste, confía en EAJ-PNV",
-     "u": "https://www.youtube.com/watch?v=QAVc8pR_pow",
-     "v": 54,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -387,20 +403,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 15,
+   "mensajes_archivados": 16,
    "primero": "2026-11-26",
-   "ultimo": "2026-11-28",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 4,
-    "mensajes": 15,
-    "por_dia": 3.8,
-    "vistas_total": 20827,
-    "vistas_mediana": 1510,
+    "dias": 5,
+    "mensajes": 16,
+    "por_dia": 3.2,
+    "vistas_total": 23501,
+    "vistas_mediana": 1530,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 15
+     "vídeo": 16
     },
     "reenviados": 0,
     "serie": [
@@ -415,10 +431,23 @@
      {
       "f": "2026-11-28",
       "n": 1
+     },
+     {
+      "f": "2026-11-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-30T00:12:38+00:00",
+     "t": "Os escanos do BNG servirán para defender Galiza con máis forza en Madrid. Non vos imos fallar!",
+     "u": "https://www.youtube.com/watch?v=SsrsIgKz_pk",
+     "v": 2674,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-11-28T09:17:14+00:00",
      "t": "XERAIS 2026. Retransmisión do peche de campaña electoral",
@@ -454,15 +483,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-27T21:13:32+00:00",
-     "t": "Deixámosche a última mensaxe desta campaña electoral de Olalla Rodil",
-     "u": "https://www.youtube.com/watch?v=a_SGXaYUnhA",
-     "v": 1987,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -475,20 +495,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 15,
+   "mensajes_archivados": 16,
    "primero": "2025-04-06",
-   "ultimo": "2026-11-24",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 17,
-    "mensajes": 3,
+    "dias": 18,
+    "mensajes": 4,
     "por_dia": 0.2,
-    "vistas_total": 659,
-    "vistas_mediana": 329,
+    "vistas_total": 939,
+    "vistas_mediana": 280,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 3
+     "vídeo": 4
     },
     "reenviados": 0,
     "serie": [
@@ -499,10 +519,23 @@
      {
       "f": "2026-11-24",
       "n": 2
+     },
+     {
+      "f": "2026-11-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-30T11:50:04+00:00",
+     "t": "Valoración Elecciones Nacionales 2026",
+     "u": "https://www.youtube.com/watch?v=2cMLYBRD3rY",
+     "v": 280,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-11-24T23:59:14+00:00",
      "t": "Rueda de prensa Contrato Con Canarias - Cristina Valido",
@@ -535,15 +568,6 @@
      "t": "50 Aniversario Asamblea Majorera",
      "u": "https://www.youtube.com/watch?v=vnPIsxMBOjo",
      "v": 63,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-09-29T11:51:32+00:00",
-     "t": "50 aniversario de Asamblea Majorera",
-     "u": "https://www.youtube.com/watch?v=l98eFETbHqo",
-     "v": 32,
      "fmt": [
       "vídeo"
      ]
@@ -636,7 +660,7 @@
    "primero": "2026-09-10",
    "ultimo": "2026-11-03",
    "ventana": {
-    "dias": 27,
+    "dias": 28,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 4018,
@@ -710,7 +734,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18822,
+   "seguidores": 18903,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -719,15 +743,19 @@
     {
      "f": "2026-11-29",
      "n": 18822
+    },
+    {
+     "f": "2026-11-30",
+     "n": 18903
     }
    ],
    "mensajes_archivados": 202,
    "primero": "2026-08-16",
    "ultimo": "2026-11-29",
    "ventana": {
-    "dias": 27,
+    "dias": 28,
     "mensajes": 71,
-    "por_dia": 2.6,
+    "por_dia": 2.5,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -898,7 +926,7 @@
    "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
    "nombre": "Podemos",
    "origen": "hallado_por_nombre",
-   "seguidores": 23854,
+   "seguidores": 23835,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -907,15 +935,19 @@
     {
      "f": "2026-11-29",
      "n": 23854
+    },
+    {
+     "f": "2026-11-30",
+     "n": 23835
     }
    ],
-   "mensajes_archivados": 194,
+   "mensajes_archivados": 195,
    "primero": "2026-09-28",
-   "ultimo": "2026-11-29",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 29,
-    "mensajes": 110,
-    "por_dia": 3.8,
+    "dias": 30,
+    "mensajes": 111,
+    "por_dia": 3.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -932,7 +964,7 @@
     "formatos": {
      "vídeo": 59,
      "imagen": 30,
-     "enlace": 21
+     "enlace": 22
     },
     "reenviados": 0,
     "serie": [
@@ -1047,10 +1079,23 @@
      {
       "f": "2026-11-29",
       "n": 1
+     },
+     {
+      "f": "2026-11-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-30T15:15:34.731Z",
+     "t": "🟣En breve comienza el Consejo Ciudadano Estatal de Podemos. Aquí puedes seguir la intervención inicial en directo. youtube.com/live/wAa3pRt...",
+     "u": "https://bsky.app/profile/ahorapodemos.bsky.social/post/3n3jzkufj3223",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-11-29T11:40:05.692Z",
      "t": "Todo el mundo a votar, nadie en casa que costó mucho conquistar este derecho 💜 #Elecciones29N",
@@ -1086,15 +1131,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-27T08:28:22.429Z",
-     "t": "No admitimos migajas. La clase trabajadora se merece una vida digna y Podemos ni se resigna ni se vende. Paz, casa y trabajo. 🎥 Serigne Mbayé",
-     "u": "https://bsky.app/profile/ahorapodemos.bsky.social/post/3n3brfxkcec2o",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -1105,7 +1141,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15085,
+   "seguidores": 15086,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1114,14 +1150,18 @@
     {
      "f": "2026-11-29",
      "n": 15085
+    },
+    {
+     "f": "2026-11-30",
+     "n": 15086
     }
    ],
-   "mensajes_archivados": 81,
+   "mensajes_archivados": 82,
    "primero": "2026-09-22",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 27,
-    "mensajes": 21,
+    "dias": 28,
+    "mensajes": 22,
     "por_dia": 0.8,
     "vistas_total": 0,
     "vistas_mediana": null,
@@ -1135,8 +1175,8 @@
     "con_tema": 7,
     "formatos": {
      "vídeo": 7,
+     "imagen": 6,
      "texto": 5,
-     "imagen": 5,
      "enlace": 4
     },
     "reenviados": 0,
@@ -1200,10 +1240,23 @@
      {
       "f": "2026-11-27",
       "n": 1
+     },
+     {
+      "f": "2026-11-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-30T15:29:07.839Z",
+     "t": "Ahora, más que nunca, nos necesitamos unidas ✊🏼✊🏽✊🏿 Súmate en: movimientosumar.es/hazte-miembro/",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n3k2d3td2s22",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-11-27T09:39:54.880Z",
      "t": "Subir las pensiones es cuidar de nuestros mayores. Hoy aprobamos el aumento de las pensiones contributivas en un 3,5%, lo que supone una media de 774 euros más al año. Aunque algunos digan que es insostenible nosotros de",
@@ -1239,15 +1292,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-11-23T22:02:28.910Z",
-     "t": "¿Por qué Ayuso manda a las mujeres a abortar fuera de Madrid? La pregunta de @emiliodelgado.bsky.social que Esther Muñoz no quiere responder. #DebateA8RTVE",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n2z4zzdlxk2w",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -1258,7 +1302,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 6668,
+   "seguidores": 6754,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1267,15 +1311,19 @@
     {
      "f": "2026-11-29",
      "n": 6668
+    },
+    {
+     "f": "2026-11-30",
+     "n": 6754
     }
    ],
-   "mensajes_archivados": 167,
+   "mensajes_archivados": 168,
    "primero": "2026-11-08",
    "ultimo": "2026-11-29",
    "ventana": {
-    "dias": 22,
-    "mensajes": 167,
-    "por_dia": 7.6,
+    "dias": 23,
+    "mensajes": 168,
+    "por_dia": 7.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1293,7 +1341,7 @@
     "con_tema": 70,
     "formatos": {
      "vídeo": 114,
-     "imagen": 42,
+     "imagen": 43,
      "enlace": 6,
      "texto": 5
     },
@@ -1381,11 +1429,20 @@
      },
      {
       "f": "2026-11-29",
-      "n": 1
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-11-29T23:51:09.951Z",
+     "t": "Gracias al millón novecientas mil personas que han depositado su confianza en el Frente Amplio. Nadie se va a quedar solo. Vamos a poner el cuerpo para defender los derechos y las libertades en el Congreso y en las calle",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n3ifvv2h3k2j",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-11-29T08:01:52.020Z",
      "t": "Muchísimas gracias a las miles de personas apoderadas que hoy vais a ser los ojos del Frente Amplio en los colegios electorales de todo el país y ayudar a que sea una gran jornada democrática. Arranca el #29N #FrenteAmpl",
@@ -1421,15 +1478,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-11-27T11:12:41.239Z",
-     "t": "🐕 ¡GUAU! Dale al ▶️",
-     "u": "https://bsky.app/profile/frenteamplio.info/post/3n3c2lrncis2y",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -1440,7 +1488,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6501,
+   "seguidores": 6560,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1449,15 +1497,19 @@
     {
      "f": "2026-11-29",
      "n": 6501
+    },
+    {
+     "f": "2026-11-30",
+     "n": 6560
     }
    ],
-   "mensajes_archivados": 122,
+   "mensajes_archivados": 143,
    "primero": "2026-11-17",
-   "ultimo": "2026-11-29",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 13,
-    "mensajes": 122,
-    "por_dia": 9.4,
+    "dias": 14,
+    "mensajes": 143,
+    "por_dia": 10.2,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1469,10 +1521,10 @@
     },
     "con_tema": 23,
     "formatos": {
-     "vídeo": 100,
-     "imagen": 13,
+     "vídeo": 117,
+     "imagen": 15,
      "texto": 8,
-     "enlace": 1
+     "enlace": 3
     },
     "reenviados": 0,
     "serie": [
@@ -1526,54 +1578,58 @@
      },
      {
       "f": "2026-11-29",
-      "n": 5
+      "n": 15
+     },
+     {
+      "f": "2026-11-30",
+      "n": 11
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-11-29T17:38:12.660Z",
-     "t": "Etorri Bilboko Zabalgunera 20:00etatik aurrera hauteskundeen zenbaketa gaua ezkerreko subiranismoaren komunitatearekin batera partekatzera! Ekitaldia zuzenean: youtube.com/live/3ibpuMm...",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3hr2yg2lk2c",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-29T12:39:07.929Z",
-     "t": "Euskal Herria no va a fallar y va a estar a la altura del momento histórico. Confiamos en la inteligencia colectiva de nuestro pueblo. @oskarmatute.bsky.social llama a votar con ilusión, esperanza y una sonrisa tras ejer",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3hae6y2gk2u",
+     "f": "2026-11-30T19:47:41.654133876Z",
+     "t": "Este pueblo tiene inteligencia política, fuerza movilizadora, paciencia estratégica y capacidad de organización para conquistar nuevos derechos y defender a las mayorías sociales. Que nadie tenga dudas. Frente a sus invi",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kirhhu362y",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-29T12:34:48.295Z",
-     "t": "@aotegi.bsky.social llama a una movilización general popular tras votar en Elgoibar. Hoy Euskal Herria volverá a demostrar que tiene conciencia antifascista, soberanista y progresista. Levantaremos la voz de la esperanza",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3ha4henm22u",
+     "f": "2026-11-30T19:33:18.094309018Z",
+     "t": "@ArnaldoOtegi: «Somos la primera fuerza en Hego Euskal Herria, con 514.000 votos. Nuestra gratitud a quienes, sin compartir al 100 % nuestro proyecto, han confiado en EH Bildu para defender derechos y hacer frente al fas",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3khxpwkkg25",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-29T12:33:08.993Z",
-     "t": "Mobilizazio herritar orokor baterako deia egin du @aotegi.bsky.social idazkari nagusiak Elgoibarren bozkatu ostean. Euskal Herriak frogatuko du antifaxista, feminista, subiranista eta ezkerrekoa dela eta bloke erreakzion",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3h7zioax22u",
+     "f": "2026-11-30T19:19:23.553678951Z",
+     "t": "@ArnaldoOtegi propone una primera iniciativa: convocar el próximo 10 de enero en Gernika a todos los partidos soberanistas y fuerzas políticas a la izquierda del PSOE, sin exclusiones, para construir un bloque con un pro",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kh6tzzac2r",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-29T08:12:16.226Z",
-     "t": "Egun on, Euskal Herria! Gaur egun erabakigarria izango da, eta EH Bildun prest gaude. Ezkerreko subiranismoaren 6.500 ahaldun eta artekari izango gara gaur Hego Euskal Herriko hauteslekuetan, herritarren parte hartzean l",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3grgyzqnk27",
+     "f": "2026-11-30T19:05:39.243551431Z",
+     "t": "Un gobierno reaccionario no amenaza a unas siglas: amenaza los derechos de las clases populares. En Hego Euskal Herria, el bloque reaccionario solo suma 4 de los 23 diputados. ¿Con qué legitimidad democrática pretenden d",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kggd46pb2r",
      "v": null,
      "fmt": [
-      "imagen"
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-11-30T18:43:46.871349168Z",
+     "t": "Kezka badago, baina bidea ere bai. Elkarrekin egingo dugu, indarrez, konfiantzaz eta irribarrea galdu gabe. Beraien neguaren aurrean, euskal udaberria loratzea da gure lana: itxaropena ereitea eta etorkizun berri bat era",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kf76dntp2k",
+     "v": null,
+     "fmt": [
+      "vídeo"
      ]
     }
    ]
@@ -1585,7 +1641,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4026,
+   "seguidores": 4033,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1594,29 +1650,33 @@
     {
      "f": "2026-11-29",
      "n": 4026
+    },
+    {
+     "f": "2026-11-30",
+     "n": 4033
     }
    ],
-   "mensajes_archivados": 205,
+   "mensajes_archivados": 211,
    "primero": "2026-11-16",
-   "ultimo": "2026-11-29",
+   "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 14,
-    "mensajes": 205,
-    "por_dia": 14.6,
+    "dias": 15,
+    "mensajes": 211,
+    "por_dia": 14.1,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
      "empleo": 6,
-     "economía": 4,
+     "economía": 5,
      "educación": 3,
      "inmigración": 2,
      "medio ambiente": 2
     },
-    "con_tema": 15,
+    "con_tema": 16,
     "formatos": {
-     "imagen": 89,
-     "enlace": 60,
+     "imagen": 93,
+     "enlace": 62,
      "vídeo": 56
     },
     "reenviados": 0,
@@ -1676,50 +1736,54 @@
      {
       "f": "2026-11-29",
       "n": 5
+     },
+     {
+      "f": "2026-11-30",
+      "n": 6
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-11-29T13:01:51.610165327Z",
-     "t": "✉️ Recibe no teu correo un resumo semanal da actividade política do BNG. Preme na ligazón e subscríbete: 🔗 https://bit.ly/BoletinBNG",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3hbmtpkto2l",
+     "f": "2026-11-30T18:38:04.417625764Z",
+     "t": "▶️ Comunicación da Executiva Nacional á militancia do BNG sobre os resultados das eleccións Xerais",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3keuxhn3626",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-11-30T17:20:59.213336359Z",
+     "t": "O futuro non está escrito. Fronte a un goberno español reaccionario e cunha axenda de involución en dereitos e liberdades hai cada vez máis sociedade galega consciente para defender e facer avanzar unha Galiza viva, xust",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3kal4jqbo2e",
      "v": null,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-11-29T11:39:20.345781131Z",
-     "t": "▶️ Carme da Silva: «Vai votar pensando no que queres que pase a partir de mañá na túa vida e no mellor para o noso país. Mobilicémonos con forza para que Galiza gañe!»",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3h4zbsstp2b",
+     "f": "2026-11-30T15:47:38.819771987Z",
+     "t": "A palabra de Feijóo é esta. Vale cero. Vainos ter en fronte, na defensa da vida digna, os dereitos e as liberdades, desde o primeiro día. 🔗 https://f.mtr.cool/kbk0sutpfh",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3k3e7l72m2q",
      "v": null,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-11-29T11:34:50.604911928Z",
-     "t": "▶️ Noa Presas: “Animo a todo o mundo a que exerza libremente ese dereito a voto, pensando no que é mellor para os seus intereses, para as maiorías sociais e o mellor para facer valer Ourense e Galiza”",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3h4raky7l24",
+     "f": "2026-11-30T15:34:42.878Z",
+     "t": "▶️ Ana Pontón destaca que o 29N sitúa o BNG como a referencia da cidadanía que quere unha Galiza máis próspera e igualitaria ▶️ “Somos a alternativa e un contrapeso ás dereitas que pretenden recortes e involución co apoi",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3k2n3dvlk2i",
      "v": null,
      "fmt": [
-      "imagen"
+      "enlace"
      ]
     },
     {
-     "f": "2026-11-29T11:33:19.073771098Z",
-     "t": "▶️ Olalla Rodil pediu que \"a xente vaia as mesas electorais a exercer o seu dereito ao voto, un dereito que custou moito conseguir e que debemos conservar para ter un futuro optimista\".",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3h4ojbwyw22",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-29T11:31:53.579896152Z",
-     "t": "▶️ Pontón pide unha mobilización masiva dos galegos e das galegas apelando a que se vote pensando no que é o mellor para Galiza e para as súas vidas ▶️ Rego pediu unha gran mobilización porque se decide quen vai represen",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3h4lxqoon2x",
+     "f": "2026-11-30T13:02:27.629Z",
+     "t": "O BNG subiu de 153.000 votos de 2023 a 287.000 onte e pasamos de 1 a 3 escanos. Un magnífico resultado que é mostra do noso traballo na defensa de Galiza e das maiorías sociais. O BNG é a esperanza que impulsa o cambio p",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3js4tccw227",
      "v": null,
      "fmt": [
       "imagen"
@@ -1742,6 +1806,10 @@
     },
     {
      "f": "2026-11-29",
+     "n": 206
+    },
+    {
+     "f": "2026-11-30",
      "n": 206
     }
    ],
@@ -1816,7 +1884,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4127,
+   "seguidores": 4148,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1825,6 +1893,10 @@
     {
      "f": "2026-11-29",
      "n": 4127
+    },
+    {
+     "f": "2026-11-30",
+     "n": 4148
     }
    ],
    "mensajes_archivados": 3,
@@ -1880,7 +1952,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47834,
+   "seguidores": 47830,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1889,6 +1961,10 @@
     {
      "f": "2026-11-29",
      "n": 47834
+    },
+    {
+     "f": "2026-11-30",
+     "n": 47830
     }
    ],
    "mensajes_archivados": 126,
@@ -1962,7 +2038,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38943,
+   "seguidores": 38929,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1971,6 +2047,10 @@
     {
      "f": "2026-11-29",
      "n": 38943
+    },
+    {
+     "f": "2026-11-30",
+     "n": 38929
     }
    ],
    "mensajes_archivados": 40,
