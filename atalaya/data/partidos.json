@@ -1,0 +1,1933 @@
+{
+ "version": 1,
+ "actualizado": "2026-11-30",
+ "nota": "Fichas de partidos: datos verificados con fuente enlazada en cada bloque. Los bastiones se calculan con los resultados municipales de 2023 (Interior) y los provisionales por provincia del 29N (The Objective), ambos ya archivados en atalaya/data/resultados/. Nada se borra: lo obsoleto se marca.",
+ "partidos": [
+  {
+   "id": "PP",
+   "nombre_oficial": "Partido Popular",
+   "fundacion": "1989-01-20 (refundación de Alianza Popular, fundada el 1976-10-09; federación constituida el 1977-03-05)",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Popular_(España)"
+   ],
+   "ideologia": "Conservadurismo liberal, democracia cristiana, liberalismo conservador, europeísmo; centroderecha/derecha (estatutos: centro reformista)",
+   "ideologia_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Popular_(España)"
+   ],
+   "lideres": [
+    {
+     "nombre": "Manuel Fraga",
+     "desde": "1989-01",
+     "hasta": "1990-04",
+     "cargo": "presidente (refundación; antes presidente de AP 1979-1987 y provisional 1988-89)"
+    },
+    {
+     "nombre": "José María Aznar",
+     "desde": "1990-04",
+     "hasta": "2004",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Mariano Rajoy",
+     "desde": "2004",
+     "hasta": "2018-07",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Pablo Casado",
+     "desde": "2018-07-21",
+     "hasta": "2022-04",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Alberto Núñez Feijóo",
+     "desde": "2022-04",
+     "hasta": null,
+     "cargo": "presidente"
+    }
+   ],
+   "lideres_previos": [
+    {
+     "nombre": "Federico Silva Muñoz",
+     "desde": "1977-03-06",
+     "hasta": "1978-01-29"
+    },
+    {
+     "nombre": "Félix Pastor Ridruejo",
+     "desde": "1978-01-29",
+     "hasta": "1979-12-16"
+    },
+    {
+     "nombre": "Manuel Fraga",
+     "desde": "1979-12-16",
+     "hasta": "1987-02-08"
+    },
+    {
+     "nombre": "Antonio Hernández Mancha",
+     "desde": "1987-02-08",
+     "hasta": "1989-01-20"
+    }
+   ],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Popular_(España)",
+    "https://es.wikipedia.org/wiki/Alianza_Popular"
+   ],
+   "sede": {
+    "nombre": "Sede nacional del PP (Génova 13)",
+    "direccion": "Calle de Génova, 13, 28004",
+    "ciudad": "Madrid",
+    "desde": "1983 (inaugurada 17-01-1983 según El Debate; febrero 1983 según otras fuentes)",
+    "nota": "Antes en la calle Silva (Madrid). Ocupada en alquiler desde los inicios de AP; el PP compró el edificio a Mapfre en 2006 (~37 M€, según Vozpópuli)."
+   },
+   "sede_fuente": [
+    "https://www.eldebate.com/espana/20230117/pp-cumple-40-anos-casa-genova-13_86663.html",
+    "https://www.vozpopuli.com/economia/precio-sede-pp-genova.html",
+    "https://www.diariodeleon.es/nacional/220606/701210/sedes-son-baluarte.html"
+   ],
+   "afiliados": [
+    {
+     "cifra": 807792,
+     "fecha": "2025-12-31",
+     "tipo": "declarada",
+     "fuente": "https://www.moncloa.com/2026/08/03/afiliados-pp-2025-feijoo-807000-3409722/"
+    },
+    {
+     "cifra": 804914,
+     "fecha": "2024-12-31",
+     "tipo": "declarada",
+     "fuente": "https://www.moncloa.com/2026/08/03/afiliados-pp-2025-feijoo-807000-3409722/"
+    },
+    {
+     "cifra": 794344,
+     "fecha": "2022-12-31",
+     "tipo": "declarada",
+     "fuente": "https://www.moncloa.com/2026/08/03/afiliados-pp-2025-feijoo-807000-3409722/"
+    },
+    {
+     "cifra": 66384,
+     "fecha": "2018",
+     "tipo": "estimación",
+     "fuente": "https://es.wikipedia.org/wiki/Partido_Popular_(España)"
+    }
+   ],
+   "nota_afiliados": "Cifras declaradas en cuentas anuales ante el Tribunal de Cuentas (no auditadas como censo). Medios (elDiario.es, Alicante Plaza) cuestionan que cuadren con las cuotas ingresadas (3,5 M€); la cifra de 2018 (66.384 al corriente de pago) es de Wikipedia.",
+   "web": "https://www.pp.es",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [
+    {
+     "presidente": "José María Aznar",
+     "desde": "1996-05-05",
+     "hasta": "2004-04-17"
+    },
+    {
+     "presidente": "Mariano Rajoy",
+     "desde": "2011-12-21",
+     "hasta": "2018-06-02"
+    }
+   ],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_España"
+   ],
+   "victorias": [
+    "1996-03-03",
+    "2000-03-12",
+    "2011-11-20",
+    "2015-12-20",
+    "2016-06-26",
+    "2023-07-23",
+    "2026-11-29 (provisional, 134 escaños según Wikipedia con 99,77% escrutado)"
+   ],
+   "victorias_n": 6,
+   "victorias_nota": "Alianza Popular nunca fue primera (16 escaños en 1977, 10 en 1979 como Coalición Democrática).",
+   "victorias_fuente": [
+    "https://es.wikipedia.org/wiki/Elecciones_generales_de_España",
+    "https://es.wikipedia.org/wiki/Elecciones_generales_de_España_de_2026"
+   ],
+   "curiosos": [
+    {
+     "dato": "El PP compró la sede de Génova 13 a Mapfre en 2006 por unos 37 millones de euros tras décadas en alquiler.",
+     "fuente": "https://www.vozpopuli.com/economia/precio-sede-pp-genova.html"
+    },
+    {
+     "dato": "Surgió en enero de 1989 como refundación de Alianza Popular, cuyo presidente Antonio Hernández Mancha dejó paso a Fraga.",
+     "fuente": "https://es.wikipedia.org/wiki/Alianza_Popular"
+    }
+   ],
+   "confianza": "media (meses/fechas exactas de Fraga-Aznar y Rajoy no confirmadas en la página leída)",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "27",
+      "prov": "Lugo",
+      "pct": 50.3
+     },
+     {
+      "cod": "32",
+      "prov": "Ourense",
+      "pct": 49.9
+     },
+     {
+      "cod": "52",
+      "prov": "Melilla",
+      "pct": 49.2
+     },
+     {
+      "cod": "37",
+      "prov": "Salamanca",
+      "pct": 47.0
+     },
+     {
+      "cod": "26",
+      "prov": "La Rioja",
+      "pct": 45.7
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "32",
+      "prov": "Ourense",
+      "pct": 50.9
+     },
+     {
+      "cod": "27",
+      "prov": "Lugo",
+      "pct": 50.6
+     },
+     {
+      "cod": "37",
+      "prov": "Salamanca",
+      "pct": 48.0
+     },
+     {
+      "cod": "05",
+      "prov": "Ávila",
+      "pct": 45.7
+     },
+     {
+      "cod": "49",
+      "prov": "Zamora",
+      "pct": 45.2
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 40,
+    "2026-11-29": 41
+   }
+  },
+  {
+   "id": "PSOE",
+   "nombre_oficial": "Partido Socialista Obrero Español",
+   "fundacion": "1879-05-02 · Madrid (fundado por Pablo Iglesias Posse)",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español"
+   ],
+   "ideologia": "Socialdemocracia, socioliberalismo, progresismo; centroizquierda",
+   "ideologia_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español"
+   ],
+   "lideres": [
+    {
+     "nombre": "Pablo Iglesias Posse",
+     "desde": "1879",
+     "hasta": "1925",
+     "cargo": "presidente (la tabla de Wikipedia; el texto dice 1879-1919)"
+    },
+    {
+     "nombre": "Ramón Lamoneda",
+     "desde": "1936",
+     "hasta": "1944",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "Rodolfo Llopis",
+     "desde": "1944",
+     "hasta": "1972",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "Dirección colegiada",
+     "desde": "1972",
+     "hasta": "1974",
+     "cargo": "colegiada"
+    },
+    {
+     "nombre": "Felipe González",
+     "desde": "1974",
+     "hasta": "1979",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "José Federico de Carvajal",
+     "desde": "1979",
+     "hasta": "1979",
+     "cargo": "secretario general interino"
+    },
+    {
+     "nombre": "Felipe González",
+     "desde": "1979",
+     "hasta": "1997",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "Joaquín Almunia",
+     "desde": "1997",
+     "hasta": "2000",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "Manuel Chaves",
+     "desde": "2000",
+     "hasta": "2000",
+     "cargo": "secretario general interino"
+    },
+    {
+     "nombre": "José Luis Rodríguez Zapatero",
+     "desde": "2000",
+     "hasta": "2012",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "Alfredo Pérez Rubalcaba",
+     "desde": "2012",
+     "hasta": "2014",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "Pedro Sánchez",
+     "desde": "2014",
+     "hasta": "2016",
+     "cargo": "secretario general"
+    },
+    {
+     "nombre": "Javier Fernández (comisión gestora)",
+     "desde": "2016",
+     "hasta": "2017",
+     "cargo": "presidente de la gestora"
+    },
+    {
+     "nombre": "Pedro Sánchez",
+     "desde": "2017",
+     "hasta": null,
+     "cargo": "secretario general"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español"
+   ],
+   "sede": {
+    "nombre": "Sede federal (Ferraz)",
+    "direccion": "Calle Ferraz, 70, 28008",
+    "ciudad": "Madrid",
+    "desde": "1982 (comprada en 1979; instalado en 1982)",
+    "nota": "Edificio donde vivió y murió Pablo Iglesias en 1925. Sedes anteriores no verificadas. Existió también el edificio de Gobelas (1995)."
+   },
+   "sede_fuente": [
+    "https://www.diariodeleon.es/nacional/220606/701210/sedes-son-baluarte.html",
+    "https://en.ara.cat/politics/when-the-psoe-celebrated-the-first-victory-from-the-luxurious-palace-hotel_1_5914664.html"
+   ],
+   "afiliados": [
+    {
+     "cifra": 147648,
+     "fecha": "2025-12-31",
+     "tipo": "declarada",
+     "fuente": "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español"
+    },
+    {
+     "cifra": 187949,
+     "fecha": "2017",
+     "tipo": "declarada",
+     "fuente": "https://www.vozpopuli.com/espana/politica/el-psoe-ha-perdido-35000-afiliados-desde-que-pedro-sanchez-lidera-el-partido.html"
+    },
+    {
+     "cifra": 172600,
+     "fecha": "noviembre (año no confirmado)",
+     "tipo": "declarada",
+     "fuente": "https://www.vozpopuli.com/espana/politica/el-psoe-ha-perdido-35000-afiliados-desde-que-pedro-sanchez-lidera-el-partido.html"
+    }
+   ],
+   "nota_afiliados": "Ferraz no publica un censo oficial auditado; las cifras proceden de filtraciones/declaraciones a prensa. 147.648 (2025) viene de Wikipedia y se atribuye a Vozpópuli; no confirmado en documento del partido. Cuidado: una búsqueda mezcló 807.792 (cifra del PP) con el PSOE: es erróneo para el PSOE.",
+   "web": "https://www.psoe.es",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [
+    {
+     "presidente": "Felipe González",
+     "desde": "1982-12-02",
+     "hasta": "1996-05-05"
+    },
+    {
+     "presidente": "José Luis Rodríguez Zapatero",
+     "desde": "2004-04-17",
+     "hasta": "2011-12-21"
+    },
+    {
+     "presidente": "Pedro Sánchez",
+     "desde": "2018-06-02",
+     "hasta": null
+    }
+   ],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_España"
+   ],
+   "victorias": [
+    "1982-10-28",
+    "1986-06-22",
+    "1989-10-29",
+    "1993-06-06",
+    "2004-03-14",
+    "2008-03-09",
+    "2019-04-28",
+    "2019-11-10"
+   ],
+   "victorias_n": 8,
+   "victorias_nota": "En 1977 y 1979 fue segundo (UCD primera). En 2023 y 2026 primero el PP.",
+   "victorias_fuente": [
+    "https://es.wikipedia.org/wiki/Elecciones_generales_de_España"
+   ],
+   "curiosos": [
+    {
+     "dato": "Su sede de Ferraz 70 es la casa donde vivió y murió Pablo Iglesias en 1925; el PSOE la compró en 1979.",
+     "fuente": "https://www.diariodeleon.es/nacional/220606/701210/sedes-son-baluarte.html"
+    },
+    {
+     "dato": "En 1982 obtuvo 202 escaños, su mejor resultado histórico.",
+     "fuente": "https://es.wikipedia.org/wiki/Elecciones_generales_de_España"
+    }
+   ],
+   "confianza": "media (solo años; faltan secretarios/presidentes anteriores a 1936 y entre 1925-1936)",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "06",
+      "prov": "Badajoz",
+      "pct": 39.2
+     },
+     {
+      "cod": "10",
+      "prov": "Cáceres",
+      "pct": 38.9
+     },
+     {
+      "cod": "16",
+      "prov": "Cuenca",
+      "pct": 37.3
+     },
+     {
+      "cod": "41",
+      "prov": "Sevilla",
+      "pct": 36.6
+     },
+     {
+      "cod": "23",
+      "prov": "Jaén",
+      "pct": 36.3
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "52",
+      "prov": "Melilla",
+      "pct": 51.2
+     },
+     {
+      "cod": "10",
+      "prov": "Cáceres",
+      "pct": 38.7
+     },
+     {
+      "cod": "06",
+      "prov": "Badajoz",
+      "pct": 38.2
+     },
+     {
+      "cod": "51",
+      "prov": "Ceuta",
+      "pct": 37.9
+     },
+     {
+      "cod": "26",
+      "prov": "La Rioja",
+      "pct": 37.5
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 10,
+    "2026-11-29": 10
+   }
+  },
+  {
+   "id": "VOX",
+   "nombre_oficial": "Vox",
+   "fundacion": "2013-12-17 (registro; la infobox de Wikipedia dice 2013-12-14)",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Vox_(partido_político)"
+   ],
+   "ideologia": "Conservadurismo nacional, nacionalismo español, populismo de derecha radical; clasificado por especialistas como extrema derecha o derecha radical",
+   "ideologia_fuente": [
+    "https://es.wikipedia.org/wiki/Vox_(partido_político)"
+   ],
+   "lideres": [
+    {
+     "nombre": "Alejo Vidal-Quadras",
+     "desde": "2014",
+     "hasta": "2014",
+     "cargo": "presidente (salió tras las europeas de 2014)"
+    },
+    {
+     "nombre": "José Luis González Quirós",
+     "desde": "2014",
+     "hasta": "2014-09",
+     "cargo": "presidente interino"
+    },
+    {
+     "nombre": "Santiago Abascal",
+     "desde": "2014-09-20",
+     "hasta": null,
+     "cargo": "presidente"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Vox_(partido_político)"
+   ],
+   "sede": {
+    "nombre": "Sede nacional de Vox",
+    "direccion": "Calle Bambú, 12, 28036",
+    "ciudad": "Madrid",
+    "desde": "2019 (inaugurada la noche del 10-N, según Libertad Digital)",
+    "nota": "Antiguo edificio de oficinas del Juzgado de Vigilancia Penitenciaria nº 3. Sedes previas: Diego de León, Princesa, Nicasio Gallego (Chamberí); cronología no confirmada. En alquiler (The Objective)."
+   },
+   "sede_fuente": [
+    "https://www.libertaddigital.com/organismos/vox/780.html",
+    "https://theobjective.com/espana/politica/2025-02-23/vox-alquiler-sede-nacional/",
+    "https://www.vozpopuli.com/espana/politica/vox-abascal-sede-afiliados_0_1272773698.html"
+   ],
+   "afiliados": [
+    {
+     "cifra": 71194,
+     "fecha": "2025-12-31",
+     "tipo": "declarada",
+     "fuente": "https://theobjective.com/espana/politica/2026-06-27/afiliados-vox-aprueban-cuentas-2025/"
+    },
+    {
+     "cifra": 33609,
+     "fecha": "2025-12-31",
+     "tipo": "declarada",
+     "fuente": "https://theobjective.com/espana/politica/2026-06-27/afiliados-vox-aprueban-cuentas-2025/"
+    },
+    {
+     "cifra": 67769,
+     "fecha": "2025",
+     "tipo": "declarada",
+     "fuente": "https://es.wikipedia.org/wiki/Vox_(partido_político)"
+    }
+   ],
+   "nota_afiliados": "71.194 afiliados totales y 33.609 al corriente de cuota según las cuentas de 2025 (vía prensa; no consultado el documento original). La cifra de Wikipedia (67.769) es de otra fecha/fuente. Cifra declarada, no auditada.",
+   "web": "https://www.voxespana.es",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Gobierno_de_España"
+   ],
+   "victorias": [],
+   "victorias_n": null,
+   "victorias_nota": "Nunca primera. 2026-11-29 (provisional): 52 escaños según Wikipedia (+19), tercera fuerza.",
+   "victorias_fuente": [
+    "https://es.wikipedia.org/wiki/Elecciones_generales_de_España_de_2026"
+   ],
+   "curiosos": [
+    {
+     "dato": "Su origen está en la plataforma reconversión.es lanzada en julio de 2012.",
+     "fuente": "https://es.wikipedia.org/wiki/Vox_(partido_político)"
+    },
+    {
+     "dato": "Su sede de Bambú 12 fue antes oficina del Juzgado de Vigilancia Penitenciaria nº 3 de Madrid.",
+     "fuente": "https://theobjective.com/espana/politica/2025-02-23/vox-alquiler-sede-nacional/"
+    }
+   ],
+   "confianza": "media (fechas exactas de Vidal-Quadras y Quirós no confirmadas)",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "51",
+      "prov": "Ceuta",
+      "pct": 23.3
+     },
+     {
+      "cod": "30",
+      "prov": "Murcia",
+      "pct": 21.8
+     },
+     {
+      "cod": "04",
+      "prov": "Almería",
+      "pct": 21.4
+     },
+     {
+      "cod": "45",
+      "prov": "Toledo",
+      "pct": 19.7
+     },
+     {
+      "cod": "19",
+      "prov": "Guadalajara",
+      "pct": 19.3
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "04",
+      "prov": "Almería",
+      "pct": 26.3
+     },
+     {
+      "cod": "30",
+      "prov": "Murcia",
+      "pct": 25.2
+     },
+     {
+      "cod": "45",
+      "prov": "Toledo",
+      "pct": 24.0
+     },
+     {
+      "cod": "19",
+      "prov": "Guadalajara",
+      "pct": 23.1
+     },
+     {
+      "cod": "29",
+      "prov": "Málaga",
+      "pct": 22.2
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "SUMAR",
+   "nombre_oficial": "Movimiento Sumar (SMR); candidatura 2026: Frente Amplio (coalición con Izquierda Unida, Más Madrid y Catalunya en Comú)",
+   "fundacion": "2022-03-28 (asociación); 2023-05-31 (partido)",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Sumar_(partido_político)"
+   ],
+   "ideologia": "Laborismo, ecosocialismo, ecologismo, ecofeminismo, federalismo, plurinacionalismo; centroizquierda a izquierda",
+   "ideologia_fuente": [
+    "https://es.wikipedia.org/wiki/Sumar_(partido_político)"
+   ],
+   "lideres": [
+    {
+     "nombre": "Yolanda Díaz",
+     "desde": "2024-03-23",
+     "hasta": "2024-06-10",
+     "cargo": "coordinadora general (fundadora del espacio)"
+    },
+    {
+     "nombre": "Lara Hernández y Carlos Martín",
+     "desde": "2025-03-29",
+     "hasta": "2025-08-06 (Martín) / 2026-07-01 (Hernández)",
+     "cargo": "coordinadores"
+    },
+    {
+     "nombre": "Verónica Martínez Barbero y Rosa Martínez Rodríguez",
+     "desde": "2026-07-11",
+     "hasta": null,
+     "cargo": "coordinadoras"
+    },
+    {
+     "nombre": "Marta Lois",
+     "desde": null,
+     "hasta": null,
+     "cargo": "presidenta"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Sumar_(partido_político)"
+   ],
+   "sede": {
+    "nombre": "Movimiento Sumar",
+    "direccion": "C/ San Raimundo n.º 12, 1º D, 28039 (CP no verificado)",
+    "ciudad": "Madrid",
+    "desde": null,
+    "nota": "Sin datos de sedes anteriores."
+   },
+   "sede_fuente": [
+    "https://es.wikipedia.org/wiki/Sumar_(partido_político)"
+   ],
+   "afiliados": [],
+   "nota_afiliados": "No hay cifra publicada ni verificable de afiliados de Movimiento Sumar; sus estatutos prevén afiliación por acuerdo de la Mesa de Coordinación y la figura de 'Amigas de Sumar' sin afiliación.",
+   "web": "https://movimientosumar.es",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [],
+   "victorias": [],
+   "victorias_n": null,
+   "victorias_nota": "Nunca primera. 2026-11-29 (provisional): Frente Amplio 10 escaños (-11 vs 2023) según Wikipedia.",
+   "victorias_fuente": [
+    "https://es.wikipedia.org/wiki/Elecciones_generales_de_España_de_2026"
+   ],
+   "curiosos": [
+    {
+     "dato": "Fue registrado como asociación el 28 de marzo de 2022 y como partido el 31 de mayo de 2023.",
+     "fuente": "https://es.wikipedia.org/wiki/Sumar_(partido_político)"
+    },
+    {
+     "dato": "En 2026 su espacio se presentó a las generales bajo la marca Frente Amplio.",
+     "fuente": "https://www.articulo14.es/politica/que-partidos-forman-frente-amplio-integrantes-acuerdos-y-diferencias-con-sumar-20261107.html"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "46",
+      "prov": "València/Valencia",
+      "pct": 16.9
+     },
+     {
+      "cod": "07",
+      "prov": "Illes Balears",
+      "pct": 16.6
+     },
+     {
+      "cod": "28",
+      "prov": "Madrid",
+      "pct": 15.4
+     },
+     {
+      "cod": "08",
+      "prov": "Barcelona",
+      "pct": 15.2
+     },
+     {
+      "cod": "33",
+      "prov": "Asturias",
+      "pct": 14.9
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "50",
+      "prov": "Zaragoza",
+      "pct": 13.4
+     },
+     {
+      "cod": "07",
+      "prov": "Illes Balears",
+      "pct": 13.0
+     },
+     {
+      "cod": "28",
+      "prov": "Madrid",
+      "pct": 12.6
+     },
+     {
+      "cod": "33",
+      "prov": "Asturias",
+      "pct": 11.2
+     },
+     {
+      "cod": "08",
+      "prov": "Barcelona",
+      "pct": 9.9
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "PODEMOS",
+   "nombre_oficial": "Podemos",
+   "fundacion": "",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Podemos_(partido_político)"
+   ],
+   "ideologia": {
+    "valor": "socialismo democrático, progresismo, feminismo, populismo de izquierda, republicanismo (izquierda / extrema izquierda según Wikipedia)",
+    "fuente": "https://es.wikipedia.org/wiki/Podemos_(partido_político)"
+   },
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Pablo Iglesias",
+     "desde": "2014-01-17",
+     "hasta": "2021-05-05",
+     "cargo": "Secretario general"
+    },
+    {
+     "nombre": "Ione Belarra",
+     "desde": "2021-06-13",
+     "hasta": null,
+     "cargo": "Secretaria general (ratificada en la V Asamblea Ciudadana, abril 2025, con ~90% de los votos emitidos)"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Podemos_(partido_político)"
+   ],
+   "sede": {
+    "nombre": "Sede estatal de Podemos",
+    "direccion": "Calle Francisco Villaespesa, 18",
+    "ciudad": "28017 Madrid",
+    "desde": null,
+    "nota": "Fecha de traslado no verificada"
+   },
+   "sede_fuente": [],
+   "afiliados": [
+    {
+     "cifra": 18791,
+     "fecha": "2020-10",
+     "tipo": "declarada",
+     "nota": "inscritos al corriente de pago, según el partido; no se pudo abrir el artículo (HTTP 406), solo el resumen del buscador",
+     "fuente": "https://www.deia.eus/politica/2020/10/17/cuenta-18-791-afiliados-840-4673906.amp.html"
+    },
+    {
+     "cifra": 27172,
+     "fecha": "2025-04",
+     "tipo": "estimación",
+     "nota": "No es censo: votantes en la V Asamblea Ciudadana (cifra de Europa Press vía buscador; artículo no abierto)",
+     "fuente": "https://www.eldiario.es/politica/bases-ratifican-belarra-lider-90-votos-fuerte-caida-participacion_1_12216734.amp.html"
+    }
+   ],
+   "nota_afiliados": "Wikipedia da 516.023 inscritos y 18.791 al corriente de pago sin fecha. No hay cifra auditada reciente; la inscripción gratuita infla el censo.",
+   "web": "https://podemos.info",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Podemos_(partido_político)"
+   ],
+   "victorias": [],
+   "victorias_n": null,
+   "victorias_nota": null,
+   "victorias_fuente": [],
+   "curiosos": [
+    {
+     "dato": "Se presentó en el Teatro del Barrio de Lavapiés (Madrid) el 17-01-2014",
+     "fuente": "https://es.wikipedia.org/wiki/Podemos_(partido_político)"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2026-11-29": [
+     {
+      "cod": "28",
+      "prov": "Madrid",
+      "pct": 1.0
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "ERC",
+   "nombre_oficial": "Esquerra Republicana de Catalunya",
+   "fundacion": "",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+   ],
+   "ideologia": {
+    "valor": "independentismo catalán, socialdemocracia, republicanismo, nacionalismo de izquierda (centroizquierda/izquierda)",
+    "fuente": "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+   },
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Joaquim Lloréns Abelló",
+     "desde": "1931",
+     "hasta": "1932",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "Francesc Macià",
+     "desde": "1932",
+     "hasta": "1933",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "Lluís Companys",
+     "desde": "1933",
+     "hasta": "1935",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "Carles Pi i Sunyer",
+     "desde": "1933",
+     "hasta": "1935",
+     "cargo": "Presidente (solapamiento tal como figura en Wikipedia)"
+    },
+    {
+     "nombre": "Lluís Companys",
+     "desde": "1936",
+     "hasta": "1940",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "vacante",
+     "desde": "1940",
+     "hasta": "1991",
+     "cargo": "Presidencia (liderazgo efectivo por secretarios generales: Tarradellas 1938-57, Sauret 1957-76, Barrera 1976-87, Hortalà 1987-89, Colom 1989-96)"
+    },
+    {
+     "nombre": "Heribert Barrera",
+     "desde": "1991",
+     "hasta": "1995",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "Jaume Campabadal",
+     "desde": "1995",
+     "hasta": "1996",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "Jordi Carbonell",
+     "desde": "1996",
+     "hasta": "2004",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "Josep-Lluís Carod-Rovira",
+     "desde": "2004",
+     "hasta": "2008",
+     "cargo": "Presidente (antes secretario general 1996-2004)"
+    },
+    {
+     "nombre": "Joan Puigcercós",
+     "desde": "2008",
+     "hasta": "2011",
+     "cargo": "Presidente (antes secretario general 2004-2008)"
+    },
+    {
+     "nombre": "Oriol Junqueras",
+     "desde": "2011",
+     "hasta": null,
+     "cargo": "Presidente (dimitió en junio 2024; Marta Rovira interina; reelegido en congreso 14-12-2024 con 52,2% frente a Xavier Godàs)"
+    },
+    {
+     "nombre": "Marta Rovira",
+     "desde": "2011",
+     "hasta": "2024",
+     "cargo": "Secretaria general"
+    },
+    {
+     "nombre": "Elisenda Alamany",
+     "desde": "2024-12",
+     "hasta": null,
+     "cargo": "Secretaria general y portavoz"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+   ],
+   "sede": {
+    "nombre": "Sede nacional de ERC",
+    "direccion": "Carrer de Calàbria, 166",
+    "ciudad": "08015 Barcelona",
+    "desde": null,
+    "nota": "Fecha de traslado no verificada"
+   },
+   "sede_fuente": [],
+   "afiliados": [
+    {
+     "cifra": 3453,
+     "fecha": "1977",
+     "tipo": "estimación",
+     "fuente": "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+    },
+    {
+     "cifra": 5503,
+     "fecha": "2002-12-31",
+     "tipo": "estimación",
+     "fuente": "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+    },
+    {
+     "cifra": 10000,
+     "fecha": "2006-10-08",
+     "tipo": "estimación",
+     "nota": "superó los 10.000 por primera vez en 70 años",
+     "fuente": "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+    },
+    {
+     "cifra": 8030,
+     "fecha": "2024-12",
+     "tipo": "estimación",
+     "nota": "Deducido: 6.429 votantes = 80,04% de los militantes en la 2ª vuelta del congreso (cálculo propio, vía buscador)",
+     "fuente": "https://www.deia.eus/politica/2024/12/14/junqueras-retoma-presidencia-erc-imponerse-9051151.amp.html"
+    }
+   ],
+   "nota_afiliados": "Sin censo auditado; cifras de Wikipedia y deducción de participación en votaciones internas.",
+   "web": "https://www.esquerra.cat",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+   ],
+   "victorias": [],
+   "victorias_n": 4,
+   "victorias_nota": "Más votada en Cataluña en 1931, 1936, abril 2019 y noviembre 2019 según Wikipedia. Las de 1931 y 1936 fueron elecciones a Cortes de la II República; las dos de 2019 son las únicas de la democracia actual. Sin verificar con datos oficiales.",
+   "victorias_fuente": [
+    "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+   ],
+   "curiosos": [
+    {
+     "dato": "En 1931 superó los 100.000 militantes según Wikipedia (frente a unos 10.000 hoy)",
+     "fuente": "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+    },
+    {
+     "dato": "La presidencia del partido estuvo vacante de 1940 a 1991",
+     "fuente": "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "25",
+      "prov": "Lleida",
+      "pct": 18.6
+     },
+     {
+      "cod": "43",
+      "prov": "Tarragona",
+      "pct": 15.1
+     },
+     {
+      "cod": "17",
+      "prov": "Girona",
+      "pct": 14.7
+     },
+     {
+      "cod": "08",
+      "prov": "Barcelona",
+      "pct": 12.3
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "25",
+      "prov": "Lleida",
+      "pct": 23.6
+     },
+     {
+      "cod": "43",
+      "prov": "Tarragona",
+      "pct": 21.7
+     },
+     {
+      "cod": "17",
+      "prov": "Girona",
+      "pct": 20.6
+     },
+     {
+      "cod": "08",
+      "prov": "Barcelona",
+      "pct": 19.6
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "JUNTS",
+   "nombre_oficial": "Junts per Catalunya",
+   "fundacion": "",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Junts_per_Catalunya_(partido_político)"
+   ],
+   "ideologia": {
+    "valor": "independentismo catalán, transversalismo, liberalismo económico, unilateralismo; centroderecha según Wikipedia",
+    "fuente": "https://es.wikipedia.org/wiki/Junts_per_Catalunya_(partido_político)"
+   },
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Laia Canet",
+     "desde": "2018",
+     "hasta": null,
+     "cargo": "Presidenta en el registro (fecha de fin no verificada)"
+    },
+    {
+     "nombre": "Carles Valls",
+     "desde": null,
+     "hasta": null,
+     "cargo": "Presidente (tras la toma del control por el entorno de Puigdemont; fechas no verificadas)"
+    },
+    {
+     "nombre": "Carles Puigdemont",
+     "desde": "2020",
+     "hasta": "2022",
+     "cargo": "Presidente"
+    },
+    {
+     "nombre": "Laura Borràs",
+     "desde": "2022",
+     "hasta": "2024-10",
+     "cargo": "Presidenta"
+    },
+    {
+     "nombre": "Carles Puigdemont",
+     "desde": "2024-10-27",
+     "hasta": null,
+     "cargo": "Presidente (reelegido en el congreso de Calella con ejecutiva avalada por el 90,18%)"
+    },
+    {
+     "nombre": "Jordi Sànchez",
+     "desde": "2020-08",
+     "hasta": "2022",
+     "cargo": "Secretario general"
+    },
+    {
+     "nombre": "Jordi Turull",
+     "desde": "2022",
+     "hasta": null,
+     "cargo": "Secretario general"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Junts_per_Catalunya_(partido_político)"
+   ],
+   "sede": {
+    "nombre": "Sede de Junts",
+    "direccion": null,
+    "ciudad": "Barcelona",
+    "desde": null,
+    "nota": "Wikipedia solo dice que se trasladó de Rambla de Catalunya a Avinguda Diagonal; sin número, no verificado"
+   },
+   "sede_fuente": [],
+   "afiliados": [],
+   "nota_afiliados": "No se halló cifra fiable. En el congreso de octubre 2024 votó el 43% de la militancia (censo no publicado en el artículo).",
+   "web": "https://www.junts.cat",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Junts_per_Catalunya_(partido_político)"
+   ],
+   "victorias": [],
+   "victorias_n": null,
+   "victorias_nota": null,
+   "victorias_fuente": [],
+   "curiosos": [
+    {
+     "dato": "Congreso de Calella (octubre 2024): Puigdemont recuperó la presidencia con participación del 43%",
+     "fuente": "https://es.ara.cat/politica/puigdemont-asume-riendas-junts-llama-pasar-ofensiva_1_5183370.html"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "17",
+      "prov": "Girona",
+      "pct": 19.6
+     },
+     {
+      "cod": "25",
+      "prov": "Lleida",
+      "pct": 18.0
+     },
+     {
+      "cod": "43",
+      "prov": "Tarragona",
+      "pct": 11.1
+     },
+     {
+      "cod": "08",
+      "prov": "Barcelona",
+      "pct": 9.7
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "17",
+      "prov": "Girona",
+      "pct": 18.0
+     },
+     {
+      "cod": "25",
+      "prov": "Lleida",
+      "pct": 16.1
+     },
+     {
+      "cod": "43",
+      "prov": "Tarragona",
+      "pct": 9.3
+     },
+     {
+      "cod": "08",
+      "prov": "Barcelona",
+      "pct": 9.0
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "BILDU",
+   "nombre_oficial": "Euskal Herria Bildu (EH Bildu)",
+   "fundacion": "",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Euskal_Herria_Bildu"
+   ],
+   "ideologia": {
+    "valor": "nacionalismo vasco, izquierda abertzale, independentismo, soberanismo, socialismo (izquierda / extrema izquierda según Wikipedia)",
+    "fuente": "https://es.wikipedia.org/wiki/Euskal_Herria_Bildu"
+   },
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Arnaldo Otegi",
+     "desde": "2017-06-17",
+     "hasta": null,
+     "cargo": "Coordinador general; reelegido 08-05-2021 (88,4%); desde el III Congreso (febrero 2025, 94,44%) el cargo se denomina secretario general"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://orain.eus/es/politica/2021/05/08/arnaldo-otegi-reelegido-coordinador-general-eh-bildu/"
+   ],
+   "sede": {
+    "nombre": "Sede de EH Bildu",
+    "direccion": "C/ Pilotegi, 2",
+    "ciudad": "20018 Donostia-San Sebastián",
+    "desde": null,
+    "nota": "Fecha no verificada"
+   },
+   "sede_fuente": [],
+   "afiliados": [],
+   "nota_afiliados": "No hay cifra fiable: es una federación de partidos (Sortu, EA, Alternatiba) y admite militantes directos sin afiliación a los socios.",
+   "web": "https://www.ehbildu.eus",
+   "gobierno_texto": null,
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Euskal_Herria_Bildu"
+   ],
+   "victorias": [],
+   "victorias_n": 0,
+   "victorias_nota": "Según Wikipedia nunca ha sido primera fuerza en generales; mejor resultado: segunda en Navarra en 2023, tercera en Euskadi en 2019 y 2023. Más votada en las municipales de 2023.",
+   "victorias_fuente": [
+    "https://es.wikipedia.org/wiki/Euskal_Herria_Bildu"
+   ],
+   "curiosos": [
+    {
+     "dato": "Escaños en el Congreso: 2 (2015), 2 (2016), 4 (abril 2019), 5 (noviembre 2019), 6 (2023)",
+     "fuente": "https://en.wikipedia.org/wiki/EH_Bildu"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "20",
+      "prov": "Gipuzkoa",
+      "pct": 31.3
+     },
+     {
+      "cod": "48",
+      "prov": "Bizkaia",
+      "pct": 20.7
+     },
+     {
+      "cod": "01",
+      "prov": "Araba/Álava",
+      "pct": 19.5
+     },
+     {
+      "cod": "31",
+      "prov": "Navarra",
+      "pct": 17.3
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "20",
+      "prov": "Gipuzkoa",
+      "pct": 38.9
+     },
+     {
+      "cod": "48",
+      "prov": "Bizkaia",
+      "pct": 28.5
+     },
+     {
+      "cod": "01",
+      "prov": "Araba/Álava",
+      "pct": 26.7
+     },
+     {
+      "cod": "31",
+      "prov": "Navarra",
+      "pct": 21.9
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 1,
+    "2026-11-29": 1
+   }
+  },
+  {
+   "id": "PNV",
+   "nombre_oficial": "Euzko Alderdi Jeltzalea-Partido Nacionalista Vasco (EAJ-PNV)",
+   "fundacion": "1895-07-31",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco"
+   ],
+   "ideologia": "Nacionalismo vasco, centrista; democracia cristiana/socialdemocracia/liberalismo según periodos",
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Sabino Arana Goiri",
+     "desde": "1895",
+     "hasta": "1903",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Ángel Zabala Ozamiz",
+     "desde": "1903",
+     "hasta": "1906",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Junta colegiada (Alda, Larrauri, Arroyo, Larrinaga, Arriaga)",
+     "desde": "1906",
+     "hasta": "1908",
+     "cargo": "presidencia colegiada"
+    },
+    {
+     "nombre": "Luis Arana Goiri",
+     "desde": "1908",
+     "hasta": "1915",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Ramón Bikuña",
+     "desde": "1915",
+     "hasta": "1917",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Gorgonio de Rentería",
+     "desde": "1917",
+     "hasta": "1920",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Ignacio de Rotaeche",
+     "desde": "1920",
+     "hasta": "1930",
+     "cargo": "presidente (la fuente solapa con Eguileor 1921-23, Larrauri 1923-28 y Jemein 1928-30; sin resolver)"
+    },
+    {
+     "nombre": "Ramón Bikuña",
+     "desde": "1930",
+     "hasta": "1932",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Luis Arana Goiri",
+     "desde": "1932",
+     "hasta": "1933",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Jesús Doxandabaratz",
+     "desde": "1933",
+     "hasta": "1934",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Isaac López Mendizábal",
+     "desde": "1934",
+     "hasta": "1935",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Doroteo de Ziáurriz",
+     "desde": "1935",
+     "hasta": "1951",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Juan Ajuriaguerra",
+     "desde": "1951",
+     "hasta": "1957",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "José Aguerre",
+     "desde": "1957",
+     "hasta": "1962",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Rezola / Solaun / Unceta",
+     "desde": "1962",
+     "hasta": "1971",
+     "cargo": "presidencia colegiada"
+    },
+    {
+     "nombre": "Mikel Isasi",
+     "desde": "1971",
+     "hasta": "1975",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Ignacio Unceta",
+     "desde": "1975",
+     "hasta": "1977",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Carlos Garaikoetxea",
+     "desde": "1977",
+     "hasta": "1980",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Xabier Arzalluz",
+     "desde": "1980",
+     "hasta": "1984",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Román Sudupe",
+     "desde": "1984",
+     "hasta": "1985",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Jesús Insausti",
+     "desde": "1985",
+     "hasta": "1987",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Xabier Arzalluz",
+     "desde": "1987",
+     "hasta": "2004",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Josu Jon Imaz",
+     "desde": "2004",
+     "hasta": "2008",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Iñigo Urkullu",
+     "desde": "2008",
+     "hasta": "2013",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Andoni Ortuzar",
+     "desde": "2013",
+     "hasta": "2025",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Aitor Esteban",
+     "desde": "2025-03-30",
+     "hasta": null,
+     "cargo": "presidente del EBB"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco",
+    "https://orain.eus/es/politica/2025/03/29/aitor-esteban-es-proclamado-presidente-del-pnv/"
+   ],
+   "sede": {
+    "nombre": "Sabin Etxea",
+    "direccion": "C/ Ibáñez de Bilbao, 16, 48001",
+    "ciudad": "Bilbao",
+    "desde": null,
+    "nota": "Fecha de traslado no verificada"
+   },
+   "sede_fuente": [],
+   "afiliados": [
+    {
+     "cifra": 21782,
+     "fecha": "2021",
+     "tipo": "declarada",
+     "fuente": "https://en.wikipedia.org/wiki/Basque_Nationalist_Party"
+    },
+    {
+     "cifra": 22000,
+     "fecha": "2025-03",
+     "tipo": "declarada",
+     "fuente": "https://orain.eus/es/politica/2025/03/29/aitor-esteban-es-proclamado-presidente-del-pnv/",
+     "nota": "Cita de Aitor Esteban en declaraciones (vía resumen de búsqueda; página completa no abierta)"
+    }
+   ],
+   "nota_afiliados": "Cifras declaradas; sin auditoría. es.wikipedia indica más de 25.000 sin fecha (no usada).",
+   "web": "https://www.eaj-pnv.eus",
+   "gobierno_texto": "Lehendakaritza vasca ininterrumpida desde 1980 salvo 2009-2012 (Patxi López, PSE-EE). En el Estado no está en el gobierno; apoya investiduras de Pedro Sánchez desde 2019.",
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco"
+   ],
+   "victorias": [],
+   "victorias_n": null,
+   "victorias_nota": null,
+   "victorias_fuente": [],
+   "curiosos": [
+    {
+     "dato": "Aberri Eguna se celebra el Domingo de Pascua desde 1932; Alderdi Eguna desde 1977 el último domingo de septiembre",
+     "fuente": "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco"
+    },
+    {
+     "dato": "Primer batzoki abierto en Bilbao el 14-07-1894, un año antes de la fundación formal",
+     "fuente": "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco"
+    },
+    {
+     "dato": "ETA surge en 1958 de una escisión de EGI, las juventudes del PNV",
+     "fuente": "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "48",
+      "prov": "Bizkaia",
+      "pct": 27.0
+     },
+     {
+      "cod": "20",
+      "prov": "Gipuzkoa",
+      "pct": 22.7
+     },
+     {
+      "cod": "01",
+      "prov": "Araba/Álava",
+      "pct": 16.6
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "48",
+      "prov": "Bizkaia",
+      "pct": 20.9
+     },
+     {
+      "cod": "20",
+      "prov": "Gipuzkoa",
+      "pct": 18.3
+     },
+     {
+      "cod": "01",
+      "prov": "Araba/Álava",
+      "pct": 13.2
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 1,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "BNG",
+   "nombre_oficial": "Bloque Nacionalista Galego (BNG)",
+   "fundacion": "1982-09-25/26 (asamblea constituyente como coalición; constituido como partido en 1996) · A Coruña (Riazor)",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego"
+   ],
+   "ideologia": "Nacionalismo gallego de izquierdas, soberanismo, socialismo democrático, feminismo",
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Xosé Manuel Beiras",
+     "desde": null,
+     "hasta": "2003",
+     "cargo": "portavoz nacional (inicio incierto: 1995 o 1985 según en.wikipedia)"
+    },
+    {
+     "nombre": "Anxo Quintana",
+     "desde": "2003-11",
+     "hasta": "2009-03",
+     "cargo": "portavoz nacional"
+    },
+    {
+     "nombre": "Guillerme Vázquez",
+     "desde": "2009-05",
+     "hasta": "2013-03",
+     "cargo": "portavoz nacional"
+    },
+    {
+     "nombre": "Xavier Vence",
+     "desde": "2013-03-17",
+     "hasta": "2016",
+     "cargo": "portavoz nacional"
+    },
+    {
+     "nombre": "Ana Pontón",
+     "desde": "2016",
+     "hasta": null,
+     "cargo": "portavoz nacional (reelegida en la XVIII Asemblea con 84%)"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+    "https://gl.wikipedia.org/wiki/Bloque_Nacionalista_Galego",
+    "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc",
+    "https://www.vilaweb.cat/noticies/ana-ponton-revalida-el-seu-lideratge-al-capdavant-bng-amb-el-84-dels-vots/"
+   ],
+   "sede": {
+    "nombre": "Sede nacional del BNG",
+    "direccion": "Avda. Rodríguez de Viguri, 16-bajo, 15703",
+    "ciudad": "Santiago de Compostela",
+    "desde": null,
+    "nota": "Fecha no verificada"
+   },
+   "sede_fuente": [],
+   "afiliados": [
+    {
+     "cifra": 7800,
+     "fecha": "2019",
+     "tipo": "declarada",
+     "fuente": "https://en.wikipedia.org/wiki/Galician_Nationalist_Bloc"
+    }
+   ],
+   "nota_afiliados": "Única cifra hallada es de Wikipedia (en). Sin cifra oficial reciente. Asistentes a la XVIII Asemblea (~2.500) no equivalen a afiliados.",
+   "web": "https://bng.gal",
+   "gobierno_texto": "Xunta de Galicia 2005-2009 en coalición con PSdeG-PSOE (Touriño); Anxo Quintana vicepresidente. Sin otra participación autonómica ni estatal.",
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego"
+   ],
+   "victorias": [],
+   "victorias_n": null,
+   "victorias_nota": null,
+   "victorias_fuente": [],
+   "curiosos": [
+    {
+     "dato": "En 1981 sus primeros diputados se negaron a jurar la Constitución y fueron expulsados del Parlamento",
+     "fuente": "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego"
+    },
+    {
+     "dato": "Mejor resultado autonómico: 25 de 75 escaños y 31,34% en 2024",
+     "fuente": "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego"
+    },
+    {
+     "dato": "Ana Pontón fue la primera mujer en el cargo de portavoz nacional",
+     "fuente": "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "15",
+      "prov": "A Coruña",
+      "pct": 10.0
+     },
+     {
+      "cod": "36",
+      "prov": "Pontevedra",
+      "pct": 9.4
+     },
+     {
+      "cod": "27",
+      "prov": "Lugo",
+      "pct": 8.7
+     },
+     {
+      "cod": "32",
+      "prov": "Ourense",
+      "pct": 8.4
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "15",
+      "prov": "A Coruña",
+      "pct": 18.7
+     },
+     {
+      "cod": "36",
+      "prov": "Pontevedra",
+      "pct": 17.3
+     },
+     {
+      "cod": "27",
+      "prov": "Lugo",
+      "pct": 11.9
+     },
+     {
+      "cod": "32",
+      "prov": "Ourense",
+      "pct": 11.7
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "CC",
+   "nombre_oficial": "Coalición Canaria (CCa)",
+   "fundacion": "1993 (coalición; federación registrada en 1997; partido único en mayo de 2005)",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Coalición_Canaria"
+   ],
+   "ideologia": "Nacionalismo canario, autonomismo, liberalismo progresista; centro a centro-derecha",
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Paulino Rivero",
+     "desde": "2005",
+     "hasta": null,
+     "cargo": "presidente del partido (reelegido en 2005; fin no verificado; un columnista cifra 12 años)"
+    },
+    {
+     "nombre": "Claudina Morales",
+     "desde": "2008-10",
+     "hasta": null,
+     "cargo": "presidenta nacional (IV Congreso; fin no verificado)"
+    },
+    {
+     "nombre": "Fernando Clavijo Batlle",
+     "desde": null,
+     "hasta": null,
+     "cargo": "secretario general (actual; inicio no verificado)"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Coalición_Canaria",
+    "https://en.wikipedia.org/wiki/Canarian_Coalition",
+    "https://diariodeavisos.elespanol.com/2019/05/14-presidentes-en-36-anos/"
+   ],
+   "sede": {
+    "nombre": "Sede de Santa Cruz de Tenerife",
+    "direccion": "C/ Galcerán, 7-9, 38003 (y Las Palmas de G.C.: C/ Buenos Aires, 24, 35002)",
+    "ciudad": "Santa Cruz de Tenerife",
+    "desde": null,
+    "nota": "Dos sedes; cuál es la nacional no verificado"
+   },
+   "sede_fuente": [],
+   "afiliados": [],
+   "nota_afiliados": "No se halló cifra de afiliados. Solo cuotas de afiliados en cuentas 2024 (52.558,50 EUR) y 2025 (69.282,50 EUR) en coalicioncanaria.org (vía búsqueda), sin censo.",
+   "web": "https://coalicioncanaria.org",
+   "gobierno_texto": "Gobierno de Canarias 1993-2019 (solo o en pactos; minoría 2016-2019) y de nuevo desde 2023 con Clavijo en coalición con el PP. Sin participación en el Gobierno de España.",
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://en.wikipedia.org/wiki/Canarian_Coalition"
+   ],
+   "victorias": [],
+   "victorias_n": 0,
+   "victorias_nota": "es.wikipedia: nunca fue la más votada en Canarias en generales; mejor resultado, segundo puesto en 2000 (solo Wikipedia, verificar con datos oficiales)",
+   "victorias_fuente": [],
+   "curiosos": [
+    {
+     "dato": "En 2005 adoptó la bandera verde de siete estrellas, histórica del independentismo",
+     "fuente": "https://es.wikipedia.org/wiki/Coalición_Canaria"
+    },
+    {
+     "dato": "Claudina Morales fue descrita como la primera mujer en presidir un partido político en Canarias",
+     "fuente": "https://es.wikipedia.org/wiki/Coalición_Canaria"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "38",
+      "prov": "Santa Cruz de Tenerife",
+      "pct": 16.6
+     },
+     {
+      "cod": "35",
+      "prov": "Las Palmas",
+      "pct": 6.3
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "35",
+      "prov": "Las Palmas",
+      "pct": 11.2
+     },
+     {
+      "cod": "38",
+      "prov": "Santa Cruz de Tenerife",
+      "pct": 10.5
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  },
+  {
+   "id": "UPN",
+   "nombre_oficial": "Unión del Pueblo Navarro (UPN)",
+   "fundacion": "1979-01-03",
+   "fundacion_fuente": [
+    "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro"
+   ],
+   "ideologia": "Navarrismo, conservadurismo liberal, democracia cristiana, regionalismo foralista; centroderecha",
+   "ideologia_fuente": [],
+   "lideres": [
+    {
+     "nombre": "Javier Gómara Granada",
+     "desde": "1979",
+     "hasta": "1985",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Jesús Aizpún Tuero",
+     "desde": "1985",
+     "hasta": "1997",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Miguel Sanz Sesma",
+     "desde": "1997",
+     "hasta": "2009",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Yolanda Barcina",
+     "desde": "2009",
+     "hasta": "2015",
+     "cargo": "presidenta"
+    },
+    {
+     "nombre": "Juan Antonio Sola",
+     "desde": "2015",
+     "hasta": "2015",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "José Javier Esparza",
+     "desde": "2015",
+     "hasta": "2024",
+     "cargo": "presidente"
+    },
+    {
+     "nombre": "Cristina Ibarrola",
+     "desde": "2024-04-28",
+     "hasta": null,
+     "cargo": "presidenta (13º Congreso, 569 de 701 votos)"
+    }
+   ],
+   "lideres_previos": [],
+   "lideres_fuente": [
+    "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro",
+    "https://www.noticiasdenavarra.com/politica/2024/01/26/upn-afronta-13o-congreso-pugna-7778315.html"
+   ],
+   "sede": {
+    "nombre": "Sede de UPN",
+    "direccion": "Plaza Príncipe de Viana, 1, 31002",
+    "ciudad": "Pamplona",
+    "desde": null,
+    "nota": "Fecha no verificada"
+   },
+   "sede_fuente": [],
+   "afiliados": [
+    {
+     "cifra": 3850,
+     "fecha": "2016",
+     "tipo": "declarada",
+     "fuente": "https://en.wikipedia.org/wiki/Navarrese_People%27s_Union"
+    }
+   ],
+   "nota_afiliados": "Única cifra hallada: Wikipedia en (2016), con referencia a página archivada de UPN; sin cifra reciente.",
+   "web": "https://www.upn.org",
+   "gobierno_texto": "Gobierno de Navarra: 1991-1995 (Juan Cruz Alli), 1996-2015 (Sanz, Barcina; coalición con PSN 2011-2012), oposición desde 2015. En el Estado no gobierna.",
+   "gobierno_presidentes": [],
+   "gobierno_fuente": [
+    "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro"
+   ],
+   "victorias": [],
+   "victorias_n": 11,
+   "victorias_nota": "Primera en Navarra en 1989, 1993, 1996, 2000, 2004, 2008, 2011, 2015, 2016, abril 2019 y noviembre 2019 según tabla de es.wikipedia (cuarta en 2023; 2026 no verificado)",
+   "victorias_fuente": [],
+   "curiosos": [
+    {
+     "dato": "En 1991 firmó un pacto con el PP por el que el PP desaparecía en Navarra (el modelo bávaro)",
+     "fuente": "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro"
+    },
+    {
+     "dato": "Su mejor resultado en generales fue en 2000, cerca del 50% del voto",
+     "fuente": "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro"
+    },
+    {
+     "dato": "Cristina Ibarrola fue elegida candidata a las forales de 2027 con el 85% de los votos (feb 2026)",
+     "fuente": "https://orain.eus/es/politica/2026/02/14/ibarrola-elegida-candidata-upn-las-elecciones-forales-el-85-los-votos/"
+    }
+   ],
+   "confianza": "media",
+   "bastiones": {
+    "2023-07-23": [
+     {
+      "cod": "31",
+      "prov": "Navarra",
+      "pct": 15.3
+     }
+    ],
+    "2026-11-29": [
+     {
+      "cod": "31",
+      "prov": "Navarra",
+      "pct": 30.4
+     }
+    ]
+   },
+   "provincias_primera_fuerza": {
+    "2023-07-23": 0,
+    "2026-11-29": 0
+   }
+  }
+ ],
+ "pendientes": [
+  "Resultados del 29N 2026: solo consta lectura de Wikipedia (99,77% escrutado: PP 134, PSOE 116, Vox 52, Frente Amplio 10); falta confirmar en Interior. Un resumen de WebFetch de la tabla histórica los daba así, pero una búsqueda web no halló resultados reales.",
+  "Lugar de fundación de PP/AP, Vox y Sumar no verificado.",
+  "Fechas exactas de relevos PP (Fraga-Aznar 1990, Aznar-Rajoy 2004, Casado-Feijóo) y Vox (Vidal-Quadras, Quirós).",
+  "PSOE: presidentes/secretarios entre 1925 y 1936 y fechas exactas (mes/día) del resto.",
+  "Sedes anteriores del PSOE antes de Ferraz y cronología exacta de sedes de Vox.",
+  "Afiliados PSOE: sin fuente primaria del partido; Vox: documento de cuentas original no consultado. Sumar: sin cifra.",
+  "Sumar: participación en gobiernos de coalición (2023-2026) no verificada; fecha y apertura de la sede de San Raimundo; fundación de Frente Amplio y estatus oficial de Colau.",
+  "Wikipedia es fuente única para muchas fichas: confianza media. Ninguna fuente primaria (BOE/Interior) abierta directamente.",
+  "Afiliados fiables de las cuatro formaciones: Podemos sin cifra auditada; Junts y EH Bildu sin cifra; ERC solo deducida.",
+  "Junts: dirección exacta de la sede y fechas de Laia Canet y Carles Valls; Wikipedia indica 0 escaños en 2026 en generales (dato dudoso, sin verificar).",
+  "Participación en gobiernos autonómicos de Podemos (Navarra, Asturias, etc.) y de la coalición JxCat 2017-2021.",
+  "Sedes: fechas de traslado desconocidas.",
+  "EH Bildu: liderazgo previo a 2017.",
+  "Victorias en generales de ERC sin verificar en datos oficiales (Interior/Junta Electoral).",
+  "Artículos de Deia y eldiario.es no se pudieron abrir (HTTP 406/403): datos vía resumen del buscador, confirmar.",
+  "Fuente principal de casi todo: Wikipedia, confianza media. Sin cifras posteriores a 2025.",
+  "PNV: lugar de fundación no confirmado; solapes 1920-1930 en la lista de presidentes (Wikipedia); fecha de traslado a Sabin Etxea; victorias en generales (no explícito); cifra 22.000 solo vía resumen de búsqueda de Orain",
+  "BNG: inicio de Beiras (1985/1995 incoherente); afiliados recientes u oficiales; fecha de sede; victorias en generales (verificar)",
+  "CC: cronología completa de presidentes y secretarios generales, cuál es la sede nacional, afiliados, lugar de fundación; victorias_generales=0 solo por Wikipedia",
+  "UPN: lugar de fundación; afiliados posteriores a 2016; resultado en generales 2026 si lo hubo",
+  "Todos: fuentes casi solo Wikipedia (confianza media); no se pudieron abrir webs oficiales ni hispanopedia (bloqueo)"
+ ]
+}
