@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inmigración | Brújula</title>
+<meta name="description" content="Inmigración en España: evolución de personas por origen, cotizaciones, aportaciones y distribución regional. Datos de muestra para definir el diseño.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/inmigracion/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+</head>
+<body data-page="inmigracion">
+<script src="/brujula/assets/shell.js?v=6"></script>
+<header class="top"><h1><em>Inmigración</em> · Población y aportaciones en España</h1><span class="meta" id="fecha"></span></header>
+<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid"><section class="card"><h2><span>Población <em>migrante</em> por origen</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="evoOrigen" role="img" aria-label="Evolución de población migrante por origen geográfico"></canvas></div></div></section><section class="card"><h2><span>Cotizantes <em>migrantes</em></span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="evoCotizantesMig" role="img" aria-label="Evolución de cotizantes migrantes por origen"></canvas></div></div></section></div>
+<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
+<div class="grid one"><section class="card"><h2><span>Países de <em>origen</em> (top 15)</span></h2><div class="body"><table class="t"><thead><tr><th>País / región</th><th>Población</th><th>% del total migrante</th><th>Cotizantes</th></tr></thead><tbody id="paisesOrigen"></tbody></table></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Aportación por <em>comunidad autónoma</em></span></h2><div class="mapwrap"><div id="mapaMigrantes" class="mapa" style="height:600px"></div></div></section></div>
+<div class="grid"><section class="card"><h2><span><em>Aportación</em> fiscal</span></h2><div class="body"><table class="t"><thead><tr><th>Concepto</th><th>M€ / año</th><th>% PIB aprox.</th></tr></thead><tbody id="aportacionFiscal"></tbody></table></div></section><section class="card"><h2><span>Ayudas <em>sociales</em> recibidas</span></h2><div class="body"><table class="t"><thead><tr><th>Tipo de ayuda</th><th>M€ / año</th><th>Beneficiarios</th></tr></thead><tbody id="ayudasRecibidas"></tbody></table></div></section></div>
+<p class="note" style="margin-top:12px">Fuentes: INE, Tesorería General de la Seguridad Social, Ministerio de Inclusión. Datos de muestra para visualizar el diseño.</p>
+<script src="/brujula/assets/maquetas.js?v=9"></script>
+<script>
+if (document.body.dataset.page === 'inmigracion') {
+  fetch('/brujula/data/maquetas/muestra.json')
+    .then(r => r.json())
+    .then(d => window.inmigracionPage && window.inmigracionPage(d.inmigracion || {}))
+    .catch(e => document.getElementById('err').textContent = e.message);
+}
+</script>
+</body>
+</html>

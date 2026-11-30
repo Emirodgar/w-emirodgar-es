@@ -331,14 +331,82 @@
     detalle(por['Comunidad de Madrid']);
   }
 
+  /* ================= Trabajadores ================= */
+  window.trabajadoresPage = function (t) {
+    GOB = t.gobiernos || { gobiernos: [] }; var g = (t && t.gobiernos) ? t : arguments[0]; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(t.kpis); chartBase();
+    chartG('evoCotizantes', { type: 'area', data: { labels: t.evolucion.map(function (x) { return x.anio; }), datasets: [
+      { label: 'Régimen General', data: t.evolucion.map(function (x) { return x.asalariados; }), borderColor: COL.ok, backgroundColor: 'rgba(52,211,153,.2)', fill: true, tension: .25 },
+      { label: 'Autónomos', data: t.evolucion.map(function (x) { return x.autonomos; }), borderColor: COL.acc, backgroundColor: 'rgba(245,185,66,.2)', fill: true, tension: .25 },
+      { label: 'Empleadas de hogar', data: t.evolucion.map(function (x) { return x.hogar; }), borderColor: COL.blue, backgroundColor: 'rgba(96,165,250,.1)', fill: true, tension: .25 },
+      { label: 'Régimen agrario', data: t.evolucion.map(function (x) { return x.agrario; }), borderColor: COL.orange, backgroundColor: 'rgba(251,146,60,.1)', fill: true, tension: .25 }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'millones de cotizantes' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    leyendaGob('gobleg', 2004);
+    $('#regimenes').innerHTML = t.regimenes.map(function (r) { return fila([r.regimen, n(r.cotizantes_miles), n(r.pct, 1) + ' %', '<span class="' + cls(r.cambio_yoy) + '">' + sg(r.cambio_yoy, 2) + ' %</span>']); }).join('');
+    chart('porSector', { type: 'doughnut', data: { labels: t.por_sector.map(function (x) { return x.sector; }), datasets: [{ data: t.por_sector.map(function (x) { return x.pct; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
+  };
+
+  /* ================= Inmigración ================= */
+  window.inmigracionPage = function (i) {
+    GOB = i.gobiernos || { gobiernos: [] }; var g = (i && i.gobiernos) ? i : arguments[0]; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(i.kpis); chartBase();
+    chartG('evoOrigen', { type: 'area', data: { labels: i.evolucion_origen.map(function (x) { return x.anio; }), datasets: [
+      { label: 'UE', data: i.evolucion_origen.map(function (x) { return x.ue; }), borderColor: COL.blue, backgroundColor: 'rgba(96,165,250,.2)', fill: true, tension: .25 },
+      { label: 'América Latina', data: i.evolucion_origen.map(function (x) { return x.latino; }), borderColor: COL.ok, backgroundColor: 'rgba(52,211,153,.2)', fill: true, tension: .25 },
+      { label: 'África', data: i.evolucion_origen.map(function (x) { return x.africa; }), borderColor: COL.orange, backgroundColor: 'rgba(251,146,60,.2)', fill: true, tension: .25 },
+      { label: 'Asia', data: i.evolucion_origen.map(function (x) { return x.asia; }), borderColor: COL.violet, backgroundColor: 'rgba(167,139,250,.2)', fill: true, tension: .25 },
+      { label: 'Otros', data: i.evolucion_origen.map(function (x) { return x.otros; }), borderColor: COL.cyan, backgroundColor: 'rgba(34,211,238,.1)', fill: true, tension: .25 }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'miles de personas' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    chartG('evoCotizantesMig', { type: 'bar', data: { labels: i.evolucion_cotizantes.map(function (x) { return x.anio; }), datasets: [
+      { label: 'UE', data: i.evolucion_cotizantes.map(function (x) { return x.ue; }), backgroundColor: COL.blue },
+      { label: 'América Latina', data: i.evolucion_cotizantes.map(function (x) { return x.latino; }), backgroundColor: COL.ok },
+      { label: 'África', data: i.evolucion_cotizantes.map(function (x) { return x.africa; }), backgroundColor: COL.orange },
+      { label: 'Asia', data: i.evolucion_cotizantes.map(function (x) { return x.asia; }), backgroundColor: COL.violet },
+      { label: 'Otros', data: i.evolucion_cotizantes.map(function (x) { return x.otros; }), backgroundColor: COL.cyan }] },
+      options: { scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'miles de cotizantes' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    leyendaGob('gobleg', 2004);
+    $('#paisesOrigen').innerHTML = i.paises_origen.map(function (p) { return fila([esc(p.pais), n(p.poblacion), n(p.pct, 1) + ' %', n(p.cotizantes)]); }).join('');
+    var map = mapaBase('mapaMigrantes', arguments[1]);
+    $('#aportacionFiscal').innerHTML = i.aportacion_fiscal.map(function (a) { return fila([esc(a.concepto), n(a.meur_año) + ' M€', n(a.pct_pib, 2) + ' %']); }).join('');
+    $('#ayudasRecibidas').innerHTML = i.ayudas_sociales.map(function (a) { return fila([esc(a.tipo), n(a.meur_año) + ' M€', n(a.beneficiarios_miles) + ' mil']); }).join('');
+  };
+
+  /* ================= Vivienda ================= */
+  window.viviendaPage = function (v, geo) {
+    GOB = v.gobiernos || { gobiernos: [] }; var g = (v && v.gobiernos) ? v : (arguments[2] || { gobiernos: [] }); GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(v.kpis);
+    chartG('evoPrecio', { type: 'line', data: { labels: v.evolucion.map(function (x) { return x.anio; }), datasets: [{ label: 'Precio medio (€/m²)', data: v.evolucion.map(function (x) { return x.precio_m2; }), borderColor: COL.acc, backgroundColor: 'rgba(245,185,66,.15)', fill: true, tension: .25, pointRadius: 1.5 }] },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false } }, scales: { y: { title: { display: true, text: '€/m²' } } } } });
+    leyendaGob('gobleg', 2004);
+    var map = mapaBase('mapaPrecio', geo), ccaaMap = {}; v.por_ccaa.forEach(function (c) { ccaaMap[c.ccaa] = c; });
+    var preciosArr = v.por_ccaa.map(function (c) { return c.precio_m2; }), mnP = Math.min.apply(null, preciosArr), mxP = Math.max.apply(null, preciosArr);
+    if (geo) {
+      var capa = L.geoJSON(geo, {
+        style: function (f) { var c = ccaaMap[f.properties.ccaa]; return { fillColor: c ? mezcla('#2f3d5e', '#f5b942', (c.precio_m2 - mnP) / (mxP - mnP || 1)) : '#1a2640', fillOpacity: 1, color: '#33456b', weight: .6 }; },
+        onEachFeature: function (f, l) {
+          var c = ccaaMap[f.properties.ccaa];
+          if (c) l.bindTooltip('<b>' + esc(c.ccaa) + '</b><br>' + n(c.precio_m2) + ' €/m² · +' + n(c.cambio_yoy, 1) + ' %', { sticky: true, className: 'tip' });
+        }
+      }).addTo(map);
+      L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
+      L.marker([geo.canarias_caja[0][0] - .35, geo.canarias_caja[0][1] + .1], { interactive: false, icon: L.divIcon({ className: '', html: '<span style="color:#5d6a86;font:10px Inter,sans-serif">Canarias</span>' }) }).addTo(map);
+    }
+    chartG('hipotecas', { data: { labels: v.hipotecas.map(function (x) { return x.anio; }), datasets: [
+      { type: 'bar', label: 'Hipotecas nuevas (miles)', data: v.hipotecas.map(function (x) { return x.hipotecas_miles; }), backgroundColor: 'rgba(96,165,250,.7)', yAxisID: 'y' },
+      { type: 'line', label: 'Precio medio (€/m²)', data: v.hipotecas.map(function (x) { return x.precio_m2; }), borderColor: COL.acc, backgroundColor: COL.acc, tension: .25, pointRadius: 1.5, yAxisID: 'y1' }] },
+      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'miles de hipotecas' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '€/m²' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
+    chart('ocupacion', { type: 'bar', data: { labels: v.ocupacion.map(function (x) { return x.ccaa; }), datasets: [{ label: 'Ocupación (%)', data: v.ocupacion.map(function (x) { return x.ocupacion; }), backgroundColor: COL.ok }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
+    $('#tipos').innerHTML = v.tipos.map(function (t) { return fila([esc(t.tipo), n(t.transacciones_miles), n(t.pct, 1) + ' %', n(t.precio_m2)]); }).join('');
+    var top10 = v.por_ccaa.slice().sort(function (a, b) { return b.precio_m2 - a.precio_m2; }).slice(0, 10);
+    $('#ccaaTop').innerHTML = top10.map(function (c) { return fila([esc(c.ccaa), n(c.precio_m2), '<span class="' + cls(c.cambio_yoy) + '">+' + n(c.cambio_yoy, 1) + ' %</span>', n(c.transacciones_miles)]); }).join('');
+  };
+
   /* ================= Arranque ================= */
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
+  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], trabajadores: ['muestra'], inmigracion: ['muestra', 'espana'], vivienda: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
     if (page === 'pensiones') pensiones(d[0]); else if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
     else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
+    else if (page === 'trabajadores') window.trabajadoresPage(d[0]); else if (page === 'inmigracion') window.inmigracionPage(d[0], d[1]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();

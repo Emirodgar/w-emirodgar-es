@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trabajadores | Brújula</title>
+<meta name="description" content="Evolución de personas cotizantes en España por régimen: asalariados, autónomos, empleadas de hogar y agrarios. Datos de muestra para definir el diseño.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/trabajadores/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="trabajadores">
+<script src="/brujula/assets/shell.js?v=6"></script>
+<header class="top"><h1><em>Trabajadores</em> · Cotizantes por régimen</h1><span class="meta" id="fecha"></span></header>
+<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid one"><section class="card"><h2><span>Evolución de <em>cotizantes</em> por régimen (miles)</span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evoCotizantes" role="img" aria-label="Cotizantes por régimen a lo largo del tiempo"></canvas></div></div></section></div>
+<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
+<div class="grid"><section class="card"><h2><span>Desglose por <em>régimen</em> (último año)</span></h2><div class="body"><table class="t"><thead><tr><th>Régimen</th><th>Cotizantes (miles)</th><th>% del total</th><th>Cambio YoY</th></tr></thead><tbody id="regimenes"></tbody></table></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Cotizantes por <em>sector</em></span></h2><div class="body"><div class="chart" style="height:350px"><canvas id="porSector" role="img" aria-label="Distribución de cotizantes por sector económico"></canvas></div></div></section></div>
+<p class="note" style="margin-top:12px">Fuente: Tesorería General de la Seguridad Social. Datos de muestra para visualizar el diseño.</p>
+<script src="/brujula/assets/maquetas.js?v=9"></script>
+<script>
+if (document.body.dataset.page === 'trabajadores') {
+  fetch('/brujula/data/maquetas/muestra.json')
+    .then(r => r.json())
+    .then(d => window.trabajadoresPage && window.trabajadoresPage(d.trabajadores || {}))
+    .catch(e => document.getElementById('err').textContent = e.message);
+}
+</script>
+</body>
+</html>

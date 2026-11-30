@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivienda | Brújula</title>
+<meta name="description" content="Mercado de vivienda en España: precios, transacciones, hipotecas y ocupación turística por comunidad autónoma. Datos de muestra para definir el diseño.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/vivienda/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+</head>
+<body data-page="vivienda">
+<script src="/brujula/assets/shell.js?v=6"></script>
+<header class="top"><h1><em>Vivienda</em> · Mercado inmobiliario en España</h1><span class="meta" id="fecha"></span></header>
+<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid one"><section class="card"><h2><span>Evolución del <em>precio medio</em> (€/m²)</span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evoPrecio" role="img" aria-label="Evolución del precio medio de vivienda por año"></canvas></div></div></section></div>
+<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
+<div class="grid one"><section class="card"><h2><span>Precio por <em>comunidad autónoma</em></span></h2><div class="mapwrap"><div id="mapaPrecio" class="mapa" style="height:600px"></div></div></section></div>
+<div class="grid"><section class="card"><h2><span>Hipotecas vs <em>precio medio</em></span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="hipotecas" role="img" aria-label="Hipotecas nuevas y evolución de precios"></canvas></div></div></section><section class="card"><h2><span>Ocupación <em>turística</em> por CCAA</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="ocupacion" role="img" aria-label="Ocupación media en alojamientos turísticos"></canvas></div></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Transacciones por <em>tipo de vivienda</em></span></h2><div class="body"><table class="t"><thead><tr><th>Tipo</th><th>Transacciones (miles)</th><th>% del total</th><th>Precio medio €/m²</th></tr></thead><tbody id="tipos"></tbody></table></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Top 10 CCAA por <em>precio medio</em></span></h2><div class="body"><table class="t"><thead><tr><th>Comunidad</th><th>Precio €/m²</th><th>Cambio YoY</th><th>Transacciones</th></tr></thead><tbody id="ccaaTop"></tbody></table></div></section></div>
+<p class="note" style="margin-top:12px">Fuente: Ministerio de Vivienda, Instituto Nacional de Estadística. Datos de muestra para visualizar el diseño.</p>
+<script src="/brujula/assets/maquetas.js?v=9"></script>
+<script>
+if (document.body.dataset.page === 'vivienda') {
+  fetch('/brujula/data/maquetas/muestra.json')
+    .then(r => r.json())
+    .then(d => {
+      var geo; fetch('/brujula/data/maquetas/espana.geojson').then(r => r.json()).then(g => window.viviendaPage(d.vivienda, g)).catch(e => console.error('No GeoJSON'));
+    })
+    .catch(e => document.getElementById('err').textContent = e.message);
+}
+</script>
+</body>
+</html>
