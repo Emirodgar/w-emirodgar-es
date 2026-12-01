@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMI | Brújula</title>
+<meta name="description" content="Salario Mínimo Interprofesional en España: evolución histórica, comparativa internacional y poder adquisitivo. Datos de muestra para definir el diseño.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/smi/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="smi">
+<script src="/brujula/assets/shell.js?v=9"></script>
+<header class="top"><h1><em>SMI</em> · Salario Mínimo Interprofesional</h1><span class="meta" id="fecha"></span></header>
+<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid one"><section class="card"><h2><span>Evolución del <em>SMI</em> mensual (€)</span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evolucionSMI" role="img" aria-label="Evolución del Salario Mínimo Interprofesional desde 2004"></canvas></div></div></section></div>
+<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
+<div class="grid"><section class="card"><h2><span>SMI vs <em>salario medio</em> nacional</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="smiVsMedia" role="img" aria-label="Comparación entre SMI y salario medio nacional"></canvas></div></div></section><section class="card"><h2><span>SMI como <em>% del salario</em> medio</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="pctSalario" role="img" aria-label="Porcentaje del SMI respecto al salario medio"></canvas></div></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Comparativa internacional <em>SMI</em> (€/mes)</span></h2><div class="body"><table class="t"><thead><tr><th>País</th><th>SMI €/mes</th><th>% del salario medio</th><th>Poder adquisitivo relativo</th></tr></thead><tbody id="comparativaInt"></tbody></table></div></section></div>
+<div class="grid"><section class="card"><h2><span>Histórico SMI en España</span></h2><div class="body"><table class="t"><thead><tr><th>Año</th><th>SMI mensual €</th><th>SMI anual €</th><th>Cambio YoY</th><th>Inflación</th></tr></thead><tbody id="historico"></tbody></table></div></section><section class="card"><h2><span>Poder adquisitivo: <em>horas de SMI</em> para comprar</span></h2><div class="body"><table class="t"><thead><tr><th>Producto/Servicio</th><th>Horas SMI (2026)</th><th>Cambio vs 2020</th></tr></thead><tbody id="poderAdquisitivo"></tbody></table></div></section></div>
+<p class="note" style="margin-top:12px">Fuente: Ministerio de Inclusión, Seguridad Social, Economía e Inamovilidad. Datos de muestra para visualizar el diseño.</p>
+<script src="/brujula/assets/maquetas.js?v=12"></script>
+<script>
+if (document.body.dataset.page === 'smi') {
+  fetch('/brujula/data/maquetas/muestra.json')
+    .then(r => r.json())
+    .then(d => window.smiPage && window.smiPage(d.smi || {}))
+    .catch(e => document.getElementById('err').textContent = e.message);
+}
+</script>
+</body>
+</html>
