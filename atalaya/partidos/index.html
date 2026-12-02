@@ -82,15 +82,52 @@ var fmt=function(n){return n==null?'—':Number(n).toLocaleString('es-ES')};
 function fecha(f){if(!f)return '';var m=String(f).match(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/);if(!m)return String(f);return (m[3]?+m[3]+' ':'')+M[+m[2]-1]+' '+m[1]}
 function dom(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}}
 function srcs(list){var l=(list||[]).filter(Boolean);return l.length?'<div class="src">Fuente: '+l.map(function(u){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(dom(u))+'</a>'}).join(' · ')+'</div>':'<div class="src">Sin fuente enlazada.</div>'}
-var F,LEM,PCOL={},R26,R23,cur;
+var F,LEM,PCOL={},R26,R23,PV,cur;
+/* Perfil del votante (CIS, voto+simpatía): agrupa las categorías del CIS en tramos legibles */
+var PGRUPOS=[
+  ['sexo','Sexo',[['Hombres',['Hombre']],['Mujeres',['Mujer']]]],
+  ['edad','Edad',[['18 a 34',['De 18 a 24 años','De 25 a 34 años']],['35 a 54',['De 35 a 44 años','De 45 a 54 años']],['55 a 64',['De 55 a 64 años']],['65 y más',['De 65 a 74 años','75 y más años']]]],
+  ['estudios','Estudios',[['Hasta primaria',['Sin estudios','Primaria']],['Secundaria',['Secundaria 1ª etapa','Secundaria 2ª etapa']],['F.P.',['F.P.']],['Superiores',['Superiores']]]],
+  ['habitat','Tamaño del municipio',[['Hasta 10.000 hab.',['Menos o igual a 2.000 habitantes','2.001 a 10.000 habitantes']],['10.001 a 100.000',['10.001 a 50.000 habitantes','50.001 a 100.000 habitantes']],['100.001 a 1 millón',['100.001 a 400.000 habitantes','400.001 a 1.000.000 habitantes']],['Más de 1 millón',['Más de 1.000.000 habitantes']]]],
+  ['clase','Clase social (autoubicación)',[['Alta y media alta',['Clase alta y media alta']],['Media-media',['Clase media-media']],['Media-baja',['Clase media-baja']],['Trabajadora',['Clase trabajadora/obrera/proletariado']],['Baja/pobre',['Clase baja/pobre']]]],
+  ['religiosidad','Religiosidad',[['Católico practicante',['Católico/a practicante']],['Católico no practicante',['Católico/a no practicante']],['Otra religión',['Creyente de otra religión']],['No creyente',['Agnóstico/a','Indiferente, no creyente','Ateo/a']]]],
+  ['ideologia','Ideología (1 izquierda – 10 derecha)',[['1-2',['1 Izquierda','2']],['3-4',['3','4']],['5-6',['5','6']],['7-8',['7','8']],['9-10',['9','10 Derecha']]]]
+];
+function pct1(v){return (Math.round(v*10)/10).toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1})+' %'}
+function perfilCard(id){
+  if(!PV)return '';
+  var e=PV.e,p=e.partidos[id],t=e.total;
+  var cab='<section class="card w"><h3>Perfil del votante (CIS)</h3><div class="cb">';
+  var pie='<div class="src">'+esc(PV.aviso)+' Barómetro del CIS de '+esc(e.mes)+' (estudio '+esc(e.estudio)+'), pregunta voto + simpatía. La marca vertical es la media de quienes mencionan algún partido (n='+fmt(t.n)+'). <a href="'+esc(e.url)+'" target="_blank" rel="noopener">cis.es</a></div></div></section>';
+  if(!p)return cab+'<div class="mut">El CIS no da cruces para este partido en el último barómetro.</div>'+pie;
+  if(p.n<10)return cab+'<div class="mut">Solo '+fmt(p.n)+' entrevistados mencionan este partido: muestra demasiado pequeña para dar un perfil.</div>'+pie;
+  var sum=function(d,ks){return ks.reduce(function(s,k){return s+((d||{})[k]||0)},0)};
+  var h=cab+(p.n<100?'<p class="small" style="color:var(--warn);margin-bottom:8px">Muestra pequeña: '+fmt(p.n)+' entrevistados. Tómalo como orientación.</p>':'<p class="small mut" style="margin-bottom:8px">'+fmt(p.n)+' entrevistados mencionan este partido.</p>');
+  if(p.ideologia_media!=null)h+='<div class="kp" style="margin-bottom:8px"><div class="kpi"><b>'+String(p.ideologia_media.toFixed(1)).replace('.',',')+'</b><span>Ideología media (total '+String(t.ideologia_media.toFixed(1)).replace('.',',')+')</span></div><div class="kpi"><b>'+pct1(sum(p.edad,['De 65 a 74 años','75 y más años']))+'</b><span>Mayores de 65 (total '+pct1(sum(t.edad,['De 65 a 74 años','75 y más años']))+')</span></div><div class="kpi"><b>'+pct1(sum(p.estudios,['Superiores']))+'</b><span>Estudios superiores (total '+pct1(sum(t.estudios,['Superiores']))+')</span></div></div>';
+  h+='<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px">';
+  PGRUPOS.forEach(function(g){
+    if(!p[g[0]])return;
+    h+='<div><h4 class="small mut" style="margin-bottom:4px;font-weight:600">'+esc(g[1])+'</h4>'+g[2].map(function(c){
+      var v=sum(p[g[0]],c[1]),tv=sum(t[g[0]],c[1]);
+      return '<div class="bar" style="grid-template-columns:130px 1fr 52px" title="Total: '+pct1(tv)+'"><span>'+esc(c[0])+'</span><span style="position:relative;display:block"><i style="width:'+Math.min(100,v).toFixed(1)+'%"></i><b aria-hidden="true" style="position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--txt);opacity:.7;left:'+Math.min(100,tv).toFixed(1)+'%"></b></span><em>'+pct1(v)+'</em></div>';
+    }).join('')+'</div>';
+  });
+  var o=p.voto_2023;
+  if(o){
+    var top=Object.keys(o).filter(function(k){return o[k]>=1}).sort(function(x,y){return o[y]-o[x]}).slice(0,6);
+    h+='<div><h4 class="small mut" style="margin-bottom:4px;font-weight:600">De dónde vienen: voto en julio de 2023</h4>'+top.map(function(k){return '<div class="bar" style="grid-template-columns:130px 1fr 52px"><span>'+esc(k)+'</span><i style="width:'+Math.min(100,o[k]).toFixed(1)+'%"></i><em>'+pct1(o[k])+'</em></div>'}).join('')+'</div>';
+  }
+  return h+'</div>'+pie;
+}
 Promise.all([
   fetch('../data/partidos.json').then(function(r){return r.json()}),
   fetch('../data/lemas.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
   fetch('/elecciones-espana/data/2026-11-29/partidos.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
   fetch('../data/resultados-29n.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
-  fetch('/elecciones-espana/data/2023-07-23/resultados.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null})
+  fetch('/elecciones-espana/data/2023-07-23/resultados.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+  fetch('../data/perfil_votantes.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null})
 ]).then(function(a){
-  F=a[0];LEM=a[1];((a[2]&&a[2].partidos)||[]).forEach(function(p){PCOL[p.id]={c:p.color,s:p.siglas,n:p.nombre}});
+  F=a[0];LEM=a[1];PV=a[5]&&a[5].estudios&&a[5].estudios[a[5].ultimo]?{e:a[5].estudios[a[5].ultimo],aviso:a[5].aviso}:null;((a[2]&&a[2].partidos)||[]).forEach(function(p){PCOL[p.id]={c:p.color,s:p.siglas,n:p.nombre}});
   R26=(a[3]&&a[3].congreso)||{};R23=(a[4]&&a[4].escanos)||{};
   $('aviso').innerHTML='<b>Cómo leerlo.</b> '+esc(F.nota)+' Las cifras de afiliados son declaradas por los partidos, no auditadas. Los resultados del 29N son provisionales hasta la proclamación oficial. Actualizado el '+esc(F.actualizado)+'.';
   $('sel').innerHTML=F.partidos.map(function(p){var m=lm(p.id);return '<button class="pb" type="button" data-id="'+p.id+'" aria-pressed="false" style="--c:'+esc(col(p.id))+'">'+logo(m,p.id)+'<span>'+esc(sig(p.id))+'</span></button>'}).join('');
@@ -145,6 +182,7 @@ function show(id,push){
   // bastiones
   var bs=p.bastiones||{},yrs=Object.keys(bs).sort().reverse();
   h+='<section class="card"><h3>Bastiones (provincias con más % de voto)</h3><div class="cb">'+(yrs.length?'<div class="two">'+yrs.map(function(y){var mxp=Math.max.apply(null,bs[y].map(function(x){return x.pct}));return '<div><h4>'+esc(fecha(y))+(y==='2026-11-29'?' (prov.)':'')+'</h4>'+bs[y].map(function(x){return '<div class="bar" style="grid-template-columns:84px 1fr 46px"><span>'+esc(x.prov)+'</span><i style="width:'+(x.pct/mxp*100).toFixed(1)+'%"></i><em>'+String(x.pct).replace('.',',')+'%</em></div>'}).join('')+'</div>'}).join('')+'</div>':'<div class="mut">Sin datos provinciales para este partido.</div>')+'<div class="src">Cálculo propio con resultados municipales de 2023 (Interior) y provinciales provisionales del 29N (The Objective), archivados en Atalaya. Solo provincias donde concurrió. Ceuta y Melilla cuentan como provincias.</div></div></section>';
+  h+=perfilCard(id);
   // lemas
   var lz=(LEM&&LEM.lemas||[]).filter(function(x){return x.partido===id}).sort(function(a,b){return a.eleccion<b.eleccion?1:-1});
   h+='<section class="card"><h3>Lemas de campaña</h3><div class="cb"><div class="lemas">'+(lz.length?lz.map(function(x){return '<div class="lm"><time>'+esc(x.eleccion.slice(0,7))+'</time><div><q>'+esc(x.lema)+'</q><a href="'+esc(x.fuente)+'" target="_blank" rel="noopener">fuente</a>'+(x.confianza==='media'?'<span class="tag">confianza media</span>':'')+'</div></div>'}).join(''):'<div class="mut">Sin lemas verificados.</div>')+'</div></div></section>';
