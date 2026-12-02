@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T22:46:03+00:00",
+ "actualizado": "2026-12-02T07:05:55+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -89,9 +89,9 @@
    "primero": "2026-11-16",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 15,
+    "dias": 17,
     "mensajes": 17,
-    "por_dia": 1.1,
+    "por_dia": 1.0,
     "vistas_total": 43003,
     "vistas_mediana": 1761,
     "vistas_por_seguidor": null,
@@ -213,22 +213,22 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 38,
+   "mensajes_archivados": 47,
    "primero": "2026-11-26",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "ventana": {
-    "dias": 5,
-    "mensajes": 38,
-    "por_dia": 7.6,
-    "vistas_total": 90630,
-    "vistas_mediana": 502,
+    "dias": 7,
+    "mensajes": 47,
+    "por_dia": 6.7,
+    "vistas_total": 179432,
+    "vistas_mediana": 1026,
     "vistas_por_seguidor": null,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 38
+     "vídeo": 47
     },
     "reenviados": 0,
     "serie": [
@@ -247,51 +247,55 @@
      {
       "f": "2026-11-30",
       "n": 10
+     },
+     {
+      "f": "2026-12-01",
+      "n": 9
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-11-30T19:51:21+00:00",
-     "t": "Frente a sus inviernos, nosotros y nosotras ya estamos sembrando primaveras",
-     "u": "https://www.youtube.com/watch?v=oYby9iIiEas",
-     "v": 2263,
+     "f": "2026-12-01T20:11:56+00:00",
+     "t": "Entrevista | ARNALDO OTEGI en 'Boulevard' de Radio Euskadi",
+     "u": "https://www.youtube.com/watch?v=PR-fyyQK-RI",
+     "v": 2838,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T19:37:08+00:00",
-     "t": "Somos la primera fuerza en Hego Euskal Herria, con 514.000 votos",
-     "u": "https://www.youtube.com/watch?v=lgRLJv-EiP0",
-     "v": 1313,
+     "f": "2026-12-01T11:04:46+00:00",
+     "t": "Este país va a saber superar esta fase política",
+     "u": "https://www.youtube.com/watch?v=fl7K_9_B1uE",
+     "v": 4964,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T19:21:17+00:00",
-     "t": "Toca construir un bloque con un programa común frente a las políticas reaccionarias",
-     "u": "https://www.youtube.com/watch?v=oUSxdTXzr2w",
-     "v": 3613,
+     "f": "2026-12-01T10:49:33+00:00",
+     "t": "Es motivo de orgullo que Euskal Herria vote diferente y se mueva en otros parámetros políticos",
+     "u": "https://www.youtube.com/watch?v=t36DHfi8ERw",
+     "v": 7971,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T19:09:33+00:00",
-     "t": "En Hego Euskal Herria, el bloque reaccionario es una minoría insignificante",
-     "u": "https://www.youtube.com/watch?v=x0b3U_RKDa0",
-     "v": 1129,
+     "f": "2026-12-01T10:47:19+00:00",
+     "t": "Euskal Herria se opone a que una absoluta minoría insignificante dicte el destino de nuestro país",
+     "u": "https://www.youtube.com/watch?v=3Lt_fsWuiK8",
+     "v": 10158,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T18:45:39+00:00",
-     "t": "Neguaren aurrean, euskal udaberria loratzea da gure lana",
-     "u": "https://www.youtube.com/watch?v=I62ii_UW1m4",
-     "v": 72,
+     "f": "2026-12-01T10:45:25+00:00",
+     "t": "Frente a los recortes de los reaccionarios, movilización plurinacional y de izquierdas",
+     "u": "https://www.youtube.com/watch?v=-FGNho4jmxA",
+     "v": 3934,
      "fmt": [
       "vídeo"
      ]
@@ -311,9 +315,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 5,
+    "dias": 7,
     "mensajes": 18,
-    "por_dia": 3.6,
+    "por_dia": 2.6,
     "vistas_total": 5115,
     "vistas_mediana": 144,
     "vistas_por_seguidor": null,
@@ -407,9 +411,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 5,
+    "dias": 7,
     "mensajes": 16,
-    "por_dia": 3.2,
+    "por_dia": 2.3,
     "vistas_total": 23501,
     "vistas_mediana": 1530,
     "vistas_por_seguidor": null,
@@ -499,7 +503,7 @@
    "primero": "2025-04-06",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 18,
+    "dias": 20,
     "mensajes": 4,
     "por_dia": 0.2,
     "vistas_total": 939,
@@ -660,7 +664,7 @@
    "primero": "2026-09-10",
    "ultimo": "2026-11-03",
    "ventana": {
-    "dias": 28,
+    "dias": 30,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 4018,
@@ -734,7 +738,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18903,
+   "seguidores": 18919,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -747,15 +751,19 @@
     {
      "f": "2026-11-30",
      "n": 18903
+    },
+    {
+     "f": "2026-12-02",
+     "n": 18919
     }
    ],
-   "mensajes_archivados": 202,
+   "mensajes_archivados": 203,
    "primero": "2026-08-16",
-   "ultimo": "2026-11-29",
+   "ultimo": "2026-12-01",
    "ventana": {
-    "dias": 28,
-    "mensajes": 71,
-    "por_dia": 2.5,
+    "dias": 30,
+    "mensajes": 72,
+    "por_dia": 2.4,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -765,14 +773,14 @@
      "economía": 5,
      "empleo": 4,
      "corrupción y justicia": 2,
+     "sanidad": 2,
      "inmigración": 1,
-     "sanidad": 1,
      "seguridad": 1
     },
-    "con_tema": 15,
+    "con_tema": 16,
     "formatos": {
      "vídeo": 34,
-     "imagen": 29,
+     "imagen": 30,
      "enlace": 8
     },
     "reenviados": 0,
@@ -868,10 +876,23 @@
      {
       "f": "2026-11-29",
       "n": 2
+     },
+     {
+      "f": "2026-12-01",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-01T08:45:48.078Z",
+     "t": "Reafirmamos el compromiso internacional de acabar con el sida como amenaza para la salud pública de aquí a 2030. Defendemos una sanidad pública que acerque la prevención, las pruebas y los tratamientos a las personas. ✍️",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3luasm6sc27",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-11-29T09:45:02.835Z",
      "t": "🌹 Pedro Sánchez: “El mayor de los poderes de la democracia es el voto” Más información: www.psoe.es/actualidad/n...",
@@ -907,15 +928,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-26T23:01:21.563Z",
-     "t": "Al Perro no le engañas, Abascal. #LaPeterLoPeta ❤️",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3arq2pvf22y",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -926,7 +938,7 @@
    "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
    "nombre": "Podemos",
    "origen": "hallado_por_nombre",
-   "seguidores": 23835,
+   "seguidores": 23837,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -939,6 +951,10 @@
     {
      "f": "2026-11-30",
      "n": 23835
+    },
+    {
+     "f": "2026-12-02",
+     "n": 23837
     }
    ],
    "mensajes_archivados": 195,
@@ -946,8 +962,8 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 111,
-    "por_dia": 3.7,
+    "mensajes": 109,
+    "por_dia": 3.6,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -956,22 +972,18 @@
      "vivienda": 8,
      "economía": 7,
      "seguridad": 5,
-     "educación": 3,
      "inmigración": 3,
+     "educación": 2,
      "sanidad": 1
     },
-    "con_tema": 29,
+    "con_tema": 28,
     "formatos": {
      "vídeo": 59,
-     "imagen": 30,
-     "enlace": 22
+     "imagen": 29,
+     "enlace": 21
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-01",
-      "n": 2
-     },
      {
       "f": "2026-11-02",
       "n": 3
@@ -1141,7 +1153,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15086,
+   "seguidores": 15093,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1154,14 +1166,18 @@
     {
      "f": "2026-11-30",
      "n": 15086
+    },
+    {
+     "f": "2026-12-02",
+     "n": 15093
     }
    ],
-   "mensajes_archivados": 82,
+   "mensajes_archivados": 83,
    "primero": "2026-09-22",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "ventana": {
-    "dias": 28,
-    "mensajes": 22,
+    "dias": 30,
+    "mensajes": 23,
     "por_dia": 0.8,
     "vistas_total": 0,
     "vistas_mediana": null,
@@ -1176,8 +1192,8 @@
     "formatos": {
      "vídeo": 7,
      "imagen": 6,
-     "texto": 5,
-     "enlace": 4
+     "enlace": 5,
+     "texto": 5
     },
     "reenviados": 0,
     "serie": [
@@ -1244,10 +1260,23 @@
      {
       "f": "2026-11-30",
       "n": 1
+     },
+     {
+      "f": "2026-12-01",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-01T16:31:36.232Z",
+     "t": "Todo nuestro apoyo a Samantha Hudson. Frente al odio y la censura de la derecha, ahora más que nunca vamos a estar unidas. No vamos a permitir que nos hagan retroceder en los derechos y libertades que tanto nos ha costad",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n3mobpzw4s22",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-11-30T15:29:07.839Z",
      "t": "Ahora, más que nunca, nos necesitamos unidas ✊🏼✊🏽✊🏿 Súmate en: movimientosumar.es/hazte-miembro/",
@@ -1283,15 +1312,6 @@
      "fmt": [
       "enlace"
      ]
-    },
-    {
-     "f": "2026-11-23T22:16:40.676Z",
-     "t": "Vox dice que subir el salario mínimo destruye empleo. El dato: entre 2018 y 2026 el SMI ha subido un 75 % y hay 3.324.600 personas ocupadas más (INE). Subir salarios funciona. #DebateA8RTVE",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n2z5tfngp22w",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1302,7 +1322,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 6754,
+   "seguidores": 6781,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1315,15 +1335,19 @@
     {
      "f": "2026-11-30",
      "n": 6754
+    },
+    {
+     "f": "2026-12-02",
+     "n": 6781
     }
    ],
    "mensajes_archivados": 168,
    "primero": "2026-11-08",
    "ultimo": "2026-11-29",
    "ventana": {
-    "dias": 23,
+    "dias": 25,
     "mensajes": 168,
-    "por_dia": 7.3,
+    "por_dia": 6.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1488,7 +1512,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6560,
+   "seguidores": 6626,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1501,15 +1525,19 @@
     {
      "f": "2026-11-30",
      "n": 6560
+    },
+    {
+     "f": "2026-12-02",
+     "n": 6626
     }
    ],
-   "mensajes_archivados": 143,
+   "mensajes_archivados": 148,
    "primero": "2026-11-17",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "ventana": {
-    "dias": 14,
-    "mensajes": 143,
-    "por_dia": 10.2,
+    "dias": 16,
+    "mensajes": 148,
+    "por_dia": 9.2,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1521,9 +1549,9 @@
     },
     "con_tema": 23,
     "formatos": {
-     "vídeo": 117,
+     "vídeo": 121,
      "imagen": 15,
-     "texto": 8,
+     "texto": 9,
      "enlace": 3
     },
     "reenviados": 0,
@@ -1583,53 +1611,57 @@
      {
       "f": "2026-11-30",
       "n": 11
+     },
+     {
+      "f": "2026-12-01",
+      "n": 5
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-11-30T19:47:41.654133876Z",
-     "t": "Este pueblo tiene inteligencia política, fuerza movilizadora, paciencia estratégica y capacidad de organización para conquistar nuevos derechos y defender a las mayorías sociales. Que nadie tenga dudas. Frente a sus invi",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kirhhu362y",
+     "f": "2026-12-01T11:10:20.015927044Z",
+     "t": "Somos la primera fuerza de Hego Euskal Herria y hemos conseguido unos resultados históricos, pero no vamos a pecar de soberbia. Tranquilidad, honestidad y humildad con los pies en el suelo. Este país va a saber superar e",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3m4dbe4vx2f",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T19:33:18.094309018Z",
-     "t": "@ArnaldoOtegi: «Somos la primera fuerza en Hego Euskal Herria, con 514.000 votos. Nuestra gratitud a quienes, sin compartir al 100 % nuestro proyecto, han confiado en EH Bildu para defender derechos y hacer frente al fas",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3khxpwkkg25",
+     "f": "2026-12-01T10:26:58.929820893Z",
+     "t": "Hay que habilitar un bloque plurinacional de izquierdas en el que la gente se vea reflejada. Un faro con un programa alternativo a los recortes de las derechas reaccionarias. Con unidad, sentido común y responsabilidad, ",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3lzvqrmnq2d",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T19:19:23.553678951Z",
-     "t": "@ArnaldoOtegi propone una primera iniciativa: convocar el próximo 10 de enero en Gernika a todos los partidos soberanistas y fuerzas políticas a la izquierda del PSOE, sin exclusiones, para construir un bloque con un pro",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kh6tzzac2r",
+     "f": "2026-12-01T10:21:52.643Z",
+     "t": "En Euskal Herria se ha construido un muro popular de medio millón de votantes que se opone a que una absoluta minoría insignificante dicte el destino de nuestro país. Tenemos inteligencia, energía y capacidad movilizador",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3lzmm4qsk2s",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T19:05:39.243551431Z",
-     "t": "Un gobierno reaccionario no amenaza a unas siglas: amenaza los derechos de las clases populares. En Hego Euskal Herria, el bloque reaccionario solo suma 4 de los 23 diputados. ¿Con qué legitimidad democrática pretenden d",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kggd46pb2r",
+     "f": "2026-12-01T09:26:14.534770564Z",
+     "t": "514.000 personas han encontrado en EH Bildu un instrumento útil para hacer frente al bloque autoritario y pintar nuestro país de otro color. Euskal Herria se mueve en otros parámetros. Es motivo de orgullo. @aotegi.bsky.",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3lwj57dby2y",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-11-30T18:43:46.871349168Z",
-     "t": "Kezka badago, baina bidea ere bai. Elkarrekin egingo dugu, indarrez, konfiantzaz eta irribarrea galdu gabe. Beraien neguaren aurrean, euskal udaberria loratzea da gure lana: itxaropena ereitea eta etorkizun berri bat era",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3kf76dntp2k",
+     "f": "2026-12-01T08:21:15.684Z",
+     "t": "514.000 boto, 7 diputatu eta 6 senatari. Kongresuan eta Senatuan ordezkatuko gaituzten diputatu eta senatariekin, lehen proposamena plazaratu dugu hauteskundeen biharamunean. Bilkura batera deitu ditugu indar subiranista",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3lsuwga3c2q",
      "v": null,
      "fmt": [
-      "vídeo"
+      "texto"
      ]
     }
    ]
@@ -1641,7 +1673,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4033,
+   "seguidores": 4041,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1654,15 +1686,19 @@
     {
      "f": "2026-11-30",
      "n": 4033
+    },
+    {
+     "f": "2026-12-02",
+     "n": 4041
     }
    ],
-   "mensajes_archivados": 211,
+   "mensajes_archivados": 213,
    "primero": "2026-11-16",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-01",
    "ventana": {
-    "dias": 15,
-    "mensajes": 211,
-    "por_dia": 14.1,
+    "dias": 17,
+    "mensajes": 213,
+    "por_dia": 12.5,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1675,8 +1711,8 @@
     },
     "con_tema": 16,
     "formatos": {
-     "imagen": 93,
-     "enlace": 62,
+     "imagen": 94,
+     "enlace": 63,
      "vídeo": 56
     },
     "reenviados": 0,
@@ -1740,10 +1776,32 @@
      {
       "f": "2026-11-30",
       "n": 6
+     },
+     {
+      "f": "2026-12-01",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-01T16:52:23.158753206Z",
+     "t": "Galiza ten unha realidade política e electoral propia. Aquí non existe VOX. E a mocidade galega vota BNG. 🔗 https://f.mtr.cool/1xtjeetqb8",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3mpgvgbu52h",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-01T12:45:22.864Z",
+     "t": "▶️ Apoio unánime á moción do BNG para reactivar a mesa da transición xusta da Pontes e garantir retorno no territorio ▶️ Golpe empraza o PP a manter as demandas porque, advirte, “pode cambiar o goberno do Estado pero non",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3mbn7hmw222",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-11-30T18:38:04.417625764Z",
      "t": "▶️ Comunicación da Executiva Nacional á militancia do BNG sobre os resultados das eleccións Xerais",
@@ -1770,24 +1828,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-11-30T15:34:42.878Z",
-     "t": "▶️ Ana Pontón destaca que o 29N sitúa o BNG como a referencia da cidadanía que quere unha Galiza máis próspera e igualitaria ▶️ “Somos a alternativa e un contrapeso ás dereitas que pretenden recortes e involución co apoi",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3k2n3dvlk2i",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-11-30T13:02:27.629Z",
-     "t": "O BNG subiu de 153.000 votos de 2023 a 287.000 onte e pasamos de 1 a 3 escanos. Un magnífico resultado que é mostra do noso traballo na defensa de Galiza e das maiorías sociais. O BNG é a esperanza que impulsa o cambio p",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3js4tccw227",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1810,6 +1850,10 @@
     },
     {
      "f": "2026-11-30",
+     "n": 206
+    },
+    {
+     "f": "2026-12-02",
      "n": 206
     }
    ],
@@ -1884,7 +1928,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4148,
+   "seguidores": 4160,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1897,6 +1941,10 @@
     {
      "f": "2026-11-30",
      "n": 4148
+    },
+    {
+     "f": "2026-12-02",
+     "n": 4160
     }
    ],
    "mensajes_archivados": 3,
@@ -1952,7 +2000,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47830,
+   "seguidores": 47835,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1965,6 +2013,10 @@
     {
      "f": "2026-11-30",
      "n": 47830
+    },
+    {
+     "f": "2026-12-02",
+     "n": 47835
     }
    ],
    "mensajes_archivados": 126,
@@ -2038,7 +2090,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38929,
+   "seguidores": 38931,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2051,6 +2103,10 @@
     {
      "f": "2026-11-30",
      "n": 38929
+    },
+    {
+     "f": "2026-12-02",
+     "n": 38931
     }
    ],
    "mensajes_archivados": 40,
