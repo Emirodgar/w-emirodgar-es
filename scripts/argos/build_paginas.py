@@ -3,7 +3,7 @@
 import os
 
 ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'argos')
-V = '2'
+V = '5'
 
 HEAD = '''<!DOCTYPE html>
 <html lang="es">
@@ -146,6 +146,26 @@ page('movilidad', 'movilidad', 'Movilidad y trenes', 'Movilidad: trenes y tráfi
          card('Mayores', 'retenciones', '<div class="body scroll" style="max-height:320px"><table class="t" id="ret"></table></div>')) +
      G1(card('Trenes en', 'circulación', '<div class="scroll"><table class="t" id="trenes"></table></div>')),
      'Los trenes se mueven de forma simulada. Renfe publica en datos abiertos las posiciones en tiempo real (GTFS-Realtime) de buena parte de sus servicios, y la DGT publica incidencias y cámaras de tráfico; habría que confirmar cobertura y condiciones de reutilización de cada feed.')
+
+SLIDER = '<div class="slider"><label for="hora">Evolución del perímetro: <b id="horat"></b></label><input type="range" id="hora" min="0" max="4" value="4" step="1"></div>'
+page('seguimiento-incendios', 'seguimiento', 'Seguimiento de incendios', 'Seguimiento de incendios en tiempo real',
+     'Maqueta del seguimiento de incendios con drones: perímetro, evolución, frentes, previsión, poblaciones y medios.',
+     KP + mapa('Seguimiento', 'del incendio').replace('</section>', SLIDER + '</section>', 1) + col(
+         card('Incendio', 'seleccionado', FICHA),
+         card('Cronología', 'del incendio', '<ul class="feed" id="tl" style="max-height:260px"></ul>')) +
+     G2(card('Superficie y', 'contención', ch('c1', 270, 'Superficie y contención por hora')), card('Velocidad de', 'propagación', ch('c2', 270, 'Velocidad de propagación'))) +
+     G2(card('Frentes', 'del incendio', '<div class="body scroll"><table class="t" id="frentes"></table></div>'), card('Poblaciones', 'en riesgo', '<div class="body scroll"><table class="t" id="pobl"></table></div>')) +
+     G1(card('Medios', 'desplegados', '<div class="body scroll"><table class="t" id="medios"></table></div>')),
+     'El perímetro lo dibuja el dron térmico en cada pasada y el modelo de propagación (tipo Rothermel o FARSITE) estima el avance con viento, humedad y combustible. Datos ficticios; los nombres de incendios y poblaciones no corresponden a sucesos reales.')
+
+page('fauna', 'fauna', 'Fauna protegida', 'Seguimiento de fauna amenazada',
+     'Maqueta de seguimiento de lince ibérico, lobo ibérico, oso pardo, quebrantahuesos, águila imperial y urogallo con drones y collares GPS.',
+     KP + mapa('Fauna', 'amenazada') + col(
+         card('Ejemplar', 'seleccionado', FICHA + '<div class="body" style="padding-top:0"><div class="chart" style="height:150px"><canvas id="c3" role="img" aria-label="Actividad en las últimas 24 horas"></canvas></div></div>'),
+         card('Evolución de la', 'población', ch('c1', 250, 'Evolución de la población'))) +
+     G2(card('Amenazas', 'detectadas', ch('c2', 250, 'Amenazas por tipo')), card('Alertas', 'abiertas', '<div class="body scroll" style="max-height:300px"><table class="t" id="tabla"></table></div>')) +
+     '<div class="warnbox"><b>Los drones también molestan.</b> Volar cerca de un nido, una madriguera o un cantadero puede hacer que los animales abandonen la cría. Por eso el panel marca zonas de exclusión de vuelo alrededor de cada refugio activo y el sistema las trataría como zonas restringidas al planificar misiones, con autorización del organismo de conservación.</div>',
+     'Cifras, collares, nidos y amenazas ficticios; la ubicación de refugios reales de especies amenazadas es información sensible y un panel real la restringiría por completo. Las categorías de conservación son orientativas: la referencia es el Catálogo Español de Especies Amenazadas.')
 
 
 def sensor(t, tags, items):

@@ -346,10 +346,109 @@
     chart('c1', { type: 'line', data: { labels: E.flujo.map(x => x.h), datasets: [{ label: 'Personas por minuto (entrada)', data: E.flujo.map(x => x.v), borderColor: COL.acc, backgroundColor: 'rgba(129,140,248,.15)', fill: true, tension: .35, pointRadius: 0 }] }, options: { plugins: noleg } });
   }
 
+  /* ================= Seguimiento de incendios ================= */
+  const RUMBOS = ['norte', 'noreste', 'este', 'sureste', 'sur', 'suroeste', 'oeste', 'noroeste'];
+  function seguimiento(d) {
+    const S = d[0].incendios;
+    const m = mapa('mapa', { c: [40, -4], z: 6 });
+    const G = {}; ['per', 'prev', 'cal', 'pob', 'dr', 'fr'].forEach(k => G[k] = L.layerGroup());
+    chips('chips', [{ t: 'Perímetros', color: COL.orange, g: G.per }, { t: 'Previsión', color: '#ffffff', g: G.prev }, { t: 'Puntos calientes', color: '#fde047', g: G.cal }, { t: 'Frentes', color: COL.bad, g: G.fr },
+      { t: 'Poblaciones', color: COL.blue, g: G.pob }, { t: 'Drones', color: COL.acc, g: G.dr }], m);
+    const EP = { Evacuada: COL.bad, Confinamiento: COL.amber, 'En vigilancia': COL.blue, 'Sin riesgo': COL.ok };
+    let I = S[0];
+    function pinta(idx) {
+      const p = I.perimetros, u = p[idx];
+      Object.keys(G).forEach(k => G[k].clearLayers());
+      p.slice(0, idx + 1).forEach((q, i) => tip(L.polygon(q.pts, { color: mezcla('#fb923c', '#ef4444', i / 4), weight: i === idx ? 2.5 : 1, fillColor: mezcla('#fb923c', '#ef4444', i / 4), fillOpacity: .08 + i * .05 }), 'T+' + q.h + ' h · ' + n(q.ha, 1) + ' ha · perímetro ' + n(q.km, 1) + ' km').addTo(G.per));
+      icono(I.lat, I.lon, '#fde047', 'ci', '<b>Punto de inicio</b><br>' + esc(I.causa)).addTo(G.per);
+      tip(L.polygon(I.prevision.pts, { color: '#fff', weight: 1.5, dashArray: '6 5', fill: false }), 'Previsión a +6 h: ' + n(I.prevision.ha) + ' ha (modelo de propagación)').addTo(G.prev);
+      I.calientes.forEach(h => dot(h.lat, h.lon, h.k > 700 ? '#fde047' : COL.orange, 3, h.k + ' K · ' + esc(h.fuente), { fillOpacity: .9, weight: 0 }).addTo(G.cal));
+      I.frentes.forEach(f => icono(f.lat, f.lon, f.estado === 'Activo' ? COL.bad : COL.ok, 'di', '<b>' + esc(f.n) + '</b><br>Velocidad ' + f.ros + ' m/min · llama ' + f.llama + ' m<br>' + f.estado, f.estado === 'Activo').addTo(G.fr));
+      I.poblaciones.forEach(q => icono(q.lat, q.lon, EP[q.estado], 'sq', '<b>' + esc(q.n) + '</b><br>' + n(q.hab) + ' hab. · ' + q.km + ' km<br>' + q.estado + (q.llegada_h !== null ? '<br>Llegada estimada en ' + q.llegada_h + ' h' : '')).addTo(G.pob));
+      I.drones.forEach(q => icono(q.lat, q.lon, COL.acc, 'tr', '<b>' + q.id + '</b> · ' + esc(q.tarea) + '<br>Batería ' + q.bateria + ' %').addTo(G.dr));
+      $('#horat').textContent = 'T+' + u.h + ' h · ' + n(u.ha, 1) + ' ha';
+      return u;
+    }
+    function selecciona(id) {
+      I = S.find(x => x.id === id);
+      const sl = $('#hora'); sl.max = I.perimetros.length - 1; sl.value = sl.max;
+      const u = pinta(+sl.value), ac = I.estado === 'Activo';
+      m.fitBounds(L.polygon(I.prevision.pts).getBounds().pad(.6));
+      const medios = sum(I.medios.slice(0, 5), x => x[1]), amen = sum(I.poblaciones.filter(q => q.estado === 'Evacuada' || q.estado === 'Confinamiento'), q => q.hab);
+      kpis([{ e: 'Superficie quemada', v: n(u.ha, 1) + ' ha', n: 'previsión +6 h: ' + n(I.prevision.ha) + ' ha' }, { e: 'Perímetro', v: n(u.km, 1) + ' km', n: 'medido con drones' }, { e: 'Propagación máx.', v: n(Math.max.apply(null, I.frentes.map(f => f.ros))) + ' m/min', n: 'frente de cabeza' },
+        { e: 'Contención', v: I.serie[I.serie.length - 1].cont + ' %', n: ac ? 'del perímetro' : 'incendio controlado' }, { e: 'Medios desplegados', v: medios + I.drones.length, n: I.drones.length + ' drones Argos' }, { e: 'Población afectada', v: n(amen), n: 'evacuada o confinada' }]);
+      ficha('<h3>' + esc(I.n) + '</h3><p class="sub">' + I.id + '</p>' + dl([['Estado', pill(I.estado, ac ? 'bad' : 'ok')], ['Nivel de emergencia', I.nivel], ['Causa probable', esc(I.causa)], ['Duración', I.dur_h + ' h'],
+        ['Viento', 'del ' + RUMBOS[Math.round(I.viento_de / 45) % 8] + ' · ' + I.viento_kmh + ' km/h'], ['Humedad / temperatura', I.humedad + ' % · ' + I.temp + ' °C']]));
+      chartBase();
+      const lb = I.serie.map(x => 'T+' + x.h + ' h').concat(['+6 h (prev.)']);
+      chart('c1', { data: { labels: lb, datasets: [{ type: 'line', label: 'Superficie (ha)', data: I.serie.map(x => x.ha).concat([null]), borderColor: COL.orange, backgroundColor: 'rgba(251,146,60,.18)', fill: true, tension: .3, yAxisID: 'y' },
+        { type: 'line', label: 'Previsión', data: I.serie.map((x, i) => i === I.serie.length - 1 ? x.ha : null).concat([I.prevision.ha]), borderColor: '#fff', borderDash: [5, 4], pointRadius: 3, yAxisID: 'y' },
+        { type: 'bar', label: 'Contención (%)', data: I.serie.map(x => x.cont).concat([null]), backgroundColor: 'rgba(52,211,153,.4)', yAxisID: 'y1' }] },
+        options: { plugins: leg, scales: { y: { position: 'left', title: { display: true, text: 'ha' } }, y1: { position: 'right', min: 0, max: 100, grid: { drawOnChartArea: false }, title: { display: true, text: '% contención' } } } } });
+      chart('c2', { type: 'bar', data: { labels: I.serie.map(x => 'T+' + x.h + ' h'), datasets: [{ label: 'Velocidad de propagación (m/min)', data: I.serie.map(x => x.ros), backgroundColor: COL.bad }] }, options: { plugins: noleg } });
+      tabla('frentes', [['Frente', x => esc(x.n)], ['Velocidad', x => x.ros + ' m/min'], ['Llama', x => x.llama + ' m'], ['Estado', x => pill(x.estado, x.estado === 'Activo' ? 'bad' : x.estado === 'Controlado' ? 'ok' : 'warn')]], I.frentes);
+      tabla('pobl', [['Población', x => esc(x.n)], ['Habitantes', x => n(x.hab)], ['Distancia', x => x.km + ' km'], ['Llegada', x => x.llegada_h !== null ? 'en ' + x.llegada_h + ' h' : '–'], ['Estado', x => pill(x.estado, x.estado === 'Evacuada' ? 'bad' : x.estado === 'Confinamiento' ? 'warn' : x.estado === 'Sin riesgo' ? 'ok' : '')]], I.poblaciones);
+      tabla('medios', [['Medio', x => esc(x[0])], ['Desplegados', x => x[1]]], I.medios);
+      $('#tl').innerHTML = I.eventos.map(e => '<li><span class="hora" style="width:auto">' + esc(e[0]) + '</span><span>' + esc(e[1]) + '</span><i class="pt"></i></li>').join('');
+    }
+    $('#hora').oninput = e => pinta(+e.target.value);
+    tabs('capas', S.map(x => [x.id, x.n.split(' (')[0]]), selecciona);
+  }
+
+  /* ================= Fauna protegida ================= */
+  function fauna(d) {
+    const F = d[0], E = {}; F.especies.forEach(e => E[e.id] = e);
+    const m = mapa('mapa', { c: [40.6, -4.6], z: 5.75 });
+    const G = {}; ['zo', 'av', 'co', 're', 'am'].forEach(k => G[k] = L.layerGroup());
+    let sp = 'todas';
+    chips('chips', [{ t: 'Territorio', color: '#8e9ab3', g: G.zo }, { t: 'Avistamientos', color: COL.acc, g: G.av }, { t: 'Collares GPS', color: COL.ok, g: G.co }, { t: 'Nidos y madrigueras (exclusión de vuelo)', color: COL.amber, g: G.re }, { t: 'Amenazas', color: COL.bad, g: G.am }], m);
+    const nocturna = s => s === 'lince' || s === 'lobo' || s === 'oso';
+    function act24(i) { let h = 0; for (const c of i.id) h = (h * 31 + c.charCodeAt(0)) % 997; return Array.from({ length: 24 }, (_, k) => Math.max(2, Math.round(i.actividad * (nocturna(i.sp) ? .55 + .45 * Math.cos((k - 1) / 24 * 2 * Math.PI) : .55 + .45 * Math.cos((k - 13) / 24 * 2 * Math.PI)) + ((h * (k + 3)) % 17) - 8))); }
+    function fi(i) {
+      const e = E[i.sp];
+      ficha('<h3>' + esc(i.id) + ' · ' + esc(e.n) + '</h3><p class="sub">' + esc(i.zona) + '</p>' + dl([['Sexo / edad', (i.sexo === 'M' ? 'Macho' : 'Hembra') + ' · ' + i.edad + ' años'], ['Estado del collar', pill(i.estado, i.estado === 'Normal' ? 'ok' : i.estado.indexOf('Inmóvil') === 0 ? 'bad' : 'warn')],
+        ['Batería del collar', i.bateria + ' %'], ['Recorrido diario', i.km_dia + ' km'], ['Actividad', i.actividad + ' %'], ['Última posición', n(i.lat, 4) + ', ' + n(i.lon, 4)]]));
+      chart('c3', { type: 'line', data: { labels: Array.from({ length: 24 }, (_, k) => k + 'h'), datasets: [{ data: act24(i), borderColor: e.color, backgroundColor: e.color + '33', fill: true, tension: .35, pointRadius: 0 }] }, options: { plugins: noleg, scales: { y: { min: 0, max: 100, title: { display: true, text: 'actividad %' } } } } });
+    }
+    function pinta(s) {
+      sp = s; Object.keys(G).forEach(k => G[k].clearLayers());
+      const f = x => sp === 'todas' || x.sp === sp, ind = F.individuos.filter(f), av = F.avistamientos.filter(f), re = F.refugios.filter(f), am = F.amenazas.filter(f), zo = F.zonas.filter(f), es = F.especies.filter(x => sp === 'todas' || x.id === sp);
+      zo.forEach(z => tip(L.circle([z.lat, z.lon], { radius: z.r_km * 1000, color: E[z.sp].color, weight: 1, fillColor: E[z.sp].color, fillOpacity: .09, dashArray: '4 4' }), '<b>' + esc(E[z.sp].n) + '</b><br>' + esc(z.n)).addTo(G.zo));
+      av.forEach(a => dot(a.lat, a.lon, E[a.sp].color, 4, '<b>' + esc(E[a.sp].n) + '</b> · ' + a.n + ' ejemplar' + (a.n > 1 ? 'es' : '') + '<br>' + esc(a.fuente) + ' · hace ' + a.dia + ' d', { fillOpacity: .85 }).addTo(G.av));
+      ind.forEach(i => {
+        L.polyline(i.track, { color: E[i.sp].color, weight: 1.4, opacity: .7 }).addTo(G.co);
+        icono(i.lat, i.lon, i.estado === 'Normal' ? E[i.sp].color : COL.bad, 'ci', '<b>' + i.id + '</b> · ' + esc(E[i.sp].n) + '<br>' + i.estado, i.estado !== 'Normal').on('click', () => fi(i)).addTo(G.co);
+      });
+      re.forEach(r => {
+        L.circle([r.lat, r.lon], { radius: r.excl_m, color: COL.amber, weight: 1, fillColor: COL.amber, fillOpacity: .25 }).addTo(G.re);
+        icono(r.lat, r.lon, E[r.sp].color, 'di', '<b>' + esc(r.tipo) + ' de ' + esc(E[r.sp].n.toLowerCase()) + '</b><br>' + (r.activo ? 'Activo' : 'Inactivo') + ' · exclusión de vuelo ' + r.excl_m + ' m<br>Seguimiento: ' + esc(r.seguimiento)).addTo(G.re);
+      });
+      am.forEach(a => icono(a.lat, a.lon, COL.bad, 'sq', '<b>' + esc(a.tipo) + '</b> · ' + esc(E[a.sp].n) + '<br>hace ' + a.dia + ' d · ' + a.estado).addTo(G.am));
+      if (sp === 'todas') m.setView([40.6, -4.6], 5.75); else m.fitBounds(L.latLngBounds(zo.map(z => [z.lat, z.lon])).pad(.5));
+      const pob = sum(es, e => e.poblacion), tend = sum(es, e => e.tendencia * e.poblacion) / pob;
+      const alert = ind.filter(i => i.estado !== 'Normal').length;
+      kpis([{ e: sp === 'todas' ? 'Especies seguidas' : 'Estado de conservación', v: sp === 'todas' ? es.length : E[sp].estado, n: sp === 'todas' ? 'amenazadas o protegidas' : E[sp].cientifico }, { e: 'Población estimada', v: n(pob), n: 'individuos · muestra' },
+        { e: 'Tendencia anual', v: (tend > 0 ? '+' : '') + n(tend, 1) + ' %', n: 'media ponderada' }, { e: 'Collares GPS', v: ind.length, n: alert + ' con alerta' }, { e: 'Avistamientos (30 d)', v: av.length, n: av.filter(a => a.fuente === 'Dron térmico').length + ' por dron térmico' },
+        { e: 'Amenazas sin verificar', v: am.filter(a => a.estado === 'Nueva').length, n: 'veneno, lazos, atropellos…' }, { e: 'Nidos y madrigueras activos', v: re.filter(r => r.activo).length, n: 'con exclusión de vuelo' }]);
+      leyenda('<b style="color:#e8ebf3">Especies</b>' + F.especies.map(e => '<br><span style="color:' + e.color + '">●</span> ' + esc(e.n)).join('') + '<br><span style="color:#f5b942">◆</span> Nido o madriguera · <span style="color:#f87171">■</span> Amenaza');
+      chartBase();
+      if (sp === 'todas') chart('c1', { type: 'line', data: { labels: F.especies[0].serie.map(x => x.anio), datasets: F.especies.map(e => ({ label: e.n, data: e.serie.map(x => Math.round(x.n / e.serie[0].n * 100)), borderColor: e.color, backgroundColor: e.color, pointRadius: 0, tension: .3 })) }, options: { plugins: leg, scales: { y: { title: { display: true, text: 'índice (2015 = 100)' } } }, interaction: { mode: 'index', intersect: false } } });
+      else chart('c1', { type: 'line', data: { labels: E[sp].serie.map(x => x.anio), datasets: [{ label: E[sp].n, data: E[sp].serie.map(x => x.n), borderColor: E[sp].color, backgroundColor: E[sp].color + '33', fill: true, tension: .3 }] }, options: { plugins: noleg, scales: { y: { title: { display: true, text: 'individuos' } } } } });
+      const tp = {}; am.forEach(a => tp[a.tipo] = (tp[a.tipo] || 0) + 1);
+      const tk = Object.keys(tp).sort((a, b) => tp[b] - tp[a]);
+      chart('c2', { type: 'bar', data: { labels: tk, datasets: [{ data: tk.map(k => tp[k]), backgroundColor: COL.bad }] }, options: { indexAxis: 'y', plugins: noleg } });
+      const fil = ind.filter(i => i.estado !== 'Normal').map(i => ({ k: 'Collar', e: E[i.sp].n, d: i.id + ' · ' + i.estado, z: i.zona, s: i.estado.indexOf('Inmóvil') === 0 ? 'Crítica' : 'Revisar' }))
+        .concat(am.filter(a => a.estado === 'Nueva').map(a => ({ k: 'Amenaza', e: E[a.sp].n, d: a.tipo, z: n(a.lat, 3) + ', ' + n(a.lon, 3), s: 'Revisar' })));
+      tabla('tabla', [['Origen', x => esc(x.k)], ['Especie', x => esc(x.e)], ['Detalle', x => esc(x.d)], ['Zona / posición', x => esc(x.z)], ['Prioridad', x => pill(x.s, x.s === 'Crítica' ? 'bad' : 'warn')]], fil.sort((a, b) => (a.s === 'Crítica' ? 0 : 1) - (b.s === 'Crítica' ? 0 : 1)));
+      fi(ind.filter(i => i.estado !== 'Normal')[0] || ind[0]);
+    }
+    tabs('capas', [['todas', 'Todas']].concat(F.especies.map(e => [e.id, e.n.split(' ')[0] === 'Águila' ? 'Águila imp.' : e.n.split(' ')[0]])), pinta);
+  }
+
   /* ---------- arranque ---------- */
   const page = document.body.getAttribute('data-page'), U = '/argos/data/';
-  const CARGAS = { centro: ['flota', 'desaparecidos', 'incendios', 'infra', 'vespa'], recursos: ['recursos'], flota: ['flota'], desaparecidos: ['desaparecidos'], agro: ['agro'], vespa: ['vespa'], incendios: ['incendios'], infra: ['infra'], movilidad: ['movilidad'], eventos: ['eventos'] };
-  const FN = { centro, recursos, flota, desaparecidos, agro, vespa, incendios, infra, movilidad, eventos };
+  const CARGAS = { centro: ['flota', 'desaparecidos', 'incendios', 'infra', 'vespa'], recursos: ['recursos'], flota: ['flota'], desaparecidos: ['desaparecidos'], agro: ['agro'], vespa: ['vespa'], incendios: ['incendios'], infra: ['infra'], movilidad: ['movilidad'], eventos: ['eventos'], seguimiento: ['seguimiento_incendios'], fauna: ['fauna'] };
+  const FN = { centro, recursos, flota, desaparecidos, agro, vespa, incendios, infra, movilidad, eventos, seguimiento, fauna };
   if (CARGAS[page]) {
     Promise.all([get('/brujula/data/maquetas/espana.geojson')].concat(CARGAS[page].map(k => get(U + k + '.json')))).then(r => { GEO = r[0]; FN[page](r.slice(1)); })
       .catch(e => { const m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } console.error(e); });

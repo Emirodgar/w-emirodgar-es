@@ -338,4 +338,125 @@ for n, lat, lon, aforo, tipo in [('Estadio Santiago Bernabéu', 40.4531, -3.6883
     ev.append({'n': n, 'lat': lat, 'lon': lon, 'aforo': aforo, 'estimado': est, 'tipo': tipo, 'densidad': round(R.uniform(1.4, 5.6), 1), 'dron': R.choice([0, 1, 2, 3, 4]), 'riesgo': 'Alto' if est > aforo else R.choice(['Bajo', 'Medio'])})
 save('eventos.json', {'eventos': ev, 'flujo': [{'h': '%02d:00' % h, 'v': int(max(0, 1000 * math.exp(-((h - 21) ** 2) / 12) + 300 * math.exp(-((h - 13) ** 2) / 10) + R.gauss(0, 50)))} for h in range(8, 25)]})
 
+# ---------------------------------------------------------------- seguimiento de incendios (ficticio)
+def elipse(lat, lon, a_km, b_km, brg, desp_km, n=40):
+    """Perímetro elíptico que crece a sotavento. brg = rumbo hacia el que avanza el fuego (grados desde el norte)."""
+    r = math.radians(brg)
+    ue, un = math.sin(r), math.cos(r)      # eje mayor
+    ve, vn = math.cos(r), -math.sin(r)     # eje menor
+    pts = []
+    for i in range(n):
+        t = 2 * math.pi * i / n
+        u, v = desp_km + a_km * math.cos(t), b_km * math.sin(t)
+        e, nn = u * ue + v * ve, u * un + v * vn
+        pts.append([round(lat + nn / 111.0, 5), round(lon + e / (111.0 * math.cos(math.radians(lat))), 5)])
+    return pts
+
+
+def desplaza(lat, lon, brg, km):
+    r = math.radians(brg)
+    return round(lat + km * math.cos(r) / 111.0, 5), round(lon + km * math.sin(r) / (111.0 * math.cos(math.radians(lat))), 5)
+
+
+INC = [('Valle del Jerte (Cáceres)', 40.20, -5.90, 85, 14, 'Activo', 245, 28, 'Quema agrícola fuera de control'), ('Las Médulas (León)', 42.45, -6.77, 140, 10, 'Activo', 300, 31, 'Rayo (tormenta seca)'),
+       ('Sierra de Mijas (Málaga)', 36.60, -4.64, 22, 6, 'Activo', 80, 19, 'Causa en investigación'), ('Parque Natural Cazorla (Jaén)', 37.90, -2.95, 54, 9, 'Activo', 210, 24, 'Negligencia (colilla)'),
+       ('Ayora (Valencia)', 39.05, -1.05, 310, 36, 'Controlado', 270, 12, 'Línea eléctrica')]
+DRONES = ['Mapeo de perímetro', 'Puntos calientes', 'Vigilancia nocturna', 'Relé de comunicaciones', 'Evaluación de daños']
+RUM = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO']
+seg = []
+for k, (nom, la, lo, ha, dur, est, viento_de, vel, causa) in enumerate(INC):
+    brg = (viento_de + 180) % 360
+    km2 = ha / 100.0
+    a_f = math.sqrt(km2 / (math.pi * .42))
+    per = []
+    for f in [.12, .28, .5, .75, 1.0]:
+        a = a_f * (f ** .62)
+        b = a * .42
+        area = math.pi * a * b * 100
+        per.append({'h': round(dur * f, 1), 'ha': round(area, 1), 'km': round(2 * math.pi * math.sqrt((a * a + b * b) / 2), 2), 'pts': elipse(la, lo, a, b, brg, a * .55)})
+    ff = (dur + 6) / dur
+    af = a_f * (ff ** .62)
+    prev = {'h': dur + 6, 'ha': round(math.pi * af * af * .42 * 100, 1), 'pts': elipse(la, lo, af, af * .42, brg, af * .55)}
+    cab = desplaza(la, lo, brg, a_f * 1.55)
+    hot = []
+    base = per[-1]['pts']
+    for _ in range(38):
+        p = R.choice(base)
+        hot.append({'lat': round(p[0] + R.uniform(-.0012, .0012), 5), 'lon': round(p[1] + R.uniform(-.0015, .0015), 5), 'k': R.randint(380, 980), 'fuente': R.choice(['Dron térmico', 'Dron térmico', 'Satélite VIIRS', 'Patrulla terrestre'])})
+    pobl = []
+    nombres = [('Aldea de ' + nom.split(' ')[0] + ' Alto', R.uniform(1.2, 3)), ('Urbanización Los Pinos', R.uniform(2.5, 5)), ('Casco urbano', R.uniform(5, 9)), ('Camping y área recreativa', R.uniform(.8, 2))]
+    for nm, dk in nombres[:R.choice([3, 4])]:
+        pa, po = desplaza(la, lo, brg + R.uniform(-30, 30), dk + a_f)
+        ros = R.uniform(8, 40)
+        pobl.append({'n': nm, 'lat': pa, 'lon': po, 'km': round(dk, 1), 'hab': R.choice([40, 120, 380, 900, 2400, 5600]), 'llegada_h': round(dk * 1000 / ros / 60, 1) if est == 'Activo' else None,
+                     'estado': R.choice(['Evacuada', 'Confinamiento', 'En vigilancia', 'En vigilancia']) if est == 'Activo' else 'Sin riesgo'})
+    frentes = [{'n': 'Cabeza (' + RUM[int(((brg + 22.5) % 360) // 45)] + ')', 'lat': cab[0], 'lon': cab[1], 'ros': round(R.uniform(14, 48) if est == 'Activo' else R.uniform(0, 4), 1), 'llama': round(R.uniform(2, 9), 1), 'estado': 'Activo' if est == 'Activo' else 'Controlado'}]
+    for nm, ang in [('Flanco izquierdo', -90), ('Flanco derecho', 90), ('Retaguardia', 180)]:
+        q = desplaza(la, lo, brg + ang, a_f * .5)
+        frentes.append({'n': nm, 'lat': q[0], 'lon': q[1], 'ros': round(R.uniform(2, 14), 1) if est == 'Activo' else 0, 'llama': round(R.uniform(.5, 3), 1), 'estado': R.choice(['Activo', 'Estabilizado', 'Controlado']) if est == 'Activo' else 'Controlado'})
+    medios = [['Brigadas forestales', R.randint(3, 12)], ['Helicópteros', R.randint(1, 5)], ['Hidroaviones', R.randint(0, 3)], ['Autobombas', R.randint(4, 16)], ['Agentes medioambientales', R.randint(4, 14)], ['Drones Argos', R.randint(2, 5)]]
+    dr = []
+    for j in range(medios[5][1]):
+        q = desplaza(la, lo, R.uniform(0, 360), R.uniform(.3, 1.8) + a_f * .5)
+        dr.append({'id': 'ARG-%03d' % R.randint(11, 46), 'tarea': DRONES[j % 5], 'lat': q[0], 'lon': q[1], 'bateria': R.randint(18, 95)})
+    cont = [8, 15, 28, 44, 62] if est == 'Activo' else [20, 45, 75, 92, 100]
+    serie = []
+    for i, p in enumerate(per):
+        serie.append({'h': p['h'], 'ha': p['ha'], 'ros': round(max(0, R.gauss(24, 9)) * (1.2 - i * .2), 1) if est == 'Activo' else max(0, 14 - i * 4), 'cont': cont[i] + (R.randint(-3, 3) if i < 4 else 0)})
+    ev = [['T+0 h', 'Aviso al 112 por columna de humo'], ['T+%.1f h' % (dur * .12), 'Primer dron en el aire: mapeo del perímetro'], ['T+%.1f h' % (dur * .28), 'Salto de viento: el frente de cabeza acelera'],
+          ['T+%.1f h' % (dur * .5), 'Confinamiento de ' + pobl[0]['n']], ['T+%.1f h' % (dur * .75), 'Vigilancia nocturna con térmica: puntos calientes en flanco'], ['Ahora', 'Contención al %d %%' % cont[-1]]]
+    seg.append({'id': 'INC-2611-%02d' % (k + 1), 'n': nom, 'estado': est, 'lat': la, 'lon': lo, 'causa': causa, 'dur_h': dur, 'viento_de': viento_de, 'viento_kmh': vel, 'humedad': R.randint(11, 38), 'temp': R.randint(18, 36),
+                'perimetros': per, 'prevision': prev, 'calientes': hot, 'poblaciones': pobl, 'frentes': frentes, 'medios': medios, 'drones': dr, 'serie': serie, 'eventos': ev, 'ha': ha,
+                'nivel': 2 if est == 'Activo' and ha > 100 else 1 if est == 'Activo' else 0})
+save('seguimiento_incendios.json', {'incendios': seg})
+
+# ---------------------------------------------------------------- fauna protegida (ficticio)
+SPP = [
+    ('lince', 'Lince ibérico', 'Lynx pardinus', 'Vulnerable', '#f5b942', 2150, 7, 'Cubil', 300, 'LX', [('Sierra Morena (Andújar-Cardeña)', 38.20, -4.10, 45), ('Doñana-Aljarafe', 37.20, -6.40, 30), ('Montes de Toledo', 39.40, -4.50, 35), ('Valle del Guadiana', 38.60, -7.00, 30), ('Valle del Matachel', 38.40, -6.20, 25)],
+     ['Atropello', 'Lazo o trampa ilegal', 'Veneno', 'Enfermedad (leucemia felina)']),
+    ('lobo', 'Lobo ibérico', 'Canis lupus signatus', 'Protegida', '#a78bfa', 2000, 2, 'Madriguera', 500, 'LP', [('Sierra de la Culebra', 41.85, -6.20, 45), ('Montaña cantábrica (León-Asturias)', 43.00, -5.70, 45), ('Galicia oriental', 42.60, -7.40, 45), ('Sierra de la Demanda', 42.20, -3.00, 30), ('Alto Sil', 42.70, -6.60, 25), ('Sierra Morena oriental', 38.30, -3.50, 25)],
+     ['Veneno', 'Caza ilegal', 'Atropello', 'Conflicto con ganadería']),
+    ('oso', 'Oso pardo cantábrico', 'Ursus arctos', 'En peligro', '#fb923c', 370, 4, 'Osera', 500, 'OS', [('Somiedo-Narcea', 43.05, -6.25, 30), ('Fuentes Carrionas', 42.95, -4.60, 25), ('Picos de Europa', 43.20, -4.85, 25), ('Alto Sil', 42.85, -6.30, 25)],
+     ['Furtivismo', 'Molestias por actividad humana', 'Atropello o colisión con tren', 'Veneno']),
+    ('quebrantahuesos', 'Quebrantahuesos', 'Gypaetus barbatus', 'En peligro', '#34d399', 300, 5, 'Nido', 800, 'QH', [('Pirineo aragonés (Ordesa)', 42.65, -0.05, 35), ('Picos de Europa', 43.20, -4.90, 25), ('Sierra de Cazorla', 37.95, -2.90, 25)],
+     ['Electrocución en tendido', 'Veneno', 'Colisión con aerogenerador', 'Molestias en el nido']),
+    ('aguila', 'Águila imperial ibérica', 'Aquila adalberti', 'En peligro', '#60a5fa', 1500, 3, 'Nido', 800, 'AI', [('Monfragüe', 39.85, -6.05, 30), ('Doñana', 37.05, -6.45, 25), ('Sierra de Guadarrama', 40.85, -4.05, 25), ('Montes de Toledo', 39.45, -4.60, 30)],
+     ['Electrocución en tendido', 'Veneno', 'Disparo ilegal', 'Colisión con aerogenerador']),
+    ('urogallo', 'Urogallo cantábrico', 'Tetrao urogallus cantabricus', 'En peligro crítico', '#f87171', 190, -12, 'Cantadero', 600, 'UC', [('Cordillera cantábrica occidental', 43.05, -6.15, 25), ('Montaña de Riaño', 43.00, -5.00, 20)],
+     ['Pérdida de hábitat', 'Molestias humanas', 'Depredación', 'Incendio en su hábitat'])]
+FU = {'especies': [], 'individuos': [], 'avistamientos': [], 'refugios': [], 'amenazas': [], 'zonas': []}
+FUENTES = ['Dron térmico', 'Dron térmico', 'Cámara trampa', 'Collar GPS', 'Observador']
+for (sid, nom, cien, estado, col, pob, tend, tref, excl, pre, zonas, amen) in SPP:
+    serie = []
+    v = pob / ((1 + tend / 100.0) ** 11)
+    for a in range(2015, 2027):
+        serie.append({'anio': a, 'n': int(v)})
+        v *= 1 + tend / 100.0 + R.uniform(-.015, .015)
+    FU['especies'].append({'id': sid, 'n': nom, 'cientifico': cien, 'estado': estado, 'color': col, 'poblacion': pob, 'tendencia': tend, 'serie': serie, 'refugio': tref})
+    for z in zonas:
+        FU['zonas'].append({'sp': sid, 'n': z[0], 'lat': z[1], 'lon': z[2], 'r_km': z[3]})
+    ave = sid in ('quebrantahuesos', 'aguila')
+    for i in range(R.randint(6, 8)):
+        z = R.choice(zonas)
+        la, lo = jit(z[1], z[2], z[3] * .6)
+        tr = [[la, lo]]
+        for _ in range(34):
+            tr.append(list(jit(tr[-1][0], tr[-1][1], R.uniform(2, 9) if ave else R.uniform(.4, 2.6))))
+        est_i = R.choices(['Normal', 'Desplazamiento anómalo', 'Sin señal 48 h', 'Inmóvil (posible mortalidad)'], [80, 9, 7, 4])[0]
+        FU['individuos'].append({'id': '%s-%03d' % (pre, R.randint(1, 240)), 'sp': sid, 'sexo': R.choice(['M', 'H']), 'edad': R.randint(1, 12), 'zona': z[0], 'bateria': R.randint(9, 100),
+                                 'km_dia': round(R.uniform(4, 60) if ave else R.uniform(.4, 6.5), 1), 'actividad': R.randint(5, 90), 'estado': est_i, 'lat': tr[-1][0], 'lon': tr[-1][1], 'track': tr})
+    for i in range(R.randint(22, 30)):
+        z = R.choice(zonas)
+        la, lo = jit(z[1], z[2], z[3] * .9)
+        FU['avistamientos'].append({'sp': sid, 'lat': la, 'lon': lo, 'fuente': R.choice(FUENTES), 'dia': R.randint(1, 30), 'n': R.choice([1, 1, 1, 2, 3, 5]) if sid == 'lobo' else R.choice([1, 1, 2])})
+    for i in range(R.randint(6, 9)):
+        z = R.choice(zonas)
+        la, lo = jit(z[1], z[2], z[3] * .7)
+        FU['refugios'].append({'sp': sid, 'tipo': tref, 'lat': la, 'lon': lo, 'activo': R.random() > .35, 'excl_m': excl, 'seguimiento': R.choice(['Cámara trampa', 'Sobrevuelo mensual', 'Observador'])})
+    for i in range(R.randint(8, 12)):
+        z = R.choice(zonas)
+        la, lo = jit(z[1], z[2], z[3] * 1.1)
+        FU['amenazas'].append({'sp': sid, 'tipo': R.choice(amen), 'lat': la, 'lon': lo, 'dia': R.randint(1, 30), 'estado': R.choices(['Nueva', 'Verificada', 'Remitida a SEPRONA'], [40, 35, 25])[0]})
+save('fauna.json', FU)
+
 print('OK', os.listdir(OUT))

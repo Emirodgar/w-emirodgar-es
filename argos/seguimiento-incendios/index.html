@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seguimiento de incendios | Argos</title>
+<meta name="description" content="Maqueta del seguimiento de incendios con drones: perímetro, evolución, frentes, previsión, poblaciones y medios.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/argos/assets/shell.css?v=5">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/argos/assets/argos.css?v=5">
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+</head>
+<body data-page="seguimiento">
+<script src="/argos/assets/shell.js?v=5"></script>
+<header class="top"><h1><em>Argos</em> · Seguimiento de incendios en tiempo real</h1><span class="meta">Maqueta · datos ficticios</span></header>
+<div class="maqueta"><b>Maqueta</b><span>Todos los datos son inventados y las ubicaciones de infraestructuras, aproximadas. Sirve para decidir qué paneles construir y con qué fuentes reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="split"><section class="card"><h2><span>Seguimiento <em>del incendio</em></span><div class="tabs" id="capas" role="group" aria-label="Capas"></div></h2><div class="mapwrap"><div id="mapa" class="mapa alto" role="img" aria-label="Mapa de del incendio"></div><div class="leyenda" id="ley"></div></div><div class="chips" id="chips"></div><div class="slider"><label for="hora">Evolución del perímetro: <b id="horat"></b></label><input type="range" id="hora" min="0" max="4" value="4" step="1"></div></section><div class="col"><section class="card"><h2><span>Incendio <em>seleccionado</em></span></h2><div class="ficha-mapa" id="det"></div></section><section class="card"><h2><span>Cronología <em>del incendio</em></span></h2><ul class="feed" id="tl" style="max-height:260px"></ul></section></div></div>
+<div class="grid"><section class="card"><h2><span>Superficie y <em>contención</em></span></h2><div class="body"><div class="chart" style="height:270px"><canvas id="c1" role="img" aria-label="Superficie y contención por hora"></canvas></div></div></section><section class="card"><h2><span>Velocidad de <em>propagación</em></span></h2><div class="body"><div class="chart" style="height:270px"><canvas id="c2" role="img" aria-label="Velocidad de propagación"></canvas></div></div></section></div>
+<div class="grid"><section class="card"><h2><span>Frentes <em>del incendio</em></span></h2><div class="body scroll"><table class="t" id="frentes"></table></div></section><section class="card"><h2><span>Poblaciones <em>en riesgo</em></span></h2><div class="body scroll"><table class="t" id="pobl"></table></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Medios <em>desplegados</em></span></h2><div class="body scroll"><table class="t" id="medios"></table></div></section></div>
+<p class="note">El perímetro lo dibuja el dron térmico en cada pasada y el modelo de propagación (tipo Rothermel o FARSITE) estima el avance con viento, humedad y combustible. Datos ficticios; los nombres de incendios y poblaciones no corresponden a sucesos reales.</p>
+<script src="/argos/assets/argos.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fauna protegida | Argos</title>
+<meta name="description" content="Maqueta de seguimiento de lince ibérico, lobo ibérico, oso pardo, quebrantahuesos, águila imperial y urogallo con drones y collares GPS.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/argos/assets/shell.css?v=5">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/argos/assets/argos.css?v=5">
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+</head>
+<body data-page="fauna">
+<script src="/argos/assets/shell.js?v=5"></script>
+<header class="top"><h1><em>Argos</em> · Seguimiento de fauna amenazada</h1><span class="meta">Maqueta · datos ficticios</span></header>
+<div class="maqueta"><b>Maqueta</b><span>Todos los datos son inventados y las ubicaciones de infraestructuras, aproximadas. Sirve para decidir qué paneles construir y con qué fuentes reales.</span></div>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="split"><section class="card"><h2><span>Fauna <em>amenazada</em></span><div class="tabs" id="capas" role="group" aria-label="Capas"></div></h2><div class="mapwrap"><div id="mapa" class="mapa alto" role="img" aria-label="Mapa de amenazada"></div><div class="leyenda" id="ley"></div></div><div class="chips" id="chips"></div></section><div class="col"><section class="card"><h2><span>Ejemplar <em>seleccionado</em></span></h2><div class="ficha-mapa" id="det"></div><div class="body" style="padding-top:0"><div class="chart" style="height:150px"><canvas id="c3" role="img" aria-label="Actividad en las últimas 24 horas"></canvas></div></div></section><section class="card"><h2><span>Evolución de la <em>población</em></span></h2><div class="body"><div class="chart" style="height:250px"><canvas id="c1" role="img" aria-label="Evolución de la población"></canvas></div></div></section></div></div>
+<div class="grid"><section class="card"><h2><span>Amenazas <em>detectadas</em></span></h2><div class="body"><div class="chart" style="height:250px"><canvas id="c2" role="img" aria-label="Amenazas por tipo"></canvas></div></div></section><section class="card"><h2><span>Alertas <em>abiertas</em></span></h2><div class="body scroll" style="max-height:300px"><table class="t" id="tabla"></table></div></section></div>
+<div class="warnbox"><b>Los drones también molestan.</b> Volar cerca de un nido, una madriguera o un cantadero puede hacer que los animales abandonen la cría. Por eso el panel marca zonas de exclusión de vuelo alrededor de cada refugio activo y el sistema las trataría como zonas restringidas al planificar misiones, con autorización del organismo de conservación.</div><p class="note">Cifras, collares, nidos y amenazas ficticios; la ubicación de refugios reales de especies amenazadas es información sensible y un panel real la restringiría por completo. Las categorías de conservación son orientativas: la referencia es el Catálogo Español de Especies Amenazadas.</p>
+<script src="/argos/assets/argos.js?v=5"></script>
+</body>
+</html>
