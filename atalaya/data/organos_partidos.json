@@ -1,0 +1,1736 @@
+{
+ "aviso": "Órgano de dirección entre congresos de cada partido («comité federal» o equivalente) y sus reuniones, congresos y consultas documentadas. Cada entrada lleva fuente; nada se borra: una reunión convocada pasa a «celebrado» cuando ocurre o a «desconvocado». fecha_aprox marca fechas deducidas de la fuente. Las cifras del 29N que se citan son provisionales y proceden de prensa.",
+ "actualizado": "2026-12-03",
+ "partidos": {
+  "PP": {
+   "organo": {
+    "nombre": "Junta Directiva Nacional",
+    "descripcion": "Máximo órgano del partido entre congresos. Puede convocar congresos extraordinarios con mayoría de dos tercios y un plazo mínimo de mes y medio; aprueba los reglamentos de congreso y ratifica los congresos autonómicos y provinciales.",
+    "miembros": "Más de 550 según Okdiario (2022); más de 300 según Diario de León (2026). Incluye el Comité Ejecutivo Nacional, 30 vocales elegidos en congreso, diputados, senadores y eurodiputados, presidentes regionales, provinciales e insulares, presidentes de diputación, alcaldes de capitales y Nuevas Generaciones, entre otros",
+    "preside": "El presidente nacional del partido, Alberto Núñez Feijóo (desde 2022, reelegido en 2025)",
+    "fuente": "https://okdiario.com/espana/junta-directiva-pp-miembros-funciones-8617812/amp"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Congreso Nacional",
+     "descripcion": "Órgano supremo; elige al presidente. Es ordinario cada 4 años y la Junta Directiva puede aplazarlo hasta 12 meses si coincide con elecciones."
+    },
+    {
+     "nombre": "Comité Ejecutivo Nacional",
+     "descripcion": "Órgano de gobierno y administración entre reuniones de la Junta Directiva; sus miembros forman parte de ella."
+    },
+    {
+     "nombre": "Comité de Dirección",
+     "descripcion": "Núcleo de dirección diaria que nombra el presidente (renovado en julio de 2025, con Miguel Tellado como secretario general)."
+    },
+    {
+     "nombre": "Comité Electoral Nacional",
+     "descripcion": "Aprueba las candidaturas; presidido por Diego Calvo en 2026."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-12-01",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Génova 13, Madrid",
+     "motivo": "Tras ganar las generales del 29-N (132 escaños en el recuento provisional; primero en 40 de 52 circunscripciones según RTVC).",
+     "acuerdos": "Con Aznar y Rajoy como invitados, Feijóo reivindica la unidad del partido y se compromete a buscar un Gobierno «estable». Inicio de la negociación de investidura; no se informó de votaciones.",
+     "fuente": "https://rtvc.es/reunion-de-la-junta-directiva-nacional-del-pp-tras-el-29n-1-diciembre-2026/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-10-26",
+     "organo": "Comité Electoral Nacional",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Candidaturas al Congreso y al Senado para el 29-N.",
+     "acuerdos": "Aprueba las listas: renueva 31 de los 52 cabezas de lista; Feijóo encabeza Madrid y seis miembros del Comité de Dirección van en otras provincias.",
+     "fuente": "https://www.eldebate.com/uploads/files/2026/10/26/26.10.26%20Listas%20PP%20Congreso%20y%20Senado.pdf",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-10-08",
+     "fecha_aprox": true,
+     "organo": "Junta Directiva Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "motivo": "Movilización ante las generales anticipadas del 29-N.",
+     "acuerdos": "Presentación y aprobación del comité de campaña: Tellado como probable director, Ezcurra en el programa, Ester Muñoz y Sémper como portavoces. Se prevé aplazar los congresos territoriales.",
+     "fuente": "https://www.diariodeleon.es/nacional/261007/2099607/feijoo-convoca-junta-directiva-pp-movilizar-partido-aprobar-equipo-campana.html"
+    },
+    {
+     "fecha": "2026-09-28",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Calendario orgánico.",
+     "acuerdos": "Ratifica los congresos autonómicos de Galicia, Madrid, Murcia, Cantabria y Canarias y 16 provinciales e insulares; nombra una gestora en Navarra (Sergio Sayas); Castilla y León se queda sin congreso.",
+     "fuente": "https://rtvc.es/feijoo-luz-verde-congresos-canarias-galicia-madrid-murcia-cantabria-26-septiembre-2026/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-05-18",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Análisis de las autonómicas andaluzas del día anterior, ganadas por el PP.",
+     "acuerdos": "Feijóo celebra la victoria en Andalucía y Moreno es ovacionado; la fuente no recoge acuerdos formales.",
+     "fuente": "https://www.elobservador.com.uy/espana/actualidad/el-sanchismo-cierra-esta-ciclo-electoral-devastado-nunez-feijoo-celebra-la-victoria-del-pp-andalucia-y-recibe-moreno-una-ovacion-n6044318",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-03-16",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Génova 13, Madrid",
+     "motivo": "Tras las autonómicas de Castilla y León.",
+     "acuerdos": "Feijóo pide a Vox «responsabilidad» para permitir gobiernos del PP; la fuente no recoge acuerdos formales.",
+     "fuente": "https://www.esdiario.com/nacional/260316/182532/feijoo.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-07-05",
+     "organo": "XXI Congreso Nacional",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Congreso ordinario adelantado (4-6 de julio de 2025).",
+     "acuerdos": "Feijóo, candidato único, reelegido con 2.760 votos (99,24 %) y 21 en blanco; en las primarias de afiliados del 16-6 obtuvo el 99,72 %. Nuevo Comité de Dirección con Miguel Tellado como secretario general.",
+     "fuente": "https://en.wikipedia.org/wiki/2025_PP_national_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-05-19",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Adelanto del congreso ordinario previsto para 2026.",
+     "acuerdos": "Respalda celebrar el XXI Congreso del 4 al 6 de julio de 2025 en Madrid. Organiza Alfonso Serrano; ponencia política de Moreno y Mañueco; ponencia de estatutos de López Miras y Guardiola.",
+     "fuente": "https://rtvc.es/respaldo-a-la-decision-de-feijoo-de-adelantar-el-congreso-a-julio/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-07-22",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Hotel en Madrid (Génova en obras)",
+     "motivo": "Balance del curso tras la ruptura de Vox con los gobiernos autonómicos compartidos con el PP (12-7-2024).",
+     "acuerdos": "Feijóo critica la ruptura de Vox; la fuente no recoge votaciones.",
+     "fuente": "https://alicanteplaza.es/alicanteplaza/feijoohacebalancedelcursoantelaplanamayordelpptraslarupturaconvox",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-11-30",
+     "organo": "Comité Ejecutivo Nacional",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Reorganización de la dirección tras la investidura de Sánchez.",
+     "acuerdos": "Se presenta el nuevo organigrama del partido.",
+     "fuente": "https://www.menorca.info/actualidad/nacional/2023/11/30/2060133/quien-quien-nuevo-organigrama-del-pp.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-09-11",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Antes del debate de investidura de Feijóo.",
+     "acuerdos": "Intervención de Feijóo; la fuente no recoge acuerdos formales.",
+     "fuente": "https://www.pp.es/storage/2023/09/230911_titulares_feijoo_junta_directiva_nacional.pdf",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-07-24",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Génova 13, Madrid",
+     "motivo": "Tras las generales del 23-J, en las que el PP fue primera fuerza sin mayoría.",
+     "acuerdos": "Los barones respaldan a Feijóo para intentar la investidura; Feijóo informa de sus contactos (UPN confirma su apoyo).",
+     "fuente": "https://www.infobae.com/espana/2023/07/24/feijoo-reune-a-la-cupula-del-pp-para-afianzar-su-liderazgo-de-cara-al-pleno-de-investidura-tiene-el-si-de-upn-y-ha-hablado-con-pnv-vox-cc-y-psoe/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-05-30",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Tras las municipales y autonómicas del 28-M y el adelanto de las generales al 23-J.",
+     "acuerdos": "Intervención de Feijóo de cara a las generales; la fuente no recoge acuerdos formales.",
+     "fuente": "https://www.pp.es/storage/2023/05/23.05.30_titulares_feijoo_jdn.docx_.pdf",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2022-04-02",
+     "organo": "XX Congreso Nacional (extraordinario)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Sevilla",
+     "motivo": "Relevo de Pablo Casado (1-2 de abril de 2022).",
+     "acuerdos": "Alberto Núñez Feijóo, candidato único, elegido presidente con el 98,35 % de los votos.",
+     "fuente": "https://www.ultimahora.es/noticias/nacional/2022/04/02/1717847/feijoo-elegido-nuevo-presidente-del-pp.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2022-03-01",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Crisis interna entre Casado y Ayuso, y dimisión de García Egea.",
+     "acuerdos": "Convoca el XX Congreso Nacional, extraordinario y urgente, en Sevilla los días 1 y 2 de abril y aprueba su reglamento; González Pons preside la comisión organizadora.",
+     "fuente": "https://theobjective.com/espana/2022-03-01/pp-xx-congreso-nacional-1-2-abril-sevilla/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2018-07-21",
+     "organo": "XIX Congreso Nacional (extraordinario)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Elección del sucesor de Rajoy (20-21 de julio de 2018).",
+     "acuerdos": "Pablo Casado elegido presidente con 1.701 votos de compromisarios (57,3 %) frente a 1.250 de Sáenz de Santamaría (42,1 %).",
+     "fuente": "https://en.wikipedia.org/wiki/2018_People%27s_Party_(Spain)_leadership_election",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2018-06-11",
+     "organo": "Junta Directiva Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Sucesión de Rajoy.",
+     "acuerdos": "Convoca el congreso extraordinario con primarias. En la primera vuelta del 5-7-2018: Sáenz de Santamaría 36,9 %, Casado 34,3 %, Cospedal 25,9 %.",
+     "fuente": "https://en.wikipedia.org/wiki/2018_People%27s_Party_(Spain)_leadership_election",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2018-06-05",
+     "organo": "Comité Ejecutivo Nacional",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Tras la moción de censura que desalojó a Rajoy del Gobierno el 1-6-2018.",
+     "acuerdos": "Rajoy anuncia su renuncia a la presidencia del partido.",
+     "fuente": "https://en.wikipedia.org/wiki/2018_People%27s_Party_(Spain)_leadership_election",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2017-02-11",
+     "organo": "XVIII Congreso Nacional",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Caja Mágica, Madrid",
+     "motivo": "Congreso ordinario (10-12 de febrero de 2017).",
+     "acuerdos": "Rajoy, candidato único, reelegido presidente con el 95,65 % de los votos (2.530); mantiene a Cospedal como secretaria general.",
+     "fuente": "https://alicanteplaza.es/alicanteplaza/RajoyreelegidopresidentedelPPconel9565porcientodelosvotos",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Acuerdos formales y votaciones de las Juntas Directivas de 2023-2026 (las crónicas solo recogen los discursos).",
+    "Motivo de las Juntas Directivas del 3-2-2025 y del 15-9-2025 (constan PDFs en pp.es).",
+    "Fecha de un posible retiro de barones en Cantabria en diciembre de 2026 (no confirmado)."
+   ]
+  },
+  "PSOE": {
+   "organo": {
+    "nombre": "Comité Federal",
+    "descripcion": "Máximo órgano del PSOE entre congresos. Define la política del partido dentro de las resoluciones del Congreso, controla a la Comisión Ejecutiva Federal y le exige responsabilidad, aprueba el programa electoral, ratifica candidaturas y listas, fija la política de alianzas, designa al candidato a la Presidencia del Gobierno, convoca primarias y el Congreso Federal, cubre vacantes de la Ejecutiva y elige comisiones gestoras. Se reúne al menos dos veces al año; puede convocarse de forma extraordinaria por la Ejecutiva o por un tercio de sus miembros.",
+    "miembros": "Algo más de 300 miembros (3Cat habla de cerca de 300 en 2025). Son natos la Ejecutiva Federal, los secretarios generales de las federaciones, Juventudes Socialistas, los portavoces en Congreso y Senado y la delegación en el Parlamento Europeo; un tercio se elige en el Congreso Federal y dos tercios en los congresos territoriales.",
+    "preside": "Una Mesa propia elegida por un año (desde julio de 2025, Maider Etxebarria). La presidencia del PSOE, cargo de la Ejecutiva, es otra figura (Cristina Narbona desde 2017).",
+    "fuente": "https://www.politicalpartydb.org/wp-content/uploads/2025/06/SPAIN_PSOE_2021.pdf"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Congreso Federal",
+     "descripcion": "Máximo órgano del partido; elige la Ejecutiva y fija la línea política. Ordinario cada tres o cuatro años."
+    },
+    {
+     "nombre": "Comisión Ejecutiva Federal",
+     "descripcion": "Dirección del día a día, encabezada por el secretario general."
+    },
+    {
+     "nombre": "Comisión gestora",
+     "descripcion": "Dirección provisional que elige el Comité Federal cuando queda vacante la Secretaría General."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-12-05",
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "convocado",
+     "motivo": "Dimisión de Pedro Sánchez como secretario general tras el 29N: elección de una comisión gestora.",
+     "acuerdos": "Previsto: ratificar la gestora presidida por Francina Armengol, con Rebeca Torró como coordinadora. No fijará fecha del congreso; mandato de entre tres y nueve meses.",
+     "fuente": "https://www.que.es/2026/12/03/gestora-psoe-armengol-sucesion/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-10-17",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Fuenlabrada (Madrid)",
+     "motivo": "Ratificación de las listas para las generales del 29-11-2026.",
+     "acuerdos": "Ratificó las listas y proclamó por unanimidad a Sánchez candidato a la Presidencia del Gobierno; García-Page no asistió.",
+     "fuente": "https://www.articulo14.es/politica/sanchez-mete-a-begona-gomez-en-la-campana-nos-han-intentado-quebrar-y-han-logrado-justo-lo-contrario-20261017.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-06-27",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Primer Comité en casi un año, en plena crisis por casos de corrupción.",
+     "acuerdos": "Aprobó el calendario de primarias autonómicas y municipales y rechazó el adelanto electoral que pedía García-Page; apoyo casi unánime a Sánchez según la prensa.",
+     "fuente": "https://es.euronews.com/2026/06/27/sanchez-pide-coraje-al-psoe-ante-la-corrupcion-y-cierra-filas-frente-a-la-presion-de-page",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-07-05",
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Sede de Ferraz, Madrid",
+     "motivo": "Primer Comité tras el caso Cerdán.",
+     "acuerdos": "Sánchez pidió perdón, descartó dimitir y presentó 13 medidas anticorrupción. La nueva Ejecutiva, con Rebeca Torró en Organización, se aprobó con más de 300 votos a favor y uno en contra.",
+     "fuente": "https://es.euronews.com/2025/07/05/sanchez-renueva-la-cef-del-psoe-en-medio-del-proceso-por-corrupcion-del-caso-koldo",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-11-29",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Sevilla",
+     "motivo": "41.º Congreso Federal; Sánchez reelegido sin rival.",
+     "acuerdos": "La Ejecutiva obtuvo el 90,78 % de los votos y la lista al Comité Federal el 90,65 %.",
+     "fuente": "https://en.wikipedia.org/wiki/2024_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-09-07",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Convocatoria del 41.º Congreso Federal.",
+     "acuerdos": "Aprobó celebrarlo en Sevilla del 29-11 al 1-12-2024, con Santos Cerdán como coordinador del comité organizador.",
+     "fuente": "https://elindependiente.com/wp-content/uploads/2024/09/Bases-de-convocatoria-41o-CF.pdf",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-04-27",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Sede de Ferraz, Madrid",
+     "motivo": "Previsto para aprobar la lista europea, coincidió con el periodo de reflexión de Sánchez sobre su continuidad.",
+     "acuerdos": "Se convirtió en un acto de apoyo unánime a Sánchez, ausente; la lista europea se aplazó.",
+     "fuente": "https://www.elindependiente.com/espana/2024/04/26/el-psoe-convierte-el-comite-federal-de-manana-en-un-acto-de-apoyo-a-sanchez-y-aplaza-aprobar-la-lista-europea/amp/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-01-21",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "A Coruña",
+     "motivo": "Renovación parcial de la Ejecutiva Federal.",
+     "acuerdos": "Ratificó la entrada de varios ministros en la Ejecutiva y a Esther Peña como portavoz.",
+     "fuente": "https://www.newtral.es/asi-queda-nueva-ejecutiva-psoe/20240121/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-10-28",
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Consulta a la militancia sobre el acuerdo con Sumar y los pactos de investidura.",
+     "acuerdos": "Aprobó por aclamación la pregunta, con García-Page como única voz discrepante. La consulta dio un 87,13 % de apoyo con un 63,4 % de participación.",
+     "fuente": "https://theobjective.com/politica/2023-10-28/el-comite-federal-del-psoe-en-directo-aprobada-la-pregunta-a-la-militancia-sobre-los-acuerdos-de-investidura/directo/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-06-10",
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Sede de Ferraz, Madrid",
+     "motivo": "Ratificación de las listas para las generales del 23-J.",
+     "acuerdos": "Listas ratificadas por unanimidad a mano alzada; García-Page, Lambán y Barbón no asistieron.",
+     "fuente": "https://nuevecuatrouno.com/2023/06/10/aprobadas-por-unanimidad-las-listas-del-psoe-al-23j/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2022-07-23",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Remodelación de la dirección.",
+     "acuerdos": "Aprobó por unanimidad los cambios: María Jesús Montero, vicesecretaria general en lugar de Adriana Lastra, y Pilar Alegría, portavoz.",
+     "fuente": "https://www.deia.eus/politica/2022/07/23/psoe-aprueba-unanimidad-nombramientos-propuestos-5846181.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2021-10-15",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Valencia",
+     "motivo": "40.º Congreso Federal; Sánchez proclamado sin rival.",
+     "acuerdos": "La Ejecutiva obtuvo el 94,94 % de los votos y la lista al Comité Federal el 94,34 %.",
+     "fuente": "https://en.wikipedia.org/wiki/2021_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2021-07-03",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Convocatoria del 40.º Congreso.",
+     "acuerdos": "Ratificó el congreso en Valencia del 15 al 17 de octubre de 2021.",
+     "fuente": "https://valenciaplaza.com/valenciaplaza/comite-federal-ratifica-congreso-psoe-valencia-octubre",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2019-09-28",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Sede de Ferraz, Madrid",
+     "motivo": "Repetición electoral del 10-N.",
+     "acuerdos": "Cierre de filas con Sánchez; ratificó a Idoia Mendia como candidata a lehendakari.",
+     "fuente": "https://orain.eus/es/politica/2019/09/28/sanchez-comite-federal-psoe-ferraz-28-septiembre-2019/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2019-03-17",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Listas para las generales del 28-A y para las elecciones del 26-M.",
+     "acuerdos": "Listas aprobadas por unanimidad; la federación andaluza dejó constancia de su discrepancia con algunas candidaturas.",
+     "fuente": "https://theobjective.com/espana/2019-03-17/sanchez-renueva-la-lista-europea-ficha-a-la-feminista-lina-galvez-y-deja-fuera-a-jose-blanco/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2018-05-28",
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Moción de censura contra Mariano Rajoy.",
+     "acuerdos": "Respaldo sin condiciones a Sánchez para presentarla, con 260 asistentes y ningún barón en contra; sin votación formal.",
+     "fuente": "https://www.elindependiente.com/politica/2018/05/28/ningun-baron-del-psoe-cuestiona-la-conveniencia-de-la-mocion-de-censura/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2017-06-16",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "39.º Congreso Federal, tras las primarias del 21-5-2017 (Sánchez 49,9 %, Díaz 39,6 %, López 9,8 %).",
+     "acuerdos": "Sánchez recuperó la Secretaría General; su Ejecutiva obtuvo el 71,1 % y Cristina Narbona fue elegida presidenta del partido.",
+     "fuente": "https://en.wikipedia.org/wiki/2017_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2017-04-01",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Reglamento y calendario de primarias y del congreso.",
+     "acuerdos": "Confirmó las primarias del 21-5-2017; calendario aprobado casi por unanimidad, con seis abstenciones.",
+     "fuente": "https://en.wikipedia.org/wiki/2017_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2017-01-14",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Convocatoria del 39.º Congreso bajo la gestora.",
+     "acuerdos": "Fijó el congreso para junio de 2017 y las primarias para mayo.",
+     "fuente": "https://assets.documentcloud.org/documents/3288856/RESOLUCIO-N-Del-COMITE-FEDERAL-140117-1.pdf",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2016-10-23",
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Posición ante la investidura de Mariano Rajoy.",
+     "acuerdos": "Aprobó abstenerse en la segunda votación de investidura por 139 votos a favor y 96 en contra.",
+     "fuente": "https://www.euronews.com/2016/10/23/spain-s-socialists-vote-to-abstain-in-confidence-vote-mariano-rajoy-becomes-pm-in-second-vote-third-election-averted",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2016-10-01",
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Sede de Ferraz, Madrid",
+     "motivo": "Crisis interna tras la dimisión de 17 miembros de la Ejecutiva y la propuesta de Sánchez de congreso extraordinario y primarias.",
+     "acuerdos": "La propuesta de Sánchez perdió a mano alzada por 132 votos a 107 y Sánchez dimitió. Se nombró una gestora presidida por Javier Fernández.",
+     "fuente": "https://en.wikipedia.org/wiki/2016_PSOE_crisis",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2016-07-09",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Política de alianzas tras las generales del 26-J.",
+     "acuerdos": "Respaldó votar en contra de la investidura de Rajoy; sin cifras de votación publicadas.",
+     "fuente": "https://www.legaltoday.com/rincon-de-reuters/el-comite-federal-del-psoe-se-reunira-el-1-de-octubre-2016-09-22/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2016-01-30",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Calendario orgánico y negociación de investidura.",
+     "acuerdos": "Fijó primarias y congreso para mayo y autorizó a Sánchez a buscar la investidura dentro de las líneas rojas; Sánchez anunció una consulta a la militancia sobre cualquier pacto.",
+     "fuente": "https://en.wikipedia.org/wiki/2016_PSOE_crisis",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2015-12-28",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Política de pactos tras las generales del 20-D.",
+     "acuerdos": "Resolución que rechaza pactar con el PP y negociar con fuerzas que defiendan un referéndum de autodeterminación.",
+     "fuente": "https://www.elnacional.cat/uploads/s1/wp/2015/12/resolucion-comite-federal-psoe-28122015.pdf",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2015-06-21",
+     "organo": "Comité Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Teatro Circo Price, Madrid",
+     "motivo": "Proclamación del candidato a la Presidencia del Gobierno.",
+     "acuerdos": "Proclamó a Pedro Sánchez candidato al no reunir nadie más los avales; se suspendieron las primarias previstas.",
+     "fuente": "https://orain.eus/es/politica/2015/06/21/el-comite-federal-psoe-proclama-sanchez-candidato-la-moncloa/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2014-07-26",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Congreso extraordinario tras la renuncia de Rubalcaba por los resultados de las europeas.",
+     "acuerdos": "Ratificó a Pedro Sánchez, ganador de las primarias del 13-7-2014 (48,3 % frente a 36,0 % de Madina y 15,0 % de Pérez Tapias); su Ejecutiva obtuvo el 86,2 %.",
+     "fuente": "https://en.wikipedia.org/wiki/2014_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2012-02-03",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Sevilla",
+     "motivo": "38.º Congreso Federal (3-5 de febrero de 2012).",
+     "acuerdos": "Rubalcaba elegido secretario general con 487 votos (51,0 %), frente a 465 de Carme Chacón (48,7 %).",
+     "fuente": "https://en.wikipedia.org/wiki/2012_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2008-07-04",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "37.º Congreso Federal (4-6 de julio de 2008).",
+     "acuerdos": "Zapatero reelegido con 941 de 955 votos (98,5 %).",
+     "fuente": "https://en.wikipedia.org/wiki/2008_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2004-07-02",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "36.º Congreso Federal (2-4 de julio de 2004).",
+     "acuerdos": "Zapatero reelegido sin rival con 891 votos (95,8 %).",
+     "fuente": "https://en.wikipedia.org/wiki/2004_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2000-07-21",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "35.º Congreso Federal (21-23 de julio de 2000).",
+     "acuerdos": "Zapatero elegido secretario general con 414 votos (41,6 %), frente a Bono 405 (40,7 %), Matilde Fernández 109 y Rosa Díez 65.",
+     "fuente": "https://en.wikipedia.org/wiki/2000_PSOE_federal_party_congress",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2000-03-22",
+     "fecha_aprox": true,
+     "organo": "Comité Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Dimisión de Joaquín Almunia tras la derrota en las generales del 12-3-2000.",
+     "acuerdos": "Convocó congreso para julio y nombró una dirección provisional (Comisión Política) encabezada por Manuel Chaves.",
+     "fuente": "https://en.wikipedia.org/wiki/2000_PSOE_federal_party_congress"
+    },
+    {
+     "fecha": "1979-09-28",
+     "fecha_aprox": true,
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Congreso extraordinario para cerrar la crisis del XXVIII Congreso.",
+     "acuerdos": "Se abandonó el marxismo como definición ideológica y González fue reelegido secretario general con más del 80 % de los delegados.",
+     "fuente": "https://www.cidob.org/biografias_lideres_politicos/europa/espana/felipe_gonzalez_marquez"
+    },
+    {
+     "fecha": "1979-05-17",
+     "organo": "Congreso Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "XXVIII Congreso Federal (17-20 de mayo de 1979).",
+     "acuerdos": "Rechazó la propuesta de González de abandonar el marxismo como definición ideológica; González renunció a la Secretaría General y el partido quedó en manos de una gestora hasta septiembre.",
+     "fuente": "https://www.cidob.org/biografias_lideres_politicos/europa/espana/felipe_gonzalez_marquez",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Comités Federales ordinarios de 2014-2015, de 2018 tras la moción, de 2020 y de comienzos de 2023",
+    "Comités de 2016 sobre el aplazamiento del congreso y las listas del 26-J",
+    "Cifras de votación de la mayoría de los comités",
+    "Número oficial de miembros tras el 41.º Congreso"
+   ]
+  },
+  "VOX": {
+   "organo": {
+    "nombre": "Comité Ejecutivo Nacional (CEN)",
+    "descripcion": "Órgano de dirección y gobierno entre Asambleas Generales. Tras la reforma de estatutos de 2024 puede dictar instrucciones de obligado cumplimiento a todos los órganos y disolver comités provinciales; también convoca la Asamblea General extraordinaria (o la convoca el 20 % de los afiliados).",
+    "miembros": "Entre 8 y 20 según estatutos; 20 desde la Asamblea de enero de 2024. Se elige en lista cerrada junto al presidente para 4 años; Ignacio Garriga es vicepresidente y secretario general, y Pablo Sáez tesorero",
+    "preside": "Santiago Abascal (presidente de Vox desde 2014, mandato hasta 2028)",
+    "fuente": "https://www.eldebate.com/espana/20240109/asi-proceso-eleccion-direccion-vox-saldra-asamblea-general-enero_165479_amp.html"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Asamblea General",
+     "descripcion": "Máximo órgano. La extraordinaria elige al presidente y al CEN; la ordinaria aprueba las cuentas."
+    },
+    {
+     "nombre": "Comité de Acción Política (CAP)",
+     "descripcion": "Núcleo restringido que diseña la estrategia; desde 2023 no publica su composición."
+    },
+    {
+     "nombre": "Comité de Garantías",
+     "descripcion": "Órgano disciplinario (expedientes y expulsiones)."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-11-30",
+     "organo": "Comité de Acción Política (CAP)",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Valoración de las generales: 52 escaños, 19 más que en 2023, igualando su máximo de 2019.",
+     "acuerdos": "Abascal no aclara si exigirá entrar en el Gobierno; promete «hacer valer» sus votos con tres ejes (prioridad nacional, desregulación y rebajas fiscales, remigración) y confirma un primer contacto con Feijóo.",
+     "fuente": "https://www.diarioestrategia.cl/texto-diario/mostrar/6115106/abascal-evita-despejar-vox-entrara-gobierno-pp-pero-promete-haran-valer-votos",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-10-22",
+     "fecha_aprox": true,
+     "organo": "Comité Ejecutivo Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Candidaturas para el 29-N (la fecha es la de la noticia).",
+     "acuerdos": "Aprueba listas renovadas: Abascal y Montserrat Lluis encabezan Madrid; Redondo y Millán sustituyen a Espinosa y Ortega Smith.",
+     "fuente": "https://www.vozpopuli.com/espana/politica/vox-elige-a-sus-cabezas-de-lista-para-el-29-n-estos-son-los-lideres-por-cada-provincia.html"
+    },
+    {
+     "fecha": "2026-06-27",
+     "organo": "Asamblea General ordinaria",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Fundación Mutua Madrileña, Madrid",
+     "motivo": "Aprobación de cuentas y plan de desregulación; los críticos pedían una asamblea extraordinaria.",
+     "acuerdos": "El 98,2 % aprueba las cuentas de 2025; Abascal pide respetar los acuerdos con el PP y salir de los gobiernos si no se cumplen.",
+     "fuente": "https://theobjective.com/espana/politica/2026-06-27/afiliados-vox-aprueban-cuentas-2025/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-03-09",
+     "organo": "Comité Ejecutivo Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Parador de Gredos (Navarredonda de Gredos, Ávila)",
+     "motivo": "Preparación de las autonómicas de Castilla y León y estrategia frente al PP.",
+     "acuerdos": "Tras la reunión, Abascal acusa a Feijóo de «patrocinar una guerra sucia» contra Vox; no constan acuerdos formales.",
+     "fuente": "https://www.infobae.com/espana/agencias/2026/03/09/abascal-alerta-del-grave-error-de-feijoo-por-patrocinar-una-guerra-sucia-contra-vox/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-02-12",
+     "organo": "Comité Ejecutivo Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Portavocía en el Ayuntamiento de Madrid.",
+     "acuerdos": "Destituye por unanimidad a Ortega Smith como portavoz municipal (lo sustituye Arantxa Cabello); el 18-2 la dirección suspende cautelarmente su militancia.",
+     "fuente": "https://theobjective.com/espana/politica/2026-02-18/abascal-expulsion-ortega-smith-vox/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-12-23",
+     "organo": "Comité Ejecutivo Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Tensiones con Javier Ortega Smith.",
+     "acuerdos": "Lo aparta del CEN y lo sustituye por Júlia Calvet.",
+     "fuente": "https://es.ara.cat/politica/vox-expulsa-ortega-smith-ejecutiva-partido_1_5601074.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-07-11",
+     "organo": "Comité Ejecutivo Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Aceptación por el PP del reparto de 347 menores migrantes no acompañados.",
+     "acuerdos": "Aprueba salir de los cinco gobiernos autonómicos de coalición con el PP y retirar el apoyo al de Baleares.",
+     "fuente": "https://www.noticiasdenavarra.com/politica/2024/07/11/vox-acuerda-salir-gobiernos-autonomicos-8469980.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-01-27",
+     "organo": "Asamblea General extraordinaria",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Renovación de la dirección, adelantada desde marzo para no coincidir con las elecciones de 2024.",
+     "acuerdos": "Abascal reelegido sin oposición hasta 2028; nuevo CEN de 20 miembros con Garriga como número dos; reforma de estatutos que refuerza al CEN.",
+     "fuente": "https://www.noticiasdenavarra.com/politica/2024/01/27/santiago-abascal-reelegido-presidente-vox-7794893.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2020-03-07",
+     "fecha_aprox": true,
+     "organo": "Asamblea General",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Palacio de Vistalegre, Madrid (previsto)",
+     "motivo": "Renovación de la presidencia (fecha prevista; no hay crónica que confirme el día).",
+     "acuerdos": "Abascal proclamado sin votación por ser el único con avales (superó los 4.991 exigidos; el otro aspirante, Carmelo González, no llegó a 200).",
+     "fuente": "https://www.elindependiente.com/politica/2020/02/24/abascal-reelegido-presidente-de-vox-hasta-2024-al-no-sumar-el-otro-candidato-los-avales-necesarios/amp/"
+    },
+    {
+     "fecha": "2016-03",
+     "organo": "Asamblea General",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "motivo": "Renovación de la presidencia (marzo de 2016; día no verificado).",
+     "acuerdos": "Abascal reelegido con el 98 % de los votos de los afiliados.",
+     "fuente": "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2014-09-20",
+     "organo": "Asamblea General",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Primera elección abierta de la presidencia tras la salida de Vidal-Quadras.",
+     "acuerdos": "Abascal elegido presidente con alrededor del 91 % frente a Ludovico López Cadé; Espinosa de los Monteros, secretario general.",
+     "fuente": "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Reunión del Comité Ejecutivo Nacional después del 29-N.",
+    "Fecha exacta de la Asamblea de 2016 y confirmación de que la de 2020 se celebró el 7-3.",
+    "Composición pública del CAP.",
+    "Fecha exacta del CEN que aprobó las listas del 29-N."
+   ]
+  },
+  "SUMAR": {
+   "organo": {
+    "nombre": "Grupo de Coordinación (Movimiento Sumar) y Coordinadora Federal (IU)",
+    "descripcion": "En Movimiento Sumar, el Grupo de Coordinación es el máximo órgano de dirección entre asambleas; la Asamblea es el órgano soberano y desde 2025 la coordinación es bicéfala. En Izquierda Unida, la Coordinadora Federal es el máximo órgano entre Asambleas Federales y la Comisión Colegiada lleva la gestión diaria. En 2026 ambos concurrieron con Más Madrid y Comuns como Frente Amplio, con Ada Colau de candidata.",
+    "miembros": "Sumar: en 2024 la lista de Díaz obtuvo 76 puestos del grupo estatal y la de Baleares 4; según el documento de 2024, alrededor del 70 % son afiliados y hasta el 30 % representantes de partidos. IU: no consta una cifra fiable",
+    "preside": "Sumar: coordinadoras Verónica Martínez Barbero y Rosa Martínez (desde el 11-7-2026). IU: coordinador federal Antonio Maíllo (desde mayo de 2024)",
+    "fuente": "https://theobjective.com/espana/politica/2026-06-11/sumar-asamblea-extraordinaria-crisis-interna/"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Asamblea de Movimiento Sumar",
+     "descripcion": "Elige la coordinación y aprueba los documentos (I: 2024, II: 2025, III extraordinaria: 2026)."
+    },
+    {
+     "nombre": "Asamblea Federal de IU",
+     "descripcion": "Órgano supremo; elige al coordinador federal tras primarias de la militancia."
+    },
+    {
+     "nombre": "Comisión Colegiada de IU",
+     "descripcion": "Órgano de gestión diaria."
+    },
+    {
+     "nombre": "Mesa de partidos de Frente Amplio",
+     "descripcion": "Coordinación electoral de IU, Movimiento Sumar, Más Madrid y Comuns en 2026."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-12-12",
+     "organo": "IU: Coordinadora Federal",
+     "tipo": "extraordinario",
+     "estado": "convocado",
+     "motivo": "Análisis del 29-N: Frente Amplio sacó 10 escaños y el 5,1 % (provisional), e IU un solo diputado según la prensa; Maíllo habla de «triple derrota».",
+     "acuerdos": "Pendiente: Maíllo presentará una hoja de ruta para las autonómicas y municipales de 2027 y liga su continuidad a lo que decida la Coordinadora.",
+     "fuente": "https://www.infobae.com/espana/agencias/2026/12/03/maillo-vincula-su-continuidad-al-frente-de-iu-a-lo-que-decida-su-direccion-no-me-preocupa-mi-destino-personal/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-10-12",
+     "organo": "Frente Amplio (IU, Movimiento Sumar, Más Madrid, Comuns)",
+     "tipo": "acuerdo",
+     "estado": "celebrado",
+     "motivo": "Candidatura a la Presidencia del Gobierno.",
+     "acuerdos": "Comunicado conjunto que designa a Ada Colau como candidata y deja la puerta abierta a Podemos.",
+     "fuente": "https://orain.eus/es/politica/2026/10/12/frente-amplio-acuerda-designar-ada-colau-cabeza-lista-en-las-generales/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-10-08",
+     "fecha_aprox": true,
+     "organo": "Movimiento Sumar: Grupo de Coordinación",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "motivo": "Listas del Frente Amplio.",
+     "acuerdos": "Con un respaldo del 98 %, designa a Verónica Martínez Barbero como referente de Movimiento Sumar en las listas y pide discreción en la negociación.",
+     "fuente": "https://www.democrata.es/politica/movimiento-sumar-designa-a-su-lider-como-referente-para-las-listas-de-frente-amplio-y-reclama-maxima-discrecion-en-la-negociacion/"
+    },
+    {
+     "fecha": "2026-10-07",
+     "fecha_aprox": true,
+     "organo": "IU: Coordinadora Federal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Candidatura del Frente Amplio al 29-N.",
+     "acuerdos": "Maíllo respalda a Ada Colau como «magnífica candidata»; no constan votaciones.",
+     "fuente": "https://www.democrata.es/politica/maillo-respalda-a-colau-como-magnifica-candidata-de-frente-amplio-y-destaca-el-apoyo-interno-en-iu/"
+    },
+    {
+     "fecha": "2026-09-25",
+     "fecha_aprox": true,
+     "organo": "Mesa de partidos (IU, Movimiento Sumar, Más Madrid, Comuns)",
+     "tipo": "acuerdo",
+     "estado": "celebrado",
+     "motivo": "Marca de la nueva coalición (la fecha es la de la noticia).",
+     "acuerdos": "Se decide el nombre «Frente Amplio»; la presentación del candidato se preveía para mediados de octubre.",
+     "fuente": "https://www.elsaltodiario.com/partidos-politicos/nuevo-sumar-se-llamara-frente-amplio-espera-presentar-candidato-tres-semanas"
+    },
+    {
+     "fecha": "2026-07-11",
+     "organo": "Movimiento Sumar: III Asamblea (extraordinaria)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "motivo": "Relevo de Lara Hernández, que dejó el partido el 1-7.",
+     "acuerdos": "Verónica Martínez Barbero y Rosa Martínez elegidas coordinadoras con el 95,92 %; documento político aprobado con el 98,96 %; Díaz queda fuera de la dirección.",
+     "fuente": "https://www.articulo14.es/politica/veronica-martinez-barbero-y-rosa-martinez-nuevas-lideres-de-sumar-20260711.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-06-11",
+     "organo": "Movimiento Sumar: Grupo de Coordinación",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Telemática",
+     "motivo": "Crisis interna entre Lara Hernández y la secretaria de Organización dimitida, Laura Moreno.",
+     "acuerdos": "Convoca una asamblea extraordinaria para el 11 de julio y aprueba su reglamento, el borrador de documento y el calendario de candidaturas.",
+     "fuente": "https://theobjective.com/espana/politica/2026-06-11/sumar-asamblea-extraordinaria-crisis-interna/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-01-17",
+     "fecha_aprox": true,
+     "organo": "IU: Coordinadora Federal (telemática)",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Telemática",
+     "motivo": "Estrategia para las siguientes generales.",
+     "acuerdos": "Informe de Maíllo: reeditar la coalición de izquierdas con un nombre distinto de Sumar e impulsar una consulta sobre la OTAN; no constan votaciones.",
+     "fuente": "https://theobjective.com/espana/politica/2026-01-16/iu-sumar-reeditar-coalicion-nombre-diferente/"
+    },
+    {
+     "fecha": "2025-03-29",
+     "organo": "Movimiento Sumar: II Asamblea",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Rivas-Vaciamadrid (Madrid)",
+     "motivo": "Renovación de la dirección (28-29 de marzo de 2025).",
+     "acuerdos": "La lista única de Lara Hernández y Carlos Martín es elegida con el 93 % (unos 500 delegados); Díaz, número 3 del grupo coordinador; se aprueba buscar un pacto con Podemos.",
+     "fuente": "https://www.eldiario.es/politica/sumar-elige-nuevos-lideres-defiende-pactar-asamblea-yolanda-diaz_1_12175990.amp.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-06-13",
+     "fecha_aprox": true,
+     "organo": "Movimiento Sumar: Grupo de Coordinación",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "motivo": "Dimisión de Yolanda Díaz (10-6-2024) tras las europeas.",
+     "acuerdos": "Aprueba una coordinadora colegiada interina formada por Lara Hernández, Elizabeth Duval, Txema Guijarro y Rosa Martínez (las fuentes dan el 13 o el 14 de junio).",
+     "fuente": "https://theobjective.com/espana/politica/2024-06-13/sumar-direccion-interina-yolanda-diaz/"
+    },
+    {
+     "fecha": "2024-05-19",
+     "organo": "IU: XIII Asamblea Federal y Coordinadora Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Relevo de Garzón (primarias del 7 al 12 de mayo; Asamblea del 18 al 19).",
+     "acuerdos": "Maíllo gana las primarias con el 53,45 % (Sira Rego, 23,44 %) y la Coordinadora Federal lo ratifica con cerca del 78-79 %, 2 % en contra y 19 % de abstención.",
+     "fuente": "https://alicanteplaza.es/alicanteplaza/antoniomailloproclamadonuevoliderdeiuconelapoyodel78delosmiembrosdeladireccion2",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-03-23",
+     "organo": "Movimiento Sumar: I Asamblea",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "La Nave, Villaverde (Madrid)",
+     "motivo": "Asamblea fundacional.",
+     "acuerdos": "Yolanda Díaz elegida coordinadora con el 81,5 % (votó el 11,6 % del censo); su lista obtiene 76 puestos en el Grupo de Coordinación.",
+     "fuente": "https://www.deia.eus/politica/2024/03/23/yolanda-diaz-elegida-lider-sumar-8037384.amp.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-12-01",
+     "organo": "IU: Coordinadora Federal",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Despedida de Garzón como coordinador.",
+     "acuerdos": "Aprueba por amplia mayoría el informe político, que pide a Sumar más democracia interna; el relevo queda para una asamblea.",
+     "fuente": "https://www.deia.eus/politica/2023/12/01/garzon-despide-iu-conclave-reclama-7589401.amp.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2021-03-27",
+     "organo": "IU: XII Asamblea Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Renovación de la dirección (26-27 de marzo de 2021).",
+     "acuerdos": "Garzón reelegido: 76,26 % en primarias frente al 20,80 % de García Rubio.",
+     "fuente": "https://en.wikipedia.org/wiki/12th_Federal_Assembly_of_United_Left_(Spain)",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2016-06-05",
+     "organo": "IU: XI Asamblea Federal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Relevo de Cayo Lara (4-5 de junio de 2016).",
+     "acuerdos": "Alberto Garzón elegido coordinador federal: 74,66 % en primarias y 83 votos de 101 (82,18 %) en la Asamblea, con 18 en blanco.",
+     "fuente": "https://en.wikipedia.org/wiki/11th_Federal_Assembly_of_United_Left_(Spain)",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Reunión de órganos de Movimiento Sumar después del 29-N.",
+    "Lugar de la III Asamblea de Movimiento Sumar (11-7-2026).",
+    "Número de miembros de la Coordinadora Federal de IU.",
+    "Reparto oficial de escaños del Frente Amplio por partido (Más Madrid 3, IU 1 y Movimiento Sumar 1, según prensa sin confirmar)."
+   ]
+  },
+  "PODEMOS": {
+   "organo": {
+    "nombre": "Consejo Ciudadano Estatal",
+    "descripcion": "Máximo órgano de dirección entre Asambleas Ciudadanas Estatales. Lo elige la Asamblea en lista junto a la Secretaría General e incluye a los secretarios autonómicos.",
+    "miembros": "El modelo de 2014 era de 63 elegidos más 17 secretarios autonómicos; en 2017 se repartieron 62 puestos y en 2020 se eligieron 89. En 2025 la lista de Belarra se llevó todo el órgano; no consta la cifra exacta",
+    "preside": "La secretaria general, Ione Belarra (desde el 13-6-2021, reelegida el 12-4-2025)",
+    "fuente": "https://www.libertaddigital.com/organismos/asamblea-ciudadana-de-podemos/"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Asamblea Ciudadana Estatal",
+     "descripcion": "Máximo órgano de decisión, abierto a todos los inscritos; elige a la secretaria general y al Consejo Ciudadano Estatal (Vistalegre I 2014, II 2017, III 2020, IV 2021, V 2025)."
+    },
+    {
+     "nombre": "Secretaría General",
+     "descripcion": "Pablo Iglesias de 2014 a 2021 e Ione Belarra desde 2021."
+    },
+    {
+     "nombre": "Ejecutiva / Consejo de Coordinación",
+     "descripcion": "Dirección diaria."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-11-30",
+     "organo": "Consejo Ciudadano Estatal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Tras el 29-N: Podemos se queda sin escaños con marca propia (unos 91.891 votos); conserva 2 eurodiputados y tendrá 2 diputadas vía Compromís y ERC, según la prensa.",
+     "acuerdos": "Belarra anuncia un «profundo proceso de reflexión y reorganización» sin concretar calendario ni su futuro. Montero deja la política institucional; dimite en bloque el Consejo Ciudadano de Podemos Extremadura; Monedero pide la dimisión de toda la dirección.",
+     "fuente": "https://www.democrata.es/en/politics/extension-podemos-opens-a-profound-process-of-reflection-and-reorganization-after-its-electoral-debacle/amp/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-04-12",
+     "organo": "V Asamblea Ciudadana Estatal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Renovación de la dirección.",
+     "acuerdos": "Belarra, candidata única, reelegida con el 90 % (27.172 votantes, frente a 51.589 en 2021); Irene Montero número dos; su lista se lleva todo el Consejo Ciudadano Estatal.",
+     "fuente": "https://www.eldiario.es/politica/bases-ratifican-belarra-lider-90-votos-fuerte-caida-participacion_1_12216734.amp.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-06-17",
+     "fecha_aprox": true,
+     "organo": "Consejo Ciudadano Estatal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "motivo": "Tras el 28-M y el veto de Sumar a Irene Montero en las listas del 23-J.",
+     "acuerdos": "Según la crónica previa a la reunión, se descarta romper con Sumar y se opta por concurrir en coalición presionando para levantar el veto a Montero.",
+     "fuente": "https://theobjective.com/espana/politica/2023-06-13/podemos-consejo-ciudadano-presionar-diaz/"
+    },
+    {
+     "fecha": "2021-06-13",
+     "organo": "IV Asamblea Ciudadana Estatal",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Alcorcón (Madrid)",
+     "motivo": "Relevo de Pablo Iglesias tras su salida en mayo de 2021.",
+     "acuerdos": "Ione Belarra elegida secretaria general con el 88,69 % de los votos válidos (45.753); otras fuentes dan el 85,61 % de los emitidos.",
+     "fuente": "https://alicanteplaza.es/alicanteplaza/IoneBelarraseconvierteenlanuevasecretariageneraldePodemosconel8869delvoto1",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2020-05-21",
+     "organo": "III Asamblea Ciudadana Estatal («Vistalegre III»)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Telemática (por la COVID-19)",
+     "motivo": "Renovación de la dirección (votación del 15 al 21 de mayo de 2020).",
+     "acuerdos": "Iglesias reelegido con el 92,2 % (59.201 votantes, el 10,8 % del censo); su lista obtiene los 89 puestos del Consejo Ciudadano Estatal.",
+     "fuente": "https://valenciaplaza.com/pablo-iglesias-reelegido-secretario-general-de-podemos",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2019-05-06",
+     "fecha_aprox": true,
+     "organo": "Consejo Ciudadano Estatal",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Tras las generales del 28-A y antes del 26-M.",
+     "acuerdos": "Aplaza la refundación (Vistalegre III) hasta después de las elecciones y de formar gobierno; invita a los nuevos diputados.",
+     "fuente": "https://www.publico.es/politica/podemos-centra-26-m-aparca-vistalegre-iii.html"
+    },
+    {
+     "fecha": "2017-02-12",
+     "organo": "II Asamblea Ciudadana Estatal (Vistalegre II)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Palacio de Vistalegre, Madrid",
+     "motivo": "Pugna entre Iglesias y Errejón (11-12 de febrero de 2017).",
+     "acuerdos": "Iglesias reelegido con cerca del 89 %; su lista obtiene 37 de 62 consejeros, frente a 23 de Errejón y 2 de Anticapitalistas.",
+     "fuente": "https://alicanteplaza.es/alicanteplaza/IglesiasseimponeaErrejnyobtiene37consejerosenladireccin",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2014-10-19",
+     "organo": "I Asamblea Ciudadana «Sí se puede» (Vistalegre I)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Palacio de Vistalegre, Madrid",
+     "motivo": "Asamblea fundacional: proceso del 15-9 al 15-11-2014, sesiones presenciales el 18 y 19 de octubre.",
+     "acuerdos": "El documento organizativo de «Claro que Podemos» obtiene el 80,71 %; Iglesias es elegido secretario general con el 88,7 % de 107.488 votos (votación cerrada el 15-11).",
+     "fuente": "https://es.wikipedia.org/wiki/Podemos_(partido_político)",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Convocatoria de una Asamblea Ciudadana extraordinaria tras el 29-N.",
+    "Celebración y resultado de las primarias abiertas del 14-15 de octubre de 2026 que propuso Podemos.",
+    "Decisión formal del Consejo Ciudadano Estatal sobre ir sin el Frente Amplio.",
+    "Número exacto de miembros del Consejo Ciudadano Estatal elegidos en 2025."
+   ]
+  },
+  "ERC": {
+   "organo": {
+    "nombre": "Consell Nacional (Consejo Nacional)",
+    "descripcion": "Máximo órgano del partido entre congresos. Elige la Ejecutiva Nacional y aprueba las listas electorales y los reglamentos internos, como el de las consultas a la militancia.",
+    "miembros": "Unos 300 consejeros según la prensa. La ficha estatutaria de 2015 incluye, entre otros, 3 militantes a propuesta de la Ejecutiva Nacional y 18 de las JERC; la composición completa no está verificada",
+    "preside": "Bàrbara Lligadas preside el Consell Nacional desde el 11-1-2025, en sustitución de Josep Maria Jové. El presidente del partido es Oriol Junqueras",
+    "fuente": "https://www.upf.edu/web/opcat/erc"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Congrés Nacional",
+     "descripcion": "Máximo órgano del partido. La militancia elige en él la presidencia y la secretaría general por votación directa."
+    },
+    {
+     "nombre": "Ejecutiva Nacional / Permanente Nacional",
+     "descripcion": "Dirección ordinaria. Proclama a los cabezas de lista; en 2026 proclamó a Rufián por Barcelona."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2025-03-15",
+     "organo": "Congrés Nacional (fase de ponencias)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Ca n'Oliveras, Martorell",
+     "motivo": "Debate de las ponencias política, estatutaria y estratégica (15 y 16 de marzo).",
+     "acuerdos": "Se votan las ponencias, con el objetivo de una mayoría independentista «amplia y sólida» en 2031, y las comisiones de seguimiento de los pactos con PSC y PSOE. La crónica consultada es previa y no da resultados de las votaciones.",
+     "fuente": "https://naciodigital.cat/politica/erc-culmina-congres-nacional-confirmar-via-junqueras.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-01-11",
+     "organo": "Consell Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Preparación de la fase de ponencias del congreso y respuesta al caso de los carteles de la «estructura B».",
+     "acuerdos": "Aprueba el reglamento del congreso, crea una comisión de la verdad presidida por Joan Tardà y fija el congreso para el 15 y 16 de marzo en Martorell. Lligadas sustituye a Jové en la presidencia del Consell.",
+     "fuente": "https://www.diaridetarragona.com/internacional/223883/el-consell-de-erc-impulsa-el-congreso-en-martorell-y-constituye-una-comision-de-la-verdad-nn22588603.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-12-14",
+     "organo": "Congrés Nacional (2.ª vuelta)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "motivo": "Segunda vuelta entre Junqueras y Godàs.",
+     "acuerdos": "Junqueras recupera la presidencia con el 52,2 % (3.437 votos) frente al 42,4 % de Godàs, con una participación del 82 %. Elisenda Alamany pasa a ser secretaria general.",
+     "fuente": "https://naciodigital.cat/politica/junqueras-imposa-ajustat-52-torna-presidencia-erc.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-11-30",
+     "organo": "Congrés Nacional (1.ª vuelta de la elección de la dirección)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "motivo": "Renovación de la presidencia y la secretaría general.",
+     "acuerdos": "Militància Decidim (Junqueras-Alamany) 48,3 %, Nova Esquerra Nacional (Godàs) 35,3 %, Foc Nou 12,6 %. Se convoca una segunda vuelta.",
+     "fuente": "https://www.3cat.cat/3catinfo/en-directe-erc-anuncia-els-resultats-de-la-votacio-per-renovar-la-direccio/noticia-amp/3324646/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-08-02",
+     "organo": "Consulta a la militancia",
+     "tipo": "consulta",
+     "estado": "celebrado",
+     "motivo": "Preacuerdo con el PSC para investir a Salvador Illa a cambio de un nuevo modelo de financiación.",
+     "acuerdos": "53,5 % a favor y 44,8 % en contra, con una participación de alrededor del 77 %.",
+     "fuente": "https://naciodigital.cat/politica/militancia-erc-avala-pacte-investir-illa-xx-suport.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-06-15",
+     "organo": "Consell Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Barcelona",
+     "motivo": "Primer Consell Nacional tras la derrota del 12-M y en plena crisis interna, con Junqueras apartado temporalmente.",
+     "acuerdos": "Aprueba el reglamento para consultar a la militancia un posible pacto con el PSC para investir a Illa y fija el rumbo hacia el congreso del 30 de noviembre.",
+     "fuente": "https://es.ara.cat/politica/rovira-exige-sanchez-financiacion-singular-investir-isla-consejo-nacional-plena-crisis-interna_1_5062004.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-11-03",
+     "organo": "Consulta a la militancia",
+     "tipo": "consulta",
+     "estado": "celebrado",
+     "lugar": "Votación telemática y presencial",
+     "motivo": "Ratificación del acuerdo con el PSOE para la investidura de Pedro Sánchez (amnistía, traspaso de Rodalies, condonación parcial del FLA).",
+     "acuerdos": "89 % a favor, 9 % en contra y 2 % en blanco; 3.690 votantes de un censo de 8.461 (participación del 43,61 %).",
+     "fuente": "https://naciodigital.cat/politica/la-militancia-derc-avala-amb-el-89-dels-vots-investir-sanchez.html",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Reunión del Consell Nacional o de la Ejecutiva tras el 29-N-2026. Solo hay valoraciones de Rufián la noche electoral.",
+    "Fecha exacta y votación de algún Consell Nacional sobre el pacto de 2023 (el 96,5 % que circula corresponde al pacto de enero de 2020).",
+    "Texto estatutario vigente con la composición exacta del Consell Nacional."
+   ]
+  },
+  "JUNTS": {
+   "organo": {
+    "nombre": "Consell Nacional (Consejo Nacional)",
+    "descripcion": "Máximo órgano del partido entre congresos. Valida pactos y convoca consultas a la militancia; en noviembre de 2023 avaló el pacto con el PSOE y lo sometió a consulta.",
+    "preside": "Pilar Calvo, elegida en el congreso de 2024 con el 89,69 % en sustitución de Josep Rull. Carles Puigdemont es presidente del partido y Jordi Turull secretario general",
+    "fuente": "https://www.3cat.cat/3catinfo/puigdemont-elegit-president-de-junts-amb-el-90-dels-vots/noticia-amp/3318563/"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Congrés Nacional",
+     "descripcion": "Elige la dirección; desde 2024, por lista cerrada y votación telemática de la militancia."
+    },
+    {
+     "nombre": "Ejecutiva Nacional",
+     "descripcion": "Dirección política; acordó la ruptura con el PSOE en 2025."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-10-17",
+     "organo": "Consell Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "La Garriga",
+     "motivo": "Precampaña de las generales del 29-N.",
+     "acuerdos": "Interviene Nogueras como cabeza de lista por Barcelona. Otras fuentes hablan de candidaturas ratificadas por aclamación; la crónica consultada no recoge acuerdos formales.",
+     "fuente": "https://naciodigital.cat/politica/nogueras-reivindica-junts-com-el-punt-de-trobada-per-frenar-els-dos-blocs-espanyols.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-10-30",
+     "organo": "Consulta a la militancia",
+     "tipo": "consulta",
+     "estado": "celebrado",
+     "motivo": "Ratificación de la ruptura con el PSOE (consulta del 29 y 30 de octubre).",
+     "acuerdos": "86,98 % a favor, 10,22 % en contra y 2,8 % en blanco, con una participación del 66,29 %.",
+     "fuente": "https://www.elindependiente.com/espana/2025/10/30/el-87-de-la-militancia-de-junts-respalda-romper-con-sanchez/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-10-28",
+     "fecha_aprox": true,
+     "organo": "Consell Nacional",
+     "tipo": "extraordinario",
+     "estado": "convocado",
+     "motivo": "Debate de la decisión de la Ejecutiva de romper con el PSOE.",
+     "acuerdos": "La fuente solo anuncia la convocatoria; no se ha encontrado crónica de la reunión.",
+     "fuente": "https://en.ara.cat/politics/junts-executive-meeting-in-perpignan-puigdemont-advocates-breaking-with-the-psoe_1_5542114.html"
+    },
+    {
+     "fecha": "2025-10-27",
+     "organo": "Ejecutiva Nacional",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "lugar": "Perpiñán",
+     "motivo": "Relación con el Gobierno de Sánchez.",
+     "acuerdos": "Acuerda por unanimidad, a propuesta de Puigdemont, romper el pacto con el PSOE y no negociar los presupuestos de 2026. Descarta una moción de censura con PP y Vox.",
+     "fuente": "https://en.ara.cat/politics/junts-executive-meeting-in-perpignan-puigdemont-advocates-breaking-with-the-psoe_1_5542114.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-10-27",
+     "organo": "Congrés Nacional",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Calella",
+     "motivo": "Relevo de Laura Borràs y renovación de la dirección.",
+     "acuerdos": "Puigdemont, en lista única con Turull como secretario general, es elegido presidente con el 90,18 %. Pilar Calvo preside el Consell Nacional (89,69 %). Se aprueban las listas bloqueadas.",
+     "fuente": "https://www.3cat.cat/3catinfo/puigdemont-elegit-president-de-junts-amb-el-90-dels-vots/noticia-amp/3318563/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-11-12",
+     "organo": "Consulta a la militancia",
+     "tipo": "consulta",
+     "estado": "celebrado",
+     "motivo": "Ratificación del pacto con el PSOE (consulta del 11 y 12 de noviembre).",
+     "acuerdos": "86,16 % a favor y 13,83 % en contra, con una participación del 67 %.",
+     "fuente": "https://es.ara.cat/politica/bases-junts-avalan-acuerdo-psoe-86-16-apoyo_1_4855721.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-11-10",
+     "organo": "Consell Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Formato híbrido, presencial y telemático",
+     "motivo": "Acuerdo con el PSOE firmado en Bruselas el 9 de noviembre para la investidura de Sánchez.",
+     "acuerdos": "Valida el acuerdo prácticamente sin divisiones y convoca la consulta a la militancia.",
+     "fuente": "https://naciodigital.cat/politica/la-militancia-de-junts-avala-el-pacte-puigdemontpsoe.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2022-10-07",
+     "organo": "Consulta a la militancia",
+     "tipo": "consulta",
+     "estado": "celebrado",
+     "motivo": "Continuidad en el Govern de Aragonès tras el cese del vicepresidente Puigneró (consulta del 6 y 7 de octubre).",
+     "acuerdos": "55,73 % por salir del Govern y 42,39 % por continuar, con una participación del 79,18 %.",
+     "fuente": "https://www.3cat.cat/3catinfo/la-militancia-de-junts-decideix-sortir-del-govern-amb-un-55-dels-vots/noticia-amp/3188870/",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Reunión de algún órgano de Junts tras el 29-N-2026; la prensa habla del peor resultado de su historia en el Congreso (https://naciodigital.cat/politica/per-que-junts-obte-el-pitjor-resultat-de-la-seva-historia-al-congres.html).",
+    "Composición estatutaria del Consell Nacional."
+   ]
+  },
+  "BILDU": {
+   "organo": {
+    "nombre": "Asamblea General",
+    "descripcion": "Máximo órgano entre congresos (art. 16 de los estatutos). El Congreso Nacional es el máximo órgano y la Mesa Política de Hego Euskal Herria es el órgano de dirección política.",
+    "preside": "Arnaldo Otegi, secretario general desde el III Congreso (2025); antes fue coordinador general",
+    "fuente": "https://ehbildu.eus/dokumentuak/gardentasuna/MEMORIA_EH%20BILDU%202024.pdf"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Congreso Nacional (Kongresua)",
+     "descripcion": "Máximo órgano (art. 15). Elige la dirección por voto de la militancia."
+    },
+    {
+     "nombre": "Mesa Política de Hego Euskal Herria",
+     "descripcion": "Órgano de dirección política (art. 17). Desde 2025 forma una dirección «bicameral»."
+    },
+    {
+     "nombre": "Mesa de Partidos",
+     "descripcion": "Representación de los partidos integrantes (art. 19)."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-11-30",
+     "organo": "Dirección (comparecencia de valoración)",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "lugar": "Donostia",
+     "motivo": "Valoración del 29-N, en el que Bildu fue primera fuerza en votos en Euskadi (6 escaños más 1 en Navarra, según la prensa).",
+     "acuerdos": "Otegi anuncia una reunión el 10 de enero de 2027 en Gernika con fuerzas soberanistas y de izquierda para un «programa común». La fuente no la describe como reunión formal de un órgano.",
+     "fuente": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/30/reacciones-las-elecciones-vascas-del-29n-ultima-hora-las-negociaciones-los-movimientos-politicos/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-02-08",
+     "organo": "III Congreso",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Auditorio Baluarte, Pamplona",
+     "motivo": "Nueva Mesa Política y cambio del cargo de coordinador general a secretario general (congreso del 7 y 8 de febrero).",
+     "acuerdos": "Otegi proclamado secretario general con el 94,44 % (2,57 % en contra, 2,99 % en blanco). Se aprueban tres resoluciones: estrategia nacional, listas conjuntas y gobernanza.",
+     "fuente": "https://orain.eus/es/politica/2025/02/08/arnaldo-otegi-proclamado-secretario-general-de-eh-bildu-con-94-44-de-apoyos/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-10-30",
+     "organo": "Mesa Política",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "motivo": "Posición ante la investidura de Pedro Sánchez.",
+     "acuerdos": "Tras la reunión, Otegi anuncia el «sí» de sus seis diputados. Bildu no firmó un acuerdo escrito de investidura.",
+     "fuente": "https://www.noticiasdenavarra.com/politica/2023/10/30/otegi-pide-altura-miras-segunda-7447970.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2021-05-08",
+     "organo": "II Congreso",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "BEC, Barakaldo",
+     "motivo": "Renovación de la dirección.",
+     "acuerdos": "Otegi reelegido coordinador general con el 88,49 %.",
+     "fuente": "https://orain.eus/es/politica/2021/05/08/arnaldo-otegi-reelegido-coordinador-general-eh-bildu/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2017-06-17",
+     "organo": "Congreso fundacional",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Palacio Euskalduna, Bilbao",
+     "motivo": "Constitución de EH Bildu como sujeto político y elección de su primera dirección.",
+     "acuerdos": "La dirección encabezada por Otegi (coordinador general) obtiene el 84 % (2.147 de 2.546 votos). Documento político y estatutos aprobados con más del 93 %.",
+     "fuente": "https://orain.eus/es/politica/2017/06/17/congreso-eh-bildu-la-nueva-direccion-recibe-84-apoyos/",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Nombre en euskera de la Asamblea General.",
+    "Composición numérica de la Asamblea General y de la Mesa Política.",
+    "Reuniones concretas de la Asamblea General con fecha y acuerdos."
+   ]
+  },
+  "PNV": {
+   "organo": {
+    "nombre": "Asamblea Nacional",
+    "descripcion": "Máximo órgano del partido entre Asambleas Generales. Elige y proclama al presidente y a los burukides del Euzkadi Buru Batzar (EBB), que le rinde cuentas.",
+    "miembros": "Alrededor de 100 personas con voto, designadas por las asambleas territoriales (Bizkaia 38, Gipuzkoa 19, Araba 18, Navarra 15, Iparralde 5) y que votan con mandato imperativo",
+    "preside": "La dirección es el EBB, presidido por Aitor Esteban desde marzo de 2025; antes, Andoni Ortuzar (2013-2025)",
+    "fuente": "https://www.noticiasdenavarra.com/politica/2025/03/12/pnv-proclamara-esteban-presidente-dia-9388247.html"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Euzkadi Buru Batzar (EBB)",
+     "descripcion": "Órgano máximo de dirección: presidente, 8 burukides y los 5 presidentes territoriales."
+    },
+    {
+     "nombre": "Asamblea General",
+     "descripcion": "Congreso del partido. La IX se celebró en dos sesiones en 2025 y aprobó nuevos estatutos."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-11-30",
+     "organo": "Euzkadi Buru Batzar",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "motivo": "Análisis del 29-N, el peor resultado del PNV en unas generales: 3 escaños y pérdida del grupo propio, según la prensa.",
+     "acuerdos": "No se comunicaron acuerdos. La noche electoral Esteban habló de un «mal resultado» sin paliativos.",
+     "fuente": "https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/30/reacciones-las-elecciones-vascas-del-29n-ultima-hora-las-negociaciones-los-movimientos-politicos/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-12-13",
+     "organo": "IX Asamblea General (sesión de cierre)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Palacio Europa, Vitoria-Gasteiz",
+     "motivo": "Aprobación de los nuevos estatutos nacionales.",
+     "acuerdos": "Introduce consultas no vinculantes a la afiliación y la figura de «Alderdizaleak», y limita a 30 días las renovaciones de ejecutivas. Unas 1.000 enmiendas, el 70 % aceptadas o transaccionadas.",
+     "fuente": "https://orain.eus/es/politica/2025/12/13/pnv-aprueba-estatutos-proximos-cuatro-anos-consolidar-activar-participacion-militancia/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-03-30",
+     "organo": "Asamblea Nacional (en la IX Asamblea General)",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Frontón Atano III, Donostia",
+     "motivo": "Relevo de Ortuzar al frente del EBB.",
+     "acuerdos": "Proclama por unanimidad a Aitor Esteban presidente del EBB y elige a 8 burukides. Algunas fuentes datan el acto el 29 de marzo.",
+     "fuente": "https://www.eldebate.com/espana/20250330/aitor-esteban-proclamado-unanimidad-presidente-pnv-sustitucion-andoni-ortuzar_283610.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-06-17",
+     "fecha_aprox": true,
+     "organo": "Asamblea Nacional",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "motivo": "Acuerdo de gobierno con el PSE-EE tras las autonómicas de 2024.",
+     "acuerdos": "Lo aprueba por unanimidad, según el titular de la fuente.",
+     "fuente": "https://www.deia.eus/politica/2024/06/17/asamblea-pnv-aprueba-unanimidad-acuerdo-8370040.html"
+    },
+    {
+     "fecha": "2023-11-10",
+     "organo": "EBB (firma del acuerdo)",
+     "tipo": "acuerdo",
+     "estado": "celebrado",
+     "lugar": "Congreso de los Diputados, Madrid",
+     "motivo": "Acuerdo de investidura de Pedro Sánchez, firmado por Sánchez y Ortuzar.",
+     "acuerdos": "Incluye todas las transferencias pendientes en dos años y negociar el reconocimiento nacional de Euskadi. Es un acuerdo de investidura, no de legislatura.",
+     "fuente": "https://orain.eus/es/politica/2023/11/10/pnv-y-psoe-firman-hoy-10-de-noviembre-de-2023-acuerdo-para-investidura-de-sanchez/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2020-12-10",
+     "organo": "Asamblea Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Euskalduna Jauregia, Bilbao",
+     "motivo": "Renovación del EBB.",
+     "acuerdos": "Reelige por unanimidad a Ortuzar para un tercer mandato.",
+     "fuente": "https://www.deia.eus/politica/2020/12/10/ortuzar-asume-reto-liderar-instituciones-2021408.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2018-05-31",
+     "organo": "Euzkadi Buru Batzar",
+     "tipo": "ejecutiva",
+     "estado": "celebrado",
+     "lugar": "Sede de Vitoria-Gasteiz",
+     "motivo": "Moción de censura del PSOE contra Rajoy.",
+     "acuerdos": "Decide votar a favor; sus 5 diputados eran decisivos.",
+     "fuente": "https://orain.eus/es/politica/2018/05/31/el-pnv-confirma-votara-favor-mocion-censura-rajoy-/",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Nombre en euskera de la Asamblea Nacional y texto estatutario vigente tras la reforma de 2025.",
+    "Acuerdos concretos del EBB del 30-11-2026. La prensa canaria del 1-12-2026 menciona negociaciones con CC para un grupo conjunto en el Congreso; no está verificado."
+   ]
+  },
+  "BNG": {
+   "organo": {
+    "nombre": "Consello Nacional (Consejo Nacional)",
+    "descripcion": "Órgano máximo de dirección, representación, debate y decisión entre asambleas. Sus decisiones son vinculantes; se reúne de forma ordinaria cada dos meses y convoca la Asemblea Nacional.",
+    "miembros": "50 elegidos por la Asemblea Nacional y 50 por las asambleas comarcales, más 1 de la emigración, 2 de Galiza Nova y 1 por cada partido o colectivo integrado (más de 100 en total)",
+    "preside": "La Portavoz Nacional, que preside y convoca los órganos: Ana Pontón desde 2016, reelegida en 2024",
+    "fuente": "https://bng.gal/media/bnggaliza/files/2017/03/21/principiosorganizativos.pdf"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Asemblea Nacional",
+     "descripcion": "Formada por toda la militancia; es el máximo órgano. Elige 50 miembros del Consello, la Executiva y la Portavocía Nacional cada 2-3 años."
+    },
+    {
+     "nombre": "Executiva Nacional",
+     "descripcion": "Se reúne al menos una vez por semana, convocada por la Portavocía."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-10-24",
+     "organo": "Consello Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Aprobación de candidaturas al Congreso y al Senado para el 29-N.",
+     "acuerdos": "Cabezas de lista: Rego (A Coruña), Carme da Silva (Pontevedra), Noa Presas (Ourense) y Olalla Rodil (Lugo). No consta el resultado de la votación.",
+     "fuente": "https://www.moncloa.com/2026/10/25/bng-listas-29n-olalla-rodil-lugo-3455123/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-10-10",
+     "organo": "Consello Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Primer Consello tras la convocatoria de las generales del 29-N.",
+     "acuerdos": "Sin acuerdos formales publicados. Pontón fija el objetivo de «ganar peso político no Estado».",
+     "fuente": "https://www.democrata.es/politica/ponton-presenta-al-bng-como-garantia-para-mantener-a-feijoo-en-el-banquillo-y-rechaza-los-discursos-derrotistas/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-12-01",
+     "organo": "XVIII Asemblea Nacional",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Santiago de Compostela",
+     "motivo": "Renovación de la dirección; por primera vez con varias listas.",
+     "acuerdos": "Pontón reelegida con el 84 % y 16 puestos de la Executiva. Arredista (Noa Presas) 12 %, Alicerce 3,5 %; más de 2.500 votantes. Se eligen 50 miembros del Consello.",
+     "fuente": "https://www.vilaweb.cat/noticies/ana-ponton-revalida-el-seu-lideratge-al-capdavant-bng-amb-el-84-dels-vots/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-11-06",
+     "organo": "Executiva Nacional (aval) y firma del acuerdo",
+     "tipo": "acuerdo",
+     "estado": "celebrado",
+     "lugar": "Congreso de los Diputados, Madrid",
+     "motivo": "Acuerdo con el PSOE para la investidura de Sánchez, firmado por Pontón y Montero.",
+     "acuerdos": "La Executiva dio antes luz verde al principio de acuerdo. Incluye condonación parcial de deuda y AP-9/AP-53; es solo de investidura.",
+     "fuente": "https://www.elindependiente.com/espana/2023/11/06/bng-y-psoe-firman-un-acuerdo-para-la-investidura-de-sanchez-pero-avisa-que-no-es-de-legislatura/",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Reunión del Consello Nacional tras el 29-N-2026, en el que el BNG pasó de 1 a 3 diputados según la prensa (https://www.elsaltodiario.com/politica/bng-noite-electoral).",
+    "Aprobación del pacto de 2023 por el Consello Nacional; solo consta la Executiva.",
+    "Fecha y votación de la XVII Asemblea (2021)."
+   ]
+  },
+  "CC": {
+   "organo": {
+    "nombre": "Consejo Político Nacional (CPN)",
+    "descripcion": "Máximo órgano entre congresos. Aprueba programas, alianzas y pactos de gobernabilidad que le eleva el Comité Ejecutivo Nacional, y designa al candidato a la Presidencia de Canarias (a propuesta del 20 % del CPN; proclamación con 3/5).",
+    "miembros": "Unos 85 según la lista publicada tras el VIII Congreso: Comité Ejecutivo Nacional, representantes insulares y de Venezuela, y portavoces parlamentarios",
+    "preside": "La Secretaría General, que preside y convoca los órganos: Fernando Clavijo desde 2020, reelegido en 2025",
+    "fuente": "https://coalicioncanaria.org/wp-content/uploads/2026/01/Las-funciones-de-los-organos-de-direccion-de-la-formacion-politica-Coalicion-Canaria-actualizada-a-2026.odt"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Congreso Nacional",
+     "descripcion": "Elige la Secretaría General con votos de compromisarios."
+    },
+    {
+     "nombre": "Comité Ejecutivo Nacional",
+     "descripcion": "Dirección ordinaria; constituye las comisiones negociadoras de pactos."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-10-03",
+     "organo": "Consejo Político Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Candidatura a las autonómicas de mayo de 2027.",
+     "acuerdos": "Proclama por unanimidad a Clavijo como candidato a la Presidencia de Canarias.",
+     "fuente": "https://rtvc.es/cc-proclama-por-unanimidad-fernando-clavijo-candidato-presidencia-canarias-3-octubre-2026/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-01-10",
+     "organo": "Consejo Político Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Situación de unos 70.000 canarios en Venezuela.",
+     "acuerdos": "Expresa su «preocupación» por la situación.",
+     "fuente": "https://rtvc.es/coalicion-canaria-reune-este-sabado-a-su-consejo-politico-10-de-enero-de-2026/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-06-28",
+     "organo": "Consejo Político Nacional",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "motivo": "Relación con el Gobierno de Sánchez y menores migrantes; aprueba el reglamento de desarrollo estatutario.",
+     "acuerdos": "No garantiza apoyo a Sánchez hasta que adopte «medidas contundentes» contra la corrupción y exige cumplir el acuerdo sobre menores.",
+     "fuente": "https://theobjective.com/espana/politica/2025-06-28/coalicion-canaria-no-apoyo-sanchez/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2025-04-06",
+     "organo": "VIII Congreso Nacional",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Las Palmas de Gran Canaria",
+     "motivo": "Reelección de la dirección (congreso del 5 y 6 de abril).",
+     "acuerdos": "Clavijo reelegido con el 96,83 %, como candidatura única; 329 compromisarios.",
+     "fuente": "https://rtvc.es/fernando-clavijo-es-reelegido-secretario-nacional-de-cc-6-abril-2025/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2023-11-10",
+     "organo": "Dirección (firma del acuerdo)",
+     "tipo": "acuerdo",
+     "estado": "celebrado",
+     "lugar": "Madrid",
+     "motivo": "Acuerdo con el PSOE para la investidura de Sánchez, firmado por David Toledo y Cristina Valido.",
+     "acuerdos": "CC vota sí a la investidura, pero no apoyará la ley de amnistía.",
+     "fuente": "https://www.eldiario.es/1_a2dc41",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2020-11-29",
+     "organo": "VII Congreso Nacional",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Semipresencial, conectado desde todas las islas",
+     "motivo": "Relevo de José Miguel Barragán.",
+     "acuerdos": "Clavijo elegido secretario general con el 93,5 % (272 a favor, 13 en contra, 6 en blanco).",
+     "fuente": "https://www.moncloa.com/2020/11/29/fernando-clavijo-secretario-general-coalicion-canaria-490621/",
+     "fecha_aprox": false
+    }
+   ],
+   "no_encontrado": [
+    "Reunión del CPN tras el 29-N-2026, en el que CC-Primero Canarias obtuvo 2 diputados según la prensa (https://diariodeavisos.elespanol.com/2026/11/elecciones-votos-canarias-29n/). RTVC enlaza un titular del 1-12-2026 sobre negociaciones con el PNV para un grupo conjunto, sin verificar.",
+    "Ratificación por el CPN del pacto CC-PP de junio de 2023.",
+    "Fecha exacta del VI Congreso (2017)."
+   ]
+  },
+  "UPN": {
+   "organo": {
+    "nombre": "Consejo Político",
+    "descripcion": "Órgano de expresión política y control del Comité Ejecutivo entre congresos. Ratifica listas, decide la política de pactos y coaliciones, elige al candidato a la Presidencia de Navarra y aprueba cuentas. Se reúne al menos cada dos meses, con un quórum del 25 %.",
+    "miembros": "75 vocales elegidos por el Congreso, más miembros natos (Ejecutiva, parlamentarios, alcaldes y cabezas de lista, 10 de Juventudes Navarras, etc.); un Consejo de 2016 tenía 232 miembros",
+    "preside": "La Presidencia del partido dirige las sesiones y la Secretaría General levanta acta. Preside Cristina Ibarrola desde abril de 2024",
+    "fuente": "https://www.upn.org/wp-content/uploads/2024/05/Estatutos-13-Congreso-UPN.pdf"
+   },
+   "otros_organos": [
+    {
+     "nombre": "Congreso (Asamblea General)",
+     "descripcion": "Elige Presidencia, Vicepresidencia y Secretaría General por lista cerrada, y los vocales por lista abierta."
+    },
+    {
+     "nombre": "Comité Ejecutivo",
+     "descripcion": "Dirección ordinaria."
+    }
+   ],
+   "reuniones": [
+    {
+     "fecha": "2026-10-13",
+     "organo": "Consejo Político",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "lugar": "Hotel Iruña Park, Pamplona",
+     "motivo": "Coalición con el PP para las generales del 29-N.",
+     "acuerdos": "Ratifica la coalición «Unión del Pueblo Navarro en coalición con el Partido Popular»; no consta el recuento de votos.",
+     "fuente": "https://www.eldiario.es/1_cf3aef",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2026-02-13",
+     "organo": "Consejo Político",
+     "tipo": "ordinario",
+     "estado": "celebrado",
+     "lugar": "Pamplona",
+     "motivo": "Candidatura a las forales de 2027.",
+     "acuerdos": "Ibarrola elegida candidata con 150 votos (84,74 %) frente a 1 y 3 de otros aspirantes, con 23 en blanco (177 votos).",
+     "fuente": "https://orain.eus/es/politica/2026/02/14/ibarrola-elegida-candidata-upn-las-elecciones-forales-el-85-los-votos/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2024-04-28",
+     "organo": "XIII Congreso",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "lugar": "Pamplona",
+     "motivo": "Relevo de Esparza tras nueve años.",
+     "acuerdos": "Cristina Ibarrola elegida presidenta con el 81 % (569 de 701 votos) como única candidata. Se aprueban nuevos estatutos.",
+     "fuente": "https://www.redaccionmedica.com/autonomias/20240327/la-candidatura-conjunta-de-dos-sanitarios-liderara-upn-tras-la-era-esparza/215936_0.html",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2022-12-17",
+     "fecha_aprox": true,
+     "organo": "Consejo Político",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "motivo": "Fin de Navarra Suma.",
+     "acuerdos": "Aprueba con el 99 % concurrir en solitario a las forales y municipales de 2023. La Ejecutiva lo había aprobado por unanimidad el 12 de diciembre.",
+     "fuente": "https://www.noticiasdenavarra.com/politica/2022/12/17/consejo-politico-aprueba-99-votos-6300158.html"
+    },
+    {
+     "fecha": "2020-06-28",
+     "organo": "XII Congreso",
+     "tipo": "congreso",
+     "estado": "celebrado",
+     "motivo": "Presidencia disputada entre Javier Esparza y Sergio Sayas.",
+     "acuerdos": "Esparza reelegido con alrededor del 58 % frente al 41,7 % de Sayas; su lista ocupa toda la ejecutiva.",
+     "fuente": "https://orain.eus/es/politica/2020/06/28/congreso-upn-junio-2020-javier-esparza-sergio-sayas-optan-presidencia/",
+     "fecha_aprox": false
+    },
+    {
+     "fecha": "2019-03-11",
+     "fecha_aprox": true,
+     "organo": "Consejo Político",
+     "tipo": "extraordinario",
+     "estado": "celebrado",
+     "motivo": "Coalición con PP y Ciudadanos.",
+     "acuerdos": "Aprueba la coalición Navarra Suma con el 94 %.",
+     "fuente": "https://orain.eus/es/politica/2019/03/11/upn-cs-iran-juntos-municipales-autonomicas-generales-navarra/"
+    }
+   ],
+   "no_encontrado": [
+    "Reunión del Consejo Político tras el 29-N-2026; la coalición UPN-PP obtuvo 2 escaños según https://orain.eus/es/politica/elecciones/elecciones-generales/2026/11/29/resultados-las-elecciones-generales-2026-en-navarra/",
+    "Votación del Consejo Político de octubre de 2026.",
+    "El congreso de 2016 (Esparza reelegido con el 83 %, https://orain.eus/es/politica/2016/04/24/javier-esparza-reelegido-presidente-upn-83-votos/) queda fuera porque solo se ha visto el titular."
+   ]
+  }
+ }
+}

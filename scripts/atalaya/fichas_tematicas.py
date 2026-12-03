@@ -27,6 +27,7 @@ def generar(c):
     pinfo = {x["id"]: x for x in J(c["RAIZ"] / "elecciones-espana/data/2026-11-29/partidos.json")["partidos"]}
     cand = {x["partidoId"]: x for x in J(c["RAIZ"] / "elecciones-espana/data/2026-11-29/candidatos.json")["candidatos"]}
     # cargo vigente (politicos.json recoge cambios posteriores a la candidatura, p. ej. la dimisión de Sánchez el 30-11-2026)
+    ORG = (J(c["D"] / "organos_partidos.json")["partidos"] if (c["D"] / "organos_partidos.json").exists() else {})
     CARGO = {x["nombre"]: x["cargo"] for x in J(c["D"] / "politicos.json")["politicos"] if x.get("nombre") and x.get("cargo")} if (c["D"] / "politicos.json").exists() else {}
     nacional, nsond, fsond = c["nacional"], c["nsond"], c["fsond"]
     orden = sorted(nacional, key=lambda p: -nacional[p])
@@ -124,6 +125,23 @@ def generar(c):
         if sin_pos:
             m_, n_enc, f_enc = media_reciente(sig); enc = f"{m_:.1f}".replace(".", ",") if m_ is not None else None
         cd = cand.get(pt["id"]) or {}
+        # órgano de dirección entre congresos («comité federal») y sus reuniones (atalaya/data/organos_partidos.json)
+        og = ORG.get(pt["id"]); org_html = ""; org_faq = None
+        if og and og.get("reuniones"):
+            g_ = og["organo"]; rs_ = og["reuniones"]; cv_ = [r for r in rs_ if r["estado"] == "convocado"]
+            ult = [r for r in rs_ if r["estado"] == "celebrado"][:12]
+            TIPO_ = {'consulta': 'consulta a la militancia', 'acuerdo': 'firma de acuerdo'}
+            def _f(r): return fecha_es(r["fecha"]) if len(r["fecha"]) == 10 else r["fecha"]
+            org_html = (f"<h2>{E(g_['nombre'])}: el órgano de dirección de {E(sig)}</h2><p>{E(g_.get('descripcion', ''))}"
+                        + (f" Composición: {E(g_['miembros'].rstrip('.'))}." if g_.get("miembros") else "") + (f" Preside: {E(g_['preside'].rstrip('.'))}." if g_.get("preside") else "")
+                        + f" <a href='{E(g_['fuente'])}' rel='nofollow noopener'>Fuente</a>.</p>"
+                        + ("<p class='warn'>Convocado: " + "; ".join(f"{_f(r)}, {E(r['organo'])}: {E(r['motivo'])}" for r in cv_) + "</p>" if cv_ else "")
+                        + f"<h3>Últimas reuniones y congresos</h3><ul>"
+                        + "".join(f"<li><b>{_f(r)}</b> · {E(r['organo'])} ({E(TIPO_.get(r['tipo'], r['tipo']))}): {E(r['motivo'])}" + (f" {E(r['acuerdos'])}" if r.get("acuerdos") else "")
+                                  + f" <a href='{E(r['fuente'])}' rel='nofollow noopener'>Fuente</a></li>" for r in ult)
+                        + f"</ul><p class='meta'>Historial completo ({len(rs_)} reuniones documentadas) en la <a href='/atalaya/partidos/#{E(pt['id'])}'>pestaña Partidos de Atalaya</a>.</p>")
+            org_faq = (f"¿Qué es el {g_['nombre']} de {sig}?", f"{g_.get('descripcion', '')}" + (f" Su última reunión documentada fue el {_f(ult[0])}: {ult[0]['motivo']}" if ult else "")
+                       + (f" Hay una convocada el {_f(cv_[-1])}." if cv_ else ""))
         pos_cnt = Counter((a["posiciones"].get(pt["id"]) or a["posiciones"].get(sig) or {}).get("posicion") for a in afs)
         # respuesta
         partes = []
@@ -180,11 +198,12 @@ def generar(c):
                   f"<h2>3. Qué posición tiene en cada tema</h2>{aviso}"
                   f"<p>De {len(afs)} afirmaciones analizadas: a favor en {pos_cnt.get('favor', 0)}, en contra en {pos_cnt.get('contra', 0)}, matizada en {pos_cnt.get('matizada', 0)} y sin posición clara en {pos_cnt.get('sin_posicion', 0)}.</p>{pos_html}") +
                   f"<h2>4. Clima de prensa</h2>{bloque_prensa(pr, sig)}"
-                  + prop_html + tg_html + eur_html + cera_html +
+                  + prop_html + tg_html + eur_html + cera_html + org_html +
                   "<h2>Qué no incluye</h2><p class='warn'>No es un test de voto ni una recomendación. No usa todavía encuestas provinciales.</p>")
         faqs = [(f"¿Qué dicen las encuestas sobre {sig}?", (f"La media de encuestas le da un {enc} %." if enc else "No hay media de encuestas disponible para este partido.")),
                 (f"¿Quién es el candidato de {sig} en 2026?", (f"{cd['nombre']} ({CARGO.get(cd['nombre']) or cd.get('cargo') or 'cabeza de lista anunciado'})." if cd.get("nombre") else "Aún no hay un candidato anunciado con los datos disponibles.")),
                 (f"¿Cuántos escaños tiene {sig} en el Congreso?", (f"{esc_act} escaños en el Congreso disuelto." if esc_act else "No tiene representación en el Congreso disuelto según los datos cargados."))]
+        if org_faq: faqs.append(org_faq)
         for tm in ([] if sin_pos else sorted({a["tema"] for a in afs})):
             sub_ = [a for a in afs if a["tema"] == tm]
             cn_ = Counter((a["posiciones"].get(pt["id"]) or a["posiciones"].get(sig) or {}).get("posicion") for a in sub_)
