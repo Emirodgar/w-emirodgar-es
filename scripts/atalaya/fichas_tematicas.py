@@ -26,6 +26,8 @@ def generar(c):
     sj = J(D / "sentimiento.json")["items"] if (D / "sentimiento.json").exists() else {}
     pinfo = {x["id"]: x for x in J(c["RAIZ"] / "elecciones-espana/data/2026-11-29/partidos.json")["partidos"]}
     cand = {x["partidoId"]: x for x in J(c["RAIZ"] / "elecciones-espana/data/2026-11-29/candidatos.json")["candidatos"]}
+    # cargo vigente (politicos.json recoge cambios posteriores a la candidatura, p. ej. la dimisión de Sánchez el 30-11-2026)
+    CARGO = {x["nombre"]: x["cargo"] for x in J(c["D"] / "politicos.json")["politicos"] if x.get("nombre") and x.get("cargo")} if (c["D"] / "politicos.json").exists() else {}
     nacional, nsond, fsond = c["nacional"], c["nsond"], c["fsond"]
     orden = sorted(nacional, key=lambda p: -nacional[p])
     urls, hub_p, hub_t = [], [], []
@@ -181,7 +183,7 @@ def generar(c):
                   + prop_html + tg_html + eur_html + cera_html +
                   "<h2>Qué no incluye</h2><p class='warn'>No es un test de voto ni una recomendación. No usa todavía encuestas provinciales.</p>")
         faqs = [(f"¿Qué dicen las encuestas sobre {sig}?", (f"La media de encuestas le da un {enc} %." if enc else "No hay media de encuestas disponible para este partido.")),
-                (f"¿Quién es el candidato de {sig} en 2026?", (f"{cd['nombre']} ({cd.get('cargo') or 'cabeza de lista anunciado'})." if cd.get("nombre") else "Aún no hay un candidato anunciado con los datos disponibles.")),
+                (f"¿Quién es el candidato de {sig} en 2026?", (f"{cd['nombre']} ({CARGO.get(cd['nombre']) or cd.get('cargo') or 'cabeza de lista anunciado'})." if cd.get("nombre") else "Aún no hay un candidato anunciado con los datos disponibles.")),
                 (f"¿Cuántos escaños tiene {sig} en el Congreso?", (f"{esc_act} escaños en el Congreso disuelto." if esc_act else "No tiene representación en el Congreso disuelto según los datos cargados."))]
         for tm in ([] if sin_pos else sorted({a["tema"] for a in afs})):
             sub_ = [a for a in afs if a["tema"] == tm]

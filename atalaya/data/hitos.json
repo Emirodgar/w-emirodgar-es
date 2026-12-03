@@ -31,7 +31,12 @@
   {"fecha": "2025-04-28", "titulo": "Apagón eléctrico en toda la península", "tipo": "crisis", "temas": ["economia"]},
   {"fecha": "2025-06-12", "titulo": "Informe de la UCO sobre Santos Cerdán", "tipo": "corrupcion", "temas": ["corrupcion", "politica"]},
   {"fecha": "2025-07-12", "titulo": "Disturbios racistas en Torre Pacheco tras una agresión a un vecino", "tipo": "migracion", "temas": ["inmigracion"]},
-  {"fecha": "2026-11-29", "titulo": "Elecciones generales del 29-N", "tipo": "elecciones", "temas": ["politica"]}
+  {"fecha": "2026-11-29", "titulo": "Elecciones generales del 29-N", "tipo": "elecciones", "temas": ["politica"]},
+  {"fecha": "2026-11-30", "titulo": "Pedro Sánchez dimite como secretario general del PSOE y renuncia a su acta de diputado; una comisión gestora dirigirá el partido", "tipo": "partidos", "temas": ["politica"], "fuente": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html"},
+  {"fecha": "2026-11-30", "titulo": "Irene Montero (Podemos) deja la política institucional tras quedar su partido fuera del Congreso", "tipo": "partidos", "temas": ["politica"], "fuente": "https://www.latercera.com/mundo/noticia/la-debacle-de-podemos-en-el-29n-queda-fuera-del-congreso-espanol-y-su-candidata-abandona-la-politica/"},
+  {"fecha": "2026-12-01", "titulo": "El BOE publica el cese de Sánchez y de su Gobierno, que queda en funciones hasta la toma de posesión del nuevo presidente", "tipo": "institucional", "temas": ["politica"], "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185", "nota": "Real Decreto 1084/2026, de 30 de noviembre (BOE núm. 298)."},
+  {"fecha": "2026-12-02", "titulo": "Francina Armengol acepta presidir la comisión gestora del PSOE (pendiente del Comité Federal del 5-12)", "tipo": "partidos", "temas": ["politica"], "fuente": "https://www.elespanol.com/espana/politica/20261202/armengol-acepta-presidir-comision-gestora-psoe-elija-nuevo-secretario-general-partido/1003744481754_0.html"},
+  {"fecha": "2026-12-02", "titulo": "Feijóo y Abascal se reúnen y abren la negociación PP-Vox para formar gobierno", "tipo": "institucional", "temas": ["politica"], "fuente": "https://www.infobae.com/espana/agencias/2026/12/03/feijoo-y-abascal-se-vieron-el-miercoles-para-empezar-a-negociar-un-gobierno-y-esperan-cerrarlo-lo-mas-pronto-posible/"}
  ],
  "acciones": [
   {"fecha": "2010-05-12", "gobierno": "PSOE", "titulo": "Zapatero anuncia el ajuste: recorte del sueldo de los funcionarios y congelación de pensiones", "temas": ["economia", "pensiones"]},

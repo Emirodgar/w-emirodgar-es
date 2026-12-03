@@ -308,13 +308,20 @@
     {
      "nombre": "Pedro Sánchez",
      "desde": "2017",
+     "hasta": "2026",
+     "cargo": "secretario general (dimitió el 30-11-2026, tras las elecciones del 29N)"
+    },
+    {
+     "nombre": "Comisión gestora (propuesta: Francina Armengol, presidenta, y Rebeca Torró, coordinadora; la ratifica el Comité Federal del 5-12-2026)",
+     "desde": "2026",
      "hasta": null,
-     "cargo": "secretario general"
+     "cargo": "comisión gestora"
     }
    ],
    "lideres_previos": [],
    "lideres_fuente": [
-    "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español"
+    "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español",
+    "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html"
    ],
    "sede": {
     "nombre": "Sede federal (Ferraz)",
@@ -364,7 +371,9 @@
     {
      "presidente": "Pedro Sánchez",
      "desde": "2018-06-02",
-     "hasta": null
+     "hasta": null,
+     "en_funciones_desde": "2026-12-01",
+     "nota": "El BOE del 1-12-2026 publica su cese tras las elecciones del 29N; sigue en funciones hasta la toma de posesión del nuevo presidente."
     }
    ],
    "gobierno_fuente": [

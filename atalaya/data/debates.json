@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-12-03",
   "aviso": "Repositorio de debates y entrevistas. Nunca se borra nada: lo obsoleto se marca (estado). Cada dato lleva fuente enlazada; los veredictos de verificación son de cada verificador, no de Atalaya, y las valoraciones se atribuyen a su origen.",
   "esquema": {
     "tipos": [
@@ -361,8 +361,20 @@
         }
       },
       "efecto_electoral": {
-        "estado": "pendiente",
-        "nota": "Hay prohibición de publicar encuestas en los días previos al 29-N: no habrá medición del efecto antes de la votación. Referencia previa (promedio de Roberto Benito, El Mundo, vía COPE): PP 32 %, PSOE 28,5 %, Vox 18,1 %, Frente Amplio cerca del 7 %."
+        "estado": "sin medición",
+        "nota": "Resultado del 29N (provisional): PP 32,5 % y 132 escaños, PSOE 28,9 % y 116, Vox 16,1 % y 52, Frente Amplio 5,1 % y 10. A 3 de diciembre no se ha publicado ninguna encuesta postelectoral que mida cuánto influyó el debate en el voto. Antes de votar, NC Report (600 entrevistas) recogió que el 83,2 % decía que el debate reafirmaba su voto y el 6,2 % que lo cambiaba; la media de Demócrata tras el debate subió dos décimas a PP y PSOE y bajó a Vox del 19 %.",
+        "historial": [
+          {
+            "fecha": "2026-11-27",
+            "estado": "pendiente",
+            "nota": "Hay prohibición de publicar encuestas en los días previos al 29-N: no habrá medición del efecto antes de la votación. Referencia previa (promedio de Roberto Benito, El Mundo, vía COPE): PP 32 %, PSOE 28,5 %, Vox 18,1 %, Frente Amplio cerca del 7 %."
+          }
+        ],
+        "fecha": "2026-12-03",
+        "fuentes": [
+          "https://www.eldebate.com/espana/20261130/encuesta-acerco-resultado-29n-debate-mejor-escanos-mientras-cis-septima-estrellaron_486636_amp.html",
+          "https://www.democrata.es/en/center-of-surveys-and-electoral-polls/general-elections/the-poll-of-polls-of-29n-pp-and-psoe-gain-two-tenths-after-the-debate-and-vox-drops-from-19/"
+        ]
       },
       "lectura": "Las mediciones sobre quién ganó discrepan según quién vote: las votaciones de lectores de medios de derecha dan ventaja a Feijóo, las de medios progresistas a Sánchez o Colau, y la consulta online de Sociómetro-BilbaoHiria da a Sánchez 44 % y a Feijóo 31 %. Ninguna es una encuesta representativa con ficha completa, y NC Report solo dice que nadie llega a un tercio. El 83 % afirma que el debate reafirma su voto. Atalaya no declara ganador: recoge mediciones y atribuye cada valoración a su origen.",
       "fuentes": [
@@ -410,14 +422,39 @@
           "titulo": "El Debate: votación de lectores",
           "url": "https://www.eldebate.com/espana/20261126/encuesta-quien-ganado-debate-cuatro-entre-sanchez-feijoo-abascal-colau-cns_484958.html",
           "tipo": "sondeo"
+        },
+        {
+          "titulo": "Articulo14: los guiños de vestuario del debate a cuatro",
+          "url": "https://www.articulo14.es/politica/el-azul-de-feijoo-y-sanchez-san-benito-de-abascal-y-el-arcoiris-de-colau-los-guinos-del-debate-20261126.html",
+          "tipo": "vestuario"
+        },
+        {
+          "titulo": "Articulo14: el debate sin sonido",
+          "url": "https://www.articulo14.es/politica/el-debate-sin-sonido-lo-que-los-candidatos-dijeron-cuando-callaban-20261127.html",
+          "tipo": "vestuario"
+        },
+        {
+          "titulo": "Trendencias: María Villar sobre el look de Colau",
+          "url": "https://www.trendencias.com/moda-famosas/maria-villar-experta-comunicacion-moda-me-ha-gustado-que-colau-fuera-fiel-al-zapato-plano-que-que-suele-llevar-no-tiene-que-estar-renido-formalidad",
+          "tipo": "vestuario"
+        },
+        {
+          "titulo": "Demócrata: Abascal llega con corbata azul marino",
+          "url": "https://www.democrata.es/politica/santiago-abascal-llega-a-las-20-20-al-debate-a-cuatro-con-corbata-azul-marino/",
+          "tipo": "vestuario"
+        },
+        {
+          "titulo": "Que.es: los mocasines de María Casado",
+          "url": "https://www.que.es/2026/11/28/maria-casado-mocasines-debate/",
+          "tipo": "vestuario"
         }
       ],
       "pendiente": [
         "Transcripción oficial para contar tiempos de intervención.",
         "Discrepancia de fuentes: la frase «soy del Atlético…» sobre el Mundial se atribuye a Feijóo (Diario de Pontevedra) y a Sánchez (RTVE, COPE); no se incluye.",
-        "Efecto en encuestas tras el 29-N.",
         "Sondeo con muestra representativa y ficha técnica completa sobre quién ganó (hasta ahora solo hay consultas online y un NC Report sin cifras por candidato). Hay veda de sondeos hasta el 29-N; volver a buscar después.",
-        "NC Report: localizar la fuente original con porcentajes por candidato."
+        "NC Report: localizar la fuente original con porcentajes por candidato.",
+        "Encuesta postelectoral (CIS u otra) que pregunte si el debate influyó en el voto."
       ],
       "promesas_ref": {},
       "interacciones": {
@@ -711,6 +748,146 @@
           }
         ],
         "nota": "No es un recuento de tiempo ni de palabras: son los cruces dirigidos que mencionan las crónicas leídas (Diario de Pontevedra, COPE, Infobae/EFE), así que pueden faltar intercambios. Cada cruce se clasifica como ataque (crítica o acusación), reto (pregunta o desafío directo) o apoyo. Clasificación hecha por Atalaya a partir de lo narrado. Feijóo y Abascal apenas se cruzaron entre sí, como señala la crónica de EFE."
+      },
+      "vestuario": {
+        "aviso": "Lo que vistieron los candidatos según la prensa y los estilistas que esta consultó. Cada lectura es de quien la firma, no de Atalaya. Los colores en hexadecimal son una aproximación de Atalaya a la descripción del medio, no una medición sobre la imagen.",
+        "escenografia": "Atriles en el mismo plató de Madrid Content City. Ninguna fuente describe sus colores.",
+        "moderacion": [
+          {
+            "nombre": "María Casado",
+            "t": "Toda de negro y con mocasines planos, que se hicieron virales por el contraste con los tacones del cara a cara.",
+            "fuente": "https://www.que.es/2026/11/28/maria-casado-mocasines-debate/"
+          }
+        ],
+        "candidatos": [
+          {
+            "p": "sanchez",
+            "prendas": "Traje azul, corbata roja (regalo del director general de la OMS, según Articulo14) y pin multicolor de la Agenda 2030.",
+            "colores": [
+              [
+                "azul",
+                "#1f3a68"
+              ],
+              [
+                "rojo",
+                "#c8102e"
+              ]
+            ],
+            "corbata": "Roja",
+            "lecturas": [
+              {
+                "t": "Equilibrio entre la sobriedad institucional y el color del PSOE. Tras el traje marrón del cara a cara, vuelve a la fórmula de 2023.",
+                "quien": "Ángel Redouan, estilista, en Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-azul-de-feijoo-y-sanchez-san-benito-de-abascal-y-el-arcoiris-de-colau-los-guinos-del-debate-20261126.html"
+              },
+              {
+                "t": "Un pin comunica durante dos horas sin gastar un segundo de intervención.",
+                "quien": "Begoña Gozálbes, en Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-debate-sin-sonido-lo-que-los-candidatos-dijeron-cuando-callaban-20261127.html"
+              }
+            ]
+          },
+          {
+            "p": "feijoo",
+            "prendas": "Camisa y corbata azules en varios tonos (las fuentes no describen el traje).",
+            "colores": [
+              [
+                "azul",
+                "#1f3a68"
+              ],
+              [
+                "azul claro",
+                "#4a6fa5"
+              ]
+            ],
+            "corbata": "Azul",
+            "lecturas": [
+              {
+                "t": "Deja la corbata verde y recupera el azul del PP. «Viste de presidente»: códigos de la sastrería inglesa, nada que distraiga.",
+                "quien": "Ángel Redouan, en Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-azul-de-feijoo-y-sanchez-san-benito-de-abascal-y-el-arcoiris-de-colau-los-guinos-del-debate-20261126.html"
+              }
+            ]
+          },
+          {
+            "p": "abascal",
+            "prendas": "Traje oscuro con corbata y pulsera de San Benito. Llegó en la furgoneta de campaña.",
+            "colores": [
+              [
+                "azul marino",
+                "#1b2540"
+              ],
+              [
+                "gris oscuro",
+                "#3a3d42"
+              ]
+            ],
+            "corbata": "Azul marino",
+            "discrepancia": "Demócrata y Gozálbes describen traje y corbata azul marino, con pantalón gris oscuro; Redouan lo llama «el hombre de negro».",
+            "lecturas": [
+              {
+                "t": "Cambia la estética informal de sus mítines por la corbata. La pulsera de San Benito es un guiño a la tradición católica.",
+                "quien": "Miriam Kaplan, Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-azul-de-feijoo-y-sanchez-san-benito-de-abascal-y-el-arcoiris-de-colau-los-guinos-del-debate-20261126.html"
+              },
+              {
+                "t": "Estética «casi de uniforme», de película: «un James Bond».",
+                "quien": "Ángel Redouan, en Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-azul-de-feijoo-y-sanchez-san-benito-de-abascal-y-el-arcoiris-de-colau-los-guinos-del-debate-20261126.html"
+              }
+            ]
+          },
+          {
+            "p": "colau",
+            "prendas": "Chaqueta azul marino de Zara, corta, cruzada y con cuello mao; pantalón ancho gris marengo y calzado plano. Sin joyas y con pines en la solapa.",
+            "colores": [
+              [
+                "azul marino",
+                "#1c2541"
+              ],
+              [
+                "gris marengo",
+                "#4a4d52"
+              ]
+            ],
+            "corbata": "No",
+            "discrepancia": "Unos medios citan solo un pin LGTBI (Redouan, Villar, Euronews); otros, uno LGTBI y otro de Palestina (Trendencias, Gozálbes).",
+            "lecturas": [
+              {
+                "t": "Coherencia estética sin novedades: ropa andrógina, monocroma y mate, «cero riesgo». Los pines cumplen una función más discursiva que decorativa.",
+                "quien": "Ángel Redouan, en Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-azul-de-feijoo-y-sanchez-san-benito-de-abascal-y-el-arcoiris-de-colau-los-guinos-del-debate-20261126.html"
+              },
+              {
+                "t": "Los hombros estructurados, de aire militar, le dan seriedad, y sigue fiel al zapato plano. Eligió tonos neutros para que no se hablara de su ropa.",
+                "quien": "María Villar, en Trendencias",
+                "fuente": "https://www.trendencias.com/moda-famosas/maria-villar-experta-comunicacion-moda-me-ha-gustado-que-colau-fuera-fiel-al-zapato-plano-que-que-suele-llevar-no-tiene-que-estar-renido-formalidad"
+              },
+              {
+                "t": "Una prenda low cost de moda española en un debate.",
+                "quien": "Trendencias",
+                "fuente": "https://www.trendencias.com/tendencias/ada-colau-chaqueta-zara-estilo-working-girl-elegante-azul-marino-para-llevar-vaqueros-a-oficina-al-debate-electoral"
+              }
+            ]
+          }
+        ],
+        "lectura_conjunta": [
+          {
+            "t": "Los dos grandes, de azul (Feijóo con el del PP, Sánchez con corbata roja); frente a ellos, los símbolos de Abascal (San Benito) y Colau (arcoíris).",
+            "quien": "Miriam Kaplan, Articulo14",
+            "fuente": "https://www.articulo14.es/politica/el-azul-de-feijoo-y-sanchez-san-benito-de-abascal-y-el-arcoiris-de-colau-los-guinos-del-debate-20261126.html"
+          },
+          {
+            "t": "También hubo dos bloques en los complementos: pines en Sánchez y Colau; corbata azul y estética clásica en Feijóo y Abascal.",
+            "quien": "Begoña Gozálbes, en Articulo14",
+            "fuente": "https://www.articulo14.es/politica/el-debate-sin-sonido-lo-que-los-candidatos-dijeron-cuando-callaban-20261127.html"
+          }
+        ],
+        "no_consta": [
+          "Colores del decorado",
+          "Camisas y zapatos de Sánchez, Feijóo y Abascal",
+          "El traje de Feijóo (solo constan camisa y corbata)"
+        ]
       }
     },
     {
@@ -1821,8 +1998,20 @@
         ]
       },
       "efecto_electoral": {
-        "estado": "pendiente",
-        "nota": "Comparar la media de encuestas de /atalaya/encuestas/ antes y después del debate cuando haya sondeos posteriores. Referencia previa (Demócrata, 18-nov): PP 31,4 %, PSOE 27,4 %."
+        "estado": "sin medición",
+        "nota": "Resultado del 29N (provisional): PP 32,5 % y 132 escaños, PSOE 28,9 % y 116, Vox 16,1 % y 52, Frente Amplio 5,1 % y 10. A 3 de diciembre no se ha publicado ninguna encuesta postelectoral que mida cuánto influyó el debate en el voto. Los sondeos rápidos de El País y El Mundo y los analistas dieron ganador a Feijóo; eso mide quién ganó el debate, no su efecto en el voto.",
+        "historial": [
+          {
+            "fecha": "2026-11-27",
+            "estado": "pendiente",
+            "nota": "Comparar la media de encuestas de /atalaya/encuestas/ antes y después del debate cuando haya sondeos posteriores. Referencia previa (Demócrata, 18-nov): PP 31,4 %, PSOE 27,4 %."
+          }
+        ],
+        "fecha": "2026-12-03",
+        "fuentes": [
+          "https://www.eldebate.com/espana/20261130/encuesta-acerco-resultado-29n-debate-mejor-escanos-mientras-cis-septima-estrellaron_486636_amp.html",
+          "https://www.diaridetarragona.com/espana/276244/analistas-coinciden-victoria-feijoo-cara-cara.html"
+        ]
       },
       "promesas_relacionadas": [
         "640107d345c7",
@@ -1906,6 +2095,26 @@
           "titulo": "papeleta.es: verificación no oficial de 66 afirmaciones",
           "url": "https://papeleta.es/verificador/cara-a-cara",
           "tipo": "verificacion"
+        },
+        {
+          "titulo": "Articulo14: los estilismos del cara a cara",
+          "url": "https://www.articulo14.es/politica/feijoo-de-verde-borbon-y-sanchez-al-estilo-obama-que-dicen-sus-estilismos-20261119.html",
+          "tipo": "vestuario"
+        },
+        {
+          "titulo": "Articulo14: gestos y estilismo (Jorge de Sancho)",
+          "url": "https://www.articulo14.es/politica/el-dedo-acusador-de-feijoo-los-pies-de-sanchez-y-otros-gestos-reveladores-del-debate-20261120.html",
+          "tipo": "vestuario"
+        },
+        {
+          "titulo": "Herrera en COPE: Anitta Ruiz sobre el traje de Sánchez",
+          "url": "https://podcasts.happyscribe.com/es/herrera-en-cope/anitta-ruiz-experta-en-moda-el-traje-marron-topo-de-sanchez-es-una-pasada-de-frenada-la-chaqueta-le-queda-cortisima-y-el-pantalon-le-hace-arrugas",
+          "tipo": "vestuario"
+        },
+        {
+          "titulo": "Que.es: los zapatos de María Casado",
+          "url": "https://www.que.es/2026/11/28/maria-casado-mocasines-debate/",
+          "tipo": "vestuario"
         }
       ],
       "pendiente": [
@@ -1914,7 +2123,8 @@
         "Newtral: leer sus verificaciones directamente (acceso bloqueado al consultar).",
         "RTVE Verifica, EFE Verifica y El País: enlazar sus verificaciones una a una.",
         "Procesar el programa del PSOE de 2026 (p. 14, 19.000 M€ de ferrocarril) en promesas.json para vincularlo; hoy solo está PSOE-2023.",
-        "Revisar a mano los vínculos: la relación «tema» indica el mismo asunto, no que la afirmación cumpla o incumpla la promesa."
+        "Revisar a mano los vínculos: la relación «tema» indica el mismo asunto, no que la afirmación cumpla o incumpla la promesa.",
+        "Encuesta postelectoral (CIS u otra) que pregunte si el debate influyó en el voto."
       ],
       "promesas_ref": {
         "640107d345c7": {
@@ -2310,6 +2520,107 @@
           }
         ],
         "nota": "No es un recuento de tiempo ni de palabras: son los cruces dirigidos que se desprenden del resumen por bloques de este debate (Infobae, El Mirador de Madrid, verificadores), así que pueden faltar intercambios. Cada cruce se clasifica como ataque (crítica o acusación), reto (pregunta o desafío directo) o apoyo. Clasificación hecha por Atalaya a partir de lo narrado."
+      },
+      "vestuario": {
+        "aviso": "Lo que vistieron los candidatos según la prensa y los estilistas que esta consultó. Cada lectura es de quien la firma, no de Atalaya. Los colores en hexadecimal son una aproximación de Atalaya a la descripción del medio, no una medición sobre la imagen.",
+        "escenografia": "Plató A de Madrid Content City (Tres Cantos), con mesa frente a frente de unos 2,5 metros. Ninguna fuente describe los colores del decorado; los estilistas sí citan la iluminación al valorar el maquillaje y el traje de Sánchez.",
+        "moderacion": [
+          {
+            "nombre": "María Casado",
+            "t": "No consta su ropa. Llevó tacones altos y se los quitó al terminar, con las cámaras aún encendidas.",
+            "fuente": "https://www.que.es/2026/11/28/maria-casado-mocasines-debate/"
+          }
+        ],
+        "candidatos": [
+          {
+            "p": "sanchez",
+            "prendas": "Traje marrón, camisa blanca, zapatos marrones oscuros y corbata granate con relieve.",
+            "colores": [
+              [
+                "marrón topo",
+                "#6b4f3a"
+              ],
+              [
+                "granate",
+                "#7a1f2b"
+              ],
+              [
+                "blanco",
+                "#ffffff"
+              ]
+            ],
+            "corbata": "Granate (burdeos para otros periodistas; «entre fucsia y granate» para Jorge de Sancho)",
+            "discrepancia": "El color del traje varía según la fuente: marrón (Articulo14), marrón topo (Anitta Ruiz, COPE) o gris con brillo (Jorge de Sancho).",
+            "lecturas": [
+              {
+                "t": "Estilismo «a lo Obama»: traje discreto, camisa clara y corbata intensa que lleva la mirada al rostro. El granate transmite energía y poder, pero también confrontación. Ya lo había usado en sus tomas de posesión.",
+                "quien": "Miriam Kaplan, Articulo14",
+                "fuente": "https://www.articulo14.es/politica/feijoo-de-verde-borbon-y-sanchez-al-estilo-obama-que-dicen-sus-estilismos-20261119.html"
+              },
+              {
+                "t": "El traje marrón topo fue «una pasada de frenada»: la chaqueta, cortísima, y el pantalón, con arrugas. Los tonos cálidos no le favorecen en cámara.",
+                "quien": "Anitta Ruiz, Herrera en COPE (titular y extracto)",
+                "fuente": "https://podcasts.happyscribe.com/es/herrera-en-cope/anitta-ruiz-experta-en-moda-el-traje-marron-topo-de-sanchez-es-una-pasada-de-frenada-la-chaqueta-le-queda-cortisima-y-el-pantalon-le-hace-arrugas"
+              },
+              {
+                "t": "El gris con brillo y la corbata entre fucsia y granate le dan más contraste que a su rival.",
+                "quien": "Jorge de Sancho, estilista, en Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-dedo-acusador-de-feijoo-los-pies-de-sanchez-y-otros-gestos-reveladores-del-debate-20261120.html"
+              }
+            ],
+            "comparacion": {
+              "t": "En el cara a cara de julio de 2023 llevó traje azul, camisa blanca y corbata burdeos, la misma que en 2019.",
+              "fuente": "https://www.cronista.com/espana/actualidad-es/elecciones-generales-sanchez-y-feijoo-tuvieron-su-cara-a-cara-que-opinan-los-expertos"
+            }
+          },
+          {
+            "p": "feijoo",
+            "prendas": "Traje azul, camisa blanca lisa, zapatos negros y corbata verde oscura con pequeños lunares blancos.",
+            "colores": [
+              [
+                "azul",
+                "#1f3a68"
+              ],
+              [
+                "verde oscuro",
+                "#1e5a3c"
+              ],
+              [
+                "blanco",
+                "#ffffff"
+              ]
+            ],
+            "corbata": "Verde oscura con lunares blancos",
+            "lecturas": [
+              {
+                "t": "El «verde Borbón», color asociado a la Corona (Juan Carlos I al abdicar, Felipe VI en 2017). La autora no afirma que fuera un guiño buscado. Según Susana Camacho (Cuatro), Feijóo la considera una corbata afortunada.",
+                "quien": "Miriam Kaplan, Articulo14",
+                "fuente": "https://www.articulo14.es/politica/feijoo-de-verde-borbon-y-sanchez-al-estilo-obama-que-dicen-sus-estilismos-20261119.html"
+              },
+              {
+                "t": "El azul y el verde oscuro forman una gama más sobria que la de Sánchez.",
+                "quien": "Jorge de Sancho, en Articulo14",
+                "fuente": "https://www.articulo14.es/politica/el-dedo-acusador-de-feijoo-los-pies-de-sanchez-y-otros-gestos-reveladores-del-debate-20261120.html"
+              }
+            ],
+            "comparacion": {
+              "t": "En 2023 vistió traje, camisa y corbata azul marino («azul corporativo»). Llevó el verde en su investidura fallida de septiembre de 2023.",
+              "fuente": "https://www.cronista.com/espana/actualidad-es/elecciones-generales-sanchez-y-feijoo-tuvieron-su-cara-a-cara-que-opinan-los-expertos"
+            }
+          }
+        ],
+        "lectura_conjunta": [
+          {
+            "t": "Dos gamas enfrentadas: azul y verde (Feijóo) frente a marrón y rojo (Sánchez). Hasta el color de la corbata de Sánchez se discutió entre los periodistas.",
+            "quien": "Ara",
+            "fuente": "https://es.ara.cat/politica/detras-cara-cara-abucheos-sanchez-saludos-forzados-colas-periodistas_1_5916631.html"
+          }
+        ],
+        "no_consta": [
+          "Colores del decorado",
+          "Ropa de la moderadora",
+          "Relojes, gemelos y pines de los candidatos"
+        ]
       }
     }
   ]

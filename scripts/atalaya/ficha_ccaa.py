@@ -218,8 +218,20 @@ def generar(c):
         if nombre in CERA: faqs.append((f"¿Cuántos electores CERA hay {en_}?", f"En las elecciones generales de 2016, según el INE, {nombre} sumaba {nes(int(CERA[nombre]['cera']))} electores CERA (españoles residentes en el extranjero), el {_c1(CERA[nombre]['pct'])} % de su censo electoral."))
         if pt_: faqs.append((f"¿Cuántos habitantes tiene {nombre}?", f"{nombre} tiene {nes(pt_)} habitantes según el padrón del INE a 1 de enero de {anio_pad}."))
         faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
-        q = f"¿Quién ganará las elecciones generales {en_}?"
-        cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)} · Elecciones generales del 29 de noviembre de 2026</p><p class='ans'>{E(resp)}</p>"
+        q = f"¿Quién ganará las elecciones generales {en_}?"; titulo = f"¿Quién ganará las elecciones {en_}? Escaños y datos (29N 2026)"
+        import ficha_resultado_29n
+        r29 = ficha_resultado_29n.comunidad(dict(E=E, J=J, D=D), pcs, nombre, en_, ps_)
+        ans = f"<p class='ans'>{E(resp)}</p>"
+        if r29:  # tras el 29N: abre con el resultado; la previa se conserva como registro
+            q = f"¿Quién ha ganado las elecciones generales {en_}?"; titulo = f"Elecciones generales {en_}: resultados del 29N 2026 y análisis"
+            ans = (f"<p class='ans'>{E(r29[1])}</p>{r29[0]}<h2>La previa: qué apuntaban los datos antes del 29N</h2>"
+                   f"<p class='meta'>Análisis redactado antes de la votación; se conserva como registro.</p><p>{E(resp)}</p>")
+            desc = r29[1].split(". ")[0] + ". Resultados del 29N por provincia y la previa."
+            faqs = r29[2] + [(f"¿Qué se esperaba {en_} antes del 29N?" if a_.startswith("¿Quién ganará") else a_,
+                              "Las últimas se celebraron el 29 de noviembre de 2026; las siguientes, como tarde a finales de 2030 salvo disolución anticipada." if a_.startswith("¿Cuándo son") else b_)
+                             for a_, b_ in faqs if not a_.startswith("¿Puede cambiar")]
+            faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a_)}</summary><p>{E(b_)}</p></details>" for a_, b_ in faqs)
+        cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)} · Elecciones generales del 29 de noviembre de 2026</p>{ans}"
                   f"<h2>1. Provincias y diputados</h2>{uni}{tabla}"
                   f"<p class='meta'>«Más votado con sondeos»: se aplica a los votos de 2023 de cada provincia el cambio proporcional de la media de sondeos nacionales y se reparten los escaños con D'Hondt y barrera del 3 %. Ventaja = puntos entre el primero y el segundo.</p>"
                   f"{votos}{gob}{cab}{dtxt}{cera_h}{eur_h}{prensa}{senal}"
@@ -236,7 +248,7 @@ def generar(c):
                   {"@type": "ListItem", "position": 1, "name": "Atalaya", "item": f"{BASE}/atalaya/"},
                   {"@type": "ListItem", "position": 2, "name": "Fichas", "item": f"{BASE}/atalaya/fichas/"},
                   {"@type": "ListItem", "position": 3, "name": nombre, "item": f"{BASE}/atalaya/fichas/{ruta}"}]}]
-        pagina(ruta, f"¿Quién ganará las elecciones {en_}? Escaños y datos (29N 2026)", desc, q, cuerpo, ld,
+        pagina(ruta, titulo, desc, q, cuerpo, ld,
                f"<a href='/atalaya/'>Atalaya</a> › <a href='/atalaya/fichas/'>Fichas</a> › {E(nombre)}")
         urls.append(f"{BASE}/atalaya/fichas/{ruta}"); hub.append((nombre, ruta, N))
     return urls, hub

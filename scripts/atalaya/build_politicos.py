@@ -16,6 +16,14 @@ ALIAS = {  # variantes con las que se busca a la persona en los titulares (solo 
     "Maribel Vaquero": ["Maribel Vaquero"], "Néstor Rego": ["Néstor Rego"], "Cristina Valido": ["Cristina Valido"],
     "Alberto Catalán": ["Alberto Catalán"],
 }
+CARGO_ACTUAL = {  # cambios de cargo posteriores a la candidatura (candidatos.json guarda el cargo con que se presentaron)
+    "Pedro Sánchez": {"cargo": "Presidente del Gobierno en funciones; dimitió como secretario general del PSOE el 30-11-2026",
+                      "cargo_candidatura": "Presidente del Gobierno y secretario general del PSOE",
+                      "cambios": [{"fecha": "2026-11-30", "texto": "Dimite como secretario general del PSOE y renuncia a su acta de diputado",
+                                   "fuente": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html"},
+                                  {"fecha": "2026-12-01", "texto": "El BOE publica su cese; queda como presidente del Gobierno en funciones",
+                                   "fuente": "https://www.telemadrid.es/noticias/nacional/b-e-publica-cese-pedro_1_2851369.html"}]},
+}
 EXTRAS = [  # figuras que interesa seguir aunque no sean cabeza de lista nacional
     {"nombre": "José Luis Rodríguez Zapatero", "partidoId": "PSOE", "cargo": "Expresidente del Gobierno", "alias": ["Zapatero"]},
     {"nombre": "Isabel Díaz Ayuso", "partidoId": "PP", "cargo": "Presidenta de la Comunidad de Madrid", "alias": ["Ayuso"]},
@@ -34,7 +42,7 @@ def main():
             continue
         out.append({"id": slug(c["nombre"]), "nombre": c["nombre"], "partidoId": c["partidoId"], "cargo": c.get("cargo"),
                     "ambito": "nacional", "prov": None, "estado": "candidato", "wiki": c["nombre"].replace(" ", "_"),
-                    "alias": ALIAS.get(c["nombre"], [c["nombre"]])})
+                    "alias": ALIAS.get(c["nombre"], [c["nombre"]]), **CARGO_ACTUAL.get(c["nombre"], {})})
     for e in EXTRAS:
         out.append({"id": slug(e["nombre"]), "nombre": e["nombre"], "partidoId": e["partidoId"], "cargo": e["cargo"], "ambito": "nacional",
                     "prov": None, "estado": "seguimiento", "wiki": e["nombre"].replace(" ", "_"), "alias": e["alias"]})

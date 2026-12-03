@@ -34,6 +34,16 @@ def main():
         for a in x.get("afirmaciones", []) + x.get("bloques", []):
             for l in a.get("promesas", []):
                 if l["id"] not in ref: err.append(f"{i}: promesa {l['id']} sin entrada en promesas_ref")
+        ve = x.get("vestuario")
+        if ve:
+            for c in ve.get("candidatos", []):
+                if c["p"] not in pid: err.append(f"{i}: vestuario de participante desconocido «{c['p']}»")
+                for col in c.get("colores", []):
+                    if not re.match(r"^#[0-9a-fA-F]{6}$", col[1]): err.append(f"{i}: color inválido {col}")
+                for l in c.get("lecturas", []) + ([c["comparacion"]] if c.get("comparacion") else []):
+                    if not l.get("fuente", "").startswith("http"): err.append(f"{i}: lectura de vestuario sin fuente ({c['p']})")
+            for l in ve.get("lectura_conjunta", []) + ve.get("moderacion", []):
+                if not l.get("fuente", "").startswith("http"): err.append(f"{i}: lectura de vestuario sin fuente")
         for f in x.get("fuentes", []):
             if not f["url"].startswith("http"): err.append(f"{i}: fuente sin URL válida")
         if not x.get("fuentes"): err.append(f"{i}: sin fuentes")

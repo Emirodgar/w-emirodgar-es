@@ -19,13 +19,26 @@
    "id": "pedro-snchez",
    "nombre": "Pedro Sánchez",
    "partidoId": "PSOE",
-   "cargo": "Presidente del Gobierno y secretario general del PSOE",
+   "cargo": "Presidente del Gobierno en funciones; dimitió como secretario general del PSOE el 30-11-2026",
    "ambito": "nacional",
    "prov": null,
    "estado": "candidato",
    "wiki": "Pedro_Sánchez",
    "alias": [
     "Pedro Sánchez"
+   ],
+   "cargo_candidatura": "Presidente del Gobierno y secretario general del PSOE",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "texto": "Dimite como secretario general del PSOE y renuncia a su acta de diputado",
+     "fuente": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html"
+    },
+    {
+     "fecha": "2026-12-01",
+     "texto": "El BOE publica su cese; queda como presidente del Gobierno en funciones",
+     "fuente": "https://www.telemadrid.es/noticias/nacional/b-e-publica-cese-pedro_1_2851369.html"
+    }
    ]
   },
   {

@@ -33,6 +33,12 @@ def construir(c, nac):
             f"the head of government is formally called the \"President of the Government\" (Presidente del Gobierno) and is commonly translated as Prime Minister, "
             f"while King Felipe VI is the head of state. Parliament was dissolved on {disol} and a general election is held on {fe(cv['fecha'])}, "
             f"so Sánchez stays in office until the new Congress elects a successor or reinstates him.")
+    if (D / "resultados-29n.json").exists():
+        cg = J(D / "resultados-29n.json")["congreso"]
+        resp = (f"The Prime Minister of Spain is still Pedro Sánchez (PSOE), but only in a caretaker role: his dismissal was published in the Official State Gazette on December 1, 2026, "
+                f"after the November 29 general election, and he remains in office until his successor is sworn in. The People's Party (PP) of Alberto Núñez Feijóo won the election with {cg['PP']['escanos']} seats "
+                f"and, together with Vox ({cg['VOX']['escanos']}) and UPN, holds an absolute majority of the 350-seat Congress, which will vote on the next Prime Minister. "
+                "Sánchez resigned as leader (secretary general) of the PSOE on November 30, 2026. King Felipe VI is the head of state.")
 
     cuerpo = (
         f"<p class='meta'>Updated {fe(FECHA)} · General election: {fe(cv['fecha'])} · <a href='/atalaya/fichas/presidente/'>Versión en español</a></p><p class='ans'>{E(resp)}</p>"
@@ -83,6 +89,6 @@ def construir(c, nac):
         ("What is the Spanish Parliament called?", "The Cortes Generales. It has two chambers: the Congress of Deputies (350 members) and the Senate."),
     ]
     faq_html = "<h2>Frequently asked questions</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
-    desc = "Pedro Sánchez (PSOE) is Spain's Prime Minister since 2018. How the PM is chosen, the term, the Spanish Parliament and what happens after the November 29, 2026 election."
+    desc = "Pedro Sánchez (PSOE) is Spain's caretaker Prime Minister after the PP won the November 29, 2026 election. How the next PM is chosen and what happens now." if (D / "resultados-29n.json").exists() else "Pedro Sánchez (PSOE) is Spain's Prime Minister since 2018. How the PM is chosen, the term, the Spanish Parliament and what happens after the November 29, 2026 election."
     pie = f"By <a href='https://emirodgar.es/sobre-mi'>Emilio Rodríguez García</a> with the <a href='/atalaya/'>Atalaya</a> panel. Last updated: {fe(FECHA)}. Based on public data cited in each section; not an official forecast. <a href='/atalaya/privacidad/'>Privacy policy</a>."
     return cuerpo + faq_html, faqs, resp, desc, pie

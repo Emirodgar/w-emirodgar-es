@@ -221,7 +221,7 @@ def main():
                    + ", ".join(f"{E(k)} {c1_(100 * v_[0] / rc['validos'])} % ({v_[1]} escaño{'s' if v_[1] != 1 else ''})" for k, v_ in top)
                    + ". Fuente: <a href='https://infoelectoral.interior.gob.es/'>Ministerio del Interior</a>.</p>")
         nac = ", ".join(f"{p} {v_:.1f}%" for p, v_ in orden[:5])
-        ev += (f"<h2>2. El clima nacional</h2><p>Media ponderada de {nsond} sondeos publicados en los 30 días previos al {fecha_es(fsond)} (sin CIS): {E(nac)}. "
+        ev += (f"<h2>2. El clima nacional antes del 29N</h2><p>Media ponderada de {nsond} sondeos publicados en los 30 días previos al {fecha_es(fsond)} (sin CIS): {E(nac)}. "
                f"No hay una encuesta pública específica de {E(nombre)} cargada en este análisis, así que se aplica la tendencia general como contexto, no como previsión provincial. "
                f"Fuente: <a href='/elecciones-espana/'>Elecciones en España</a>.</p>")
         if tit:
@@ -265,11 +265,23 @@ def main():
                    + "".join(f"<li>{x}</li>" for x in extra_fu) +
                    "<li>Método: el partido con más escaños en 2023 y su regularidad en las últimas seis convocatorias, contrastados con la tendencia nacional de encuestas.</li></ul>"
                    f"<p>Explora el territorio en el <a href='/atalaya/#{pc}'>panel Atalaya</a>.</p>")
-        faqs = [(q, resp)]
-        faqs.append((f"¿Puede cambiar de partido {nombre} en las elecciones del 29N?", frase_cambio(VOL['P'][pc])))
+        # Tras el 29N: la ficha abre con el resultado y conserva la previa como registro (ficha_resultado_29n.py)
+        import ficha_resultado_29n
+        r29 = ficha_resultado_29n.provincia(dict(E=E, J=J, D=D), pc, nombre, (L, nivel) if v else None)
+        if r29:
+            r_h, r_resp, r_faqs, _ = r29
+            q = f"¿Quién ha ganado las elecciones generales en {nombre}?"
+            cab = (f"<p class='ans'>{E(r_resp)}</p>{r_h}<h2>La previa: qué apuntaban los datos antes del 29N</h2>"
+                   f"<p class='meta'>Análisis redactado antes de la votación; se conserva como registro para contrastarlo con el resultado.</p><p>{E(resp)}</p>")
+            limites = ""
+            desc = r_resp.split(". ")[0].rstrip(".") + ". Resultados del 29N, comparación con 2023 y la previa."
+            faqs = r_faqs + [(f"¿Qué se esperaba en {nombre} antes del 29N?", resp)]
+        else:
+            faqs = [(q, resp)]
+            faqs.append((f"¿Puede cambiar de partido {nombre} en las elecciones del 29N?", frase_cambio(VOL['P'][pc])))
         if faq_hist: faqs.append((f"¿Quién ganó en {nombre} en las elecciones generales de 2023?", faq_hist))
         faqs += extra_faqs
-        faqs.append((f"¿Cuándo son las próximas elecciones generales?", f"Las elecciones generales se celebran el 29 de noviembre de 2026."))
+        faqs.append((f"¿Cuándo son las próximas elecciones generales?", "Las últimas se celebraron el 29 de noviembre de 2026. La legislatura dura cuatro años, así que las siguientes serán como tarde a finales de 2030, salvo disolución anticipada." if r29 else "Las elecciones generales se celebran el 29 de noviembre de 2026."))
         if tot: faqs.append((f"¿Cuántos diputados elige {nombre} al Congreso?", f"{nombre} elige {tot} diputados al Congreso de los Diputados."))
         if pob: faqs.append((f"¿Cuántos habitantes tiene {nombre}?", f"{nombre} tiene {nes(pob)} habitantes según el padrón del INE a 1 de enero de {anio_pad}."))
         faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
@@ -283,8 +295,8 @@ def main():
                   {"@type": "ListItem", "position": 3, "name": nombre, "item": f"{BASE}/atalaya/fichas/{ruta}"}]}]
         bc = "<a href='/atalaya/'>Atalaya</a> › <a href='/atalaya/fichas/'>Fichas</a> › " + E(nombre)
         cuerpo = f"<p class='meta'>Actualizado el {fecha_es(FECHA)} · Elecciones generales del 29 de noviembre de 2026</p>{cab}{ev}{dipsec}{bloque_cambio(pc)}{limites}{faq_html}{fuentes}"
-        pagina(ruta, f"¿Quién ganará las elecciones en {nombre}? Análisis y datos (29N 2026)", desc, q, cuerpo, ld, bc)
-        urls.append(f"{BASE}/atalaya/fichas/{ruta}"); items.append((nombre, ruta, nivel, resp))
+        pagina(ruta, f"Elecciones generales en {nombre}: resultados del 29N 2026 y análisis" if r29 else f"¿Quién ganará las elecciones en {nombre}? Análisis y datos (29N 2026)", desc, q, cuerpo, ld, bc)
+        urls.append(f"{BASE}/atalaya/fichas/{ruta}"); items.append((nombre, ruta, ("29N: ganó " + ficha_resultado_29n.nom(r29[3])) if r29 else nivel, r29[1] if r29 else resp))
 
     # comunidades autónomas (módulo aparte)
     import ficha_ccaa
@@ -307,6 +319,18 @@ def main():
     cuerpo = cuerpo.replace("<h2>Por provincias</h2><p>Consulta cómo ha votado cada provincia y quién va primero en las <a href='/atalaya/fichas/'>fichas por provincia</a>.</p>",
                             "<h2>Por provincias</h2><p>Consulta cómo ha votado cada provincia y quién va primero en su ficha:</p><ul>" + "".join(f"<li><a href='/atalaya/fichas/{r}'>{E(n)}</a></li>" for n, r, _, _ in items) + "</ul>")
     q = "¿Quién ganaría hoy las elecciones generales de 2026 en España?"
+    titulo_n = "¿Quién ganaría hoy las elecciones generales? Encuestas y escaños (29N 2026)"
+    if (D / "resultados-29n.json").exists():  # tras el 29N: abre con el resultado y conserva la previa como registro
+        import ficha_resultado_29n
+        rn_h, rn_resp, rn_faqs = ficha_resultado_29n.nacional(dict(E=E, J=J, D=D))
+        cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)} · Elecciones generales del 29 de noviembre de 2026 · resultados provisionales</p><p class='ans'>{E(rn_resp)}</p>{rn_h}"
+                  "<h2>La previa: qué decían las encuestas antes del 29N</h2><p class='meta'>Análisis redactado antes de la votación; se conserva como registro para contrastarlo con el resultado.</p>"
+                  + cuerpo.replace("<p class='ans'>", "<p>", 1))
+        faqs_n = rn_faqs + [("¿Qué decían las encuestas antes del 29N?" if a.startswith("¿Quién ganaría hoy") else a,
+                             "Las elecciones se celebraron el domingo 29 de noviembre de 2026." if a.startswith("¿Cuándo son") else b) for a, b in faqs_n]
+        q = "¿Quién ha ganado las elecciones generales de 2026 en España?"
+        desc_n = rn_resp.split(". ")[0] + ". Resultados del 29N, escaños, mayoría y contraste con las encuestas."
+        titulo_n = "Elecciones generales 2026 en España: resultados del 29N y encuestas previas"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": desc_n, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
            "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
            "mainEntityOfPage": f"{BASE}/atalaya/fichas/espana/"},
@@ -315,7 +339,7 @@ def main():
               {"@type": "ListItem", "position": 1, "name": "Atalaya", "item": f"{BASE}/atalaya/"},
               {"@type": "ListItem", "position": 2, "name": "Fichas", "item": f"{BASE}/atalaya/fichas/"},
               {"@type": "ListItem", "position": 3, "name": "España", "item": f"{BASE}/atalaya/fichas/espana/"}]}]
-    pagina("espana/", "¿Quién ganaría hoy las elecciones generales? Encuestas y escaños (29N 2026)", desc_n, q, cuerpo, ld, "<a href='/atalaya/'>Atalaya</a> › <a href='/atalaya/fichas/'>Fichas</a> › España")
+    pagina("espana/", titulo_n, desc_n, q, cuerpo, ld, "<a href='/atalaya/'>Atalaya</a> › <a href='/atalaya/fichas/'>Fichas</a> › España")
     # Presidente del Gobierno (módulo aparte)
     from ficha_presidente import construir as construir_pres
     cp, faqs_p, resp_p, desc_p = construir_pres(dict(E=E, FECHA=FECHA, fecha_es=fecha_es, J=J, D=D, RAIZ=RAIZ), info)
@@ -431,6 +455,7 @@ def main():
         ("politico/abascal/", "¿Es coherente Abascal con los votos de Vox en el Congreso?"),
         ("politico/sanchidrian/", "¿Quién es Cristina Sanchidrián, consejera de Movilidad de Castilla y León?"),
         ("politico/garcia-carbayo/", "¿Quién es Carlos García Carbayo, alcalde de Salamanca?"),
+        ("politico/sanchez/", "¿Quién es Pedro Sánchez y por qué ha dimitido como líder del PSOE?"),
         ("politico/colau/", "¿Quién es Ada Colau, candidata de Frente Amplio?"),
         ("politico/montero/", "¿Quién es Irene Montero, candidata de Podemos?"),
         ("politico/rufian/", "¿Quién es Gabriel Rufián, cabeza de lista de ERC por Barcelona?"),
@@ -477,10 +502,10 @@ def main():
 
     # hub
     filas_ci = "".join(f"<li><a href='/atalaya/fichas/{r}'>¿Qué vota {E(n)}?</a> <span class='meta'>— {nes(k)} habitantes</span></li>" for n, r, k in sorted(hub_ci))
-    filas_cc = "".join(f"<li><a href='/atalaya/fichas/{r}'>¿Quién ganará en {E(n)}?</a> <span class='meta'>— {k} diputados</span></li>" for n, r, k in hub_cc)
-    filas = "".join(f"<li><a href='/atalaya/fichas/{r}'>¿Quién ganará en {E(n)}?</a> <span class='meta'>— {E(niv)}</span></li>" for n, r, niv, _ in items)
+    filas_cc = "".join(f"<li><a href='/atalaya/fichas/{r}'>¿Quién ganará en {E(n)}?</a> <span class='meta'>— {k} diputados</span></li>" for n, r, k in hub_cc).replace('¿Quién ganará en', '¿Quién ha ganado en')
+    filas = "".join(f"<li><a href='/atalaya/fichas/{r}'>{'¿Quién ha ganado' if niv.startswith('29N') else '¿Quién ganará'} en {E(n)}?</a> <span class='meta'>— {E(niv)}</span></li>" for n, r, niv, _ in items)
     cuerpo = (f"<p>Respuestas razonadas, con fuentes y fecha, sobre las elecciones generales del 29 de noviembre de 2026. Cada ficha usa solo datos públicos verificables (escaños desde 1977, encuestas y noticias) y explica qué incluye y qué no.</p>"
-              f"<h2>España</h2><ul><li><a href='/atalaya/fichas/espana/'>¿Quién ganaría hoy las elecciones generales de 2026?</a></li><li><a href='/atalaya/fichas/presidente/'>¿Quién es el presidente de España y cómo se elige?</a></li><li><a href='/atalaya/fichas/calendario/'>¿Cuándo son las elecciones generales y cómo se vota?</a></li><li><a href='/atalaya/fichas/comparar/psoe-pp/'>¿Qué diferencias hay entre el PSOE y el PP?</a></li><li><a href='/atalaya/fichas/circunscripciones/'>¿Cuántas circunscripciones hay y cuántos escaños elige la mía?</a></li><li><a href='/atalaya/fichas/cambio/'>¿Qué provincias pueden cambiar de partido en las elecciones generales?</a></li><li><a href='/atalaya/fichas/cambio/ciudades/'>¿Qué ciudades pueden cambiar de partido más votado?</a></li><li><a href='/atalaya/fichas/rey/'>¿Quién es el rey de España y qué papel tiene en las elecciones?</a></li><li><a href='/atalaya/fichas/escrutinio/'>¿Cuándo se conocen los resultados y cómo funciona el escrutinio?</a></li><li><a href='/atalaya/fichas/en/prime-minister-of-spain/' hreflang='en' lang='en'>Who is the Prime Minister of Spain? (English)</a></li><li><a href='/atalaya/fichas/en/spanish-politics-parties/' hreflang='en' lang='en'>How does Spain's political system work and who are the main parties? (English)</a></li></ul><h2>Por comunidades autónomas</h2><ul>{filas_cc}</ul><h2>Por capitales de provincia</h2><ul>{filas_ci}</ul><h2>Por provincias</h2><ul>{filas}</ul>{extra}{extra_politico}{extra_macro}{hub_parl}")
+              f"<h2>España</h2><ul><li><a href='/atalaya/fichas/espana/'>¿Quién ha ganado las elecciones generales de 2026?</a></li><li><a href='/atalaya/fichas/presidente/'>¿Quién es el presidente de España y cómo se elige?</a></li><li><a href='/atalaya/fichas/calendario/'>¿Cuándo son las elecciones generales y cómo se vota?</a></li><li><a href='/atalaya/fichas/comparar/psoe-pp/'>¿Qué diferencias hay entre el PSOE y el PP?</a></li><li><a href='/atalaya/fichas/circunscripciones/'>¿Cuántas circunscripciones hay y cuántos escaños elige la mía?</a></li><li><a href='/atalaya/fichas/cambio/'>¿Qué provincias pueden cambiar de partido en las elecciones generales?</a></li><li><a href='/atalaya/fichas/cambio/ciudades/'>¿Qué ciudades pueden cambiar de partido más votado?</a></li><li><a href='/atalaya/fichas/rey/'>¿Quién es el rey de España y qué papel tiene en las elecciones?</a></li><li><a href='/atalaya/fichas/escrutinio/'>¿Cuándo se conocen los resultados y cómo funciona el escrutinio?</a></li><li><a href='/atalaya/fichas/en/prime-minister-of-spain/' hreflang='en' lang='en'>Who is the Prime Minister of Spain? (English)</a></li><li><a href='/atalaya/fichas/en/spanish-politics-parties/' hreflang='en' lang='en'>How does Spain's political system work and who are the main parties? (English)</a></li></ul><h2>Por comunidades autónomas</h2><ul>{filas_cc}</ul><h2>Por capitales de provincia</h2><ul>{filas_ci}</ul><h2>Por provincias</h2><ul>{filas}</ul>{extra}{extra_politico}{extra_macro}{hub_parl}")
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Fichas electorales por provincia", "url": f"{BASE}/atalaya/fichas/", "inLanguage": "es"}]
     pagina("", "Fichas electorales por provincia: ¿quién ganará? | Atalaya", "Quién ganará las elecciones generales de 2026 en cada provincia de España, con datos de escaños, encuestas y noticias.", "Fichas electorales por provincia", cuerpo, ld, "<a href='/atalaya/'>Atalaya</a> › Fichas", shell=True)
     urls.insert(0, f"{BASE}/atalaya/fichas/")

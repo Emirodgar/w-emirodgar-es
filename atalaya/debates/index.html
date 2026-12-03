@@ -53,6 +53,7 @@ ul.l{margin-left:18px}ul.l li{margin-bottom:4px}
 .ix{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;align-items:start}
 .ix svg{width:100%;height:auto;display:block}.ix .nm{font-size:12px;font-weight:700;fill:var(--txt)}.ix .pt2{font-size:11px;fill:var(--mut)}
 .seg{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}.seg button{background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:3px 12px;cursor:pointer;font-size:12px}.seg button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid var(--line);vertical-align:-2px;margin-right:4px}.vc{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0}.vc span{font-size:12px;color:var(--mut)}.disc{font-size:12px;color:var(--warn);margin-top:6px}
 .mx td,.mx th{text-align:center;padding:6px}.mx td{cursor:pointer;font-family:var(--mono)}.mx td.z{color:var(--mut);cursor:default}.mx td.sel{outline:2px solid var(--acc);outline-offset:-2px}
 @media (max-width:800px){.ix{grid-template-columns:1fr}.kp{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr}.pc{border-right:0;border-bottom:1px solid var(--line)}}
 </style>
@@ -102,7 +103,7 @@ function indice(){
       return '<a class="card link" href="#'+esc(x.id)+'"><div class="k">'+esc(x.tipo)+' · '+esc(fecha(x.fecha))+(x.estado!=='vigente'?' · '+esc(x.estado):'')+'</div><h2>'+esc(x.titulo)+'</h2>'+
         '<div class="mut" style="margin-top:4px">'+esc(x.contexto)+'</div>'+
         '<div class="chips">'+x.participantes.map(function(p){return '<span class="chip" style="border-color:'+esc(p.color)+'">'+esc(p.nombre)+' · '+esc(p.partido)+'</span>'}).join('')+
-        '<span class="chip">'+x.bloques.length+' bloques</span><span class="chip">'+x.afirmaciones.length+' afirmaciones verificadas</span></div></a>';
+        '<span class="chip">'+x.bloques.length+' bloques</span><span class="chip">'+x.afirmaciones.length+' afirmaciones verificadas</span>'+(x.vestuario?'<span class="chip">vestuario y colores</span>':'')+'</div></a>';
     }).join('')||'<div class="mut">Sin resultados.</div>';
   }
   $('q').addEventListener('input',pintar);$('ft').addEventListener('change',pintar);pintar();
@@ -174,12 +175,30 @@ function detalle(d){
   if(v.tensiones)h+='<article class="card pad"><div class="k">Momentos de tensión</div><ul class="l" style="margin-top:8px">'+v.tensiones.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></article>';
   h+='<article class="card pad"><div class="k">Reacciones</div><ul class="l" style="margin-top:8px">'+v.reacciones.map(function(r){return '<li><b>'+esc(r.quien)+'</b>: '+esc(r.t)+'</li>'}).join('')+'</ul></article>';
 
+  if(d.vestuario)h+=vestuario(d,P);
   h+='<h3>Efecto electoral</h3><article class="card pad"><span class="v v-sin_veredicto">'+esc(d.efecto_electoral.estado)+'</span> '+esc(d.efecto_electoral.nota)+'</article>';
   h+='<h3>Lectura</h3><article class="card pad">'+esc(d.lectura)+'</article>';
   h+='<h3>Fuentes</h3><article class="card pad"><ul class="l">'+d.fuentes.map(function(f){return '<li>'+lnk(f.url,f.titulo)+' <span class="mut">· '+esc(f.tipo)+'</span></li>'}).join('')+'</ul></article>';
   if(d.pendiente&&d.pendiente.length)h+='<h3>Pendiente de completar</h3><article class="card pad"><ul class="l">'+d.pendiente.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></article>';
   app.innerHTML=h;
   if(d.interacciones)interacciones(d);
+}
+
+function vestuario(d,P){
+  var v=d.vestuario,h='<h3>Vestuario y colores</h3><p class="note">'+esc(v.aviso)+'</p>';
+  h+='<article class="card"><div class="cols">'+v.candidatos.map(function(c){var p=P[c.p];
+    return '<div class="pc" style="--c:'+esc(p.color)+'"><b>'+esc(p.nombre)+' · '+esc(p.partido)+'</b>'+
+      '<div class="vc">'+c.colores.map(function(k){return '<span><i class="sw" style="background:'+esc(k[1])+'"></i>'+esc(k[0])+'</span>'}).join('')+'</div>'+
+      '<div>'+esc(c.prendas)+'</div><div class="mut" style="margin-top:4px">Corbata: '+esc(c.corbata)+'</div>'+
+      (c.discrepancia?'<div class="disc">Las fuentes discrepan: '+esc(c.discrepancia)+'</div>':'')+
+      '<ul class="l" style="margin-top:8px">'+c.lecturas.map(function(l){return '<li>'+esc(l.t)+' <span class="mut">— '+esc(l.quien)+'</span> '+lnk(l.fuente,'Fuente')+'</li>'}).join('')+'</ul>'+
+      (c.comparacion?'<div class="mut" style="margin-top:6px">Antes: '+esc(c.comparacion.t)+' '+lnk(c.comparacion.fuente,'Fuente')+'</div>':'')+'</div>';
+  }).join('')+'</div></article>';
+  h+='<article class="card pad"><div class="k">Lectura de conjunto</div><ul class="l" style="margin-top:8px">'+v.lectura_conjunta.map(function(l){return '<li>'+esc(l.t)+' <span class="mut">— '+esc(l.quien)+'</span> '+lnk(l.fuente,'Fuente')+'</li>'}).join('')+'</ul>'+
+    '<div class="mut" style="margin-top:8px">Escenografía: '+esc(v.escenografia)+'</div>'+
+    (v.moderacion||[]).map(function(m){return '<div class="mut" style="margin-top:4px">Moderación ('+esc(m.nombre)+'): '+esc(m.t)+' '+lnk(m.fuente,'Fuente')+'</div>'}).join('')+
+    (v.no_consta&&v.no_consta.length?'<div class="mut" style="margin-top:8px">No consta en las fuentes: '+esc(v.no_consta.join('; '))+'.</div>':'')+'</article>';
+  return h;
 }
 
 var TIPO={ataque:['Ataques','#f87171'],reto:['Retos y preguntas','#fbbf24'],apoyo:['Apoyo','#34d399']};

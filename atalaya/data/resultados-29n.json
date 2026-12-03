@@ -6,31 +6,66 @@
  "corte": "2026-11-30T11:15:00+01:00",
  "capturado": "2026-11-30",
  "aviso": "Recuento provisional al 99,99 % escrutado (captura de The Objective del 30-11 por la mañana), anterior al escrutinio general oficial (4-7 de diciembre) y a la proclamación. Sustituir por los datos de Interior (build_interior.py + resultados_a_panel.py) cuando se descarguen. Los votos y porcentajes difieren en centésimas entre fuentes; no se ha podido reconciliar la base (válidos o emitidos).",
- "fuentes": [
-  "https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/",
-  "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/",
-  "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026"
- ],
+ "fuentes": ["https://theobjective.com/espana/politica/2026-11-29/eleccions-generales-29-n-directo-urnas-gobierno/directo/", "https://theobjective.com/espana/politica/2026-11-29/resultados-elecciones-generales-espana-escanos-votos-29-n/", "https://es.wikipedia.org/wiki/Elecciones_generales_de_Espa%C3%B1a_de_2026"],
  "participacion": 79.52,
  "participacion_2023": 70.4,
  "mayoria_absoluta": 176,
  "congreso": {
   "PP": {"escanos": 132, "votos": 9203551, "pct": 32.53},
   "PSOE": {"escanos": 116, "votos": 8168941, "pct": 28.87},
-  "VOX": {"escanos": 52, "votos": 4555225, "pct": 16.10},
-  "ERC": {"escanos": 11, "votos": 849520, "pct": 3.00},
+  "VOX": {"escanos": 52, "votos": 4555225, "pct": 16.1},
+  "ERC": {"escanos": 11, "votos": 849520, "pct": 3.0},
   "SUMAR": {"escanos": 10, "votos": 1434767, "pct": 5.07, "nota": "Frente Amplio (incluye Sumar)"},
   "BILDU": {"escanos": 7, "votos": 514281, "pct": 1.81},
   "JUNTS": {"escanos": 5, "votos": 428895, "pct": 1.51},
   "ADELANTE": {"escanos": 4, "votos": 541427, "pct": 1.91, "nota": "Adelante Andalucía"},
   "COMPROMIS": {"escanos": 3, "votos": 395727, "pct": 1.39},
   "BNG": {"escanos": 3, "votos": 287072, "pct": 1.01},
-  "PNV": {"escanos": 3, "votos": 257067, "pct": 0.90},
+  "PNV": {"escanos": 3, "votos": 257067, "pct": 0.9},
   "CC": {"escanos": 2, "votos": 129066, "pct": 0.45},
   "UPN": {"escanos": 2, "votos": 118540, "pct": 0.41, "nota": "UPN-PP"},
   "SALF": {"escanos": 0, "votos": 462618, "pct": 1.63},
   "PODEMOS": {"escanos": 0, "votos": 91185, "pct": 0.32, "nota": "Dato de Wikipedia (99,50 %); no aparece en el panel de The Objective"}
  },
  "total_escanos": 350,
- "bloque_derecha": {"PP": 132, "VOX": 52, "UPN": 2, "total": 186}
+ "bloque_derecha": {"PP": 132, "VOX": 52, "UPN": 2, "total": 186},
+ "participacion_detalle": {"electores_cere": 35957796, "votantes": 28593848, "blanco": 359232, "nulos": 303309, "nota": "Residentes en España, sin voto CERA. La participación comparable de 2023 es el 70,41 %; el 66,59 % de 2023 incluye el CERA y no es homogéneo.", "fuente": "https://politicheck.es/29n-resultados"},
+ "senado_provisional": {
+  "escrutado_pct": 99.36,
+  "corte": "2026-11-30T05:20:00+01:00",
+  "electos_directos": 209,
+  "senadores": {"PP": 126, "SDP (candidatura conjunta encabezada por el PSOE)": 54, "PSOE": 14, "ERC-EH Bildu": 9, "UPN-PP": 2, "AHI": 1, "ASG": 1, "PSIB-Més-Sumar": 1, "PSOE-GxF-M.Sumar": 1},
+  "nota": "Solo senadores de elección directa; faltan los designados por los parlamentos autonómicos.",
+  "fuente": "https://politicheck.es/29n-resultados"
+ },
+ "escrutinio_general": {
+  "inicio": "2026-12-04",
+  "fin_maximo": "2026-12-07",
+  "credenciales_desde": "2026-12-08",
+  "cera_inscritos": 2769645,
+  "nota": "Las juntas electorales provinciales cuentan primero el voto CERA. Los votos de 163.355 nacionalizados por la ley de nietos con el voto suspendido no se computan.",
+  "fuentes": ["https://www.estrelladigital.es/espana/voto-exterior-cera-escrutinio-general-escanos-once-provincias-burgos-vox-psoe/20261202232726454537.html", "https://www.libertaddigital.com/espana/politica/2026-12-01/adios-a-sanchez-el-boe-formaliza-su-cese-como-presidente-a-la-espera-de-la-investidura-de-feijoo-7500183/"]
+ },
+ "escanos_en_juego_cera": [
+  {"pc": "33", "provincia": "Asturias", "t": "3.º escaño del PSOE frente a Frente Amplio", "margen": 122},
+  {"pc": "04", "provincia": "Almería", "t": "último escaño de Vox frente al PP", "margen": 493},
+  {"pc": "16", "provincia": "Cuenca", "t": "escaño del PP frente a Vox", "margen": 661},
+  {"pc": "09", "provincia": "Burgos", "t": "4.º escaño del PSOE frente a Vox", "margen": 873},
+  {"pc": "44", "provincia": "Teruel", "t": "escaño de Vox frente al PP", "margen": 1410},
+  {"pc": "26", "provincia": "La Rioja", "t": "último escaño del PSOE frente a Vox", "margen": 1464},
+  {"pc": "46", "provincia": "Valencia", "t": "escaño del PSOE frente a Compromís", "margen": 1558},
+  {"pc": "15", "provincia": "A Coruña", "t": "2.º escaño del BNG frente al PSOE", "margen": 1619},
+  {"pc": "38", "provincia": "Santa Cruz de Tenerife", "t": "3.er escaño del PSOE frente al PP", "margen": 1689},
+  {"pc": "48", "provincia": "Bizkaia", "t": "escaño del PSOE frente a EH Bildu", "margen": 1979},
+  {"pc": "03", "provincia": "Alicante", "t": "escaño de Vox frente al PSOE", "margen": 3759},
+  {"pc": "24", "provincia": "León", "t": "escaño del PSOE frente a Vox", "margen": 3810},
+  {"pc": "28", "provincia": "Madrid", "t": "último escaño del PP frente a Vox", "margen": 14236}
+ ],
+ "escanos_en_juego_cera_fuente": "https://www.estrelladigital.es/espana/voto-exterior-cera-escrutinio-general-escanos-once-provincias-burgos-vox-psoe/20261202232726454537.html",
+ "calendario": [
+  {"fecha": "2026-12-04", "t": "Empieza el escrutinio general en las juntas electorales provinciales (voto CERA primero); termina como tarde el 7-12."},
+  {"fecha": "2026-12-05", "t": "Comité Federal del PSOE: ratificación de la comisión gestora."},
+  {"fecha": "2026-12-23", "t": "Constitución de las Cortes Generales a las 10:00 (Real Decreto 806/2026 de disolución y convocatoria).", "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742"},
+  {"fecha": "2027-01", "t": "Investidura prevista en la segunda quincena de enero (previsión de prensa, no oficial)."}
+ ]
 }
