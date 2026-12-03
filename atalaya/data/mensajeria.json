@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T07:05:55+00:00",
+ "actualizado": "2026-12-03T11:48:56+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -35,13 +35,17 @@
     {
      "f": "2026-12-02",
      "n": 5810
+    },
+    {
+     "f": "2026-12-03",
+     "n": 5810
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 11,
+    "dias": 12,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 860,
@@ -115,7 +119,7 @@
    "url": "https://t.me/ahorapodemos",
    "nombre": "PODEMOS.",
    "origen": "enlazado_web",
-   "seguidores": 18700,
+   "seguidores": 18600,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -140,6 +144,10 @@
     {
      "f": "2026-12-02",
      "n": 18700
+    },
+    {
+     "f": "2026-12-03",
+     "n": 18600
     }
    ],
    "mensajes_archivados": 158,
@@ -147,10 +155,10 @@
    "ultimo": "2026-11-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 14,
-    "por_dia": 0.5,
-    "vistas_total": 77840,
-    "vistas_mediana": 6010,
+    "mensajes": 12,
+    "por_dia": 0.4,
+    "vistas_total": 69880,
+    "vistas_mediana": 5885,
     "vistas_por_seguidor": 0.32,
     "temas": {
      "seguridad": 1
@@ -158,15 +166,11 @@
     "con_tema": 1,
     "formatos": {
      "vídeo": 6,
-     "texto": 4,
-     "enlace": 4
+     "enlace": 4,
+     "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-02",
-      "n": 2
-     },
      {
       "f": "2026-11-04",
       "n": 1
@@ -289,33 +293,33 @@
     {
      "f": "2026-12-02",
      "n": 3930
+    },
+    {
+     "f": "2026-12-03",
+     "n": 3930
     }
    ],
-   "mensajes_archivados": 160,
+   "mensajes_archivados": 165,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "ventana": {
     "dias": 30,
-    "mensajes": 82,
-    "por_dia": 2.7,
-    "vistas_total": 65764,
-    "vistas_mediana": 846,
-    "vistas_por_seguidor": 0.22,
+    "mensajes": 84,
+    "por_dia": 2.8,
+    "vistas_total": 64966,
+    "vistas_mediana": 822,
+    "vistas_por_seguidor": 0.21,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 45,
-     "enlace": 20,
+     "imagen": 46,
+     "enlace": 21,
      "texto": 17
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-02",
-      "n": 3
-     },
      {
       "f": "2026-11-03",
       "n": 5
@@ -406,54 +410,58 @@
      },
      {
       "f": "2026-12-02",
+      "n": 5
+     },
+     {
+      "f": "2026-12-03",
       "n": 1
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-02T07:00:46+00:00",
-     "t": "",
-     "u": "https://t.me/juntsxcat/6066",
-     "v": 18,
+     "f": "2026-12-03T09:47:27+00:00",
+     "t": "📰 ENTREVISTA 🗣 President Carles Puigdemont: \"El PSOE s'ha de comprometre ara a evitar que l'extrema dreta governi\" 🔗 Llegeix l'entrevista sencera al Corriere della Sera aquí",
+     "u": "https://t.me/juntsxcat/6071",
+     "v": 186,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-01T18:02:44+00:00",
-     "t": "",
-     "u": "https://t.me/juntsxcat/6065",
-     "v": 428,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-30T12:55:44+00:00",
-     "t": "❗️Turull responsabilitza Pedro Sánchez de la victòria de la dreta i l’extrema dreta i assegura que Junts “plantarà cara” per defensar Catalunya El secretari general de Junts destaca que el seu partit és l’únic que ha par",
-     "u": "https://t.me/juntsxcat/6064",
-     "v": 516,
+     "f": "2026-12-02T19:44:48+00:00",
+     "t": "Aquesta tarda, al ple del Parlament 👇️️️️ 💶 Salvador Vergés, sobre l'empobriment de les classes mitjanes: 🗣 \"És absolutament urgent deflactar l’IRPF per adaptar-lo a la inflació. Els sous pugen perquè puja la inflació, p",
+     "u": "https://t.me/juntsxcat/6070",
+     "v": 458,
      "fmt": [
       "enlace"
      ]
     },
     {
-     "f": "2026-11-30T12:55:00+00:00",
-     "t": "",
-     "u": "https://t.me/juntsxcat/6062",
-     "v": 502,
+     "f": "2026-12-02T14:03:47+00:00",
+     "t": "Aquest matí, al ple del Parlament 👇️️️️️️ ✅ El Parlament aprova la Llei d’atenció pal·liativa pediàtrica integral proposada per Junts. 🗣 @jorfabrega: “Garantim que cap infant ni família afronti sense l’ajuda necessària u",
+     "u": "https://t.me/juntsxcat/6069",
+     "v": 578,
      "fmt": [
-      "imagen"
+      "enlace"
      ]
     },
     {
-     "f": "2026-11-27T21:53:18+00:00",
-     "t": "🔛 ACTE FINAL DE CAMPANYA. CATALUNYA AL CENTRE. ❗️ Nogueras: “Nosaltres volem representar tota aquella gent que té Catalunya al cap i al cor” “Si diumenge fem que Catalunya torni a ser al centre, que es calcin. Fem que di",
-     "u": "https://t.me/juntsxcat/6061",
-     "v": 429,
+     "f": "2026-12-02T10:12:42+00:00",
+     "t": "Entrevista del secretari general Jordi Turull a Els Matins de TV3👇🏼 🗣\"Nosaltres hem tret 40.000 vots més que els anteriors. Perquè en una campanya tan absolutament polaritzada, que anava de les extremes dretes contra les",
+     "u": "https://t.me/juntsxcat/6068",
+     "v": 610,
      "fmt": [
-      "enlace"
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-12-02T10:12:42+00:00",
+     "t": "",
+     "u": "https://t.me/juntsxcat/6067",
+     "v": 590,
+     "fmt": [
+      "imagen"
      ]
     }
    ]
@@ -490,17 +498,21 @@
     {
      "f": "2026-12-02",
      "n": 543
+    },
+    {
+     "f": "2026-12-03",
+     "n": 543
     }
    ],
-   "mensajes_archivados": 150,
+   "mensajes_archivados": 153,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-01",
+   "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 24,
-    "mensajes": 150,
-    "por_dia": 6.2,
-    "vistas_total": 15466,
-    "vistas_mediana": 105,
+    "dias": 25,
+    "mensajes": 153,
+    "por_dia": 6.1,
+    "vistas_total": 15672,
+    "vistas_mediana": 104,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "economía": 9,
@@ -512,8 +524,8 @@
     },
     "con_tema": 18,
     "formatos": {
-     "vídeo": 104,
-     "imagen": 44,
+     "vídeo": 105,
+     "imagen": 46,
      "texto": 2
     },
     "reenviados": 0,
@@ -605,10 +617,41 @@
      {
       "f": "2026-12-01",
       "n": 2
+     },
+     {
+      "f": "2026-12-03",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-03T10:18:05+00:00",
+     "t": "Abenduak 3, Nafarroaren Eguna. Este 3 de diciembre, más que nunca, no pasarán. Nafarroak bere bide propioa irekitzen jarraitu dezan. Gora Nafarroa! Gora euskara!",
+     "u": "https://t.me/eajpnveus/9906",
+     "v": 46,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-03T08:04:22+00:00",
+     "t": "Gaurko agenda: 📺 12:30 | Maria Ubarretxena sailburuari elkarrizketa ETB2n.",
+     "u": "https://t.me/eajpnveus/9905",
+     "v": 77,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-03T07:01:39+00:00",
+     "t": "Orain, inoiz baino gehiago, euskara gara! Euskararen Egun honetan gure hizkuntza ospatu dezagun, baina baita zaindu, maitatu, bultzatu eta erabili ere. Gure zazpi lurraldeak lotuz, euskarak Herri bat egiten gaituelako. E",
+     "u": "https://t.me/eajpnveus/9904",
+     "v": 83,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-01T09:51:00+00:00",
      "t": "PP-VOXek eratutako gobernua Euskadiren aurka badator, gu irmo egongo gara gure Herria defendatzen. Joseba Díez Antxustegi: “Gure autogobernua eta erakundeak suntsitu nahi badituzte, hemen tinko dagoen Herri bat aurkituko",
@@ -623,33 +666,6 @@
      "t": "Gaurko agenda: 📻 8:30 | Joseba Díez Antxustegi EBBren burukidea eta Legebiltzarrean bozeramaileari elkarrizketa Euskadi Irratian: https://youtube.com/live/nr9I2tFV9bQ 🏥 12:00 | Imanol Pradales Lehendakariaren agerraldia ",
      "u": "https://t.me/eajpnveus/9900",
      "v": 119,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-11-29T22:25:51+00:00",
-     "t": "Gaurko emaitza txarra da. Tinko eta gogor jarraituko dugu lanean euskal herritarron konfiantza berreskuratzeko. Ez dizuegu huts egingo. Haremos frente a la mayoría de PP-VOX defendiendo el autogobierno vasco, nuestras in",
-     "u": "https://t.me/eajpnveus/9899",
-     "v": 94,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-29T12:39:37+00:00",
-     "t": "✉️ Hauteskunde garrantzitsuak dira gaurkoak, euskaldunok hautatzen dugu gure ordezkaritza Madrilen datozen lau urtetarako. Aitor Esteban: “Animo a toda la gente a votar, nos toca elegir quién va a representar a Euskadi e",
-     "u": "https://t.me/eajpnveus/9898",
-     "v": 54,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-11-29T12:26:14+00:00",
-     "t": "✉️ Euskadirentzako garrantzia handiko hauteskunde hauetan, jendea bozkatzera animatu dadila. Maribel Vaquero, Kongresurako Gipuzkoako zerrendaburua: “Animamos a toda la ciudadanía vasca a votar hoy porque tenemos mucho e",
-     "u": "https://t.me/eajpnveus/9897",
-     "v": 56,
      "fmt": [
       "vídeo"
      ]
@@ -688,31 +704,36 @@
     {
      "f": "2026-12-02",
      "n": 2840
+    },
+    {
+     "f": "2026-12-03",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 95,
+   "mensajes_archivados": 100,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 21,
-    "mensajes": 95,
+    "dias": 22,
+    "mensajes": 100,
     "por_dia": 4.5,
-    "vistas_total": 77139,
-    "vistas_mediana": 842,
-    "vistas_por_seguidor": 0.3,
+    "vistas_total": 79705,
+    "vistas_mediana": 837,
+    "vistas_por_seguidor": 0.29,
     "temas": {
      "empleo": 3,
      "vivienda": 2,
-     "economía": 2
+     "economía": 2,
+     "corrupción y justicia": 1
     },
-    "con_tema": 3,
+    "con_tema": 4,
     "formatos": {
-     "imagen": 48,
-     "vídeo": 28,
-     "enlace": 17,
+     "imagen": 50,
+     "vídeo": 30,
+     "enlace": 18,
      "texto": 2
     },
-    "reenviados": 0,
+    "reenviados": 1,
     "serie": [
      {
       "f": "2026-11-12",
@@ -792,54 +813,58 @@
      },
      {
       "f": "2026-12-02",
-      "n": 1
+      "n": 4
+     },
+     {
+      "f": "2026-12-03",
+      "n": 2
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-02T06:22:01+00:00",
-     "t": "🎙️ ELKARRIZKETA Naiz Irratian elkarrizketatuko dute, 9:30ean hasita, Pello Otxandiano, EH Bilduren Eusko Legebiltzarreko bozeramailea. Jarraitu elkarrizketa ZUZENEAN",
-     "u": "https://t.me/ehbildu/10766",
-     "v": 114,
+     "f": "2026-12-03T10:13:15+00:00",
+     "t": "Oldarraldi eta asmo ilunen aurrean, landatu dezagun euskararen udaberria! Itxaropen aktiboz, ausart jokatuz, indarrak metatuz eta beti herri-ikuspegiarekin eta elkarlanean. Ez gara orain arte egindakoa defendatzearekin k",
+     "u": "https://t.me/ehbildu/10773",
+     "v": 284,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-01T21:38:41+00:00",
-     "t": "En Euskal Herria se ha construido un muro popular de medio millón de votantes que se opone a que una absoluta minoría insignificante dicte el destino de nuestro país y nos lleve a un futuro en blanco y negro. Tenemos int",
-     "u": "https://t.me/ehbildu/10765",
-     "v": 334,
+     "f": "2026-12-03T08:35:26+00:00",
+     "t": "Nafarroaren garaia da. Es nuestro momento. Autoritarismoen eta birzentralizazioen aurrean, Nafarroak zutik jarraitzen du, bere etorkizuna askatasunez erabakitzeko. En el Día de Nafarroa y del Euskara, reivindicamos nuest",
+     "u": "https://t.me/ehbildu/10772",
+     "v": 405,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-01T11:19:45+00:00",
-     "t": "⚡️🎙 Entrevista en Radio Euskadi a Arnaldo Otegi. «514.000 personas han encontrado en EH Bildu un instrumento útil para hacer frente al bloque autoritario y pintar nuestro país de otro color. Euskal Herria vota diferente ",
-     "u": "https://t.me/ehbildu/10764",
-     "v": 644,
+     "f": "2026-12-02T15:38:47+00:00",
+     "t": "⚡️🎙 Naiz Irratian elkarrizketatu dute gaur goizean Pello Otxandiano, EH Bilduren Legebiltzarreko bozeramailea. «Ez da soilik erresistentziarako garaia. Aro honetatik nazio kontzientzia sendotuta atera gaitezke herri gisa",
+     "u": "https://t.me/ehbildu/10771",
+     "v": 648,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-02T15:13:06+00:00",
+     "t": "Ez da soilik erresistitzeko garaia. Aro honetatik nazio kontzientzia sendotuta atera gaitezke herri gisa jauzi berriak emateko. Euskal Herrian errealitate zeharo ezberdina marraztu da: herri oso bat erreakzionaren aurrea",
+     "u": "https://t.me/ehbildu/10770",
+     "v": 557,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-02T12:54:46+00:00",
+     "t": "EH Bilduk abstentziora joko du Araba, Bizkai eta Gipuzkoako lau instituzio nagusien aurrekontuen bozketetan, eta eskua luzatu die EAJri eta PSEri bloke erreakzionarioari elkarrekin aurre egiteko Pello Otxandiano: «Prest ",
+     "u": "https://t.me/ehbildu/10767",
+     "v": 672,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-01T07:12:26+00:00",
-     "t": "Euskal Herriaz oso harro! Kezka badago, baina bidea ere bai. Antolakuntza, inteligentzia kolektiboa, esperantza eta konfiantza. Haien neguaren aurrean, euskal udaberria loratuko dugu.",
-     "u": "https://t.me/ehbildu/10763",
-     "v": 700,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-01T07:10:24+00:00",
-     "t": "Frente a sus inviernos, nuestra primavera vasca. Estamos muy orgullosos de pertenecer a la nación vasca. Este pueblo tiene capacidad de organización y movilización, inteligencia colectiva y paciencia estratégica.",
-     "u": "https://t.me/ehbildu/10762",
-     "v": 686,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -851,7 +876,7 @@
    "url": "https://t.me/bloquenacionalistagalego",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 1410,
+   "seguidores": 1420,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -876,18 +901,22 @@
     {
      "f": "2026-12-02",
      "n": 1410
+    },
+    {
+     "f": "2026-12-03",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 167,
+   "mensajes_archivados": 168,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-01",
+   "ultimo": "2026-12-02",
    "ventana": {
     "dias": 30,
-    "mensajes": 88,
+    "mensajes": 87,
     "por_dia": 2.9,
-    "vistas_total": 31381,
-    "vistas_mediana": 368,
-    "vistas_por_seguidor": 0.26,
+    "vistas_total": 30582,
+    "vistas_mediana": 356,
+    "vistas_por_seguidor": 0.25,
     "temas": {
      "economía": 1,
      "empleo": 1
@@ -895,15 +924,11 @@
     "con_tema": 2,
     "formatos": {
      "imagen": 54,
-     "vídeo": 31,
+     "vídeo": 30,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-02",
-      "n": 2
-     },
      {
       "f": "2026-11-03",
       "n": 2
@@ -1015,10 +1040,23 @@
      {
       "f": "2026-12-01",
       "n": 1
+     },
+     {
+      "f": "2026-12-02",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-02T12:23:53+00:00",
+     "t": "Chamamos á cidadanía galega a mobilizarse contra un novo asasinato machista no noso país. Participa nas mobilizacións previstas para este xoves 3 de decembro, convocadas polo feminismo galego. #NinUnhaMáis",
+     "u": "https://t.me/bloquenacionalistagalego/2912",
+     "v": 235,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-01T17:03:55+00:00",
      "t": "Galiza ten unha realidade política e electoral propia. Aquí non existe VOX. E a mocidade galega vota BNG. 🙂",
@@ -1053,15 +1091,6 @@
      "v": 329,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-29T22:31:56+00:00",
-     "t": "VALORACIÓN DOS RESULTADOS ELECTORAIS Comparecencia de Ana Pontón, portavoz nacional do BNG, acompañada da Executiva nacional, para facer unha valoración dos resultados electorais. Sigue a ligazón: https://youtube.com/liv",
-     "u": "https://t.me/bloquenacionalistagalego/2907",
-     "v": 366,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -1098,26 +1127,30 @@
     {
      "f": "2026-12-02",
      "n": 82
+    },
+    {
+     "f": "2026-12-03",
+     "n": 82
     }
    ],
-   "mensajes_archivados": 161,
+   "mensajes_archivados": 163,
    "primero": "2025-11-12",
-   "ultimo": "2026-11-30",
+   "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 27,
-    "mensajes": 17,
-    "por_dia": 0.6,
-    "vistas_total": 403,
-    "vistas_mediana": 29,
-    "vistas_por_seguidor": 0.35,
+    "dias": 28,
+    "mensajes": 19,
+    "por_dia": 0.7,
+    "vistas_total": 421,
+    "vistas_mediana": 28,
+    "vistas_por_seguidor": 0.34,
     "temas": {
-     "corrupción y justicia": 1,
+     "corrupción y justicia": 2,
      "empleo": 1
     },
-    "con_tema": 2,
+    "con_tema": 3,
     "formatos": {
-     "vídeo": 6,
-     "imagen": 6,
+     "vídeo": 7,
+     "imagen": 7,
      "enlace": 3,
      "texto": 2
     },
@@ -1166,10 +1199,36 @@
      {
       "f": "2026-11-30",
       "n": 1
+     },
+     {
+      "f": "2026-12-02",
+      "n": 1
+     },
+     {
+      "f": "2026-12-03",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-03T10:05:12+00:00",
+     "t": "𝑨𝑯𝑶𝑹𝑨, 𝑵𝑨𝑽𝑨𝑹𝑹𝑨 #3deDiciembre ¡Feliz Día de Navarra! ⛓️❤️ ¡Feliz Día de San Francisco Javier! https://www.instagram.com/reel/Dgepz9pIQXs/?fqnt=ZWJzM2M3dGJlc3k5",
+     "u": "https://t.me/upn_org/636",
+     "v": 6,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-02T14:52:20+00:00",
+     "t": "La UCO pide investigar a Pedro Sánchez por su \"papel relevante en la organización criminal\" de las cloacas del PSOE. Cada vez más cerca de verle sentado ante el juez. Ya sabemos por qué convocó elecciones anticipadas… pa",
+     "u": "https://t.me/upn_org/635",
+     "v": 12,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-11-30T20:16:37+00:00",
      "t": "SE ACABÓ. Pasará a la historia como lo peor que le ha pasado a este país. La persona que más daño ha hecho a esta tierra ya es historia. Ha empezado un nuevo ciclo político en España y seguimos trabajando con fuerza para",
@@ -1196,24 +1255,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-11-26T13:17:21+00:00",
-     "t": "Tu voto es decisivo. No lo desperdicies. Cada voto cuenta. Este domingo concentra el voto en la coalición UPN-PP. 𝗣𝗢𝗥 ESPAÑA 𝗣𝗢𝗥 NAVARRA 𝗣𝗢𝗥 FIN #29N VOTA 𝗨𝗣𝗡-𝗣𝗣 https://www.instagram.com/reel/DgNKLioIQty/?knvt=YzRtNTB0a",
-     "u": "https://t.me/upn_org/630",
-     "v": 4,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-11-24T19:58:53+00:00",
-     "t": "En Navarra, solo UPN-PP puede obtener 3 senadores. No ayudes a Sánchez, vota a nuestros 3 candidatos. 𝗣𝗢𝗥 ESPAÑA 𝗣𝗢𝗥 NAVARRA 𝗣𝗢𝗥 FIN #29N VOTA 𝗨𝗣𝗡-𝗣𝗣 https://x.com/upn_navarra/status/2125318004774727796?a=owJvCxfvQCwGCO5",
-     "u": "https://t.me/upn_org/629",
-     "v": 14,
-     "fmt": [
-      "enlace"
-     ]
     }
    ]
   },
@@ -1224,7 +1265,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5100,
+   "seguidores": 5090,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1249,17 +1290,21 @@
     {
      "f": "2026-12-02",
      "n": 5100
+    },
+    {
+     "f": "2026-12-03",
+     "n": 5090
     }
    ],
-   "mensajes_archivados": 173,
+   "mensajes_archivados": 174,
    "primero": "2026-09-28",
    "ultimo": "2026-12-02",
    "ventana": {
     "dias": 30,
     "mensajes": 90,
     "por_dia": 3.0,
-    "vistas_total": 90888,
-    "vistas_mediana": 1055,
+    "vistas_total": 90076,
+    "vistas_mediana": 1050,
     "vistas_por_seguidor": 0.21,
     "temas": {
      "economía": 7,
@@ -1278,10 +1323,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-02",
-      "n": 1
-     },
      {
       "f": "2026-11-03",
       "n": 5
@@ -1392,11 +1433,20 @@
      },
      {
       "f": "2026-12-02",
-      "n": 1
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-02T18:01:52+00:00",
+     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Jueves, 3 de diciembre ⏰ 12:00. El portavoz adjunto y diputado del Grupo Parlamentario Plurinacional Sumar Enrique Santiago asiste a la inauguración de los tondos",
+     "u": "https://t.me/Sumar_Oficial/4991",
+     "v": 648,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-02T07:02:24+00:00",
      "t": "‼️ ACTUALIZACIÓN DE AGENDA 🕘 La cocoordinadora general de Movimiento Sumar Verónica Barbero es entrevistada en ‘La Mirada Crítica’ de Telecinco, a partir de las 8.15 horas. 📺 Podéis seguirlo aquí: https://sumar.ink/4ekuw",
@@ -1432,15 +1482,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-27T19:06:56+00:00",
-     "t": "🙌 Llenazo en La Nave para el cierre de campaña del Frente Amplio. ¡Muchas gracias a todas y todos por el apoyo durante toda la campaña! 🫶 Gracias, gracias y gracias a las que os habéis quedado fuera. Arranca el cierre aq",
-     "u": "https://t.me/Sumar_Oficial/4986",
-     "v": 1,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1475,6 +1516,10 @@
     },
     {
      "f": "2026-12-02",
+     "n": 6870
+    },
+    {
+     "f": "2026-12-03",
      "n": 6870
     }
    ],
@@ -1677,34 +1722,34 @@
     {
      "f": "2026-12-02",
      "n": 3230
+    },
+    {
+     "f": "2026-12-03",
+     "n": 3230
     }
    ],
-   "mensajes_archivados": 149,
+   "mensajes_archivados": 150,
    "primero": "2026-03-12",
-   "ultimo": "2026-12-01",
+   "ultimo": "2026-12-02",
    "ventana": {
     "dias": 30,
     "mensajes": 76,
     "por_dia": 2.5,
-    "vistas_total": 46442,
-    "vistas_mediana": 598,
-    "vistas_por_seguidor": 0.19,
+    "vistas_total": 45656,
+    "vistas_mediana": 594,
+    "vistas_por_seguidor": 0.18,
     "temas": {
      "sanidad": 3
     },
     "con_tema": 3,
     "formatos": {
      "vídeo": 37,
-     "imagen": 26,
-     "enlace": 8,
+     "imagen": 27,
+     "enlace": 7,
      "texto": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-02",
-      "n": 1
-     },
      {
       "f": "2026-11-03",
       "n": 2
@@ -1796,10 +1841,23 @@
      {
       "f": "2026-12-01",
       "n": 1
+     },
+     {
+      "f": "2026-12-02",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-02T11:37:31+00:00",
+     "t": "Catalunya pot comptar amb Esquerra Republicana. Defensarem el país. Us defensarem ✊🏻",
+     "u": "https://t.me/esquerrarepublicana/3308",
+     "v": 414,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-01T18:50:36+00:00",
      "t": "Gràcies per haver contribuït a defensar el país i la seva gent! La feina continua, i et necessitarem: 📱 Segueix-nos també a Instagram, TikTok i X. ❤️ I si vols fer un pas més, fes-te militant: https://capturedata.gladtol",
@@ -1835,15 +1893,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-27T12:04:55+00:00",
-     "t": "Finalitzem la campanya a Sant Andreu de la Barca ✊🏻🧡 Us hi esperem!",
-     "u": "https://t.me/esquerrarepublicana/3300",
-     "v": 312,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1854,7 +1903,7 @@
    "url": "https://t.me/VOXTelegram",
    "nombre": "VOX España 🇪🇸",
    "origen": "enlazado_web",
-   "seguidores": 988,
+   "seguidores": 996,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1879,6 +1928,10 @@
     {
      "f": "2026-12-02",
      "n": 988
+    },
+    {
+     "f": "2026-12-03",
+     "n": 996
     }
    ],
    "mensajes_archivados": 1,
@@ -1916,7 +1969,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 597000,
+   "seguidores": 591000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1933,43 +1986,43 @@
     {
      "f": "2026-12-02",
      "n": 597000
+    },
+    {
+     "f": "2026-12-03",
+     "n": 591000
     }
    ],
-   "mensajes_archivados": 161,
+   "mensajes_archivados": 167,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-01",
+   "ultimo": "2026-12-03",
    "ventana": {
     "dias": 30,
-    "mensajes": 145,
-    "por_dia": 4.8,
-    "vistas_total": 14512760,
-    "vistas_mediana": 99400,
+    "mensajes": 148,
+    "por_dia": 4.9,
+    "vistas_total": 14565560,
+    "vistas_mediana": 98450,
     "vistas_por_seguidor": 0.17,
     "temas": {
-     "corrupción y justicia": 14,
-     "seguridad": 10,
+     "corrupción y justicia": 16,
+     "seguridad": 11,
      "empleo": 7,
-     "inmigración": 3,
-     "educación": 3,
+     "inmigración": 4,
+     "educación": 4,
      "vivienda": 2,
      "economía": 2,
      "sanidad": 1
     },
-    "con_tema": 29,
+    "con_tema": 33,
     "formatos": {
      "vídeo": 65,
-     "imagen": 54,
-     "texto": 15,
+     "imagen": 56,
+     "texto": 16,
      "enlace": 6,
      "documento": 5,
      "audio": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-02",
-      "n": 3
-     },
      {
       "f": "2026-11-03",
       "n": 10
@@ -2077,50 +2130,58 @@
      {
       "f": "2026-12-01",
       "n": 3
+     },
+     {
+      "f": "2026-12-02",
+      "n": 5
+     },
+     {
+      "f": "2026-12-03",
+      "n": 1
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-01T17:41:29+00:00",
-     "t": "PP y Abascal dedican otros 7.4 millones de euros a MENAS en Andalucía (Granada y Almería).",
-     "u": "https://t.me/Alviseperez/15227",
-     "v": 58500,
+     "f": "2026-12-03T08:26:43+00:00",
+     "t": "Alvise siempre cumple lo que promete.",
+     "u": "https://t.me/Alviseperez/15233",
+     "v": 31100,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-01T17:21:39+00:00",
-     "t": "No vamos a devolver ni un insulto. San Pablo lo dejó escrito hace casi dos mil años: «No seas vencido de lo malo; mas vence con el bien el mal» Así se gana: trabajando, ayudando y sin humillar jamás a nadie por su voto. ",
-     "u": "https://t.me/Alviseperez/15226",
-     "v": 59200,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-01T13:18:22+00:00",
-     "t": "El sobrino de Felipe González se acoge a su derecho a no declarar tras ser citado como investigado en la causa por el desvío de fondos públicos desde la agencia pública IDEA a Santana Motor. Alvise Pérez lleva desde 2020",
-     "u": "https://t.me/Alviseperez/15225",
-     "v": 71200,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-30T22:16:37+00:00",
-     "t": "📣 Las noticias de verdad: ✈️ 1. Feijóo confirma que su primer viaje oficial será a Marruecos: Abascal agradece a Netanyahu el “inestimable apoyo de Israel” y se prevé un cambio de paradigma internacional con ambos países",
-     "u": "https://t.me/Alviseperez/15224",
-     "v": 13300,
+     "f": "2026-12-02T22:01:19+00:00",
+     "t": "🔴 APAGÓN EN NORTE DE MADRID: Zonas enteras de Madrid han sufrido un apagón total de 4 minutos (de 22.54 a 22.58) de hoy, como preludio a las advertencias de técnicos de RED que ya avisaron del “enorme riesgo de nuevos ap",
+     "u": "https://t.me/Alviseperez/15232",
+     "v": 61500,
      "fmt": [
       "texto"
      ]
     },
     {
-     "f": "2026-11-30T12:19:25+00:00",
-     "t": "Es muy grave lo que está ocurriendo hoy en diversas cadenas contra los afiliados y votantes de SALF. Afíliate en www.seacabolafiesta.com",
-     "u": "https://t.me/Alviseperez/15223",
+     "f": "2026-12-02T14:27:40+00:00",
+     "t": "Que todo esto empezara con un portero de puticlub basta para dar las gracias infinitas a esta comunidad de taxistas, agentes, camareros, limpiadoras, estudiantes, viandantes, y un largo etcétera. SE ACABÓ LA FIESTA.",
+     "u": "https://t.me/Alviseperez/15231",
+     "v": 79300,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-02T12:57:23+00:00",
+     "t": "La última, por presunta malversación. 6 años de guerra Alvise-Bono. Pronto se verán los resultados. Cazó a Ábalos. Cazó a Koldo. Cazó a ZP Cazó a Landaluce. Prometió la cabeza de Felipe González Prometió la cabeza de Jos",
+     "u": "https://t.me/Alviseperez/15230",
+     "v": 79900,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-02T11:43:15+00:00",
+     "t": "Seguro que cada dia de legislatura se entiende mejor que el anterior por qué no somos lo mismo, por qué no nos financia ningún país extranjero, y por qué cada vez más españoles van a votar a SALF los próximos años.",
+     "u": "https://t.me/Alviseperez/15229",
      "v": 78600,
      "fmt": [
       "imagen"
@@ -2152,6 +2213,10 @@
     {
      "f": "2026-12-02",
      "n": 2440
+    },
+    {
+     "f": "2026-12-03",
+     "n": 2440
     }
    ],
    "mensajes_archivados": 137,
@@ -2159,9 +2224,9 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 61,
+    "mensajes": 60,
     "por_dia": 2.0,
-    "vistas_total": 62874,
+    "vistas_total": 61684,
     "vistas_mediana": 1070,
     "vistas_por_seguidor": 0.44,
     "temas": {
@@ -2174,17 +2239,13 @@
     },
     "con_tema": 19,
     "formatos": {
-     "vídeo": 38,
+     "vídeo": 37,
      "imagen": 21,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-02",
-      "n": 1
-     },
      {
       "f": "2026-11-03",
       "n": 1
