@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T11:48:56+00:00",
+ "actualizado": "2026-12-04T08:05:01+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -89,7 +89,7 @@
    "primero": "2026-11-16",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 18,
+    "dias": 19,
     "mensajes": 17,
     "por_dia": 0.9,
     "vistas_total": 43003,
@@ -217,9 +217,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 8,
+    "dias": 9,
     "mensajes": 61,
-    "por_dia": 7.6,
+    "por_dia": 6.8,
     "vistas_total": 189726,
     "vistas_mediana": 508,
     "vistas_por_seguidor": null,
@@ -323,9 +323,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 8,
+    "dias": 9,
     "mensajes": 19,
-    "por_dia": 2.4,
+    "por_dia": 2.1,
     "vistas_total": 5115,
     "vistas_mediana": 144,
     "vistas_por_seguidor": null,
@@ -423,9 +423,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 8,
+    "dias": 9,
     "mensajes": 18,
-    "por_dia": 2.2,
+    "por_dia": 2.0,
     "vistas_total": 26235,
     "vistas_mediana": 1530,
     "vistas_por_seguidor": null,
@@ -523,7 +523,7 @@
    "primero": "2025-04-06",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 21,
+    "dias": 22,
     "mensajes": 4,
     "por_dia": 0.2,
     "vistas_total": 939,
@@ -684,24 +684,17 @@
    "primero": "2026-09-10",
    "ultimo": "2026-11-03",
    "ventana": {
-    "dias": 30,
-    "mensajes": 1,
+    "dias": 1,
+    "mensajes": 0,
     "por_dia": 0.0,
-    "vistas_total": 4018,
-    "vistas_mediana": 4018,
+    "vistas_total": 0,
+    "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
-    "formatos": {
-     "vídeo": 1
-    },
+    "formatos": {},
     "reenviados": 0,
-    "serie": [
-     {
-      "f": "2026-11-03",
-      "n": 1
-     }
-    ]
+    "serie": []
    },
    "ultimos": [
     {
@@ -758,7 +751,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18923,
+   "seguidores": 18925,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -779,6 +772,10 @@
     {
      "f": "2026-12-03",
      "n": 18923
+    },
+    {
+     "f": "2026-12-04",
+     "n": 18925
     }
    ],
    "mensajes_archivados": 203,
@@ -786,7 +783,7 @@
    "ultimo": "2026-12-01",
    "ventana": {
     "dias": 30,
-    "mensajes": 72,
+    "mensajes": 71,
     "por_dia": 2.4,
     "vistas_total": 0,
     "vistas_mediana": null,
@@ -803,16 +800,12 @@
     },
     "con_tema": 16,
     "formatos": {
-     "vídeo": 34,
+     "vídeo": 33,
      "imagen": 30,
      "enlace": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-03",
-      "n": 1
-     },
      {
       "f": "2026-11-04",
       "n": 1
@@ -962,7 +955,7 @@
    "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
    "nombre": "Podemos",
    "origen": "hallado_por_nombre",
-   "seguidores": 23836,
+   "seguidores": 23837,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -983,6 +976,10 @@
     {
      "f": "2026-12-03",
      "n": 23836
+    },
+    {
+     "f": "2026-12-04",
+     "n": 23837
     }
    ],
    "mensajes_archivados": 195,
@@ -990,32 +987,28 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 106,
-    "por_dia": 3.5,
+    "mensajes": 100,
+    "por_dia": 3.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "empleo": 10,
+     "empleo": 8,
      "vivienda": 8,
      "economía": 7,
-     "seguridad": 5,
+     "seguridad": 4,
      "inmigración": 3,
      "educación": 2,
      "sanidad": 1
     },
-    "con_tema": 28,
+    "con_tema": 25,
     "formatos": {
-     "vídeo": 58,
-     "imagen": 27,
-     "enlace": 21
+     "vídeo": 56,
+     "imagen": 24,
+     "enlace": 20
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-03",
-      "n": 6
-     },
      {
       "f": "2026-11-04",
       "n": 3
@@ -1177,7 +1170,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15098,
+   "seguidores": 15100,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1198,11 +1191,15 @@
     {
      "f": "2026-12-03",
      "n": 15098
+    },
+    {
+     "f": "2026-12-04",
+     "n": 15100
     }
    ],
-   "mensajes_archivados": 83,
+   "mensajes_archivados": 84,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-01",
+   "ultimo": "2026-12-03",
    "ventana": {
     "dias": 30,
     "mensajes": 23,
@@ -1219,16 +1216,12 @@
     "con_tema": 7,
     "formatos": {
      "vídeo": 7,
+     "texto": 6,
      "imagen": 6,
-     "enlace": 5,
-     "texto": 5
+     "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-03",
-      "n": 1
-     },
      {
       "f": "2026-11-04",
       "n": 1
@@ -1292,10 +1285,23 @@
      {
       "f": "2026-12-01",
       "n": 1
+     },
+     {
+      "f": "2026-12-03",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-03T16:21:48.671Z",
+     "t": "Pide ya la prórroga de tu contrato.",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n3roo2mkzc2i",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-01T16:31:36.232Z",
      "t": "Todo nuestro apoyo a Samantha Hudson. Frente al odio y la censura de la derecha, ahora más que nunca vamos a estar unidas. No vamos a permitir que nos hagan retroceder en los derechos y libertades que tanto nos ha costad",
@@ -1331,15 +1337,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-11-24T08:37:20.647Z",
-     "t": "La Junta Electoral está para velar por la transparencia y objetividad de los procesos electorales. No para hacer campaña. Esta sanción es lo segundo.",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n32ajah6u22l",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
     }
    ]
   },
@@ -1350,7 +1347,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 6800,
+   "seguidores": 6809,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1371,15 +1368,19 @@
     {
      "f": "2026-12-03",
      "n": 6800
+    },
+    {
+     "f": "2026-12-04",
+     "n": 6809
     }
    ],
    "mensajes_archivados": 168,
    "primero": "2026-11-08",
    "ultimo": "2026-11-29",
    "ventana": {
-    "dias": 26,
+    "dias": 27,
     "mensajes": 168,
-    "por_dia": 6.5,
+    "por_dia": 6.2,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1544,7 +1545,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6629,
+   "seguidores": 6637,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1565,15 +1566,19 @@
     {
      "f": "2026-12-03",
      "n": 6629
+    },
+    {
+     "f": "2026-12-04",
+     "n": 6637
     }
    ],
    "mensajes_archivados": 165,
    "primero": "2026-11-17",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 17,
+    "dias": 18,
     "mensajes": 165,
-    "por_dia": 9.7,
+    "por_dia": 9.2,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1717,7 +1722,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4045,
+   "seguidores": 4046,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1738,15 +1743,19 @@
     {
      "f": "2026-12-03",
      "n": 4045
+    },
+    {
+     "f": "2026-12-04",
+     "n": 4046
     }
    ],
-   "mensajes_archivados": 215,
+   "mensajes_archivados": 217,
    "primero": "2026-11-16",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 18,
-    "mensajes": 215,
-    "por_dia": 11.9,
+    "dias": 19,
+    "mensajes": 217,
+    "por_dia": 11.4,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1759,7 +1768,7 @@
     },
     "con_tema": 16,
     "formatos": {
-     "imagen": 95,
+     "imagen": 97,
      "enlace": 64,
      "vídeo": 56
     },
@@ -1832,10 +1841,32 @@
      {
       "f": "2026-12-02",
       "n": 2
+     },
+     {
+      "f": "2026-12-03",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-03T20:47:38.179185505Z",
+     "t": "Vigo é un clamor contra o asasinato machista da veciña de Navia. As mobilizacións feministas envían unha mensaxe clara a aquyeles que negan a violencia machista e ameazan con recortar recursos. #QuerémonosVivas",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3s5jfibex2s",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-03T20:16:57.588660306Z",
+     "t": "Acompañamos ao feminismo galego nas mobilizacións para denunciar unha vez máis o asasinato machista dunha muller en Vigo. Contra os feminicidios, máis recursos e máis servizos públicos. #QuerémonosVivas",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n3s3sk5st32z",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-02T12:23:48.897748824Z",
      "t": "Chamamos á cidadanía galega a mobilizarse contra un novo asasinato machista no noso país. Participa nas mobilizacións previstas para este xoves 3 de decembro, convocadas polo feminismo galego. #NinUnhaMáis",
@@ -1861,24 +1892,6 @@
      "v": null,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-01T12:45:22.864Z",
-     "t": "▶️ Apoio unánime á moción do BNG para reactivar a mesa da transición xusta da Pontes e garantir retorno no territorio ▶️ Golpe empraza o PP a manter as demandas porque, advirte, “pode cambiar o goberno do Estado pero non",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3mbn7hmw222",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-11-30T18:38:04.417625764Z",
-     "t": "▶️ Comunicación da Executiva Nacional á militancia do BNG sobre os resultados das eleccións Xerais",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3keuxhn3626",
-     "v": null,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -1910,6 +1923,10 @@
     },
     {
      "f": "2026-12-03",
+     "n": 206
+    },
+    {
+     "f": "2026-12-04",
      "n": 206
     }
    ],
@@ -1984,7 +2001,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4172,
+   "seguidores": 4174,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2005,6 +2022,10 @@
     {
      "f": "2026-12-03",
      "n": 4172
+    },
+    {
+     "f": "2026-12-04",
+     "n": 4174
     }
    ],
    "mensajes_archivados": 3,
@@ -2060,7 +2081,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47837,
+   "seguidores": 47840,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2081,6 +2102,10 @@
     {
      "f": "2026-12-03",
      "n": 47837
+    },
+    {
+     "f": "2026-12-04",
+     "n": 47840
     }
    ],
    "mensajes_archivados": 126,
@@ -2174,6 +2199,10 @@
     },
     {
      "f": "2026-12-03",
+     "n": 38932
+    },
+    {
+     "f": "2026-12-04",
      "n": 38932
     }
    ],
