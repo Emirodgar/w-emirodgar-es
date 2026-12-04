@@ -463,30 +463,11 @@
     $('#ccaaTop').innerHTML = top10.map(function (c) { return fila([esc(c.ccaa), n(c.precio_m2), '<span class="' + cls(c.cambio_yoy) + '">+' + n(c.cambio_yoy, 1) + ' %</span>', n(c.transacciones_miles)]); }).join('');
   };
 
-  /* ================= SMI ================= */
-  window.smiPage = function (s) {
-    GOB = s.gobiernos || { gobiernos: [] }; var g = (s && s.gobiernos) ? s : arguments[0]; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(s.kpis);
-    chartG('evolucionSMI', { type: 'line', data: { labels: s.evolucion.map(function (x) { return x.anio; }), datasets: [
-      { label: 'SMI (€/mes)', data: s.evolucion.map(function (x) { return x.smi; }), borderColor: COL.acc, backgroundColor: 'rgba(245,185,66,.15)', fill: true, tension: .25, pointRadius: 1.5, yAxisID: 'y' },
-      { label: 'Salario medio (€/mes)', data: s.evolucion.map(function (x) { return x.media; }), borderColor: COL.blue, backgroundColor: COL.blue, borderDash: [4, 3], tension: .25, pointRadius: 0, yAxisID: 'y' }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { title: { display: true, text: '€/mes' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    leyendaGob('gobleg', 2004);
-    chartG('smiVsMedia', { type: 'line', data: { labels: s.evolucion.map(function (x) { return x.anio; }), datasets: [
-      { label: 'SMI (€/mes)', data: s.evolucion.map(function (x) { return x.smi; }), borderColor: COL.acc, backgroundColor: 'rgba(245,185,66,.2)', fill: true, tension: .25, pointRadius: 2, yAxisID: 'y' },
-      { label: 'Salario medio (€/mes)', data: s.evolucion.map(function (x) { return x.media; }), borderColor: COL.blue, backgroundColor: COL.blue, tension: .25, pointRadius: 2, yAxisID: 'y' }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { title: { display: true, text: '€/mes' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    chart('pctSalario', { type: 'line', data: { labels: s.evolucion.map(function (x) { return x.anio; }), datasets: [{ label: 'SMI como % del salario medio', data: s.evolucion.map(function (x) { return x.pct; }), borderColor: COL.ok, backgroundColor: 'rgba(52,211,153,.15)', fill: true, tension: .25, pointRadius: 2 }] },
-      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false } }, scales: { y: { max: 100, title: { display: true, text: '%' } } } } });
-    $('#comparativaInt').innerHTML = s.comparativa.map(function (c) { return fila([esc(c.pais), n(c.smi), n(c.pct_media, 1) + ' %', n(c.indice === '–' ? 0 : c.indice) + (c.indice === '–' ? '' : ' (referencia: ES=100)')]); }).join('');
-    $('#historico').innerHTML = s.historico.map(function (h) { return fila([String(h.anio), n(h.smi_mensual) + ' €', n(h.smi_anual) + ' €', '<span class="' + cls(h.cambio_yoy) + '">' + (h.cambio_yoy >= 0 ? '+' : '') + n(h.cambio_yoy, 1) + ' %</span>', n(h.inflacion, 1) + ' %']); }).join('');
-    $('#poderAdquisitivo').innerHTML = s.poder_adquisitivo.map(function (p) { return fila([esc(p.producto), n(p.horas_2026, 2) + ' h', p.cambio_vs_2020]); }).join('');
-  };
-
   /* ================= Arranque ================= */
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], trabajadores: ['muestra'], inmigracion: ['muestra', 'espana'], 'economia-sumergida': ['muestra'], energia: ['muestra'], vivienda: ['muestra', 'espana'], smi: ['muestra'] }[page] || [];
+  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], trabajadores: ['muestra'], inmigracion: ['muestra', 'espana'], 'economia-sumergida': ['muestra'], energia: ['muestra'], vivienda: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
     if (page === 'pensiones') pensiones(d[0]); else if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);

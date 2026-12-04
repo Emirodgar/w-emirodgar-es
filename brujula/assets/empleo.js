@@ -1,0 +1,169 @@
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/ y /brujula/smi/ */
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
+  function n(v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 }); }
+  function sg(v, d) { return (v > 0 ? '+' : '') + n(v, d); }
+  function cls(v) { return v > 0 ? 'up' : v < 0 ? 'dn' : 'fl'; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function get(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }); }
+  function fecha(iso) { return new Date(iso).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }); }
+  var charts = {};
+  function chart(id, cfg) {
+    if (charts[id]) charts[id].destroy();
+    cfg.options = Object.assign({ maintainAspectRatio: false }, cfg.options || {});
+    charts[id] = new Chart($('#' + id), cfg); return charts[id];
+  }
+  function kpis(list) { $('#kpis').innerHTML = list.map(function (k) { return '<div class="kpi"><span>' + esc(k[0]) + '</span><b>' + esc(k[1]) + '</b><small>' + esc(k[2] || '') + '</small></div>'; }).join(''); }
+  function tabs(id, labels, onSel) {
+    var t = $('#' + id); t.innerHTML = '';
+    labels.forEach(function (l, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = l[1]; b.setAttribute('aria-pressed', i ? 'false' : 'true');
+      b.onclick = function () { t.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true'); onSel(l[0]); };
+      t.appendChild(b);
+    });
+    onSel(labels[0][0]);
+  }
+
+  /* ---- Bandas de color según el partido del presidente del Gobierno a mitad de año ---- */
+  var GOB = [];
+  function gobEn(a) { var t = a + .5; for (var i = 0; i < GOB.length; i++) if (t >= GOB[i].desde && t < GOB[i].hasta) return GOB[i]; return null; }
+  function gobTxt(a) { var g = gobEn(a); return g ? g.partido + ' · ' + g.presidente : '–'; }
+  var bandas = { id: 'bandas', beforeDatasetsDraw: function (ch) {
+    var x = ch.scales.x, a = ch.chartArea, ctx = ch.ctx, lb = ch.data.labels; if (lb.length < 2) return;
+    var w = (x.getPixelForValue(1) - x.getPixelForValue(0)) / 2;
+    ctx.save();
+    lb.forEach(function (l, i) {
+      var g = gobEn(parseInt(l, 10)); if (!g) return;
+      var c = x.getPixelForValue(i), x0 = Math.max(a.left, c - w), x1 = Math.min(a.right, c + w);
+      ctx.fillStyle = g.color; ctx.globalAlpha = .14; ctx.fillRect(x0, a.top, x1 - x0, a.bottom - a.top);
+    });
+    ctx.restore();
+  } };
+  /* Líneas verticales en los años con ruptura de serie */
+  var rupt = { id: 'rupt', afterDatasetsDraw: function (ch) {
+    var r = ch.options.plugins.rupt; if (!r || !r.anios) return;
+    var x = ch.scales.x, a = ch.chartArea, ctx = ch.ctx, lb = ch.data.labels.map(String);
+    ctx.save(); ctx.strokeStyle = '#e2e8f0'; ctx.globalAlpha = .55; ctx.setLineDash([4, 4]); ctx.fillStyle = '#cbd5e1'; ctx.font = '10px Inter, sans-serif';
+    r.anios.forEach(function (y) {
+      var i = lb.indexOf(String(y)); if (i < 1) return;
+      var px = (x.getPixelForValue(i) + x.getPixelForValue(i - 1)) / 2;
+      ctx.beginPath(); ctx.moveTo(px, a.top); ctx.lineTo(px, a.bottom); ctx.stroke(); ctx.fillText('cambio de método', px + 3, a.top + 10);
+    });
+    ctx.restore();
+  } };
+  function chartG(id, cfg) {
+    cfg.plugins = [bandas, rupt];
+    var o = cfg.options = cfg.options || {}; o.plugins = o.plugins || {};
+    o.plugins.tooltip = Object.assign({ callbacks: {} }, o.plugins.tooltip);
+    o.plugins.tooltip.callbacks.footer = function (it) { return it.length ? 'Gobierno: ' + gobTxt(parseInt(it[0].label, 10)) : ''; };
+    return chart(id, cfg);
+  }
+  function leyendaGob(id, desde, hasta, nota) {
+    $('#' + id).innerHTML = GOB.filter(function (g) { return g.hasta > desde + .5 && g.desde < hasta + .5; }).map(function (g) {
+      return '<span class="chip"><i style="background:' + g.color + '"></i>' + esc(g.partido) + ' · ' + esc(g.presidente) + ' (' + Math.floor(Math.max(g.desde, desde)) + '–' + (g.hasta >= 2100 ? 'hoy' : Math.floor(g.hasta)) + ')</span>';
+    }).join('') + '<span class="chipn">El fondo indica el partido del presidente del Gobierno a mitad de cada año. No implica que la cifra dependa solo de quién gobernaba: ' + nota + '</span>';
+  }
+  function base() { Chart.defaults.color = COL.mut; Chart.defaults.font.family = 'Inter, system-ui, sans-serif'; Chart.defaults.borderColor = COL.line; }
+  var leyenda = { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } };
+
+  /* ================= Empleo público ================= */
+  function funcionarios(F) {
+    GOB = F.gobiernos; base();
+    var E = F.efectivos, C = F.categorias, U = E[E.length - 1], P = E[E.length - 2], A0 = E[0], K = F.coste, Kl = K[K.length - 1];
+    $('#fecha').textContent = 'Datos a 1 de enero de ' + U.anio + ' · actualizado ' + fecha(F.generado);
+    var mayor = C.slice().sort(function (a, b) { return U[b.id] - U[a.id]; })[0];
+    var carrera = F.ultimo.tipo_personal.filter(function (t) { return t.tipo === 'Funcionarios de carrera'; })[0].n;
+    kpis([['Empleados públicos', n(U.total / 1e6, 2) + ' M', sg(U.total - P.total) + ' frente a enero de ' + P.anio],
+          ['Funcionarios de carrera', n(carrera / U.total * 100, 1) + ' %', n(carrera) + ' personas; el resto, interinos y laborales'],
+          ['Colectivo más numeroso', mayor.nombre, n(U[mayor.id]) + ' (' + n(U[mayor.id] / U.total * 100, 1) + ' %)'],
+          ['Coste de personal ' + Kl.anio, n(Kl.total / 1000, 1) + ' mil M€', n(Kl.pct_pib, 1) + ' % del PIB · sueldos y cotizaciones']]);
+    var anios = E.map(function (e) { return e.anio; }), rup = F.rupturas.map(function (r) { return r.anio; });
+    tabs('modo', [['n', 'Efectivos'], ['pct', 'Variación desde ' + A0.anio], ['apil', 'Apilado']], function (m) {
+      var apil = m === 'apil';
+      chartG('evo', { type: apil ? 'bar' : 'line', data: { labels: anios, datasets: C.map(function (c) {
+        return { label: c.nombre, data: E.map(function (e) { return m === 'pct' ? (e[c.id] / A0[c.id] - 1) * 100 : e[c.id]; }), borderColor: c.color, backgroundColor: c.color, tension: .25, pointRadius: 2, borderWidth: 2 };
+      }) }, options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, rupt: { anios: rup },
+        tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + (m === 'pct' ? sg(c.parsed.y, 1) + ' %' : n(c.parsed.y)); } } } },
+        scales: { x: { stacked: apil }, y: { stacked: apil, ticks: { callback: function (v) { return m === 'pct' ? v + ' %' : n(v / 1000) + ' mil'; } } } } } });
+    });
+    var NE = 'buena parte del empleo público lo gestionan comunidades autónomas y ayuntamientos.';
+    leyendaGob('gob-evo', A0.anio, U.anio, NE);
+    $('#rupturas').innerHTML = F.rupturas.map(function (r) { return '<b>' + r.anio + ':</b> ' + esc(r.texto); }).join(' ');
+
+    chart('reparto', { type: 'doughnut', data: { labels: C.map(function (c) { return c.nombre; }), datasets: [{ data: C.map(function (c) { return U[c.id]; }), backgroundColor: C.map(function (c) { return c.color; }), borderColor: '#0d1322' }] },
+      options: { plugins: { legend: { position: 'right', labels: { boxWidth: 10, font: { size: 11 } } }, tooltip: { callbacks: { label: function (c) { return c.label + ': ' + n(c.parsed) + ' (' + n(c.parsed / U.total * 100, 1) + ' %)'; } } } } } });
+
+    $('#tcat').innerHTML = C.slice().sort(function (a, b) { return U[b.id] - U[a.id]; }).map(function (c) {
+      var v = U[c.id] - A0[c.id];
+      return '<tr><td style="white-space:normal;min-width:260px"><span class="chip" style="padding:1px 7px"><i style="background:' + c.color + '"></i>' + esc(c.nombre) + '</span><small style="display:block;color:var(--mut);font-size:11.5px;margin-top:3px;line-height:1.35">' + esc(c.incluye) + '</small></td><td>' + n(U[c.id]) + '</td><td>' + n(A0[c.id]) + '</td><td class="' + cls(v) + '">' + sg(v) + '</td><td class="' + cls(v) + '">' + sg(v / A0[c.id] * 100, 1) + ' %</td></tr>';
+    }).join('');
+    $('#ttipo').innerHTML = F.ultimo.tipo_personal.map(function (t) { return '<tr><td>' + esc(t.tipo) + '</td><td>' + n(t.n) + '</td><td>' + n(t.n / U.total * 100, 1) + ' %</td></tr>'; }).join('');
+    $('#tdet').innerHTML = F.ultimo.detalle.map(function (d) { return '<tr><td>' + esc(d.grupo) + '</td><td style="text-align:left;white-space:normal">' + esc(d.parte) + '</td><td>' + n(d.n) + '</td></tr>'; }).join('');
+
+    var KF = F.coste_funciones, K2 = K.filter(function (k) { return k.anio >= 2004; });
+    chartG('coste', { data: { labels: K2.map(function (k) { return k.anio; }), datasets: KF.map(function (f) {
+      return { type: 'bar', label: f.nombre, data: K2.map(function (k) { return k[f.id] / 1000; }), backgroundColor: f.color, stack: 'c', yAxisID: 'y', order: 2 };
+    }).concat([{ type: 'line', label: '% del PIB (eje derecho)', data: K2.map(function (k) { return k.pct_pib; }), borderColor: '#e2e8f0', backgroundColor: '#e2e8f0', borderDash: [5, 4], pointRadius: 1.5, tension: .25, yAxisID: 'y1', order: 1 }]) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda,
+        tooltip: { callbacks: { label: function (c) { return c.dataset.yAxisID === 'y1' ? 'Coste total: ' + n(c.parsed.y, 1) + ' % del PIB' : c.dataset.label + ': ' + n(c.parsed.y, 1) + ' mil M€'; } } } },
+        scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'miles de millones de €' } }, y1: { position: 'right', min: 8, grid: { drawOnChartArea: false }, ticks: { callback: function (v) { return v + ' %'; } } } } } });
+    leyendaGob('gob-coste', 2004, Kl.anio, NE);
+    var k0 = K2[0];
+    $('#tcoste').innerHTML = KF.map(function (f) { return '<tr><td>' + esc(f.nombre) + '</td><td>' + n(Kl[f.id]) + '</td><td>' + n(Kl[f.id] / Kl.total * 100, 1) + ' %</td><td>' + n(k0[f.id]) + '</td><td class="up">' + sg((Kl[f.id] / k0[f.id] - 1) * 100, 0) + ' %</td></tr>'; }).join('') +
+      '<tr><td><b>Total</b></td><td><b>' + n(Kl.total) + '</b></td><td>100 %</td><td>' + n(k0.total) + '</td><td class="up">' + sg((Kl.total / k0.total - 1) * 100, 0) + ' %</td></tr>';
+    $('#hcoste').textContent = 'Millones de € · ' + Kl.anio + ' vs ' + k0.anio;
+  }
+
+  /* ================= SMI y salarios ================= */
+  function salarios(S) {
+    GOB = S.gobiernos; base();
+    var Z = S.serie, ult = function (k) { return Z.filter(function (z) { return z[k] != null; }).slice(-1)[0]; };
+    var hoy = new Date().getFullYear(), sA = Z.filter(function (z) { return z.anio === hoy; })[0] || ult('smi_mes'), sN = Z.filter(function (z) { return z.anio === sA.anio + 1; })[0], sP = Z.filter(function (z) { return z.anio === sA.anio - 1; })[0], m = ult('media');
+    $('#fecha').textContent = 'Actualizado ' + fecha(S.generado);
+    kpis([['SMI ' + sA.anio, n(sA.smi_mes) + ' €/mes', n(sA.smi_anual) + ' € al año en 14 pagas · ' + sg((sA.smi_mes / sP.smi_mes - 1) * 100, 1) + ' %'],
+          sN ? ['SMI ' + sN.anio + ' (aprobado)', n(sN.smi_mes) + ' €/mes', sg((sN.smi_mes / sA.smi_mes - 1) * 100, 1) + ' % · ' + n(sN.smi_anual) + ' €/año'] : null,
+          ['Salario medio ' + m.anio, n(m.media) + ' €/año', 'Mediana: ' + n(m.mediana) + ' € · INE'],
+          ['SMI / salario mediano', n(m.smi_pct_mediana, 1) + ' %', m.anio + ' · ' + n(m.smi_pct_media, 1) + ' % del salario medio']].filter(Boolean));
+
+    // Índice de precios (IPCA) con base en el último año con salario: para pasar a euros constantes
+    var base_ = m.anio, idx = {}; idx[base_] = 1;
+    for (var i = Z.length - 1; i >= 0; i--) { var z = Z[i]; if (z.anio < base_ && Z[i + 1].ipca != null && idx[z.anio + 1] != null) idx[z.anio] = idx[z.anio + 1] / (1 + Z[i + 1].ipca / 100); }
+    for (i = 0; i < Z.length; i++) { z = Z[i]; if (z.anio > base_ && z.ipca != null && idx[z.anio - 1] != null) idx[z.anio] = idx[z.anio - 1] * (1 + z.ipca / 100); }
+    var anios = Z.map(function (z) { return z.anio; });
+    tabs('modo', [['nom', 'Euros de cada año'], ['real', 'Euros de ' + base_ + ' (sin inflación)']], function (md) {
+      var f = function (z, k) { if (z[k] == null) return null; if (md === 'nom') return z[k]; return idx[z.anio] ? z[k] / idx[z.anio] : null; };
+      chartG('evo', { type: 'line', data: { labels: anios, datasets: [
+        { label: 'Salario medio', data: Z.map(function (z) { return f(z, 'media'); }), borderColor: COL.blue, backgroundColor: COL.blue, tension: .25, pointRadius: 2, borderWidth: 2.5 },
+        { label: 'Salario mediano (la mitad cobra menos)', data: Z.map(function (z) { return f(z, 'mediana'); }), borderColor: COL.ok, backgroundColor: COL.ok, borderDash: [6, 4], tension: .25, pointRadius: 2, borderWidth: 2 },
+        { label: 'Salario mínimo (SMI, 14 pagas)', data: Z.map(function (z) { return f(z, 'smi_anual'); }), borderColor: COL.acc, backgroundColor: COL.acc, stepped: 'middle', pointRadius: 2, borderWidth: 2.5 }] },
+        options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y) + ' €/año'; } } } },
+          scales: { y: { min: 0, title: { display: true, text: md === 'nom' ? '€ brutos al año' : '€ brutos al año, a precios de ' + base_ }, ticks: { callback: function (v) { return n(v / 1000) + ' mil'; } } } } } });
+    });
+    var NS = 'el SMI lo fija el Gobierno, pero los salarios dependen sobre todo del ciclo económico y de la negociación colectiva.';
+    leyendaGob('gob-evo', Z[0].anio, Z[Z.length - 1].anio, NS);
+
+    var R = Z.filter(function (z) { return z.smi_pct_media != null; });
+    chartG('ratio', { type: 'line', data: { labels: R.map(function (z) { return z.anio; }), datasets: [
+      { label: 'SMI como % del salario mediano', data: R.map(function (z) { return z.smi_pct_mediana; }), borderColor: COL.ok, backgroundColor: COL.ok, tension: .25, pointRadius: 2 },
+      { label: 'SMI como % del salario medio', data: R.map(function (z) { return z.smi_pct_media; }), borderColor: COL.blue, backgroundColor: COL.blue, tension: .25, pointRadius: 2 }] },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' %'; } } } },
+        scales: { y: { min: 0, max: 80, ticks: { callback: function (v) { return v + ' %'; } } } } } });
+    leyendaGob('gob-ratio', R[0].anio, R[R.length - 1].anio, NS);
+
+    var EU = S.europa.paises;
+    chart('europa', { type: 'bar', data: { labels: EU.map(function (p) { return p.pais; }), datasets: [{ label: '€/mes (12 pagas)', data: EU.map(function (p) { return p.eur_mes_12; }), backgroundColor: EU.map(function (p) { return p.codigo === 'ES' ? COL.acc : '#33456b'; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return n(c.parsed.x) + ' €/mes en 12 pagas'; } } } }, scales: { y: { ticks: { autoSkip: false, font: { size: 11 } } } } } });
+    $('#heu').textContent = 'Eurostat · ' + S.europa.periodo.replace('-S2', ' (julio)').replace('-S1', ' (enero)');
+
+    $('#historico').innerHTML = Z.slice().reverse().map(function (z, i, a) {
+      var prev = a[i + 1], v = prev ? (z.smi_mes / prev.smi_mes - 1) * 100 : null;
+      return '<tr><td>' + z.anio + (z.nota ? ' <span class="pill" title="' + esc(z.nota) + '">nota</span>' : '') + '</td><td>' + n(z.smi_mes, 2) + ' €</td><td>' + n(z.smi_anual) + ' €</td><td class="' + cls(v) + '">' + (v == null ? '–' : sg(v, 1) + ' %') + '</td><td>' + (z.ipca == null ? '–' : n(z.ipca, 1) + ' %') + '</td><td>' + (z.media ? n(z.media) + ' €' : '–') + '</td><td>' + (z.mediana ? n(z.mediana) + ' €' : '–') + '</td><td>' + (z.smi_pct_mediana ? n(z.smi_pct_mediana, 1) + ' %' : '–') + '</td><td>' + esc(gobTxt(z.anio)) + '</td></tr>';
+    }).join('');
+  }
+
+  var page = document.body.getAttribute('data-page');
+  var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
+  if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
+  if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
+})();

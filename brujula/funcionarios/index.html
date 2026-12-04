@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empleo público | Brújula</title>
+<meta name="description" content="Empleados públicos en España por tipo de trabajo (sanidad, docentes, policías, militares, justicia, administración, ayuntamientos y universidades) desde 2009 y su coste en sueldos y cotizaciones, con el Gobierno de cada año.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/funcionarios/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="funcionarios">
+<script src="/brujula/assets/shell.js?v=10"></script>
+<header class="top"><h1><em>Empleo público</em> · Cuántos son, en qué trabajan y cuánto cuestan</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+
+<div class="grid one"><section class="card"><h2><span>Empleados públicos <em>por tipo de trabajo</em> (1 de enero)</span><div class="tabs" id="modo"></div></h2>
+<div class="body"><div class="chart" style="height:420px"><canvas id="evo" role="img" aria-label="Evolución del número de empleados públicos por tipo de trabajo desde 2009"></canvas></div></div>
+<div class="gobleg" id="gob-evo"></div>
+<p class="note" style="padding-bottom:12px" id="rupturas"></p></section></div>
+
+<div class="grid"><section class="card"><h2><span>Cada colectivo: <em>hoy frente a 2009</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Colectivo</th><th>2026</th><th>2009</th><th>Variación</th><th>%</th></tr></thead><tbody id="tcat"></tbody></table></div></section>
+<section class="card"><h2><span>Reparto <em>actual</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="reparto" role="img" aria-label="Reparto de los empleados públicos por tipo de trabajo"></canvas></div></div></section></div>
+
+<div class="grid one"><section class="card"><h2><span>Coste de personal de las AAPP <em>por función</em> (sueldos y cotizaciones)</span></h2>
+<div class="body"><div class="chart" style="height:420px"><canvas id="coste" role="img" aria-label="Evolución del gasto en remuneración de asalariados de las administraciones públicas por función y en porcentaje del PIB"></canvas></div></div>
+<div class="gobleg" id="gob-coste"></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Coste <em>por función</em></span><span id="hcoste" style="text-transform:none;letter-spacing:0"></span></h2><div class="scroll"><table class="t"><thead><tr><th>Función</th><th>Último año</th><th>% del total</th><th>2004</th><th>Crecimiento</th></tr></thead><tbody id="tcoste"></tbody></table></div></section>
+<section class="card"><h2><span>¿Funcionarios? <em>Tipo de vínculo</em> (2026)</span></h2><div class="scroll"><table class="t"><thead><tr><th>Tipo de personal</th><th>Personas</th><th>%</th></tr></thead><tbody id="ttipo"></tbody></table></div>
+<h2 style="border-top:1px solid var(--line)"><span>Dentro de <em>cada colectivo</em> (2026)</span></h2><div class="scroll"><table class="t"><thead><tr><th>Colectivo</th><th style="text-align:left">Parte</th><th>Personas</th></tr></thead><tbody id="tdet"></tbody></table></div></section></div>
+
+<p class="note">Fuentes: plantilla, <a href="https://digital.gob.es/funcion-publica/dgfp/registro-central-personal/boletin">Registro Central de Personal</a> (Estadística del Personal al Servicio de las Administraciones Públicas, datos a 1 de enero; 2009-2019 de los boletines en PDF y desde 2020 de sus microdatos). Coste, <a href="https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table">Eurostat gov_10a_exp</a>: remuneración de asalariados de las Administraciones Públicas (sueldos más cotizaciones sociales a cargo del empleador) por función COFOG; el PIB es de Eurostat nama_10_gdp.
+Notas: cuenta a todo el personal (funcionarios de carrera e interinos, laborales y otros), no solo a los funcionarios. La Policía Local está dentro de «Ayuntamientos y diputaciones» porque el registro no la separa. Los médicos no se publican aparte: van con enfermería y técnicos en «personal sanitario». El coste se clasifica por función del gasto, no por colectivo: «Educación» incluye las universidades y «Policía» no incluye a las Fuerzas Armadas (están en «Defensa»). El dato de universidades de 2026 es a 31 de diciembre de 2024.</p>
+<script src="/brujula/assets/empleo.js?v=3"></script>
+</body>
+</html>

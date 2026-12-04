@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SMI | Brújula</title>
-<meta name="description" content="Salario Mínimo Interprofesional en España: evolución histórica, comparativa internacional y poder adquisitivo. Datos de muestra para definir el diseño.">
+<title>SMI y salarios | Brújula</title>
+<meta name="description" content="Salario Mínimo Interprofesional, salario medio y salario mediano en España: evolución con el Gobierno de cada año, en euros corrientes y sin inflación, y comparativa europea.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://emirodgar.es/brujula/smi/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -14,25 +14,25 @@
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="smi">
-<script src="/brujula/assets/shell.js?v=9"></script>
-<header class="top"><h1><em>SMI</em> · Salario Mínimo Interprofesional</h1><span class="meta" id="fecha"></span></header>
-<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<script src="/brujula/assets/shell.js?v=10"></script>
+<header class="top"><h1><em>SMI y salarios</em> · Salario mínimo, medio y mediano</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid one"><section class="card"><h2><span>Evolución del <em>SMI</em> mensual (€)</span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evolucionSMI" role="img" aria-label="Evolución del Salario Mínimo Interprofesional desde 2004"></canvas></div></div></section></div>
-<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
-<div class="grid"><section class="card"><h2><span>SMI vs <em>salario medio</em> nacional</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="smiVsMedia" role="img" aria-label="Comparación entre SMI y salario medio nacional"></canvas></div></div></section><section class="card"><h2><span>SMI como <em>% del salario</em> medio</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="pctSalario" role="img" aria-label="Porcentaje del SMI respecto al salario medio"></canvas></div></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Comparativa internacional <em>SMI</em> (€/mes)</span></h2><div class="body"><table class="t"><thead><tr><th>País</th><th>SMI €/mes</th><th>% del salario medio</th><th>Poder adquisitivo relativo</th></tr></thead><tbody id="comparativaInt"></tbody></table></div></section></div>
-<div class="grid"><section class="card"><h2><span>Histórico SMI en España</span></h2><div class="body"><table class="t"><thead><tr><th>Año</th><th>SMI mensual €</th><th>SMI anual €</th><th>Cambio YoY</th><th>Inflación</th></tr></thead><tbody id="historico"></tbody></table></div></section><section class="card"><h2><span>Poder adquisitivo: <em>horas de SMI</em> para comprar</span></h2><div class="body"><table class="t"><thead><tr><th>Producto/Servicio</th><th>Horas SMI (2026)</th><th>Cambio vs 2020</th></tr></thead><tbody id="poderAdquisitivo"></tbody></table></div></section></div>
-<p class="note" style="margin-top:12px">Fuente: Ministerio de Inclusión, Seguridad Social, Economía e Inamovilidad. Datos de muestra para visualizar el diseño.</p>
-<script src="/brujula/assets/maquetas.js?v=12"></script>
-<script>
-if (document.body.dataset.page === 'smi') {
-  fetch('/brujula/data/maquetas/muestra.json')
-    .then(r => r.json())
-    .then(d => window.smiPage && window.smiPage(d.smi || {}))
-    .catch(e => document.getElementById('err').textContent = e.message);
-}
-</script>
+
+<div class="grid one"><section class="card"><h2><span>Salario <em>medio, mediano y mínimo</em> (€ brutos al año)</span><div class="tabs" id="modo"></div></h2>
+<div class="body"><div class="chart" style="height:420px"><canvas id="evo" role="img" aria-label="Evolución del salario medio, el salario mediano y el salario mínimo interprofesional en España"></canvas></div></div>
+<div class="gobleg" id="gob-evo"></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>El SMI <em>frente a los salarios</em></span></h2>
+<div class="body"><div class="chart" style="height:340px"><canvas id="ratio" role="img" aria-label="Salario mínimo como porcentaje del salario medio y del mediano"></canvas></div></div>
+<div class="gobleg" id="gob-ratio"></div></section>
+<section class="card"><h2><span>Salario mínimo <em>en Europa</em></span><span id="heu" style="text-transform:none;letter-spacing:0"></span></h2>
+<div class="body"><div class="chart" style="height:470px"><canvas id="europa" role="img" aria-label="Salario mínimo mensual en los países de la UE que lo tienen"></canvas></div></div></section></div>
+
+<div class="grid one"><section class="card"><h2><span>Serie <em>año a año</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Año</th><th>SMI mensual</th><th>SMI anual</th><th>Subida</th><th>Inflación (IPCA)</th><th>Salario medio</th><th>Salario mediano</th><th>SMI / mediano</th><th>Gobierno</th></tr></thead><tbody id="historico"></tbody></table></div></section></div>
+
+<p class="note">Fuentes: SMI, reales decretos anuales publicados en el BOE (importe mensual en 14 pagas vigente a 31 de diciembre; el de 2027, <a href="https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf">Real Decreto 1013/2026</a>), contrastado con Eurostat. Salario medio y mediano, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=28191">INE, Encuesta Anual de Estructura Salarial</a> (ganancia bruta anual por trabajador; empieza en 2008 y se publica con un año y medio de retraso). Inflación, IPCA de Eurostat. Europa, <a href="https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table">Eurostat earn_mw_cur</a>, en 12 pagas para comparar entre países (por eso España aparece con más de lo que fija el BOE en 14 pagas); Italia, Austria, Dinamarca, Finlandia y Suecia no tienen salario mínimo legal.
+El salario medio de la encuesta incluye a quienes trabajan a tiempo parcial, por eso la mediana queda por debajo de lo que cobra un trabajador típico a jornada completa.</p>
+<script src="/brujula/assets/empleo.js?v=3"></script>
 </body>
 </html>
