@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-10
-date_modified: 2026-11-30
+date_modified: 2026-12-03
 folder: ia
 permalink: agentes-de-ia
 ---
@@ -53,6 +53,21 @@ Los casos de uso más citados se concentran en tareas repetitivas con datos estr
 La ciencia es otro terreno donde los agentes ya se prueban. Google.org ha repartido **36 millones de dólares entre 17 organizaciones** de su Impact Challenge: AI for Science, elegidas entre candidaturas de 30 países. Entre ellas, el MIT entrena agentes que interpretan de forma autónoma imágenes de microscopía para descubrir materiales, y UC San Diego ha montado una *pipeline* agéntica que extrae física climática de las observaciones de la Tierra y decide dónde conviene recoger nuevas mediciones del océano.
 
 No es casualidad que estos sean los primeros terrenos: son entornos con datos limpios, reglas claras y un margen de error acotado. Justo lo contrario de lo que ocurre, por ejemplo, cuando un agente tiene que moverse en una web abierta o interactuar con un cliente real.
+
+## Agentes que no se van cuando el código llega a producción
+
+Los agentes de programación como Claude Code ya escriben funcionalidades enteras, pero su trabajo termina cuando se acepta el cambio. Lo que viene después (parchear vulnerabilidades, ver por qué la gente abandona el registro, acelerar el pago) sigue siendo cosa del equipo. Ese es el hueco que quiere ocupar **Stitch Loop**, un experimento de Google Labs [presentado el 18 de noviembre de 2026](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/): un agente de producto que se conecta al repositorio de GitHub y a las métricas en vivo (logs, comportamiento de usuarios, feedback, con más de 180 integraciones y servidores [MCP](https://emirodgar.es/mcp)) y no para hasta cumplir un objetivo medible.
+
+Funciona por "bucles" que repiten siempre cuatro pasos:
+
+- **Sugerencias:** detecta oportunidades de mejora apoyadas en datos del propio producto.
+- **Soluciones:** para cada una plantea una o varias alternativas, con su alcance y sus contrapartidas.
+- **Construcción:** escribe el código en un entorno aislado y abre una *pull request* para que alguien la apruebe.
+- **Reflexión:** mide el efecto en los datos reales, aprende del resultado y, si la métrica vuelve a empeorar, retoma el trabajo.
+
+Trae bucles de serie para seguridad, latencia y accesibilidad, y se pueden crear otros, como mejorar la conversión del checkout. El de seguridad combina Gemini con CodeMender, el agente de DeepMind que revisa código, algo que encaja con lo que contábamos sobre cómo [la IA cierra la ventana del defensor en ciberseguridad](https://emirodgar.es/ia-ciberseguridad-ventana-defensor). De momento solo hay lista de espera, con prioridad para suscriptores de Google AI Ultra, y Google no ha dado precio ni ejemplos de clientes.
+
+Me parece interesante por el diseño, más que por el anuncio: el agente propone y programa, pero nada se fusiona sin revisión humana. Es justo el punto de control que piden los informes de riesgos que vienen a continuación, y la pregunta para cualquier equipo es si de verdad revisará cada *pull request* cuando el agente empiece a abrir varias al día.
 
 ## Los riesgos que conviene no ignorar
 
