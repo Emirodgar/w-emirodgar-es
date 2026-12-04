@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "18 de Septiembre, 2026",
-  "resumenEjecutivo": "Este catálogo reúne 19 ayudas de ámbito autonómico (Junta de Castilla y León) y municipal o provincial de Salamanca (Ayuntamiento de Salamanca y Diputación de Salamanca), repartidas en seis categorías. La Renta Garantizada de Ciudadanía es la referencia de las rentas mínimas autonómicas, con una cuantía de entre el 80% y el 130% del IPREM según el hogar. La mayoría están disponibles todo el año a través de los Centros de Acción Social (CEAS) o las sedes electrónicas de cada institución; solo el Bono Nacimiento, las ayudas de comedor y transporte escolar, la subvención al alquiler joven y las ayudas de material escolar de Salamanca tienen ventanas de solicitud puntuales, algunas ya cerradas para este curso. Varias cifras de este catálogo —especialmente las de dependencia, urgencia social y las cuotas de servicios a domicilio— no figuran en euros en la web oficial correspondiente y se han estimado o tomado de fuentes secundarias: revisa siempre la nota de cada ficha antes de dar por buena una cantidad exacta.",
+  "lastUpdated": "4 de Diciembre, 2026",
+  "resumenEjecutivo": "Este catálogo reúne 26 ayudas de ámbito autonómico (Junta de Castilla y León) y municipal o provincial de Salamanca (Ayuntamiento de Salamanca y Diputación de Salamanca), repartidas en seis categorías. En esta revisión se añaden siete: las ayudas por nacimiento o adopción del Ayuntamiento de Salamanca (900 € por hijo, o 1.500 € con rentas bajas), que están abiertas; el bonotaxi municipal para personas con movilidad reducida; y, de la Junta, las ayudas a la conciliación por excedencia o reducción de jornada, el Bono Concilia, el programa de libros de texto RELEO PLUS, las ayudas para Bachillerato y FP y las de dispositivos digitales. La Renta Garantizada de Ciudadanía sigue siendo la referencia de las rentas mínimas autonómicas, con una cuantía de entre el 80% y el 130% del IPREM según el hogar. A principios de diciembre de 2026 solo están abiertas, con plazo ligado al nacimiento, el Bono Nacimiento autonómico y la ayuda municipal por nacimiento; las convocatorias educativas y la de alquiler están cerradas, y varias del curso que viene (transporte escolar, RELEO PLUS, alquiler 2026, Bono Concilia 2026) aún no se han publicado. Varias cifras —sobre todo las de dependencia, urgencia social y servicios a domicilio— no figuran en euros en la web oficial y se han estimado o tomado de fuentes secundarias: revisa siempre la nota de cada ficha antes de dar por buena una cantidad exacta.",
   "sources": {
     "rgc": "Junta de Castilla y León — Gerencia de Servicios Sociales — Renta Garantizada de Ciudadanía. serviciossociales.jcyl.es",
     "bonoNacimientoCyl": "Junta de Castilla y León — Consejería de Familia e Igualdad de Oportunidades — Bono Nacimiento, convocatoria 2026. familia.jcyl.es",
@@ -20,15 +20,52 @@
     "urgenciaSocialDiputacion": "Diputación de Salamanca — Bienestar Social — prestaciones en situaciones de urgencia social. lasalina.es",
     "apoyoInmediatoDiputacion": "Diputación de Salamanca — Bienestar Social, en colaboración con Cáritas y Cruz Roja — ayudas de apoyo inmediato ante situaciones de urgencia social. lasalina.es",
     "sadDiputacion": "Diputación de Salamanca — Bienestar Social — Servicio de Ayuda a Domicilio. lasalina.es",
-    "teleasistenciaDiputacion": "Diputación de Salamanca — Bienestar Social — Teleasistencia. lasalina.es"
+    "teleasistenciaDiputacion": "Diputación de Salamanca — Bienestar Social — Teleasistencia. lasalina.es",
+    "conciliacionExcedenciaCyl": "Junta de Castilla y León — Gerencia de Servicios Sociales — subvenciones para la conciliación (excedencia y reducción de jornada), convocatoria 2026. tramitacastillayleon.jcyl.es",
+    "bonoConciliaCyl": "Junta de Castilla y León — Gerencia de Servicios Sociales — Bono Concilia, convocatoria 2025. tramitacastillayleon.jcyl.es",
+    "releoPlusCyl": "Junta de Castilla y León — Consejería de Educación — programa RELEO PLUS, curso 2026-2027. educa.jcyl.es",
+    "ayudasBachilleratoFpCyl": "Junta de Castilla y León — Consejería de Educación — ayudas para Bachillerato, FP y enseñanzas de régimen especial, curso 2026-2027. tramitacastillayleon.jcyl.es",
+    "dispositivosDigitalesCyl": "Junta de Castilla y León — Consejería de Educación — ayudas para dispositivos digitales, curso 2025-2026. tramitacastillayleon.jcyl.es",
+    "nacimientoSalamanca": "Ayuntamiento de Salamanca — Área de Bienestar Social — ayudas por nacimiento o adopción, convocatoria 2026. aytosalamanca.es",
+    "bonotaxiSalamanca": "Ayuntamiento de Salamanca — Área de Bienestar Social — ayuda para el transporte en taxi de personas con discapacidad y movilidad reducida. aytosalamanca.gob.es"
   },
   "categorias": [
-    { "id": "rentas-minimas", "nombre": "Rentas Mínimas y Emergencia Social", "icon": "fa-hand-holding-dollar", "color": "emerald" },
-    { "id": "familia-infancia", "nombre": "Familia e Infancia", "icon": "fa-baby", "color": "rose" },
-    { "id": "vivienda", "nombre": "Vivienda", "icon": "fa-house", "color": "amber" },
-    { "id": "dependencia-mayores", "nombre": "Dependencia y Mayores", "icon": "fa-wheelchair", "color": "violet" },
-    { "id": "educacion", "nombre": "Educación", "icon": "fa-graduation-cap", "color": "sky" },
-    { "id": "descuentos-movilidad", "nombre": "Descuentos y Movilidad", "icon": "fa-bus", "color": "blue" }
+    {
+      "id": "rentas-minimas",
+      "nombre": "Rentas Mínimas y Emergencia Social",
+      "icon": "fa-hand-holding-dollar",
+      "color": "emerald"
+    },
+    {
+      "id": "familia-infancia",
+      "nombre": "Familia e Infancia",
+      "icon": "fa-baby",
+      "color": "rose"
+    },
+    {
+      "id": "vivienda",
+      "nombre": "Vivienda",
+      "icon": "fa-house",
+      "color": "amber"
+    },
+    {
+      "id": "dependencia-mayores",
+      "nombre": "Dependencia y Mayores",
+      "icon": "fa-wheelchair",
+      "color": "violet"
+    },
+    {
+      "id": "educacion",
+      "nombre": "Educación",
+      "icon": "fa-graduation-cap",
+      "color": "sky"
+    },
+    {
+      "id": "descuentos-movilidad",
+      "nombre": "Descuentos y Movilidad",
+      "icon": "fa-bus",
+      "color": "blue"
+    }
   ],
   "ayudas": [
     {
@@ -68,7 +105,7 @@
       "enlaceInfo": "https://familia.jcyl.es/web/es/bono-nacimiento.html",
       "estado": "permanente",
       "ambito": "autonomico",
-      "notas": "La convocatoria 2026 está abierta desde el 2 de marzo de 2026 y se resuelve de forma continua durante el año; cada solicitud individual tiene un plazo de 3 meses desde el nacimiento o la adopción."
+      "notas": "La convocatoria 2026 está abierta desde el 2 de marzo de 2026 para nacimientos y adopciones hasta el 31 de diciembre de 2026, con resoluciones mensuales; cada solicitud tiene un plazo de 3 meses desde el nacimiento o la adopción. Es incompatible con la deducción autonómica del IRPF por nacimiento."
     },
     {
       "id": "familias-numerosas-cyl",
@@ -86,6 +123,43 @@
       "estado": "permanente",
       "ambito": "autonomico",
       "notas": "La convocatoria 2026 del complemento por excedencia/reducción de jornada estuvo abierta del 11 de marzo al 30 de abril y ya está cerrada; se espera una nueva convocatoria en 2027. Los descuentos en residencias y campamentos juveniles no tienen plazo de solicitud."
+    },
+    {
+      "id": "conciliacion-excedencia-cyl",
+      "nombre": "Ayudas a la Conciliación por Excedencia o Reducción de Jornada",
+      "categoria": "familia-infancia",
+      "organismo": "Gerencia de Servicios Sociales / Dirección General de Familia (Junta de Castilla y León)",
+      "descripcion": "Subvención para personas trabajadoras por cuenta ajena que piden una excedencia o reducen su jornada para cuidar de hijos pequeños o de un familiar dependiente.",
+      "cuantia": "1.500 € por 3 meses de excedencia o por 6 meses de reducción de jornada (mínimo del 40%); +1.000 € para familias numerosas, monoparentales o en acogimiento",
+      "requisitos": [
+        "Trabajar por cuenta ajena (no autónomos)",
+        "Excedencia para cuidar a un hijo menor de 3 años o a un familiar dependiente; reducción de jornada para un menor de 12 años o un familiar dependiente",
+        "Base imponible del IRPF de hasta 36.540 € entre solicitante y pareja (18.270 € sin pareja)",
+        "Empadronamiento en Castilla y León con la antigüedad que fije la convocatoria"
+      ],
+      "enlaceSolicitud": "https://servicios.jcyl.es/aycociudadanos/",
+      "enlaceInfo": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/_/1285616195455/Propuesta",
+      "estado": "cerrado",
+      "ambito": "autonomico",
+      "notas": "La convocatoria 2026 (excedencias y reducciones iniciadas en 2025) tuvo plazo del 11 de marzo al 30 de abril de 2026 y se resolvió el 14 de septiembre de 2026. Por el calendario habitual, la siguiente se espera hacia marzo de 2027 para las iniciadas en 2026. El suplemento de 1.000 € para familias numerosas es el mismo que recoge la ficha de Apoyos para Familias Numerosas."
+    },
+    {
+      "id": "bono-concilia-cyl",
+      "nombre": "Bono Concilia (menores de 0 a 3 años)",
+      "categoria": "familia-infancia",
+      "organismo": "Gerencia de Servicios Sociales (Junta de Castilla y León)",
+      "descripcion": "Pago único para familias con niños de 0 a 3 años en las que ambos progenitores trabajan, para ayudar a costear su cuidado.",
+      "cuantia": "750 € por menor, en un único pago",
+      "requisitos": [
+        "Menor de 0 a 3 años empadronado en Castilla y León",
+        "Ambos progenitores de alta en la Seguridad Social o una mutualidad al menos 90 días",
+        "Renta familiar de hasta 55.000 € (27.500 € en familias monoparentales)"
+      ],
+      "enlaceSolicitud": "https://servicios.jcyl.es/ayci",
+      "enlaceInfo": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285526808311/Propuesta",
+      "estado": "cerrado",
+      "ambito": "autonomico",
+      "notas": "Los requisitos y la cuantía son los de la convocatoria 2025 (plazo del 4 de junio al 4 de julio de 2025, resuelta el 3 de diciembre de 2025). A 4 de diciembre de 2026 no consta publicada la convocatoria 2026; vigila el BOCyL."
     },
     {
       "id": "urgencia-social-cyl",
@@ -156,7 +230,59 @@
       "enlaceInfo": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582647424/Propuesta",
       "estado": "cerrado",
       "ambito": "autonomico",
-      "notas": "La convocatoria ordinaria del curso 2025-2026 se tramitó entre el 25 de noviembre y el 16 de diciembre de 2025, con un plazo extraordinario hasta el 30 de abril de 2026 para casos sobrevenidos. Se espera una nueva convocatoria para el curso 2026-2027."
+      "notas": "La convocatoria del curso 2025-2026 (plazo ordinario del 25 de noviembre al 16 de diciembre de 2025, extraordinario hasta el 30 de abril de 2026) se resolvió el 21 de septiembre de 2026. A 4 de diciembre de 2026 aún no se ha publicado la del curso 2026-2027, que en años anteriores ha salido entre finales de noviembre y diciembre."
+    },
+    {
+      "id": "releo-plus-cyl",
+      "nombre": "Gratuidad de Libros de Texto (RELEO PLUS)",
+      "categoria": "educacion",
+      "organismo": "Consejería de Educación (Junta de Castilla y León)",
+      "descripcion": "Préstamo gratuito de libros de texto del banco del centro y, si no hay existencias, ayuda económica para comprarlos, para alumnado de Primaria y ESO.",
+      "cuantia": "Libros en préstamo del banco del centro o, si no hay, ayuda de hasta 280 € en Primaria y 350 € en ESO",
+      "requisitos": [
+        "Alumnado de Educación Primaria o ESO en centros sostenidos con fondos públicos de Castilla y León",
+        "Renta familiar de hasta 3 veces el IPREM (25.200 € anuales), con coeficientes correctores para familias numerosas, discapacidad o víctimas de violencia de género"
+      ],
+      "enlaceSolicitud": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285583501813/Propuesta",
+      "enlaceInfo": "https://www.educa.jcyl.es/es/becas_alumnado/programa-gratuidad-libros-texto-releo-plus",
+      "estado": "cerrado",
+      "ambito": "autonomico",
+      "notas": "La convocatoria del curso 2026-2027 tuvo plazo del 27 de noviembre al 19 de diciembre de 2025 y se resolvió el 8 de junio de 2026. A 4 de diciembre de 2026 no se ha publicado aún la del curso 2027-2028 (el año pasado salió el 26 de noviembre)."
+    },
+    {
+      "id": "ayudas-bachillerato-fp-cyl",
+      "nombre": "Ayudas para Alumnado de Bachillerato, FP y Enseñanzas de Régimen Especial",
+      "categoria": "educacion",
+      "organismo": "Consejería de Educación (Junta de Castilla y León)",
+      "descripcion": "Ayuda autonómica al estudio para Bachillerato, Formación Profesional y algunas enseñanzas artísticas o de idiomas, complementaria de la beca del Ministerio.",
+      "cuantia": "Cuantía variable según renta de 200, 250, 350 o 450 €; 1.600 € fijos por residencia fuera del domicilio familiar; de 50 a 125 € por excelencia académica",
+      "requisitos": [
+        "Residencia familiar y domicilio fiscal en Castilla y León",
+        "Estar matriculado en Bachillerato, FP o enseñanzas de régimen especial",
+        "Haber solicitado la beca del Ministerio cuando esos estudios estén cubiertos por ella (es incompatible con ella para los mismos estudios)"
+      ],
+      "enlaceSolicitud": "https://aplicaciones.educa.jcyl.es/AEDO/login/2281_3521",
+      "enlaceInfo": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285691286669/Propuesta",
+      "estado": "cerrado",
+      "ambito": "autonomico",
+      "notas": "La convocatoria del curso 2026-2027 (BOCyL de 20 de octubre de 2026) tuvo plazo del 21 de octubre al 18 de noviembre de 2026 y está pendiente de resolución. Los umbrales de renta de cada tramo están en un anexo de la convocatoria que no hemos verificado."
+    },
+    {
+      "id": "dispositivos-digitales-cyl",
+      "nombre": "Ayudas para la Adquisición de Dispositivos Digitales",
+      "categoria": "educacion",
+      "organismo": "Consejería de Educación (Junta de Castilla y León)",
+      "descripcion": "Ayuda para comprar una tablet, un Chromebook, un convertible o un portátil para el alumnado, con importes mayores cuanto menor es la renta familiar.",
+      "cuantia": "Renta per cápita inferior a 2.500 €: 125 € (tablet o Chromebook), 200 € (convertible) o 225 € (portátil); de 2.500 a 3.500 €: 100, 150 o 175 €; más de 3.500 €: 75, 90 o 100 €",
+      "requisitos": [
+        "Alumnado de Primaria, ESO, Bachillerato, FP Básica o de Grado Medio, o Educación Especial en Castilla y León",
+        "Compra del dispositivo en el periodo que fije la convocatoria"
+      ],
+      "enlaceSolicitud": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582610583/Propuesta",
+      "enlaceInfo": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285582610583/Propuesta",
+      "estado": "cerrado",
+      "ambito": "autonomico",
+      "notas": "La convocatoria del curso 2025-2026 tuvo plazo del 25 de noviembre al 19 de diciembre de 2025 y se resolvió el 22 de julio de 2026. A 4 de diciembre de 2026 no consta publicada la del curso 2026-2027."
     },
     {
       "id": "alquiler-joven-cyl",
@@ -174,7 +300,7 @@
       "enlaceInfo": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285570689448/Propuesta",
       "estado": "cerrado",
       "ambito": "autonomico",
-      "notas": "Los porcentajes proceden de resúmenes informativos de tramitacastillayleon.jcyl.es y vivienda.jcyl.es; no ha sido posible confirmarlos en la ficha oficial de detalle. La convocatoria 2025 ya se resolvió: comprueba si existe una convocatoria 2026 abierta antes de descartar esta ayuda."
+      "notas": "Los porcentajes proceden de resúmenes informativos de tramitacastillayleon.jcyl.es y vivienda.jcyl.es; no ha sido posible confirmarlos en la ficha oficial de detalle. La convocatoria 2025 ya se resolvió: comprueba si existe una convocatoria 2026 abierta antes de descartar esta ayuda. La convocatoria 2025 (rentas de 2025, plazo del 1 de diciembre de 2025 al 30 de enero de 2026) se resolvió el 27 de julio de 2026; a 4 de diciembre de 2026 no se ha publicado todavía la convocatoria para las rentas de 2026."
     },
     {
       "id": "rehabitare-cyl",
@@ -246,6 +372,25 @@
       "notas": "La disponibilidad de vivienda es limitada y puede implicar lista de espera; contacta directamente con el Patronato (923 28 18 88)."
     },
     {
+      "id": "nacimiento-salamanca",
+      "nombre": "Ayudas por Nacimiento o Adopción",
+      "categoria": "familia-infancia",
+      "organismo": "Ayuntamiento de Salamanca (Área de Bienestar Social)",
+      "descripcion": "Pago único del Ayuntamiento por cada hijo nacido o adoptado en familias empadronadas en la ciudad de Salamanca.",
+      "cuantia": "900 € por hijo, o 1.500 € si la renta familiar no supera el 50% del límite (no acumulables); crédito de 450.000 € en 2026",
+      "requisitos": [
+        "Toda la unidad familiar empadronada en Salamanca al menos 1 año seguido antes del nacimiento (salvo emigrantes retornados, víctimas de violencia de género y solicitantes de asilo) y compromiso de seguir empadronados 3 años",
+        "Límite de renta familiar para nacimientos desde el 1 de julio de 2026: 49.728 € (2 miembros), 58.016 € (3), 66.304 € (4), 74.592 € (5), 82.880 € (6 o más)",
+        "Las personas con discapacidad o en desempleo cuentan como dos miembros",
+        "Solicitud en los 6 meses siguientes al nacimiento o a la resolución de adopción"
+      ],
+      "enlaceSolicitud": "https://www.aytosalamanca.gob.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269000903991264507633",
+      "enlaceInfo": "https://www.aytosalamanca.es/en/w/ayudas-por-nacimiento-o-adopci%C3%B3n-de-hijos-o-hijas",
+      "estado": "abierto",
+      "ambito": "municipal",
+      "notas": "Convocatoria anual en concurrencia competitiva dentro del crédito disponible. Para nacimientos hasta el 30 de junio de 2026 los límites de renta eran algo menores (47.628 € para 2 miembros). Los datos de 2026 proceden de la web municipal; la convocatoria 2026 no se ha contrastado en el BOP."
+    },
+    {
       "id": "bono-bus-salamanca",
       "nombre": "Bono Bus Especial",
       "categoria": "descuentos-movilidad",
@@ -264,6 +409,25 @@
       "notas": "Los multiplicadores exactos de IPREM según el número de miembros del hogar deben confirmarse en la Ordenanza Fiscal nº 55 del Ayuntamiento de Salamanca."
     },
     {
+      "id": "bonotaxi-salamanca",
+      "nombre": "Bonotaxi para Personas con Discapacidad y Movilidad Reducida",
+      "categoria": "descuentos-movilidad",
+      "organismo": "Ayuntamiento de Salamanca (Área de Bienestar Social)",
+      "descripcion": "Ayuda anual para pagar trayectos en taxi dentro de la ciudad a personas con discapacidad y movilidad reducida que no pueden usar el autobús ni un vehículo propio.",
+      "cuantia": "Hasta 240 € por persona y año, en un pago anticipado; 180 € si se está exento del impuesto de vehículos por discapacidad o se tiene tarjeta de estacionamiento, y 120 € si se tienen ambas",
+      "requisitos": [
+        "Empadronamiento en Salamanca (o residencia interna en el CRMF)",
+        "Discapacidad de al menos el 33% y movilidad reducida de 7 puntos o más (o letras A, B o C)",
+        "Renta per cápita de hasta 2 veces el IPREM del año anterior",
+        "No tener vehículo propio o no poder usarlo por causa justificada"
+      ],
+      "enlaceSolicitud": "https://www.aytosalamanca.gob.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269000902493278507633",
+      "enlaceInfo": "https://www.aytosalamanca.gob.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269000902493278507633",
+      "estado": "cerrado",
+      "ambito": "municipal",
+      "notas": "Los requisitos están en la sede electrónica municipal; la cuantía y los plazos de 2026 proceden de prensa (febrero de 2026), no del BOP. El plazo de solicitud de 2026 terminó el 31 de octubre y el gasto se justifica hasta el 31 de enero de 2027. Es una convocatoria anual."
+    },
+    {
       "id": "material-escolar-salamanca",
       "nombre": "Ayudas de Material Escolar",
       "categoria": "educacion",
@@ -277,10 +441,10 @@
         "Sin deudas municipales pendientes ni casos de absentismo escolar"
       ],
       "enlaceSolicitud": "https://www.aytosalamanca.es/en/w/convocatoria-de-ayudas-de-material-escolar-2025-2026",
-      "enlaceInfo": "https://www.aytosalamanca.es/en/w/convocatoria-de-ayudas-de-material-escolar-2025-2026",
-      "estado": "abierto",
+      "enlaceInfo": "https://www.aytosalamanca.es/w/listados-de-ayudas-de-material-escolar",
+      "estado": "cerrado",
       "ambito": "municipal",
-      "notas": "La convocatoria 2026-2027 tiene el plazo de solicitud del 14 al 25 de septiembre de 2026, para facturas de compras realizadas entre el 24 de junio y el 25 de septiembre de 2026."
+      "notas": "El plazo de solicitud de la convocatoria 2026-2027 (del 14 al 25 de septiembre de 2026) está cerrado. El 27 de noviembre de 2026 se publicaron los listados de solicitudes y de subsanación; el plazo para subsanar va del 30 de noviembre al 4 de diciembre de 2026 y aún no hay resolución definitiva. Se espera una nueva convocatoria en septiembre de 2027."
     },
     {
       "id": "descuentos-deportes-salamanca",
