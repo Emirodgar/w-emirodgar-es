@@ -1,0 +1,49 @@
+{
+  "mes": "2026-12",
+  "titulo_mes": "Diciembre 2026",
+  "resumen_mes": "",
+  "hitos": [
+    {
+      "fecha": "2026-12-04",
+      "edicion": "2026-12-04",
+      "titulo": "Regreso de Edmundo González a Venezuela",
+      "categoria": "Internacional",
+      "descripcion": "Edmundo González regresa a Venezuela tras más de dos años de exilio y es recibido por María Corina Machado en Maiquetía.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Edmundo González promete desde Venezuela una \"democracia sólida y perdurable\"",
+        "url": "https://www.elmundo.es/internacional/2026/12/04/6b125ceee85ecefa338b45b2.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-04",
+      "edicion": "2026-12-04",
+      "titulo": "Prórroga del 'caso Cloacas'",
+      "categoria": "Política",
+      "descripcion": "El juez de la Audiencia Nacional Santiago Pedraz prorroga la instrucción del 'caso cloacas' vinculado al PSOE hasta junio de 2027.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "El juez Pedraz prorroga el ‘caso cloacas’ del PSOE y no descarta «nuevas diligencias»",
+        "url": "https://theobjective.com/espana/tribunales/2026-12-04/pedraz-caso-cloacas/"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-04",
+      "edicion": "2026-12-04",
+      "titulo": "Investigación de la Fiscalía a instancias del PSOE",
+      "categoria": "Política",
+      "descripcion": "La Fiscalía Provincial de Madrid abre diligencias preprocesales para investigar posibles pagos del PP relacionados con la defensa de Koldo García.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "La Fiscalía investiga si el PP ofreció pagos a Koldo García tras denunciarlo el PSOE",
+        "url": "https://www.elmundo.es/espana/2026/12/04/6b12bc68e4d4d8014f8b45bb.html"
+      },
+      "destacado": false
+    }
+  ]
+}
