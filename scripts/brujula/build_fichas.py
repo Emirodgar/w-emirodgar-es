@@ -22,7 +22,7 @@ BASE = "https://emirodgar.es"
 HOY = datetime.now(timezone.utc)
 FECHA = HOY.strftime("%Y-%m-%d")
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
-AUTOR = {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}
+AUTOR = {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}
 
 
 def J(p):

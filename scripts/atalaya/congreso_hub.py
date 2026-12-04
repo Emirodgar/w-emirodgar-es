@@ -46,7 +46,7 @@ def main():
     ]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Congreso de los Diputados: quién ocupa los 350 escaños", "url": url, "inLanguage": "es", "dateModified": cap,
            "description": f"Los {len(vig)} diputados de la {leg['nombre']} en un mapa, con su ficha, el histórico de legislaturas y quién entra y quién sale.",
-           "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}},
+           "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}},
           {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Atalaya", "item": f"{BASE}/atalaya/"}, {"@type": "ListItem", "position": 2, "name": "Congreso", "item": url}]}]

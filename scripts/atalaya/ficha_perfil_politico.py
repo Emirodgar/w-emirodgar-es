@@ -47,7 +47,7 @@ def main():
         url = f"{BASE}/atalaya/fichas/{ruta}"
         ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "headline": titulo, "description": p["resumen"], "inLanguage": "es",
                "dateModified": p["actualizado"],
-               "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"},
+               "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
                "mainEntity": {"@type": "Person", "name": p["nombre"], "jobTitle": p["cargo"], "url": url}, "mainEntityOfPage": url},
               {"@context": "https://schema.org", "@type": "FAQPage",
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},

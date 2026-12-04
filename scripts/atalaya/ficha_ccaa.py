@@ -241,7 +241,7 @@ def generar(c):
                   "<li>Población, renta y voto CERA: INE. Eurodiputados: Parlamento Europeo.</li><li>Cargos y candidaturas: Wikidata y Wikipedia.</li><li>Prensa: titulares por RSS clasificados automáticamente.</li></ul>"
                   "<p class='meta'><a href='/atalaya/fichas/metodologia/'>Metodología y fuentes de Atalaya</a></p>")
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": desc, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-               "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+               "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
                "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}", "about": nombre},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

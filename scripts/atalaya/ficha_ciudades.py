@@ -172,7 +172,7 @@ def generar(c):
                   "<h2>Fuentes y método</h2><ul><li>Votos de 2023: Ministerio del Interior.</li><li>Población, renta y voto CERA (por provincia): INE.</li><li>Cargos: Wikidata y Wikipedia.</li><li>Sondeos: media ponderada en <a href='/elecciones-espana/'>Elecciones en España</a>.</li><li>Titulares: RSS de medios que nombran la ciudad.</li></ul>"
                   "<p class='meta'><a href='/atalaya/fichas/metodologia/'>Metodología y fuentes de Atalaya</a></p>")
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": desc, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-               "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+               "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
                "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}", "about": nombre},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

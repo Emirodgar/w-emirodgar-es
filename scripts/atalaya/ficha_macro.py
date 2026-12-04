@@ -225,8 +225,8 @@ def construir(ind, gob):
     ruta = f"macro/{ind['slug']}/"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": ind["titulo_pagina"], "description": ind["resumen"], "inLanguage": "es",
            "datePublished": ind["actualizado"], "dateModified": ind["actualizado"],
-           "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"},
-           "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+           "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
+           "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
            "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}"},
           {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},

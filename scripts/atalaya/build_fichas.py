@@ -171,7 +171,7 @@ def main():
         u = f"{BASE}/atalaya/fichas/{ruta}"
         raiz = "Atalaya" if lang == "es" else "Atalaya"
         ld_ = [{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": desc, "inLanguage": lang, "datePublished": FECHA, "dateModified": FECHA,
-                "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"}, "mainEntityOfPage": u},
+                "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "mainEntityOfPage": u},
                {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang, "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs_]},
                {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                    {"@type": "ListItem", "position": 1, "name": raiz, "item": f"{BASE}/atalaya/"}, {"@type": "ListItem", "position": 2, "name": bc_nombre, "item": u}]}]
@@ -286,8 +286,8 @@ def main():
         if pob: faqs.append((f"¿Cuántos habitantes tiene {nombre}?", f"{nombre} tiene {nes(pob)} habitantes según el padrón del INE a 1 de enero de {anio_pad}."))
         faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": desc, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-               "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"},
-               "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"}, "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}", "about": nombre},
+               "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
+               "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}", "about": nombre},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": 1, "name": "Atalaya", "item": f"{BASE}/atalaya/"},
@@ -332,7 +332,7 @@ def main():
         desc_n = rn_resp.split(". ")[0] + ". Resultados del 29N, escaños, mayoría y contraste con las encuestas."
         titulo_n = "Elecciones generales 2026 en España: resultados del 29N y encuestas previas"
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": q, "description": desc_n, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-           "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+           "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
            "mainEntityOfPage": f"{BASE}/atalaya/fichas/espana/"},
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs_n]},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -345,7 +345,7 @@ def main():
     cp, faqs_p, resp_p, desc_p = construir_pres(dict(E=E, FECHA=FECHA, fecha_es=fecha_es, J=J, D=D, RAIZ=RAIZ), info)
     qp = "¿Quién es el presidente de España y cómo se elige?"
     ldp = [{"@context": "https://schema.org", "@type": "Article", "headline": qp, "description": desc_p, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-            "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+            "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
             "mainEntityOfPage": f"{BASE}/atalaya/fichas/presidente/"},
            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs_p]},
            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -360,7 +360,7 @@ def main():
     cc, faqs_c, resp_c, desc_c, ev_c = construir_cal(dict(E=E, FECHA=FECHA, fecha_es=fecha_es, J=J, D=D, RAIZ=RAIZ))
     qc = "¿Cuándo son las elecciones generales y cómo se vota?"
     ldc = [{"@context": "https://schema.org", "@type": "Article", "headline": qc, "description": desc_c, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-            "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+            "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
             "mainEntityOfPage": f"{BASE}/atalaya/fichas/calendario/"}, ev_c,
            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs_c]},
            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -375,7 +375,7 @@ def main():
     ci, faqs_ci, resp_ci, desc_ci = construir_circ(dict(E=E, FECHA=FECHA, fecha_es=fecha_es, J=J, D=D, RAIZ=RAIZ, prov_slug=ps_))
     qci = "¿Cuántas circunscripciones electorales hay y cuántos escaños elige la mía?"
     ldci = [{"@context": "https://schema.org", "@type": "Article", "headline": qci, "description": desc_ci, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-             "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+             "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
              "mainEntityOfPage": f"{BASE}/atalaya/fichas/circunscripciones/"},
             {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs_ci]},
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -390,7 +390,7 @@ def main():
     en_c, faqs_en, resp_en, desc_en, pie_en = construir_en(dict(E=E, FECHA=FECHA, J=J, D=D, RAIZ=RAIZ), info)
     qen = "Who is the Prime Minister of Spain?"
     lden = [{"@context": "https://schema.org", "@type": "Article", "headline": qen, "description": desc_en, "inLanguage": "en", "datePublished": FECHA, "dateModified": FECHA,
-             "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+             "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
              "mainEntityOfPage": f"{BASE}/atalaya/fichas/en/prime-minister-of-spain/"},
             {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs_en]},
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -418,7 +418,7 @@ def main():
     cm, faqs_m, resp_m, desc_m = construir_cmp(dict(E=E, FECHA=FECHA, fecha_es=fecha_es, J=J, D=D, RAIZ=RAIZ, slug=slug, nacional=nacional, nsond=nsond, fsond=fsond))
     qm = "¿Qué diferencias hay entre el PSOE y el PP?"
     ldm = [{"@context": "https://schema.org", "@type": "Article", "headline": qm, "description": desc_m, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-            "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+            "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
             "mainEntityOfPage": f"{BASE}/atalaya/fichas/comparar/psoe-pp/"},
            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs_m]},
            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

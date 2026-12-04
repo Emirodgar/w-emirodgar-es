@@ -38,7 +38,7 @@ def parlamento(c):
 
     def ld(titulo, desc, ruta, nivel):
         return [{"@context": "https://schema.org", "@type": "Article", "headline": titulo, "description": desc, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-                 "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}"},
+                 "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}"},
                 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Atalaya", "item": f"{BASE}/atalaya/"},
                     {"@type": "ListItem", "position": 2, "name": "Fichas", "item": f"{BASE}/atalaya/fichas/"},

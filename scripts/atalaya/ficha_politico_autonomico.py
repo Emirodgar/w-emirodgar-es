@@ -137,8 +137,8 @@ def main():
         faqs = [(f"¿Cumplió {pol['nombre']} sus promesas electorales de {anio}?", resumen)]
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": titulo, "description": desc, "inLanguage": "es",
                "datePublished": pol["actualizado"], "dateModified": pol["actualizado"],
-               "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"},
-               "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+               "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
+               "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
                "mainEntityOfPage": f"{BASE}/atalaya/fichas/politico/{pol['slug']}/"},
               {"@context": "https://schema.org", "@type": "FAQPage",
                "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},

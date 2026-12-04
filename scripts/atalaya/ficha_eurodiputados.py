@@ -140,7 +140,7 @@ def generar():
         titulo = f"{nombre}: {eur} de España, mandatos y grupo"
         h1 = f"¿Quién es {nombre}?"
         ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "headline": titulo, "description": resp, "inLanguage": "es", "dateModified": cap,
-               "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"},
+               "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
                "mainEntity": {"@type": "Person", "name": nombre, "jobTitle": "Miembro del Parlamento Europeo", "url": url,
                               **({"birthDate": p["nac"]} if p.get("nac") else {}), **({"image": p["foto"]} if p.get("foto") else {})}, "mainEntityOfPage": url},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},

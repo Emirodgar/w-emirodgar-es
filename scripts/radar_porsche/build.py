@@ -296,7 +296,7 @@ def jsonld(an, pr, preguntas, ahora):
         "description": ("Valoración de propietarios de Porsche por familia y generación (Reddit), mediana mensual de precios de anuncio "
                         "en España (AutoScout24.es) y noticias de la marca."),
         "url": URL, "inLanguage": "es", "dateModified": ahora,
-        "creator": {"@type": "Person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.es/emilio"},
+        "creator": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
         "temporalCoverage": f'{an["stats"]["period_from"]}/{an["stats"]["period_to"]}',
         "spatialCoverage": "España",
         "isBasedOn": [FUENTE + "analisis", "https://arctic-shift.photon-reddit.com", "https://www.autoscout24.es"],

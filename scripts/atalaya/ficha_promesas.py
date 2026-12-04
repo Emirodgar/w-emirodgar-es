@@ -113,7 +113,7 @@ def generar(c, idx=None):
         cuerpo += "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
         titulo = f"{NOMBRE[sig]} sobre {t_l}: propuestas del programa electoral (2026)"
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f"¿Qué propone {NOMBRE[sig]} sobre {t_l}?", "description": resp, "inLanguage": "es", "datePublished": FECHA, "dateModified": FECHA,
-               "author": {"@type": "Person", "name": "Emilio Rodríguez García", "url": f"{BASE}/sobre-mi"}, "publisher": {"@type": "Person", "name": "Emilio Rodríguez García"},
+               "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}, "publisher": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
                "mainEntityOfPage": f"{BASE}/atalaya/fichas/{ruta}"},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in faqs]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

@@ -211,7 +211,7 @@ def breadcrumb_ld(items):
 def webpage_ld(name, desc, path):
     return {"@context": "https://schema.org", "@type": "WebPage", "name": name, "description": desc, "url": SITE + path,
             "inLanguage": "es-ES", "dateModified": modified_iso,
-            "author": {"@type": "Person", "name": "Emilio Rodríguez", "url": SITE + "/sobre-mi"},
+            "author": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
             "isPartOf": {"@type": "WebSite", "name": "Emirodgar", "url": SITE + "/"}}
 
 
@@ -386,7 +386,8 @@ def build_a_quien_votar():
         webpage_ld(title, desc, path),
         {"@context": "https://schema.org", "@type": "WebApplication", "name": "Test «¿A quién votar?» de las elecciones generales 2026",
          "url": SITE + path, "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "es-ES",
-         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": desc},
+         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": desc,
+         "creator": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"}},
         breadcrumb_ld([("Inicio", "/"), ("Elecciones generales 2026", "/elecciones-espana/"), ("A quién votar", path)]),
         faq_ld(faq),
     ]
@@ -672,7 +673,7 @@ def build_encuestas():
     ]
     jsonld = [webpage_ld(title, desc, path),
               {"@context": "https://schema.org", "@type": "Dataset", "name": "Encuestas de las elecciones generales de España 2026", "description": desc,
-               "url": SITE + path, "inLanguage": "es-ES", "dateModified": latest_iso, "creator": {"@type": "Person", "name": "Emilio Rodríguez"},
+               "url": SITE + path, "inLanguage": "es-ES", "dateModified": latest_iso, "creator": {"@type": "Person", "@id": "https://emirodgar.com/#person", "name": "Emilio Rodríguez García", "url": "https://emirodgar.com/emilio-rodriguez"},
                "isBasedOn": [f["url"] for f in enc.get("fuentes", [])], "variableMeasured": "Estimación de voto (%)"},
               breadcrumb_ld([("Inicio", "/"), ("Elecciones generales 2026", "/elecciones-espana/"), ("Encuestas", path)]), faq_ld(faq)]
 
