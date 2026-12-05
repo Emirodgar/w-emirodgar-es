@@ -15,7 +15,7 @@
         "titulo": "Edmundo González promete desde Venezuela una \"democracia sólida y perdurable\"",
         "url": "https://www.elmundo.es/internacional/2026/12/04/6b125ceee85ecefa338b45b2.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-04",
@@ -42,6 +42,34 @@
         "medio": "El Mundo",
         "titulo": "La Fiscalía investiga si el PP ofreció pagos a Koldo García tras denunciarlo el PSOE",
         "url": "https://www.elmundo.es/espana/2026/12/04/6b12bc68e4d4d8014f8b45bb.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-05",
+      "edicion": "2026-12-05",
+      "titulo": "Constitución de la gestora del PSOE",
+      "categoria": "Política",
+      "descripcion": "El Comité Federal del PSOE aprueba por unanimidad la gestora liderada por Francina Armengol para dirigir el partido tras la salida de Pedro Sánchez.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+        "url": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-05",
+      "edicion": "2026-12-05",
+      "titulo": "Nombramiento del portavoz de la Casa Blanca",
+      "categoria": "Internacional",
+      "descripcion": "El presidente estadounidense Donald Trump designa a Mike Waltz como nuevo portavoz de la Casa Blanca.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Trump elige a su embajador ante la ONU, Mike Waltz, como portavoz de la Casa Blanca",
+        "url": "https://www.elmundo.es/internacional/2026/12/05/6b13b8c2fdddffe05e8b457a.html"
       },
       "destacado": false
     }
