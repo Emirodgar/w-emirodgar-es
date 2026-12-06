@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T18:14:14+00:00",
+ "actualizado": "2026-12-06T18:02:32+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -47,13 +47,17 @@
     {
      "f": "2026-12-05",
      "n": 5810
+    },
+    {
+     "f": "2026-12-06",
+     "n": 5810
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 14,
+    "dias": 15,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 860,
@@ -164,6 +168,10 @@
     {
      "f": "2026-12-05",
      "n": 18600
+    },
+    {
+     "f": "2026-12-06",
+     "n": 18600
     }
    ],
    "mensajes_archivados": 158,
@@ -171,26 +179,22 @@
    "ultimo": "2026-11-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 11,
-    "por_dia": 0.4,
-    "vistas_total": 62950,
-    "vistas_mediana": 5760,
-    "vistas_por_seguidor": 0.31,
+    "mensajes": 9,
+    "por_dia": 0.3,
+    "vistas_total": 48040,
+    "vistas_mediana": 5610,
+    "vistas_por_seguidor": 0.3,
     "temas": {
      "seguridad": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 5,
+     "vídeo": 4,
      "enlace": 4,
-     "texto": 2
+     "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-05",
-      "n": 2
-     },
      {
       "f": "2026-11-07",
       "n": 1
@@ -317,17 +321,21 @@
     {
      "f": "2026-12-05",
      "n": 3930
+    },
+    {
+     "f": "2026-12-06",
+     "n": 3930
     }
    ],
-   "mensajes_archivados": 168,
+   "mensajes_archivados": 169,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 82,
-    "por_dia": 2.7,
-    "vistas_total": 60620,
-    "vistas_mediana": 775,
+    "mensajes": 83,
+    "por_dia": 2.8,
+    "vistas_total": 60997,
+    "vistas_mediana": 774,
     "vistas_por_seguidor": 0.2,
     "temas": {
      "economía": 1,
@@ -335,7 +343,7 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 45,
+     "imagen": 46,
      "enlace": 21,
      "texto": 16
     },
@@ -440,10 +448,23 @@
      {
       "f": "2026-12-05",
       "n": 1
+     },
+     {
+      "f": "2026-12-06",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-06T08:00:21+00:00",
+     "t": "Per què Ramon Figuerola ha decidit presentar-se a l'alcaldia de Sant Just Desvern? Descobreix-ho aquí ☝️",
+     "u": "https://t.me/juntsxcat/6080",
+     "v": 377,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-05T08:11:15+00:00",
      "t": "📢 JUNTS RESPONSABILITZA SÁNCHEZ DE LA VICTÒRIA DE LA DRETA I L'EXTREMA DRETA 🗞️ Ja pots llegir el 162è butlletí de MÉS JUNTS - #MESJunts El resum que necessites en clau política. 👉🏻 Aquesta setmana; Turull assegura que J",
@@ -478,15 +499,6 @@
      "v": 186,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-02T19:44:48+00:00",
-     "t": "Aquesta tarda, al ple del Parlament 👇️️️️ 💶 Salvador Vergés, sobre l'empobriment de les classes mitjanes: 🗣 \"És absolutament urgent deflactar l’IRPF per adaptar-lo a la inflació. Els sous pugen perquè puja la inflació, p",
-     "u": "https://t.me/juntsxcat/6070",
-     "v": 458,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -535,16 +547,20 @@
     {
      "f": "2026-12-05",
      "n": 544
+    },
+    {
+     "f": "2026-12-06",
+     "n": 544
     }
    ],
-   "mensajes_archivados": 158,
+   "mensajes_archivados": 161,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 27,
-    "mensajes": 158,
-    "por_dia": 5.9,
-    "vistas_total": 16018,
+    "dias": 28,
+    "mensajes": 161,
+    "por_dia": 5.8,
+    "vistas_total": 16215,
     "vistas_mediana": 103,
     "vistas_por_seguidor": 0.19,
     "temas": {
@@ -557,8 +573,8 @@
     },
     "con_tema": 18,
     "formatos": {
-     "vídeo": 109,
-     "imagen": 47,
+     "vídeo": 111,
+     "imagen": 48,
      "texto": 2
     },
     "reenviados": 0,
@@ -662,10 +678,41 @@
      {
       "f": "2026-12-05",
       "n": 1
+     },
+     {
+      "f": "2026-12-06",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-06T11:32:24+00:00",
+     "t": "Otro año más, la Constitución Española mantiene los principales retos y déficits. Maribel Vaquero: “Defenderemos las instituciones y el autogobierno, y trabajaremos para garantizar los derechos y libertades de vascas y v",
+     "u": "https://t.me/eajpnveus/9920",
+     "v": 55,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-06T07:38:56+00:00",
+     "t": "\"La sociedad espera unidad del PNV y que se presente nuestro modelo con claridad y liberado de los equilibrios con Sánchez\". Aitor Estebani Noticias Taldeko egunkarietan egindako elkarrizketa hemen irakurgai. ENTREVISTA ",
+     "u": "https://t.me/eajpnveus/9919",
+     "v": 69,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-06T07:04:34+00:00",
+     "t": "Gaurko agenda: 📰 Aitor Esteban EBBren presidenteari elkarrizketa Noticias Taldeko egunkarietan. 📹📷 10:30 | Maribel Vaquero diputatuaren adierazpenak Donostian.",
+     "u": "https://t.me/eajpnveus/9918",
+     "v": 73,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-05T07:30:30+00:00",
      "t": "Gaurko agenda: 📰 Jon Insausti Donostiako alkateari elkarrizketa Diario Vasco egunkarian. 📻 9:00 | Ainara Zelaia legebiltzarkidearekin eztabaida 'Parlamento en las Ondas' saioan (Radio Euskadin).",
@@ -682,33 +729,6 @@
      "v": 79,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-04T12:39:24+00:00",
-     "t": "Eneko Andueza ha estado bastante faltón, algo que sobra en política. Aitor Esteban: “No han conseguido su objetivo principal, que era no ser desalojados de Moncloa, y Andueza se ha venido bastante arriba vistiendo con hu",
-     "u": "https://t.me/eajpnveus/9909",
-     "v": 93,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T11:47:45+00:00",
-     "t": "Vamos a seguir liderando las instituciones vascas y marcando la pauta del futuro de este País. Aitor Esteban: “Nos comprometemos a decirle a la sociedad qué somos, qué propuestas tenemos y cuál es el nacionalismo vasco d",
-     "u": "https://t.me/eajpnveus/9908",
-     "v": 92,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T07:30:45+00:00",
-     "t": "Gaurko agenda: 📻 9:00 | Aitor Esteban EBBren presidenteari elkarrizketa Radio Euskadin. ZUZENEAN",
-     "u": "https://t.me/eajpnveus/9907",
-     "v": 27,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -757,17 +777,21 @@
     {
      "f": "2026-12-05",
      "n": 2840
+    },
+    {
+     "f": "2026-12-06",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 105,
+   "mensajes_archivados": 106,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 24,
-    "mensajes": 105,
-    "por_dia": 4.4,
-    "vistas_total": 82066,
-    "vistas_mediana": 829,
+    "dias": 25,
+    "mensajes": 106,
+    "por_dia": 4.2,
+    "vistas_total": 82357,
+    "vistas_mediana": 825,
     "vistas_por_seguidor": 0.29,
     "temas": {
      "empleo": 3,
@@ -777,7 +801,7 @@
     },
     "con_tema": 4,
     "formatos": {
-     "imagen": 52,
+     "imagen": 53,
      "vídeo": 33,
      "enlace": 18,
      "texto": 2
@@ -875,10 +899,23 @@
      {
       "f": "2026-12-05",
       "n": 2
+     },
+     {
+      "f": "2026-12-06",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-06T14:28:09+00:00",
+     "t": "Iker Casanova: «Zubiak egiteko, euskal herritarren agindu demokratikoa betetzeko eta denon artean ultraeskuinari aurre egingo dion ezkutu demokratikoa eraikitzeko garaia da». Tendemos la mano al resto de fuerzas política",
+     "u": "https://t.me/ehbildu/10780",
+     "v": 291,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-05T09:57:19+00:00",
      "t": "PP eta Vox bikotearen garaipenaren dela eta, lasaitasun mezua helarazi nahi du Arnaldo Otegi EH Bilduko idazkari nagusiak. Espainiako Gobernutik erasoak egongo direla ziurtzat jo arren, ziklo berri baterako prestaketa la",
@@ -913,15 +950,6 @@
      "v": 673,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T06:22:01+00:00",
-     "t": "🎙 ELKARRIZKETA Egun on! Goizeko 8:30etik aurrera, Euskadi Irratiko 'Faktoria' saioan elkarrizketatuko dute Arnaldo Otegi idazkari nagusia.",
-     "u": "https://t.me/ehbildu/10774",
-     "v": 237,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -970,34 +998,34 @@
     {
      "f": "2026-12-05",
      "n": 1420
+    },
+    {
+     "f": "2026-12-06",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 168,
+   "mensajes_archivados": 170,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 84,
+    "mensajes": 83,
     "por_dia": 2.8,
-    "vistas_total": 28670,
-    "vistas_mediana": 352,
-    "vistas_por_seguidor": 0.25,
+    "vistas_total": 27568,
+    "vistas_mediana": 347,
+    "vistas_por_seguidor": 0.24,
     "temas": {
-     "economía": 1,
-     "empleo": 1
+     "empleo": 1,
+     "economía": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 53,
-     "vídeo": 28,
+     "imagen": 54,
+     "vídeo": 26,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-05",
-      "n": 3
-     },
      {
       "f": "2026-11-06",
       "n": 1
@@ -1101,10 +1129,32 @@
      {
       "f": "2026-12-02",
       "n": 1
+     },
+     {
+      "f": "2026-12-06",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-06T15:37:22+00:00",
+     "t": "BNG reivindica un status de nación para Galiza para gañar poder político e económico e mellorar a vida da xente 👉🏻https://t.co/OtvuX93UUs",
+     "u": "https://t.me/bloquenacionalistagalego/2914",
+     "v": 107,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-06T07:38:10+00:00",
+     "t": "Galiza, dereitos e vida digna, sempre. Unha Galiza de seu nun mundo mellor.",
+     "u": "https://t.me/bloquenacionalistagalego/2913",
+     "v": 202,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-02T12:23:53+00:00",
      "t": "Chamamos á cidadanía galega a mobilizarse contra un novo asasinato machista no noso país. Participa nas mobilizacións previstas para este xoves 3 de decembro, convocadas polo feminismo galego. #NinUnhaMáis",
@@ -1131,24 +1181,6 @@
      "fmt": [
       "enlace"
      ]
-    },
-    {
-     "f": "2026-11-30T15:24:47+00:00",
-     "t": "O BNG subiu de 153.000 votos de 2023 a 287.000 onte e pasamos de 1 a 3 escanos. Un magnífico resultado que é mostra do noso traballo na defensa de Galiza e das maiorías sociais. O BNG é a esperanza que impulsa o cambio p",
-     "u": "https://t.me/bloquenacionalistagalego/2909",
-     "v": 263,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-30T00:16:24+00:00",
-     "t": "VALORACIÓN RESULTADOS ELECTORAIS \"XERAIS 2026\" ▶️ Ana Pontón: “A representación do BNG servirá para defender Galiza con máis forza en Madrid, dereitos e liberdades” ▶️ \"Non lles imos fallar aos galegos e ás galegas como ",
-     "u": "https://t.me/bloquenacionalistagalego/2908",
-     "v": 329,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1159,7 +1191,7 @@
    "url": "https://t.me/upn_org",
    "nombre": "Unión del Pueblo Navarro (oficial)",
    "origen": "enlazado_web",
-   "seguidores": 82,
+   "seguidores": 83,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1196,6 +1228,10 @@
     {
      "f": "2026-12-05",
      "n": 82
+    },
+    {
+     "f": "2026-12-06",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
@@ -1367,6 +1403,10 @@
     {
      "f": "2026-12-05",
      "n": 5080
+    },
+    {
+     "f": "2026-12-06",
+     "n": 5080
     }
    ],
    "mensajes_archivados": 174,
@@ -1374,32 +1414,28 @@
    "ultimo": "2026-12-02",
    "ventana": {
     "dias": 30,
-    "mensajes": 82,
-    "por_dia": 2.7,
-    "vistas_total": 79106,
-    "vistas_mediana": 1030,
+    "mensajes": 78,
+    "por_dia": 2.6,
+    "vistas_total": 74096,
+    "vistas_mediana": 1007,
     "vistas_por_seguidor": 0.2,
     "temas": {
-     "economía": 6,
      "vivienda": 6,
      "empleo": 5,
+     "economía": 4,
      "educación": 3,
      "inmigración": 2,
      "corrupción y justicia": 1
     },
-    "con_tema": 17,
+    "con_tema": 15,
     "formatos": {
-     "enlace": 35,
-     "texto": 34,
+     "enlace": 33,
+     "texto": 32,
      "imagen": 11,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-05",
-      "n": 4
-     },
      {
       "f": "2026-11-06",
       "n": 4
@@ -1594,17 +1630,21 @@
     {
      "f": "2026-12-05",
      "n": 6870
+    },
+    {
+     "f": "2026-12-06",
+     "n": 6870
     }
    ],
-   "mensajes_archivados": 159,
+   "mensajes_archivados": 160,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-05",
+   "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 66,
+    "mensajes": 67,
     "por_dia": 2.2,
-    "vistas_total": 77156,
-    "vistas_mediana": 1250,
+    "vistas_total": 77669,
+    "vistas_mediana": 1240,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "educación": 7,
@@ -1619,7 +1659,7 @@
     "con_tema": 11,
     "formatos": {
      "vídeo": 39,
-     "imagen": 24,
+     "imagen": 25,
      "texto": 2,
      "enlace": 1
     },
@@ -1708,10 +1748,23 @@
      {
       "f": "2026-12-05",
       "n": 3
+     },
+     {
+      "f": "2026-12-06",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-06T08:08:12+00:00",
+     "t": "📜 Hoy celebramos 48 años de nuestra Constitución. Desde el PSOE renovamos nuestro compromiso con los principios y valores constitucionales que sustentan nuestra democracia, nuestra convivencia y nuestros derechos y liber",
+     "u": "https://t.me/canalPSOE/11503",
+     "v": 513,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-05T13:57:51+00:00",
      "t": "🌹 Francina Armengol: “Empezamos bien esta etapa y la terminaremos mejor, con fuerza, ilusión y ganas” Más información 👉 https://www.psoe.es/actualidad/noticias-actualidad/francina-armengol-empezamos-bien-esta-etapa-y-la-",
@@ -1744,15 +1797,6 @@
      "t": "🌹 Pedro Sánchez: “El mayor de los poderes de la democracia es el voto” Más información: https://www.psoe.es/actualidad/noticias-actualidad/pedro-sanchez-el-mayor-de-los-poderes-de-la-democracia-es-el-voto/",
      "u": "https://t.me/canalPSOE/11499",
      "v": 558,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-29T07:58:11+00:00",
-     "t": "#HoyEsElDía",
-     "u": "https://t.me/canalPSOE/11498",
-     "v": 654,
      "fmt": [
       "imagen"
      ]
@@ -1803,15 +1847,19 @@
     {
      "f": "2026-12-05",
      "n": 3220
+    },
+    {
+     "f": "2026-12-06",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
    "primero": "2026-03-12",
    "ultimo": "2026-12-04",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 76,
-    "por_dia": 2.7,
+    "por_dia": 2.6,
     "vistas_total": 44184,
     "vistas_mediana": 591,
     "vistas_por_seguidor": 0.18,
@@ -2021,6 +2069,10 @@
     {
      "f": "2026-12-05",
      "n": 1000
+    },
+    {
+     "f": "2026-12-06",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2058,7 +2110,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 590000,
+   "seguidores": 593000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2087,20 +2139,24 @@
     {
      "f": "2026-12-05",
      "n": 590000
+    },
+    {
+     "f": "2026-12-06",
+     "n": 593000
     }
    ],
-   "mensajes_archivados": 167,
+   "mensajes_archivados": 173,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 132,
-    "por_dia": 4.4,
-    "vistas_total": 12713560,
-    "vistas_mediana": 95850,
+    "mensajes": 130,
+    "por_dia": 4.3,
+    "vistas_total": 11795080,
+    "vistas_mediana": 93800,
     "vistas_por_seguidor": 0.16,
     "temas": {
-     "corrupción y justicia": 14,
+     "corrupción y justicia": 12,
      "seguridad": 10,
      "empleo": 6,
      "inmigración": 4,
@@ -2108,20 +2164,16 @@
      "vivienda": 2,
      "economía": 2
     },
-    "con_tema": 28,
+    "con_tema": 26,
     "formatos": {
-     "vídeo": 57,
+     "vídeo": 54,
      "imagen": 51,
-     "texto": 14,
-     "enlace": 6,
+     "texto": 13,
+     "enlace": 8,
      "documento": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-05",
-      "n": 8
-     },
      {
       "f": "2026-11-06",
       "n": 2
@@ -2225,51 +2277,55 @@
      {
       "f": "2026-12-03",
       "n": 1
+     },
+     {
+      "f": "2026-12-06",
+      "n": 6
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-03T08:26:43+00:00",
-     "t": "Alvise siempre cumple lo que promete.",
-     "u": "https://t.me/Alviseperez/15233",
-     "v": 31100,
+     "f": "2026-12-06T17:50:30+00:00",
+     "t": "Ola de críticas de todos los partidos políticos españoles ante la entrevista de Roger Stone a Alvise Pérez. En directo a las 10.30 hora española. https://x.com/rogerjstonejr/status/2129594648523886819?a=2lj8hsNVucTfgH1gl",
+     "u": "https://t.me/Alviseperez/15242",
+     "v": 5420,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-06T16:16:45+00:00",
+     "t": "Alvise Pérez será entrevistado esta noche en uno de los programas más importantes de EEUU en prime time. En España ni una sola entrevista: https://x.com/rogerjstonejr/status/2129594648523886819?a=HD5RX7rvt_6tmj4aMlE&s=46",
+     "u": "https://t.me/Alviseperez/15241",
+     "v": 22200,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-06T16:14:33+00:00",
+     "t": "",
+     "u": "https://t.me/Alviseperez/15240",
+     "v": 22300,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-02T22:01:19+00:00",
-     "t": "🔴 APAGÓN EN NORTE DE MADRID: Zonas enteras de Madrid han sufrido un apagón total de 4 minutos (de 22.54 a 22.58) de hoy, como preludio a las advertencias de técnicos de RED que ya avisaron del “enorme riesgo de nuevos ap",
-     "u": "https://t.me/Alviseperez/15232",
-     "v": 61500,
+     "f": "2026-12-06T13:07:57+00:00",
+     "t": "Pedro Sánchez me llamó “ser del inframundo” y hoy he ido a mirarle a los ojos, porque va a tener mucho inframundo en su futuro cercano gracias a nosotros. Para eso, y para recordar los artículos que siempre omiten. Nota;",
+     "u": "https://t.me/Alviseperez/15239",
+     "v": 39800,
      "fmt": [
-      "texto"
+      "vídeo"
      ]
     },
     {
-     "f": "2026-12-02T14:27:40+00:00",
-     "t": "Que todo esto empezara con un portero de puticlub basta para dar las gracias infinitas a esta comunidad de taxistas, agentes, camareros, limpiadoras, estudiantes, viandantes, y un largo etcétera. SE ACABÓ LA FIESTA.",
-     "u": "https://t.me/Alviseperez/15231",
-     "v": 79300,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-02T12:57:23+00:00",
-     "t": "La última, por presunta malversación. 6 años de guerra Alvise-Bono. Pronto se verán los resultados. Cazó a Ábalos. Cazó a Koldo. Cazó a ZP Cazó a Landaluce. Prometió la cabeza de Felipe González Prometió la cabeza de Jos",
-     "u": "https://t.me/Alviseperez/15230",
-     "v": 79900,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-02T11:43:15+00:00",
-     "t": "Seguro que cada dia de legislatura se entiende mejor que el anterior por qué no somos lo mismo, por qué no nos financia ningún país extranjero, y por qué cada vez más españoles van a votar a SALF los próximos años.",
-     "u": "https://t.me/Alviseperez/15229",
-     "v": 78600,
+     "f": "2026-12-06T12:21:22+00:00",
+     "t": "",
+     "u": "https://t.me/Alviseperez/15238",
+     "v": 43000,
      "fmt": [
       "imagen"
      ]
@@ -2312,6 +2368,10 @@
     {
      "f": "2026-12-05",
      "n": 2440
+    },
+    {
+     "f": "2026-12-06",
+     "n": 2440
     }
    ],
    "mensajes_archivados": 140,
@@ -2319,33 +2379,29 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 60,
+    "mensajes": 59,
     "por_dia": 2.0,
-    "vistas_total": 60117,
-    "vistas_mediana": 979,
+    "vistas_total": 58247,
+    "vistas_mediana": 977,
     "vistas_por_seguidor": 0.4,
     "temas": {
-     "vivienda": 13,
+     "vivienda": 12,
      "empleo": 7,
      "economía": 6,
-     "educación": 3,
      "sanidad": 3,
+     "educación": 2,
      "seguridad": 1,
      "inmigración": 1
     },
-    "con_tema": 19,
+    "con_tema": 18,
     "formatos": {
-     "vídeo": 37,
+     "vídeo": 36,
      "imagen": 21,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-05",
-      "n": 1
-     },
      {
       "f": "2026-11-06",
       "n": 1
