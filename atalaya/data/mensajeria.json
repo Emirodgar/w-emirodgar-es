@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T18:02:32+00:00",
+ "actualizado": "2026-12-07T23:05:16+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -51,13 +51,17 @@
     {
      "f": "2026-12-06",
      "n": 5810
+    },
+    {
+     "f": "2026-12-07",
+     "n": 5810
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 15,
+    "dias": 16,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 860,
@@ -171,6 +175,10 @@
     },
     {
      "f": "2026-12-06",
+     "n": 18600
+    },
+    {
+     "f": "2026-12-07",
      "n": 18600
     }
    ],
@@ -325,6 +333,10 @@
     {
      "f": "2026-12-06",
      "n": 3930
+    },
+    {
+     "f": "2026-12-07",
+     "n": 3930
     }
    ],
    "mensajes_archivados": 169,
@@ -332,10 +344,10 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 83,
-    "por_dia": 2.8,
-    "vistas_total": 60997,
-    "vistas_mediana": 774,
+    "mensajes": 81,
+    "por_dia": 2.7,
+    "vistas_total": 59123,
+    "vistas_mediana": 769,
     "vistas_por_seguidor": 0.2,
     "temas": {
      "economía": 1,
@@ -343,16 +355,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 46,
+     "imagen": 44,
      "enlace": 21,
      "texto": 16
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-06",
-      "n": 2
-     },
      {
       "f": "2026-11-07",
       "n": 5
@@ -551,15 +559,19 @@
     {
      "f": "2026-12-06",
      "n": 544
+    },
+    {
+     "f": "2026-12-07",
+     "n": 544
     }
    ],
    "mensajes_archivados": 161,
    "primero": "2026-11-09",
    "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 161,
-    "por_dia": 5.8,
+    "por_dia": 5.6,
     "vistas_total": 16215,
     "vistas_mediana": 103,
     "vistas_por_seguidor": 0.19,
@@ -781,15 +793,19 @@
     {
      "f": "2026-12-06",
      "n": 2840
+    },
+    {
+     "f": "2026-12-07",
+     "n": 2840
     }
    ],
    "mensajes_archivados": 106,
    "primero": "2026-11-12",
    "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 25,
+    "dias": 26,
     "mensajes": 106,
-    "por_dia": 4.2,
+    "por_dia": 4.1,
     "vistas_total": 82357,
     "vistas_mediana": 825,
     "vistas_por_seguidor": 0.29,
@@ -1002,6 +1018,10 @@
     {
      "f": "2026-12-06",
      "n": 1420
+    },
+    {
+     "f": "2026-12-07",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 170,
@@ -1009,10 +1029,10 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 83,
-    "por_dia": 2.8,
-    "vistas_total": 27568,
-    "vistas_mediana": 347,
+    "mensajes": 82,
+    "por_dia": 2.7,
+    "vistas_total": 27060,
+    "vistas_mediana": 343,
     "vistas_por_seguidor": 0.24,
     "temas": {
      "empleo": 1,
@@ -1021,15 +1041,11 @@
     "con_tema": 2,
     "formatos": {
      "imagen": 54,
-     "vídeo": 26,
+     "vídeo": 25,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-06",
-      "n": 1
-     },
      {
       "f": "2026-11-07",
       "n": 1
@@ -1232,35 +1248,35 @@
     {
      "f": "2026-12-06",
      "n": 83
+    },
+    {
+     "f": "2026-12-07",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
    "primero": "2025-11-12",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 30,
-    "mensajes": 19,
+    "dias": 28,
+    "mensajes": 17,
     "por_dia": 0.6,
-    "vistas_total": 421,
-    "vistas_mediana": 28,
-    "vistas_por_seguidor": 0.34,
+    "vistas_total": 343,
+    "vistas_mediana": 25,
+    "vistas_por_seguidor": 0.3,
     "temas": {
      "corrupción y justicia": 2,
      "empleo": 1
     },
     "con_tema": 3,
     "formatos": {
-     "vídeo": 7,
      "imagen": 7,
-     "enlace": 3,
+     "vídeo": 6,
+     "enlace": 2,
      "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-06",
-      "n": 2
-     },
      {
       "f": "2026-11-10",
       "n": 1
@@ -1407,6 +1423,10 @@
     {
      "f": "2026-12-06",
      "n": 5080
+    },
+    {
+     "f": "2026-12-07",
+     "n": 5080
     }
    ],
    "mensajes_archivados": 174,
@@ -1414,32 +1434,28 @@
    "ultimo": "2026-12-02",
    "ventana": {
     "dias": 30,
-    "mensajes": 78,
-    "por_dia": 2.6,
-    "vistas_total": 74096,
-    "vistas_mediana": 1007,
-    "vistas_por_seguidor": 0.2,
+    "mensajes": 74,
+    "por_dia": 2.5,
+    "vistas_total": 69476,
+    "vistas_mediana": 978,
+    "vistas_por_seguidor": 0.19,
     "temas": {
      "vivienda": 6,
      "empleo": 5,
-     "economía": 4,
+     "economía": 3,
      "educación": 3,
      "inmigración": 2,
      "corrupción y justicia": 1
     },
-    "con_tema": 15,
+    "con_tema": 14,
     "formatos": {
-     "enlace": 33,
-     "texto": 32,
+     "texto": 31,
+     "enlace": 30,
      "imagen": 11,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-06",
-      "n": 4
-     },
      {
       "f": "2026-11-07",
       "n": 4
@@ -1634,6 +1650,10 @@
     {
      "f": "2026-12-06",
      "n": 6870
+    },
+    {
+     "f": "2026-12-07",
+     "n": 6870
     }
    ],
    "mensajes_archivados": 160,
@@ -1641,10 +1661,10 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 67,
+    "mensajes": 65,
     "por_dia": 2.2,
-    "vistas_total": 77669,
-    "vistas_mediana": 1240,
+    "vistas_total": 74449,
+    "vistas_mediana": 1220,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "educación": 7,
@@ -1659,16 +1679,12 @@
     "con_tema": 11,
     "formatos": {
      "vídeo": 39,
-     "imagen": 25,
+     "imagen": 23,
      "texto": 2,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-06",
-      "n": 2
-     },
      {
       "f": "2026-11-07",
       "n": 3
@@ -1851,15 +1867,19 @@
     {
      "f": "2026-12-06",
      "n": 3220
+    },
+    {
+     "f": "2026-12-07",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
    "primero": "2026-03-12",
    "ultimo": "2026-12-04",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 76,
-    "por_dia": 2.6,
+    "por_dia": 2.5,
     "vistas_total": 44184,
     "vistas_mediana": 591,
     "vistas_por_seguidor": 0.18,
@@ -2073,6 +2093,10 @@
     {
      "f": "2026-12-06",
      "n": 1000
+    },
+    {
+     "f": "2026-12-07",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2110,7 +2134,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 593000,
+   "seguidores": 592000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2143,41 +2167,41 @@
     {
      "f": "2026-12-06",
      "n": 593000
+    },
+    {
+     "f": "2026-12-07",
+     "n": 592000
     }
    ],
-   "mensajes_archivados": 173,
+   "mensajes_archivados": 178,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-07",
    "ventana": {
     "dias": 30,
-    "mensajes": 130,
-    "por_dia": 4.3,
-    "vistas_total": 11795080,
-    "vistas_mediana": 93800,
+    "mensajes": 133,
+    "por_dia": 4.4,
+    "vistas_total": 11682380,
+    "vistas_mediana": 92200,
     "vistas_por_seguidor": 0.16,
     "temas": {
-     "corrupción y justicia": 12,
-     "seguridad": 10,
+     "corrupción y justicia": 11,
+     "seguridad": 8,
      "empleo": 6,
      "inmigración": 4,
      "educación": 4,
      "vivienda": 2,
      "economía": 2
     },
-    "con_tema": 26,
+    "con_tema": 25,
     "formatos": {
-     "vídeo": 54,
-     "imagen": 51,
-     "texto": 13,
+     "imagen": 55,
+     "vídeo": 55,
+     "texto": 11,
      "enlace": 8,
      "documento": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-06",
-      "n": 2
-     },
      {
       "f": "2026-11-08",
       "n": 1
@@ -2280,52 +2304,56 @@
      },
      {
       "f": "2026-12-06",
-      "n": 6
+      "n": 9
+     },
+     {
+      "f": "2026-12-07",
+      "n": 2
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-06T17:50:30+00:00",
-     "t": "Ola de críticas de todos los partidos políticos españoles ante la entrevista de Roger Stone a Alvise Pérez. En directo a las 10.30 hora española. https://x.com/rogerjstonejr/status/2129594648523886819?a=2lj8hsNVucTfgH1gl",
-     "u": "https://t.me/Alviseperez/15242",
-     "v": 5420,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-06T16:16:45+00:00",
-     "t": "Alvise Pérez será entrevistado esta noche en uno de los programas más importantes de EEUU en prime time. En España ni una sola entrevista: https://x.com/rogerjstonejr/status/2129594648523886819?a=HD5RX7rvt_6tmj4aMlE&s=46",
-     "u": "https://t.me/Alviseperez/15241",
-     "v": 22200,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-06T16:14:33+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15240",
-     "v": 22300,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T13:07:57+00:00",
-     "t": "Pedro Sánchez me llamó “ser del inframundo” y hoy he ido a mirarle a los ojos, porque va a tener mucho inframundo en su futuro cercano gracias a nosotros. Para eso, y para recordar los artículos que siempre omiten. Nota;",
-     "u": "https://t.me/Alviseperez/15239",
-     "v": 39800,
+     "f": "2026-12-07T21:51:37+00:00",
+     "t": "Entrevista del asesor personal de Richard Nixon, Ronald Reagan, George W. Bush y Donald J Trump, Mr #RogerStone con Alvise Pérez; “Eres la hostia. Se nota que eres un luchador. Creo que tienes un gran, gran futuro”. #SeA",
+     "u": "https://t.me/Alviseperez/15247",
+     "v": 15300,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-06T12:21:22+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15238",
-     "v": 43000,
+     "f": "2026-12-07T15:04:20+00:00",
+     "t": "El día que se entienda por qué dedico tantos años, dinero, viajes, denuncias y tiempo contra José Bono, se entenderán muchas otras cosas. Hay quien piensa que la mafia es solo cosa de las películas.",
+     "u": "https://t.me/Alviseperez/15246",
+     "v": 47800,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-06T22:22:16+00:00",
+     "t": "HECHOS: El único país donde no entrevistan ni debaten con Alvise Pérez es en ESPAÑA. Motivo: El duopolio informativo de la partitocracia que SALF es el único que exige eliminar.",
+     "u": "https://t.me/Alviseperez/15245",
+     "v": 68200,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-06T19:11:17+00:00",
+     "t": "Alvise Pérez en directo en uno de los programas de máxima audiencia de EEUU de la mano del asesor de Donald J Trump, Mr Roger Stone. LISTEN LIVE, 10:30 PM MADRID, SPAIN: WABCRadio.com",
+     "u": "https://t.me/Alviseperez/15244",
+     "v": 70700,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-06T18:47:44+00:00",
+     "t": "No vengo a la política a hacer amigos. No me importan los insultos ni el acoso de todos. No tengo consideración por parásitos ni corruptos. Mi encomienda es clara: Fiscalizar sin compasión al nuevo Gobierno, judicializar",
+     "u": "https://t.me/Alviseperez/15243",
+     "v": 69300,
      "fmt": [
       "imagen"
      ]
@@ -2372,6 +2400,10 @@
     {
      "f": "2026-12-06",
      "n": 2440
+    },
+    {
+     "f": "2026-12-07",
+     "n": 2440
     }
    ],
    "mensajes_archivados": 140,
@@ -2379,13 +2411,13 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 59,
-    "por_dia": 2.0,
-    "vistas_total": 58247,
-    "vistas_mediana": 977,
+    "mensajes": 58,
+    "por_dia": 1.9,
+    "vistas_total": 57167,
+    "vistas_mediana": 976,
     "vistas_por_seguidor": 0.4,
     "temas": {
-     "vivienda": 12,
+     "vivienda": 11,
      "empleo": 7,
      "economía": 6,
      "sanidad": 3,
@@ -2393,19 +2425,15 @@
      "seguridad": 1,
      "inmigración": 1
     },
-    "con_tema": 18,
+    "con_tema": 17,
     "formatos": {
-     "vídeo": 36,
+     "vídeo": 35,
      "imagen": 21,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-06",
-      "n": 1
-     },
      {
       "f": "2026-11-07",
       "n": 1
