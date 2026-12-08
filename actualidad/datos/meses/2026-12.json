@@ -57,7 +57,7 @@
         "titulo": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
         "url": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-05",
@@ -112,6 +112,34 @@
         "medio": "El Mundo",
         "titulo": "Detienen cerca de París a seis jóvenes de entre 15 y 18 años que planeaban secuestrar a Mbappé",
         "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/07/6b16aa13e4d4d82a538b4585.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-08",
+      "edicion": "2026-12-08",
+      "titulo": "Primer gobierno regional de la AfD en Alemania",
+      "categoria": "Internacional",
+      "descripcion": "La formación ultraderechista Alternativa para Alemania (AfD) alcanza su primer ejecutivo regional con Ulrich Siegmund.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+        "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-08",
+      "edicion": "2026-12-08",
+      "titulo": "Escalada de violencia por narcotráfico en Huelva",
+      "categoria": "Sucesos",
+      "descripcion": "Un agente de la Guardia Civil resulta gravemente herido en una intervención contra redes de tráfico de drogas y armas de guerra.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Guerra abierta del narco en Huelva: dos individuos tratan de degollar a un agente de paisano \"sé quién eres y a qué te dedicas\"",
+        "url": "https://www.elmundo.es/andalucia/2026/12/08/6b1815f2fdddffc8398b456f.html"
       },
       "destacado": false
     }
