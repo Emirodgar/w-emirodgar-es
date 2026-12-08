@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:05:16+00:00",
+ "actualizado": "2026-12-08T21:29:52+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -10,7 +10,7 @@
    "url": "https://t.me/Partido_Popular",
    "nombre": "Partido Popular",
    "origen": "enlazado_web",
-   "seguidores": 5810,
+   "seguidores": 5800,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -55,13 +55,17 @@
     {
      "f": "2026-12-07",
      "n": 5810
+    },
+    {
+     "f": "2026-12-08",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 16,
+    "dias": 17,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 860,
@@ -180,6 +184,10 @@
     {
      "f": "2026-12-07",
      "n": 18600
+    },
+    {
+     "f": "2026-12-08",
+     "n": 18600
     }
    ],
    "mensajes_archivados": 158,
@@ -187,26 +195,22 @@
    "ultimo": "2026-11-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 9,
+    "mensajes": 8,
     "por_dia": 0.3,
-    "vistas_total": 48040,
-    "vistas_mediana": 5610,
-    "vistas_por_seguidor": 0.3,
+    "vistas_total": 37540,
+    "vistas_mediana": 5370,
+    "vistas_por_seguidor": 0.29,
     "temas": {
      "seguridad": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 4,
      "enlace": 4,
+     "vídeo": 3,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 1
-     },
      {
       "f": "2026-11-09",
       "n": 1
@@ -337,6 +341,10 @@
     {
      "f": "2026-12-07",
      "n": 3930
+    },
+    {
+     "f": "2026-12-08",
+     "n": 3930
     }
    ],
    "mensajes_archivados": 169,
@@ -344,27 +352,23 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 81,
-    "por_dia": 2.7,
-    "vistas_total": 59123,
-    "vistas_mediana": 769,
-    "vistas_por_seguidor": 0.2,
+    "mensajes": 76,
+    "por_dia": 2.5,
+    "vistas_total": 54463,
+    "vistas_mediana": 762,
+    "vistas_por_seguidor": 0.19,
     "temas": {
      "economía": 1,
      "empleo": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 44,
-     "enlace": 21,
+     "imagen": 40,
+     "enlace": 20,
      "texto": 16
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 5
-     },
      {
       "f": "2026-11-08",
       "n": 4
@@ -563,15 +567,19 @@
     {
      "f": "2026-12-07",
      "n": 544
+    },
+    {
+     "f": "2026-12-08",
+     "n": 544
     }
    ],
    "mensajes_archivados": 161,
    "primero": "2026-11-09",
    "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 161,
-    "por_dia": 5.6,
+    "por_dia": 5.4,
     "vistas_total": 16215,
     "vistas_mediana": 103,
     "vistas_por_seguidor": 0.19,
@@ -752,7 +760,7 @@
    "url": "https://t.me/ehbildu",
    "nombre": "EH Bildu",
    "origen": "enlazado_web",
-   "seguidores": 2840,
+   "seguidores": 2850,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -797,15 +805,19 @@
     {
      "f": "2026-12-07",
      "n": 2840
+    },
+    {
+     "f": "2026-12-08",
+     "n": 2850
     }
    ],
    "mensajes_archivados": 106,
    "primero": "2026-11-12",
    "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 26,
+    "dias": 27,
     "mensajes": 106,
-    "por_dia": 4.1,
+    "por_dia": 3.9,
     "vistas_total": 82357,
     "vistas_mediana": 825,
     "vistas_por_seguidor": 0.29,
@@ -1022,6 +1034,10 @@
     {
      "f": "2026-12-07",
      "n": 1420
+    },
+    {
+     "f": "2026-12-08",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 170,
@@ -1029,10 +1045,10 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 82,
+    "mensajes": 81,
     "por_dia": 2.7,
-    "vistas_total": 27060,
-    "vistas_mediana": 343,
+    "vistas_total": 26581,
+    "vistas_mediana": 340,
     "vistas_por_seguidor": 0.24,
     "temas": {
      "empleo": 1,
@@ -1040,16 +1056,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 54,
+     "imagen": 53,
      "vídeo": 25,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 1
-     },
      {
       "f": "2026-11-08",
       "n": 2
@@ -1252,13 +1264,17 @@
     {
      "f": "2026-12-07",
      "n": 83
+    },
+    {
+     "f": "2026-12-08",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
    "primero": "2025-11-12",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 17,
     "por_dia": 0.6,
     "vistas_total": 343,
@@ -1382,7 +1398,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5080,
+   "seguidores": 5070,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1427,39 +1443,39 @@
     {
      "f": "2026-12-07",
      "n": 5080
+    },
+    {
+     "f": "2026-12-08",
+     "n": 5070
     }
    ],
-   "mensajes_archivados": 174,
+   "mensajes_archivados": 175,
    "primero": "2026-09-28",
-   "ultimo": "2026-12-02",
+   "ultimo": "2026-12-08",
    "ventana": {
     "dias": 30,
-    "mensajes": 74,
-    "por_dia": 2.5,
-    "vistas_total": 69476,
-    "vistas_mediana": 978,
+    "mensajes": 71,
+    "por_dia": 2.4,
+    "vistas_total": 65165,
+    "vistas_mediana": 964,
     "vistas_por_seguidor": 0.19,
     "temas": {
-     "vivienda": 6,
-     "empleo": 5,
-     "economía": 3,
+     "vivienda": 5,
+     "empleo": 4,
      "educación": 3,
+     "economía": 2,
      "inmigración": 2,
      "corrupción y justicia": 1
     },
-    "con_tema": 14,
+    "con_tema": 13,
     "formatos": {
-     "texto": 31,
-     "enlace": 30,
+     "texto": 32,
+     "enlace": 26,
      "imagen": 11,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 4
-     },
      {
       "f": "2026-11-08",
       "n": 2
@@ -1551,10 +1567,23 @@
      {
       "f": "2026-12-02",
       "n": 2
+     },
+     {
+      "f": "2026-12-08",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-08T18:01:26+00:00",
+     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Miércoles, 9 de diciembre ⏰ 20:00. La ministra de Juventud e Infancia, Sira Rego, participa en la mesa redonda ‘Manteniendo viva la memoria del internacionalismo’",
+     "u": "https://t.me/Sumar_Oficial/4992",
+     "v": 409,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-02T18:01:52+00:00",
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Jueves, 3 de diciembre ⏰ 12:00. El portavoz adjunto y diputado del Grupo Parlamentario Plurinacional Sumar Enrique Santiago asiste a la inauguración de los tondos",
@@ -1589,15 +1618,6 @@
      "v": 274,
      "fmt": [
       "texto"
-     ]
-    },
-    {
-     "f": "2026-11-27T21:16:18+00:00",
-     "t": "😉 Así de claro: Verónica Barbero: \"Hay otra cosa fantástica que nos permite la democracia. ¡Les podemos dejar fuera calladitas! ¡Votando el 29N al Frente Amplio!, ¡votando en jauría a los chuchos!. ¡Les vamos a dejar fue",
-     "u": "https://t.me/Sumar_Oficial/4987",
-     "v": 578,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -1654,6 +1674,10 @@
     {
      "f": "2026-12-07",
      "n": 6870
+    },
+    {
+     "f": "2026-12-08",
+     "n": 6870
     }
    ],
    "mensajes_archivados": 160,
@@ -1661,11 +1685,11 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 65,
-    "por_dia": 2.2,
-    "vistas_total": 74449,
-    "vistas_mediana": 1220,
-    "vistas_por_seguidor": 0.18,
+    "mensajes": 62,
+    "por_dia": 2.1,
+    "vistas_total": 69349,
+    "vistas_mediana": 1190,
+    "vistas_por_seguidor": 0.17,
     "temas": {
      "educación": 7,
      "economía": 4,
@@ -1678,17 +1702,13 @@
     },
     "con_tema": 11,
     "formatos": {
-     "vídeo": 39,
-     "imagen": 23,
+     "vídeo": 37,
+     "imagen": 22,
      "texto": 2,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 3
-     },
      {
       "f": "2026-11-09",
       "n": 3
@@ -1870,6 +1890,10 @@
     },
     {
      "f": "2026-12-07",
+     "n": 3220
+    },
+    {
+     "f": "2026-12-08",
      "n": 3220
     }
    ],
@@ -2097,6 +2121,10 @@
     {
      "f": "2026-12-07",
      "n": 1000
+    },
+    {
+     "f": "2026-12-08",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2134,7 +2162,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 592000,
+   "seguidores": 588000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2171,17 +2199,21 @@
     {
      "f": "2026-12-07",
      "n": 592000
+    },
+    {
+     "f": "2026-12-08",
+     "n": 588000
     }
    ],
-   "mensajes_archivados": 178,
+   "mensajes_archivados": 179,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-08",
    "ventana": {
     "dias": 30,
-    "mensajes": 133,
-    "por_dia": 4.4,
-    "vistas_total": 11682380,
-    "vistas_mediana": 92200,
+    "mensajes": 134,
+    "por_dia": 4.5,
+    "vistas_total": 11733480,
+    "vistas_mediana": 92100,
     "vistas_por_seguidor": 0.16,
     "temas": {
      "corrupción y justicia": 11,
@@ -2196,7 +2228,7 @@
     "formatos": {
      "imagen": 55,
      "vídeo": 55,
-     "texto": 11,
+     "texto": 12,
      "enlace": 8,
      "documento": 5
     },
@@ -2309,10 +2341,23 @@
      {
       "f": "2026-12-07",
       "n": 2
+     },
+     {
+      "f": "2026-12-08",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-08T12:05:50+00:00",
+     "t": "SIGMA DOS | Candidato preferido para ocupar la SG del PSOE. Patxi López: 8,7% Salvador Illa: 6% Lastra: 5,8% Puente: 5,1% Bolaños: 5% Cuerpo: 3,6% NINGUNO/Ns-Nc: 41,3%",
+     "u": "https://t.me/Alviseperez/15248",
+     "v": 51100,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-07T21:51:37+00:00",
      "t": "Entrevista del asesor personal de Richard Nixon, Ronald Reagan, George W. Bush y Donald J Trump, Mr #RogerStone con Alvise Pérez; “Eres la hostia. Se nota que eres un luchador. Creo que tienes un gran, gran futuro”. #SeA",
@@ -2345,15 +2390,6 @@
      "t": "Alvise Pérez en directo en uno de los programas de máxima audiencia de EEUU de la mano del asesor de Donald J Trump, Mr Roger Stone. LISTEN LIVE, 10:30 PM MADRID, SPAIN: WABCRadio.com",
      "u": "https://t.me/Alviseperez/15244",
      "v": 70700,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T18:47:44+00:00",
-     "t": "No vengo a la política a hacer amigos. No me importan los insultos ni el acoso de todos. No tengo consideración por parásitos ni corruptos. Mi encomienda es clara: Fiscalizar sin compasión al nuevo Gobierno, judicializar",
-     "u": "https://t.me/Alviseperez/15243",
-     "v": 69300,
      "fmt": [
       "imagen"
      ]
@@ -2404,6 +2440,10 @@
     {
      "f": "2026-12-07",
      "n": 2440
+    },
+    {
+     "f": "2026-12-08",
+     "n": 2440
     }
    ],
    "mensajes_archivados": 140,
@@ -2411,10 +2451,10 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 58,
+    "mensajes": 57,
     "por_dia": 1.9,
-    "vistas_total": 57167,
-    "vistas_mediana": 976,
+    "vistas_total": 55607,
+    "vistas_mediana": 975,
     "vistas_por_seguidor": 0.4,
     "temas": {
      "vivienda": 11,
@@ -2427,17 +2467,13 @@
     },
     "con_tema": 17,
     "formatos": {
-     "vídeo": 35,
+     "vídeo": 34,
      "imagen": 21,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 1
-     },
      {
       "f": "2026-11-08",
       "n": 2

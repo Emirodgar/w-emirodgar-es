@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:05:16+00:00",
+ "actualizado": "2026-12-08T21:29:52+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -89,9 +89,9 @@
    "primero": "2026-11-16",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 22,
+    "dias": 23,
     "mensajes": 17,
-    "por_dia": 0.8,
+    "por_dia": 0.7,
     "vistas_total": 43003,
     "vistas_mediana": 1761,
     "vistas_por_seguidor": null,
@@ -217,9 +217,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 12,
+    "dias": 13,
     "mensajes": 70,
-    "por_dia": 5.8,
+    "por_dia": 5.4,
     "vistas_total": 201007,
     "vistas_mediana": 502,
     "vistas_por_seguidor": null,
@@ -331,9 +331,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 12,
+    "dias": 13,
     "mensajes": 22,
-    "por_dia": 1.8,
+    "por_dia": 1.7,
     "vistas_total": 7918,
     "vistas_mediana": 150,
     "vistas_por_seguidor": null,
@@ -439,9 +439,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 12,
+    "dias": 13,
     "mensajes": 18,
-    "por_dia": 1.5,
+    "por_dia": 1.4,
     "vistas_total": 26235,
     "vistas_mediana": 1530,
     "vistas_por_seguidor": null,
@@ -539,7 +539,7 @@
    "primero": "2025-04-06",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 25,
+    "dias": 26,
     "mensajes": 4,
     "por_dia": 0.2,
     "vistas_total": 939,
@@ -767,7 +767,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18955,
+   "seguidores": 18958,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -804,6 +804,10 @@
     {
      "f": "2026-12-07",
      "n": 18955
+    },
+    {
+     "f": "2026-12-08",
+     "n": 18958
     }
    ],
    "mensajes_archivados": 207,
@@ -811,8 +815,8 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 72,
-    "por_dia": 2.4,
+    "mensajes": 69,
+    "por_dia": 2.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -828,16 +832,12 @@
     },
     "con_tema": 16,
     "formatos": {
-     "vídeo": 33,
-     "imagen": 31,
+     "vídeo": 31,
+     "imagen": 30,
      "enlace": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 3
-     },
      {
       "f": "2026-11-09",
       "n": 2
@@ -983,7 +983,7 @@
    "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
    "nombre": "Podemos",
    "origen": "hallado_por_nombre",
-   "seguidores": 23840,
+   "seguidores": 23842,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1020,6 +1020,10 @@
     {
      "f": "2026-12-07",
      "n": 23840
+    },
+    {
+     "f": "2026-12-08",
+     "n": 23842
     }
    ],
    "mensajes_archivados": 195,
@@ -1027,8 +1031,8 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 92,
-    "por_dia": 3.1,
+    "mensajes": 89,
+    "por_dia": 3.0,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1037,22 +1041,16 @@
      "economía": 6,
      "empleo": 6,
      "seguridad": 4,
-     "inmigración": 3,
-     "sanidad": 1,
-     "educación": 1
+     "inmigración": 3
     },
-    "con_tema": 22,
+    "con_tema": 21,
     "formatos": {
-     "vídeo": 52,
-     "imagen": 20,
-     "enlace": 20
+     "vídeo": 51,
+     "enlace": 19,
+     "imagen": 19
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-07",
-      "n": 3
-     },
      {
       "f": "2026-11-08",
       "n": 5
@@ -1198,7 +1196,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15109,
+   "seguidores": 15113,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1235,6 +1233,10 @@
     {
      "f": "2026-12-07",
      "n": 15109
+    },
+    {
+     "f": "2026-12-08",
+     "n": 15113
     }
    ],
    "mensajes_archivados": 86,
@@ -1391,7 +1393,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 6841,
+   "seguidores": 6847,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1428,6 +1430,10 @@
     {
      "f": "2026-12-07",
      "n": 6841
+    },
+    {
+     "f": "2026-12-08",
+     "n": 6847
     }
    ],
    "mensajes_archivados": 168,
@@ -1601,7 +1607,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6644,
+   "seguidores": 6649,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1638,15 +1644,19 @@
     {
      "f": "2026-12-07",
      "n": 6644
+    },
+    {
+     "f": "2026-12-08",
+     "n": 6649
     }
    ],
    "mensajes_archivados": 176,
    "primero": "2026-11-17",
    "ultimo": "2026-12-06",
    "ventana": {
-    "dias": 21,
+    "dias": 22,
     "mensajes": 176,
-    "por_dia": 8.4,
+    "por_dia": 8.0,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1802,7 +1812,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4051,
+   "seguidores": 4052,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1839,15 +1849,19 @@
     {
      "f": "2026-12-07",
      "n": 4051
+    },
+    {
+     "f": "2026-12-08",
+     "n": 4052
     }
    ],
    "mensajes_archivados": 223,
    "primero": "2026-11-16",
    "ultimo": "2026-12-07",
    "ventana": {
-    "dias": 22,
+    "dias": 23,
     "mensajes": 223,
-    "por_dia": 10.1,
+    "por_dia": 9.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -2049,6 +2063,10 @@
     {
      "f": "2026-12-07",
      "n": 206
+    },
+    {
+     "f": "2026-12-08",
+     "n": 206
     }
    ],
    "mensajes_archivados": 10,
@@ -2122,7 +2140,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4185,
+   "seguidores": 4184,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2159,6 +2177,10 @@
     {
      "f": "2026-12-07",
      "n": 4185
+    },
+    {
+     "f": "2026-12-08",
+     "n": 4184
     }
    ],
    "mensajes_archivados": 3,
@@ -2214,7 +2236,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47838,
+   "seguidores": 47840,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2251,6 +2273,10 @@
     {
      "f": "2026-12-07",
      "n": 47838
+    },
+    {
+     "f": "2026-12-08",
+     "n": 47840
     }
    ],
    "mensajes_archivados": 126,
@@ -2324,7 +2350,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38925,
+   "seguidores": 38923,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2361,6 +2387,10 @@
     {
      "f": "2026-12-07",
      "n": 38925
+    },
+    {
+     "f": "2026-12-08",
+     "n": 38923
     }
    ],
    "mensajes_archivados": 40,
