@@ -127,7 +127,7 @@
         "titulo": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
         "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-08",
@@ -140,6 +140,34 @@
         "medio": "El Mundo",
         "titulo": "Guerra abierta del narco en Huelva: dos individuos tratan de degollar a un agente de paisano \"sé quién eres y a qué te dedicas\"",
         "url": "https://www.elmundo.es/andalucia/2026/12/08/6b1815f2fdddffc8398b456f.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "2026-12-09",
+      "titulo": "Reunión para el traspaso de poderes entre Sánchez y Feijóo",
+      "categoria": "Política",
+      "descripcion": "El presidente del Gobierno en funciones y el líder de la oposición acuerdan reunirse en Moncloa para abordar el traspaso de poderes.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Sánchez y Feijóo se reunirán el lunes 14 en Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
+        "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-09",
+      "edicion": "2026-12-09",
+      "titulo": "Apertura de nueva causa judicial por parte del juez Pedraz",
+      "categoria": "Sucesos",
+      "descripcion": "El magistrado abre una nueva línea de investigación imputando a 15 personas en relación con contratos de la SEPI.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Pedraz abre una causa nueva para investigar a las 'cloacas' del PSOE e imputa a 15 personas",
+        "url": "https://www.elmundo.es/espana/2026/12/09/6b193de3e9cf4a5b1d8b457e.html"
       },
       "destacado": false
     }
