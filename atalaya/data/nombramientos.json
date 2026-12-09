@@ -3,7 +3,8 @@
  "actualizado": "2026-12-09",
  "criterios": [
   "<b>Qué recoge.</b> Cargos clave del Estado que no se cubren por oposición o antigüedad, sino por decisión del Gobierno, de las Cortes o de órganos cuyos miembros eligen las Cortes. Cada mandato se atribuye al Gobierno en ejercicio el día del nombramiento, también si estaba en funciones.",
-  "<b>Procedencia</b>, con criterio solo factual sobre la trayectoria previa: <i>de carrera</i>, funcionario del propio cuerpo u organismo sin cargos políticos previos; <i>política</i>, ocupó antes cargos electos, de partido o de gobierno; <i>mixta</i>, de carrera pero con cargos políticos previos; <i>externa</i>, profesional o académico sin cargos políticos previos. No es un juicio sobre la idoneidad de nadie.",
+  "<b>Procedencia</b>, con criterio solo factual sobre la trayectoria previa: <i>de carrera</i>, funcionario del propio cuerpo u organismo (o, en justicia, juez o fiscal) sin cargos políticos previos; <i>política</i>, tuvo antes cargos políticos; <i>mixta</i>, de carrera pero con cargos políticos previos; <i>externa</i>, profesional o académico sin cargos políticos previos. No es un juicio sobre la idoneidad de nadie.",
+  "<b>Qué cuenta como cargo político:</b> cargos electos (diputado, senador, concejal...), cargos orgánicos de partido y puestos de confianza del Gobierno central o autonómico: ministro o consejero, secretario de Estado, subsecretario, director general, delegado del Gobierno, asesor de gabinete o fiscal general del Estado. No cuentan la militancia sin cargo, haber sido propuesto por un partido para un órgano colegiado (CGPJ, consejo de RTVE...), los puestos internos del propio organismo ni la renovación en el mismo cargo. Cuando no hay datos fiables de la trayectoria, la persona queda sin clasificar.",
   "<b>Hay grados.</b> El Gobierno nombra directamente a la mayoría de estos cargos; otros (presidentes del Supremo o del Constitucional, Defensor del Pueblo, RTVE) los eligen órganos colegiados o las Cortes, donde el peso de los partidos es indirecto. La ficha de cada mandato dice quién nombra."
  ],
  "bloques": [
@@ -329,11 +330,11 @@
    "hasta": "2010-09-17",
    "fecha_precision": "dia",
    "nombrado_por": "Consejo de Ministros, a propuesta de la vicepresidenta primera y ministra de la Presidencia",
-   "procedencia": "externa",
-   "procedencia_nota": "Socióloga; vocal asesora del Gabinete del Presidente del Gobierno (primer Gobierno de Zapatero)",
+   "procedencia": "politica",
+   "procedencia_nota": "Socióloga; vocal asesora del Departamento de Análisis y Estudios del Gabinete del Presidente del Gobierno (2004-2008)",
    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2008-9017",
    "fuente": "https://www.boe.es/boe/dias/2008/05/24/",
-   "nota": "Nombrada primero por RD 837/2008, de 16 de mayo, que el RD 883/2008 dejó sin efecto; el RD 884/2008, de 23 de mayo (BOE 24-05-2008), la nombró de nuevo. Cese: RD 1183/2010, de 17 de septiembre (BOE-A-2010-14485). El puesto de asesora en Moncloa no es cargo electo ni de partido; clasificación discutible."
+   "nota": "Nombrada primero por RD 837/2008, de 16 de mayo, que el RD 883/2008 dejó sin efecto; el RD 884/2008, de 23 de mayo (BOE 24-05-2008), la nombró de nuevo. Cese: RD 1183/2010, de 17 de septiembre (BOE-A-2010-14485). El puesto de asesora en Moncloa no es cargo electo ni de partido; clasificación discutible. Trayectoria según su ficha en la web del CIS."
   },
   {
    "cargo": "cis",
@@ -416,8 +417,8 @@
    "desde": "2001-06-29",
    "hasta": "2002-05-10",
    "fecha_precision": "dia",
-   "procedencia": "externa",
-   "procedencia_nota": "Diplomático de carrera",
+   "procedencia": "mixta",
+   "procedencia_nota": "Diplomático de carrera; director general de Política Exterior para África y Oriente Medio (1985-1993)",
    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2001-12637",
    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2002-9165",
    "nota": "Director del CESID con rango de secretario de Estado; primer civil al frente. Cesó al disolverse el CESID."
@@ -428,8 +429,8 @@
    "desde": "2002-05-10",
    "hasta": "2004-04-19",
    "fecha_precision": "dia",
-   "procedencia": "externa",
-   "procedencia_nota": "Diplomático de carrera; director del CESID desde 2001",
+   "procedencia": "mixta",
+   "procedencia_nota": "Diplomático de carrera; director general de Política Exterior para África y Oriente Medio (1985-1993); director del CESID desde 2001",
    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2002-9166",
    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-7001",
    "nota": "Primer secretario de Estado director del CNI, creado en 2002."
@@ -523,11 +524,11 @@
    "hasta": "2026-07-21",
    "fecha_precision": "dia",
    "nombrado_por": "Consejo de Ministros, a propuesta de la vicepresidenta tercera y ministra de Asuntos Económicos",
-   "procedencia": "externa",
-   "procedencia_nota": "Abogada de Derecho de la Competencia (socia de Cuatrecasas); exletrada del TJCE",
+   "procedencia": "politica",
+   "procedencia_nota": "Asesora en el Gabinete de la Presidencia del Gobierno (febrero-junio de 2020); abogada de competencia (socia de Cuatrecasas)",
    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-6250",
    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-6250",
-   "nota": "RD 580/2020 (BOE 17-06-2020). En 2020 fue brevemente asesora en el Gabinete de la Presidencia del Gobierno (Wikipedia en inglés); no es cargo electo ni de partido. Cese por expiración del mandato: RD 618/2026, de 21 de julio (BOE-A-2026-15951)."
+   "nota": "RD 580/2020 (BOE 17-06-2020). En 2020 fue brevemente asesora en el Gabinete de la Presidencia del Gobierno (Wikipedia en inglés); no es cargo electo ni de partido. Cese por expiración del mandato: RD 618/2026, de 21 de julio (BOE-A-2026-15951). Paso por el Gabinete de la Presidencia: merca2.es (2-06-2020) y Vozpópuli."
   },
   {
    "cargo": "cnmc",
@@ -1316,7 +1317,7 @@
    "desde": "2023-06-13",
    "hasta": "2024-09-17",
    "fecha_precision": "dia",
-   "procedencia": "externa",
+   "procedencia": "mixta",
    "procedencia_nota": "Administrador civil del Estado; exdirector general de Protección Civil y Emergencias",
    "boe": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14092",
    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-18630",
@@ -1854,7 +1855,7 @@
    "desde": "2017-03-10",
    "fecha_precision": "dia",
    "propuesto_por": "Senado",
-   "procedencia": "carrera",
+   "procedencia": "mixta",
    "procedencia_nota": "Magistrado del Tribunal Supremo; ex fiscal general del Estado (2004-2011)",
    "fuente": "https://www.tribunalconstitucional.es/es/tribunal/Composicion-Organizacion/composicion/Paginas/magistrados-detalle.aspx?ListItemId=86",
    "nota": "Fecha del RD 262/2017; toma de posesión 15-03-2017 según es.wikipedia. Presidente del TC desde 2023 (RD 10/2023). Mandato vencido; sigue en funciones. El fiscal general del Estado lo nombra el Gobierno; clasificado como carrera al no constar cargos electos, de partido ni de gobierno."
@@ -2179,7 +2180,7 @@
    "desde": "2023-01-12",
    "fecha_precision": "dia",
    "nombrado_por": "Pleno del TC",
-   "procedencia": "carrera",
+   "procedencia": "mixta",
    "procedencia_nota": "Magistrado del Tribunal Supremo; fiscal general del Estado (2004-2011); magistrado del TC a propuesta del Senado",
    "fuente": "https://es.wikipedia.org/wiki/Presidente_del_Tribunal_Constitucional_(Espa%C3%B1a)",
    "nota": "Elegido por el Pleno el 11/01/2023. Según la prensa de 2026, su mandato de magistrado venció en diciembre de 2025 y sigue en el cargo porque el Senado no ha renovado su tercio."

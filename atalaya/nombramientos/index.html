@@ -164,7 +164,7 @@ Promise.all([fetch('../data/nombramientos.json',{cache:'no-cache'}).then(functio
   $('fb').innerHTML='<option value="">Todos</option>'+D.bloques.map(function(b){return '<option value="'+b.id+'">'+esc(b.nombre)+'</option>'}).join('');
   $('fg').innerHTML='<option value="">Todos</option>'+gs.map(function(p){return '<option>'+esc(p.presidente)+'</option>'}).join('');
   $('fp').innerHTML='<option value="">Todas</option>'+Object.keys(PROC).filter(function(k){return k!=='nd'}).map(function(k){return '<option value="'+k+'">'+PROC[k]+'</option>'}).join('');
-  $('lg').innerHTML=Object.keys(PROC).filter(function(k){return k!=='nd'}).map(function(k){return '<span><i style="background:'+COL[k]+'"></i>'+PROC[k]+'</span>'}).join('')+gs.map(function(p){return p.partido}).filter(function(x,i,a){return a.indexOf(x)===i}).map(function(pt){return '<span><i style="background:'+G.colorPartido[pt]+';opacity:.5"></i>Gobierno '+pt+'</span>'}).join('');
+  $('lg').innerHTML=Object.keys(PROC).map(function(k){return '<span><i style="background:'+COL[k]+'"></i>'+PROC[k]+'</span>'}).join('')+gs.map(function(p){return p.partido}).filter(function(x,i,a){return a.indexOf(x)===i}).map(function(pt){return '<span><i style="background:'+G.colorPartido[pt]+';opacity:.5"></i>Gobierno '+pt+'</span>'}).join('');
   $('como').innerHTML=D.criterios.map(function(t){return '<p class="note" style="margin:0 0 8px">'+t+'</p>'}).join('')+'<p class="note" style="margin:0">'+esc(D.aviso)+' Actualizado: '+esc(D.actualizado)+'.</p>';
   ['fb','fg','fp'].forEach(function(id){$(id).addEventListener('change',render)});$('fq').addEventListener('input',render);
   document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
