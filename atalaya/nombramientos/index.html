@@ -122,6 +122,10 @@ a{color:inherit}
       <h2><span>Nombramientos por Gobierno <em>nombramientos desde 1996, atribuidos al Gobierno en ejercicio en la fecha de cada uno</em></span></h2>
       <div class="body scroll"><table class="gt" id="gt"></table></div>
     </section>
+    <section class="card">
+      <h2><span>Reparto por partido <em>quién propuso a los vocales del CGPJ y a los magistrados del TC elegidos por las Cortes, por año de nombramiento (desde 1990)</em></span></h2>
+      <div class="body scroll"><table class="gt" id="rp"></table><p class="note">Según la prensa y Wikipedia sobre cada renovación. Haber sido propuesto por un partido no cambia la procedencia de la persona: es un dato aparte.</p></div>
+    </section>
   </div>
   <div id="tLs" hidden>
     <section class="card">
@@ -196,7 +200,7 @@ function render(){
   $('kpis').innerHTML=k(L.length,'Nombramientos',new Set(L.map(function(n){return n.cargo})).size+' cargos')+
     k(L.length?Math.round(pol*100/L.length)+'%':'—','Con pasado político','procedencia política o mixta')+
     k(act,'En el cargo hoy','mandatos sin fecha de cese')+k(top?esc(top.split(' ').slice(-1)[0]):'—','Más nombra por año',top?rate[top].toFixed(1).replace('.',',')+' al año ('+porGob[top]+' en total)':'');
-  timeline(ok);tablaGob(L96);listado(L);
+  timeline(ok);tablaGob(L96);reparto(L);listado(L);
 }
 function k(b,s,sm){return '<div class="kpi"><b>'+b+'</b><span>'+s+'</span><small>'+sm+'</small></div>'}
 
@@ -212,7 +216,8 @@ function timeline(ok){
     D.cargos.filter(function(c){return c.bloque===bq.id}).forEach(function(c){
       var ms=D.nombramientos.filter(function(n){return n.cargo===c.id&&n.desde&&(n.hasta||HOY)>=X0}).sort(function(a,b){return a.desde<b.desde?-1:1});
       // Carriles: los cargos colegiados (TC) tienen mandatos que se solapan.
-      var lanes=[];ms.forEach(function(n){var e=n.hasta||HOY,l=0;while(lanes[l]&&lanes[l]>n.desde)l++;lanes[l]=e;n.lane=l});
+      // Un relevo con unos días de solape (cese y nombramiento casi simultáneos) reutiliza el carril.
+      var lanes=[];ms.forEach(function(n){var e=n.hasta||HOY,l=0;while(lanes[l]&&dias(n.desde,lanes[l])>15)l++;lanes[l]=e;n.lane=l});
       var nl=Math.max(1,lanes.length),hh=nl*17+6;
       h+='<div class="tlh" style="min-height:'+hh+'px">'+esc(c.nombre)+'</div><div class="tlr" style="height:'+hh+'px">'+bands+ms.map(function(n){
         var a=pos(n.desde<X0?X0:n.desde),b=pos(n.hasta),w=Math.max(.35,b-a);if(ok[n.i])vis++;
@@ -238,11 +243,18 @@ function tablaGob(L){
   $('gt').innerHTML=h+'</tbody>';
 }
 
+function reparto(L){
+  // Solo plazas que eligen las Cortes; las candidaturas de varios partidos van juntas como «Consenso».
+  var M=L.filter(function(n){return n.desde>='1990'&&(n.cargo==='vocal-cgpj'||(n.cargo==='magistrado-tc'&&(n.propuesto_por==='Congreso'||n.propuesto_por==='Senado')))}),g={},ps={};
+  M.forEach(function(n){var q=!n.propuesta_partido?'Sin dato':/ y |,/.test(n.propuesta_partido)?'Consenso':n.propuesta_partido,k=(n.cargo==='vocal-cgpj'?'CGPJ':'TC')+' · '+n.desde.slice(0,4);g[k]=g[k]||{};g[k][q]=(g[k][q]||0)+1;ps[q]=(ps[q]||0)+1});
+  var P=Object.keys(ps).sort(function(a,b){return (a==='Sin dato')-(b==='Sin dato')||(a==='Consenso')-(b==='Consenso')||ps[b]-ps[a]}),K=Object.keys(g).sort(function(a,b){return a.slice(-4)===b.slice(-4)?(a<b?-1:1):(a.slice(-4)<b.slice(-4)?-1:1)});
+  $('rp').innerHTML=K.length?'<thead><tr><th>Renovación</th>'+P.map(function(p){return '<th>'+esc(p)+'</th>'}).join('')+'</tr></thead><tbody>'+K.map(function(k){return '<tr><td>'+esc(k)+'</td>'+P.map(function(p){return '<td class="n">'+(g[k][p]||'')+'</td>'}).join('')+'</tr>'}).join('')+'</tbody>':'<tbody><tr><td class="empty">Sin datos de partido con este filtro.</td></tr></tbody>';
+}
 function listado(L){
   var S=L.slice().sort(function(a,b){return (b.desde||'')<(a.desde||'')?-1:1});
   $('lsc').textContent=S.length+' registros';
   $('lt').innerHTML='<thead><tr><th>Persona</th><th>Cargo</th><th>Desde</th><th>Hasta</th><th>Nombrado bajo</th><th>Procedencia</th></tr></thead><tbody>'+
-    (S.map(function(n){return '<tr data-i="'+n.i+'" tabindex="0"><td><b>'+esc(n.persona)+'</b><br><small style="color:var(--mut)">'+esc(n.procedencia_nota||'')+'</small></td><td>'+esc((CARGO[n.cargo]||{}).nombre||n.cargo)+(n.propuesto_por?' <span class="tag">a propuesta del '+esc(n.propuesto_por)+'</span>':'')+'</td><td class="f">'+fFmt(n.desde,n.fecha_precision)+'</td><td class="f">'+(n.hasta?fFmt(n.hasta,n.fecha_precision):'en el cargo')+'</td><td>'+esc(n.gob||'—')+(n.gobDudoso?' <span class="tag" title="La fecha no es exacta y cae cerca de un cambio de Gobierno">dudoso</span>':'')+'</td><td><span class="pc" style="background:'+COL[n.proc]+'">'+PROC[n.proc]+'</span></td></tr>'}).join('')||'<tr><td colspan="6" class="empty">Sin nombramientos con este filtro.</td></tr>')+'</tbody>';
+    (S.map(function(n){return '<tr data-i="'+n.i+'" tabindex="0"><td><b>'+esc(n.persona)+'</b><br><small style="color:var(--mut)">'+esc(n.procedencia_nota||'')+'</small></td><td>'+esc((CARGO[n.cargo]||{}).nombre||n.cargo)+(n.propuesto_por?' <span class="tag">'+esc(n.propuesto_por)+'</span>':'')+(n.propuesta_partido?' <span class="tag">cupo '+esc(n.propuesta_partido)+'</span>':'')+'</td><td class="f">'+fFmt(n.desde,n.fecha_precision)+'</td><td class="f">'+(n.hasta?fFmt(n.hasta,n.fecha_precision):'en el cargo')+'</td><td>'+esc(n.gob||'—')+(n.gobDudoso?' <span class="tag" title="La fecha no es exacta y cae cerca de un cambio de Gobierno">dudoso</span>':'')+'</td><td><span class="pc" style="background:'+COL[n.proc]+'">'+PROC[n.proc]+'</span></td></tr>'}).join('')||'<tr><td colspan="6" class="empty">Sin nombramientos con este filtro.</td></tr>')+'</tbody>';
 }
 
 function ficha(i){
@@ -252,7 +264,7 @@ function ficha(i){
   $('dBody').innerHTML='<dl><dt>Mandato</dt><dd>'+fFmt(n.desde,n.fecha_precision)+' – '+(n.hasta?fFmt(n.hasta,n.fecha_precision):'en el cargo')+(dur!=null?' · '+dur.toFixed(1).replace('.',',')+' años':'')+'</dd>'+
     '<dt>Nombrado bajo</dt><dd>'+(g?'<span class="dot" style="background:'+G.colorPartido[g.partido]+'"></span>'+esc(g.presidente)+' ('+g.partido+')':'—')+(n.gobDudoso?' · fecha aproximada, cerca de un cambio de Gobierno':'')+'</dd>'+
     '<dt>Quién nombra</dt><dd>'+esc(n.nombrado_por||c.nombra||'—')+'</dd>'+(n.interino?'<dt>Tipo</dt><dd>Interinidad, sin nombramiento propio</dd>':'')+
-    (n.propuesto_por?'<dt>Propuesto por</dt><dd>'+esc(n.propuesto_por)+'</dd>':'')+
+    (n.propuesto_por?'<dt>Elegido por</dt><dd>'+esc(n.propuesto_por)+(n.turno?' · turno '+esc(n.turno):'')+'</dd>':'')+(n.propuesta_partido?'<dt>Cupo de</dt><dd>'+esc(n.propuesta_partido)+'</dd>':'')+
     '<dt>Procedencia</dt><dd><span class="pc" style="background:'+COL[n.proc]+'">'+PROC[n.proc]+'</span></dd>'+
     '<dt>Antecedente</dt><dd>'+esc(n.procedencia_nota||'—')+'</dd></dl>'+
     (n.nota?'<p>'+esc(n.nota)+'</p>':'')+

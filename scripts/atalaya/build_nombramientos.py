@@ -3,7 +3,8 @@
 
 Entrada: atalaya/data/nombramientos/*.json, un array por bloque con objetos
   {cargo, persona, desde, hasta, fecha_precision, nombrado_por?, propuesto_por?, procedencia,
-   procedencia_nota, boe, fuente, nota, mismo_nombramiento?}
+   procedencia_nota, boe, fuente, nota, mismo_nombramiento?, turno?, propuesta_partido?}
+  turno (CGPJ): judicial o juristas. propuesta_partido: partido que propuso o pactó la candidatura, según la fuente.
   mismo_nombramiento: id del cargo donde ya se cuenta ese mismo decreto (p. ej. la dirección única
   de Policía y Guardia Civil de 2006-2011); se dibuja en la línea temporal pero no se cuenta dos veces.
   interino: true si ejerció en funciones o por suplencia, sin nombramiento propio; tampoco cuenta como nombramiento.
@@ -25,6 +26,7 @@ BLOQUES = [
     {"id": "seguridad", "nombre": "Seguridad e interior", "corto": "Seguridad"},
     {"id": "justicia", "nombre": "Justicia y órganos de control", "corto": "Justicia"},
     {"id": "tc", "nombre": "Tribunal Constitucional", "corto": "TC"},
+    {"id": "cgpj", "nombre": "Consejo General del Poder Judicial", "corto": "CGPJ"},
     {"id": "economia", "nombre": "Economía y regulación", "corto": "Economía"},
     {"id": "empresas", "nombre": "Empresas y medios públicos", "corto": "Empresas"},
 ]
@@ -39,6 +41,7 @@ CARGOS = [
     {"id": "tribunal-cuentas", "bloque": "justicia", "nombre": "Presidente del Tribunal de Cuentas", "nombra": "Pleno del Tribunal de Cuentas (consejeros elegidos por las Cortes)"},
     {"id": "consejo-estado", "bloque": "justicia", "nombre": "Presidente del Consejo de Estado", "nombra": "Consejo de Ministros"},
     {"id": "magistrado-tc", "bloque": "tc", "nombre": "Magistrados del TC", "nombra": "Rey, a propuesta del Congreso (4), Senado (4), Gobierno (2) y CGPJ (2)"},
+    {"id": "vocal-cgpj", "bloque": "cgpj", "nombre": "Vocales del CGPJ", "nombra": "Rey, tras la elección de 10 vocales por el Congreso y 10 por el Senado (12 del turno judicial y 8 juristas)"},
     {"id": "banco-espana", "bloque": "economia", "nombre": "Gobernador del Banco de España", "nombra": "Rey, a propuesta del presidente del Gobierno"},
     {"id": "cnmc", "bloque": "economia", "nombre": "Presidente de la CNMC", "nombra": "Consejo de Ministros, con comparecencia en el Congreso"},
     {"id": "airef", "bloque": "economia", "nombre": "Presidente de la AIReF", "nombra": "Consejo de Ministros, con comparecencia en el Congreso"},
@@ -54,7 +57,7 @@ CRITERIOS = [
     "<b>Qué cuenta como cargo político:</b> cargos electos (diputado, senador, concejal...), cargos orgánicos de partido y puestos de confianza del Gobierno central o autonómico: ministro o consejero, secretario de Estado, subsecretario, director general, delegado del Gobierno, asesor de gabinete o fiscal general del Estado. No cuentan la militancia sin cargo, haber sido propuesto por un partido para un órgano colegiado (CGPJ, consejo de RTVE...), los puestos internos del propio organismo ni la renovación en el mismo cargo. Cuando no hay datos fiables de la trayectoria, la persona queda sin clasificar.",
     "<b>Hay grados.</b> El Gobierno nombra directamente a la mayoría de estos cargos; otros (presidentes del Supremo o del Constitucional, Defensor del Pueblo, RTVE) los eligen órganos colegiados o las Cortes, donde el peso de los partidos es indirecto. La ficha de cada mandato dice quién nombra.",
 ]
-CAMPOS = ["cargo", "persona", "desde", "hasta", "fecha_precision", "nombrado_por", "propuesto_por", "procedencia", "procedencia_nota", "boe", "fuente", "nota", "mismo_nombramiento", "interino"]
+CAMPOS = ["cargo", "persona", "desde", "hasta", "fecha_precision", "nombrado_por", "propuesto_por", "turno", "propuesta_partido", "procedencia", "procedencia_nota", "boe", "fuente", "nota", "mismo_nombramiento", "interino"]
 PROC = {"carrera", "politica", "mixta", "externa"}
 FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
