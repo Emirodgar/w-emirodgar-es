@@ -21,6 +21,7 @@
     ['Congreso', '/atalaya/congreso/', I('<path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M3 10l9-6 9 6z"/>')],
     ['Senado', '/atalaya/senado/', I('<path d="M4 20h16M6 20v-8a6 6 0 0 1 12 0v8M12 6V3M9 20v-6M15 20v-6"/>')],
     ['Parlamento Europeo', '/atalaya/europarlamento/', I('<circle cx="12" cy="12" r="8.5"/><path d="M12 5l.9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1L9 7.2l2.1-.3zM12 15v3"/>')],
+    ['Nombramientos', '/atalaya/nombramientos/', I('<circle cx="12" cy="7" r="3"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M4 4l2 2M20 4l-2 2M12 1v2"/>')],
     ["Ley d'Hondt", '/atalaya/ley-dhont/', I('<path d="M4 20V9M10 20V4M16 20v-6M22 20H2"/><path d="M13 8l3-3 3 3"/>')],
     ['Voto CERA', '/atalaya/cera/', I('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>')]
   ];
@@ -38,7 +39,7 @@
   var GROUPS = [
     [null, ['Panel']],
     ['Elecciones', ['Escenarios', 'Encuestas', 'CIS', 'Tendencias', 'Embudo', "Ley d'Hondt", 'Voto CERA']],
-    ['Instituciones', ['Congreso', 'Senado', 'Parlamento Europeo']],
+    ['Instituciones', ['Congreso', 'Senado', 'Parlamento Europeo', 'Nombramientos']],
     ['Partidos y personas', ['Partidos', 'Políticos', 'Programas', 'Debates', 'Red']],
     ['Opinión y medios', ['Medios', 'Mensajería', 'Preocupaciones', 'Verificaciones']]
   ];

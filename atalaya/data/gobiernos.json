@@ -1,13 +1,13 @@
 {
- "aviso": "Presidentes del Gobierno de España desde 1976, por año de toma de posesión y cese (hechos públicos, La Moncloa/Wikipedia). Pensado para superponer periodos de gobierno sobre series históricas; no implica que un indicador dependa solo de quién gobernaba.",
+ "aviso": "Presidentes del Gobierno de España desde 1976, por año de toma de posesión y cese, y con la fecha exacta de toma de posesión del presidente en inicio/fin (hechos públicos, La Moncloa/Wikipedia). Pensado para superponer periodos de gobierno sobre series históricas; no implica que un indicador dependa solo de quién gobernaba.",
  "periodos": [
-  {"presidente": "Adolfo Suárez", "partido": "UCD", "desde": 1976, "hasta": 1981},
-  {"presidente": "Leopoldo Calvo-Sotelo", "partido": "UCD", "desde": 1981, "hasta": 1982},
-  {"presidente": "Felipe González", "partido": "PSOE", "desde": 1982, "hasta": 1996},
-  {"presidente": "José María Aznar", "partido": "PP", "desde": 1996, "hasta": 2004},
-  {"presidente": "José Luis Rodríguez Zapatero", "partido": "PSOE", "desde": 2004, "hasta": 2011},
-  {"presidente": "Mariano Rajoy", "partido": "PP", "desde": 2011, "hasta": 2018},
-  {"presidente": "Pedro Sánchez", "partido": "PSOE", "desde": 2018, "hasta": null}
+  {"presidente": "Adolfo Suárez", "partido": "UCD", "desde": 1976, "hasta": 1981, "inicio": "1976-07-05", "fin": "1981-02-26"},
+  {"presidente": "Leopoldo Calvo-Sotelo", "partido": "UCD", "desde": 1981, "hasta": 1982, "inicio": "1981-02-26", "fin": "1982-12-02"},
+  {"presidente": "Felipe González", "partido": "PSOE", "desde": 1982, "hasta": 1996, "inicio": "1982-12-02", "fin": "1996-05-05"},
+  {"presidente": "José María Aznar", "partido": "PP", "desde": 1996, "hasta": 2004, "inicio": "1996-05-05", "fin": "2004-04-17"},
+  {"presidente": "José Luis Rodríguez Zapatero", "partido": "PSOE", "desde": 2004, "hasta": 2011, "inicio": "2004-04-17", "fin": "2011-12-21"},
+  {"presidente": "Mariano Rajoy", "partido": "PP", "desde": 2011, "hasta": 2018, "inicio": "2011-12-21", "fin": "2018-06-02"},
+  {"presidente": "Pedro Sánchez", "partido": "PSOE", "desde": 2018, "hasta": null, "inicio": "2018-06-02", "fin": null}
  ],
  "colorPartido": {"UCD": "#f59e0b", "PSOE": "#e11d48", "PP": "#2563eb"}
 }

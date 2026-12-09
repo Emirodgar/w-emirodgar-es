@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nombramientos | Atalaya</title>
+<meta name="description" content="Quién nombra los cargos clave del Estado (policía, Guardia Civil, CNI, Fiscalía, tribunales, reguladores y empresas públicas), bajo qué Gobierno y con qué procedencia.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/atalaya/nombramientos/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/atalaya/assets/shell.css">
+<link rel="stylesheet" href="/atalaya/assets/fonts.css">
+<style>
+:root{--bg:#07090d;--panel:#0e1219;--panel2:#131a24;--line:#1f2937;--txt:#e5e9f0;--mut:#8b97a8;--acc:#22d3ee;--mono:'JetBrains Mono',ui-monospace,monospace;
+--carrera:#34d399;--externa:#a78bfa;--mixta:#fbbf24;--politica:#f87171;--nd:#64748b}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.45}
+button,select,input{font:inherit;color:inherit}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px 16px;min-height:56px;border-bottom:1px solid var(--line);background:#05070a;position:sticky;top:0;z-index:1000}
+.pt{font-size:18px;font-weight:700}.pt small{font-size:13px;font-weight:400;color:var(--mut);margin-left:8px}
+.tagline{font-family:var(--mono);font-size:12px;color:var(--mut);letter-spacing:.04em}
+.tabs{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);color:#04222a;border-color:var(--acc);font-weight:600}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:end;padding:12px 16px 0}
+.bar label{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
+.bar select,.bar input{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:7px 10px;min-width:150px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:12px 16px 0}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.kpi b{display:block;font-family:var(--mono);font-size:24px;font-weight:600}
+.kpi span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.kpi small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.wrap{padding:12px 16px 24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:12px}
+.card>h2{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:10px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.card>h2 em{font-style:normal;text-transform:none;letter-spacing:0;font-family:Inter,system-ui,sans-serif;font-weight:400}
+.body{padding:12px 14px}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-bottom:10px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.note{color:var(--mut);font-size:12px;margin-top:10px}
+.empty{padding:18px 14px;color:var(--mut)}
+/* Línea temporal */
+.tl{overflow-x:auto}
+.tlin{min-width:900px;position:relative}
+.tlg{display:grid;grid-template-columns:210px 1fr;align-items:stretch}
+.tlh{font-size:12px;color:var(--mut);padding:4px 8px 4px 0;text-align:right;border-bottom:1px solid #151c27;display:flex;align-items:center;justify-content:flex-end;line-height:1.2}
+.tlh.bk{justify-content:flex-start;text-align:left;color:var(--acc);font-family:var(--mono);text-transform:uppercase;letter-spacing:.1em;font-size:11px;padding-top:12px}
+.tlr{position:relative;border-bottom:1px solid #151c27}
+.tlr.bk{border-bottom:0}
+.band{position:absolute;top:0;bottom:0;opacity:.08;pointer-events:none}
+.mb{position:absolute;height:14px;border-radius:3px;cursor:pointer;border:1px solid rgba(0,0,0,.45);font-size:10px;line-height:12px;color:#05070a;overflow:hidden;white-space:nowrap;padding:0 3px;font-weight:600}
+.mb:hover,.mb:focus-visible{filter:brightness(1.25);z-index:2}
+.mb.dim{opacity:.18}
+.mb.int{background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.35) 0 3px,transparent 3px 6px)}
+.axis{position:relative;height:22px;border-bottom:1px solid var(--line)}
+.axis span{position:absolute;top:3px;font-family:var(--mono);font-size:11px;color:var(--mut);transform:translateX(-50%)}
+.gov{position:relative;height:20px}
+.gov span{position:absolute;top:2px;height:16px;font-size:11px;line-height:16px;padding:0 4px;overflow:hidden;white-space:nowrap;border-radius:3px;color:#fff}
+/* Por Gobierno */
+.gt{width:100%;border-collapse:collapse;font-size:13px}
+.gt th,.gt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.gt th{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.gt td.n{font-family:var(--mono);text-align:right}
+.stk{display:flex;height:12px;border-radius:3px;overflow:hidden;min-width:160px;background:var(--panel2)}
+.stk i{display:block;height:100%}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+/* Listado */
+.lt{width:100%;border-collapse:collapse;font-size:13px}
+.lt th,.lt td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.lt th{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600;position:sticky;top:56px;background:var(--panel)}
+.lt tr{cursor:pointer}.lt tbody tr:hover{background:var(--panel2)}
+.lt td.f{font-family:var(--mono);white-space:nowrap;font-size:12px}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.pc{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;color:#05070a;font-weight:600;white-space:nowrap}
+.scroll{overflow-x:auto}
+/* Ficha */
+.dr{position:fixed;top:68px;bottom:16px;right:16px;width:min(380px,calc(100vw - 32px));z-index:1800;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:-8px 8px 30px rgba(0,0,0,.55);display:flex;flex-direction:column;overflow:hidden}
+.dr[hidden]{display:none}
+.dh{display:flex;gap:10px;align-items:flex-start;padding:14px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:16px}.dh .sub{color:var(--mut);font-size:12px;margin-top:2px}
+.dx{margin-left:auto;background:none;border:0;font-size:22px;line-height:1;cursor:pointer;color:var(--mut)}
+.db{padding:12px 14px;overflow-y:auto;flex:1}
+.db dl{display:grid;grid-template-columns:110px 1fr;gap:6px 10px;font-size:13px}
+.db dt{color:var(--mut)}
+.db p{font-size:13px;margin-top:10px}
+.db a{color:var(--acc)}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.dr{top:0;bottom:0;right:0;width:min(400px,100vw);border-radius:0;z-index:2000}}
+</style>
+</head>
+<body>
+<script src="/atalaya/assets/shell.js?v=8"></script>
+<header class="top">
+  <h1 class="pt">Nombramientos <small>quién elige los cargos clave del Estado y bajo qué Gobierno</small></h1>
+  <span class="tagline">Inteligencia electoral</span>
+  <div class="tabs" role="tablist"><button role="tab" data-t="tl" aria-selected="true">Línea temporal</button><button role="tab" data-t="gb" aria-selected="false">Por Gobierno</button><button role="tab" data-t="ls" aria-selected="false">Listado</button></div>
+</header>
+
+<div class="bar" role="group" aria-label="Filtros">
+  <div><label for="fb">Bloque</label><select id="fb"></select></div>
+  <div><label for="fg">Nombrado bajo</label><select id="fg"></select></div>
+  <div><label for="fp">Procedencia</label><select id="fp"></select></div>
+  <div><label for="fq">Persona</label><input id="fq" type="search" placeholder="Buscar…"></div>
+</div>
+
+<section class="kpis" id="kpis" aria-label="Resumen"></section>
+
+<main class="wrap">
+  <div id="tTl">
+    <section class="card">
+      <h2><span>Quién ocupó cada cargo <em id="tlc"></em></span></h2>
+      <div class="body">
+        <div class="lg" id="lg"></div>
+        <div class="tl"><div class="tlin" id="tl"></div></div>
+        <p class="note">Cada barra es un mandato, coloreada por la procedencia de la persona; las rayadas son interinidades (en funciones o por suplencia), que no cuentan como nombramiento. El fondo marca el Gobierno de cada momento. Pincha en una barra para abrir la ficha.</p>
+      </div>
+    </section>
+  </div>
+  <div id="tGb" hidden>
+    <section class="card">
+      <h2><span>Nombramientos por Gobierno <em>nombramientos desde 1996, atribuidos al Gobierno en ejercicio en la fecha de cada uno</em></span></h2>
+      <div class="body scroll"><table class="gt" id="gt"></table></div>
+    </section>
+  </div>
+  <div id="tLs" hidden>
+    <section class="card">
+      <h2><span>Todos los nombramientos</span><span id="lsc"></span></h2>
+      <div class="scroll"><table class="lt" id="lt"></table></div>
+    </section>
+  </div>
+  <section class="card">
+    <h2><span>Cómo leerlo</span></h2>
+    <div class="body" id="como"></div>
+  </section>
+</main>
+
+<aside class="dr" id="dr" hidden aria-labelledby="dName">
+  <div class="dh"><div style="min-width:0"><h2 id="dName" tabindex="-1"></h2><p class="sub" id="dSub"></p></div><button class="dx" id="dx" aria-label="Cerrar ficha">×</button></div>
+  <div class="db" id="dBody"></div>
+</aside>
+
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var PROC={carrera:'De carrera',externa:'Externa',mixta:'Mixta',politica:'Política',nd:'Sin clasificar'};
+var COL={carrera:'var(--carrera)',externa:'var(--externa)',mixta:'var(--mixta)',politica:'var(--politica)',nd:'var(--nd)'};
+var D,G,CARGO={},HOY=new Date().toISOString().slice(0,10),X0='1996-01-01';
+var url=function(u){return /^https?:\/\//.test(u||'')?u:''};
+
+Promise.all([fetch('../data/nombramientos.json',{cache:'no-cache'}).then(function(r){return r.json()}),fetch('../data/gobiernos.json',{cache:'no-cache'}).then(function(r){return r.json()})]).then(function(a){
+  D=a[0];G=a[1];
+  D.cargos.forEach(function(c){CARGO[c.id]=c});
+  G.periodos.forEach(function(p){p.fin=p.fin||'9999-12-31'});
+  D.nombramientos.forEach(function(n){
+    n.proc=PROC[n.procedencia]?n.procedencia:'nd';
+    var g=gobDe(n.desde);n.gob=g?g.presidente:null;
+    // Si la fecha no es exacta y el periodo posible cruza un cambio de Gobierno, se avisa.
+    if(n.fecha_precision&&n.fecha_precision!=='dia'&&n.desde){var fin=n.fecha_precision==='año'?n.desde.slice(0,4)+'-12-31':n.desde.slice(0,7)+'-28',g2=gobDe(fin);if(g2&&g&&g2.presidente!==g.presidente)n.gobDudoso=true}
+  });
+  var gs=G.periodos.filter(function(p){return p.fin>=X0});
+  $('fb').innerHTML='<option value="">Todos</option>'+D.bloques.map(function(b){return '<option value="'+b.id+'">'+esc(b.nombre)+'</option>'}).join('');
+  $('fg').innerHTML='<option value="">Todos</option>'+gs.map(function(p){return '<option>'+esc(p.presidente)+'</option>'}).join('');
+  $('fp').innerHTML='<option value="">Todas</option>'+Object.keys(PROC).filter(function(k){return k!=='nd'}).map(function(k){return '<option value="'+k+'">'+PROC[k]+'</option>'}).join('');
+  $('lg').innerHTML=Object.keys(PROC).filter(function(k){return k!=='nd'}).map(function(k){return '<span><i style="background:'+COL[k]+'"></i>'+PROC[k]+'</span>'}).join('')+gs.map(function(p){return p.partido}).filter(function(x,i,a){return a.indexOf(x)===i}).map(function(pt){return '<span><i style="background:'+G.colorPartido[pt]+';opacity:.5"></i>Gobierno '+pt+'</span>'}).join('');
+  $('como').innerHTML=D.criterios.map(function(t){return '<p class="note" style="margin:0 0 8px">'+t+'</p>'}).join('')+'<p class="note" style="margin:0">'+esc(D.aviso)+' Actualizado: '+esc(D.actualizado)+'.</p>';
+  ['fb','fg','fp'].forEach(function(id){$(id).addEventListener('change',render)});$('fq').addEventListener('input',render);
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',String(x===b))});
+    $('tTl').hidden=b.dataset.t!=='tl';$('tGb').hidden=b.dataset.t!=='gb';$('tLs').hidden=b.dataset.t!=='ls';
+  })});
+  $('dx').addEventListener('click',function(){$('dr').hidden=true});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')$('dr').hidden=true});
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-i]');if(t)ficha(+t.dataset.i)});
+  document.addEventListener('keydown',function(e){var t=e.target.closest&&e.target.closest('[data-i]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();ficha(+t.dataset.i)}});
+  render();
+}).catch(function(){$('tl').innerHTML='<p class="empty">No se pudieron leer los datos.</p>'});
+
+function gobDe(f){if(!f)return null;for(var i=0;i<G.periodos.length;i++){var p=G.periodos[i];if(f>=p.inicio&&f<p.fin)return p}return null}
+function filtra(todos){
+  var b=$('fb').value,g=$('fg').value,p=$('fp').value,q=$('fq').value.trim().toLowerCase();
+  return D.nombramientos.map(function(n,i){n.i=i;return n}).filter(function(n){var c=CARGO[n.cargo]||{};
+    return (todos||!(n.mismo_nombramiento||n.interino))&&(!b||c.bloque===b)&&(!g||n.gob===g)&&(!p||n.proc===p)&&(!q||n.persona.toLowerCase().indexOf(q)>=0)});
+}
+function fFmt(f,pr){if(!f)return '—';if(pr==='año')return f.slice(0,4);var m=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];if(pr==='mes')return m[+f.slice(5,7)-1]+' '+f.slice(0,4);return +f.slice(8,10)+' '+m[+f.slice(5,7)-1]+' '+f.slice(0,4)}
+function dias(a,b){return (new Date(b)-new Date(a))/864e5}
+function render(){
+  var L=filtra(),ok={};filtra(true).forEach(function(n){ok[n.i]=1});
+  var act=L.filter(function(n){return !n.hasta}).length,pol=L.filter(function(n){return n.proc==='politica'||n.proc==='mixta'}).length;
+  var L96=L.filter(function(n){return n.desde>=X0}),porGob={};L96.forEach(function(n){if(n.gob)porGob[n.gob]=(porGob[n.gob]||0)+1});
+  // Por año de Gobierno (desde 1996): un Gobierno largo no gana solo por durar más.
+  var rate={};G.periodos.forEach(function(p){if(porGob[p.presidente])rate[p.presidente]=porGob[p.presidente]/Math.max(dias(p.inicio<X0?X0:p.inicio,p.fin>HOY?HOY:p.fin)/365.25,.5)});
+  var top=Object.keys(rate).sort(function(a,b){return rate[b]-rate[a]})[0];
+  $('kpis').innerHTML=k(L.length,'Nombramientos',new Set(L.map(function(n){return n.cargo})).size+' cargos')+
+    k(L.length?Math.round(pol*100/L.length)+'%':'—','Con pasado político','procedencia política o mixta')+
+    k(act,'En el cargo hoy','mandatos sin fecha de cese')+k(top?esc(top.split(' ').slice(-1)[0]):'—','Más nombra por año',top?rate[top].toFixed(1).replace('.',',')+' al año ('+porGob[top]+' en total)':'');
+  timeline(ok);tablaGob(L96);listado(L);
+}
+function k(b,s,sm){return '<div class="kpi"><b>'+b+'</b><span>'+s+'</span><small>'+sm+'</small></div>'}
+
+function timeline(ok){
+  var t0=new Date(X0).getTime(),t1=Date.now(),pos=function(f){var t=new Date(f||HOY).getTime();return Math.max(0,Math.min(100,(t-t0)*100/(t1-t0)))};
+  var bands=G.periodos.filter(function(p){return p.fin>=X0}).map(function(p){var a=pos(p.inicio<X0?X0:p.inicio),b=pos(p.fin>HOY?HOY:p.fin);return '<span class="band" style="left:'+a+'%;width:'+(b-a)+'%;background:'+G.colorPartido[p.partido]+'"></span>'}).join('');
+  var y0=+X0.slice(0,4),y1=+HOY.slice(0,4),ax='';for(var y=y0;y<=y1;y+=2)ax+='<span style="left:'+pos(y+'-01-01')+'%">'+y+'</span>';
+  var gov=G.periodos.filter(function(p){return p.fin>=X0}).map(function(p){var a=pos(p.inicio<X0?X0:p.inicio),b=pos(p.fin>HOY?HOY:p.fin);return '<span style="left:'+a+'%;width:'+(b-a)+'%;background:'+G.colorPartido[p.partido]+'" title="'+esc(p.presidente)+'">'+esc(p.presidente.split(' ').slice(-1)[0])+'</span>'}).join('');
+  var h='<div class="tlg"><div class="tlh"></div><div class="axis">'+ax+'</div><div class="tlh">Gobierno</div><div class="gov">'+gov+'</div>',fb=$('fb').value,vis=0;
+  D.bloques.forEach(function(bq){
+    if(fb&&bq.id!==fb)return;
+    h+='<div class="tlh bk">'+esc(bq.nombre)+'</div><div class="tlr bk"></div>';
+    D.cargos.filter(function(c){return c.bloque===bq.id}).forEach(function(c){
+      var ms=D.nombramientos.filter(function(n){return n.cargo===c.id&&n.desde&&(n.hasta||HOY)>=X0}).sort(function(a,b){return a.desde<b.desde?-1:1});
+      // Carriles: los cargos colegiados (TC) tienen mandatos que se solapan.
+      var lanes=[];ms.forEach(function(n){var e=n.hasta||HOY,l=0;while(lanes[l]&&lanes[l]>n.desde)l++;lanes[l]=e;n.lane=l});
+      var nl=Math.max(1,lanes.length),hh=nl*17+6;
+      h+='<div class="tlh" style="min-height:'+hh+'px">'+esc(c.nombre)+'</div><div class="tlr" style="height:'+hh+'px">'+bands+ms.map(function(n){
+        var a=pos(n.desde<X0?X0:n.desde),b=pos(n.hasta),w=Math.max(.35,b-a);if(ok[n.i])vis++;
+        return '<span class="mb'+(ok[n.i]?'':' dim')+(n.interino?' int':'')+'" role="button" tabindex="0" data-i="'+n.i+'" style="left:'+a+'%;width:'+w+'%;top:'+(n.lane*17+4)+'px;background:'+COL[n.proc]+'" title="'+esc(n.persona+' · '+fFmt(n.desde,n.fecha_precision)+' – '+(n.hasta?fFmt(n.hasta,n.fecha_precision):'hoy')+' · '+PROC[n.proc]+(n.interino?' · en funciones':''))+'">'+(w>6?esc(apellido(n.persona)):'')+'</span>'}).join('')+'</div>';
+    });
+  });
+  $('tl').innerHTML=h+'</div>';$('tlc').textContent='desde 1996 · '+vis+' mandatos con este filtro';
+}
+function apellido(p){var s=p.split(' ');return s.length>2?s.slice(1).join(' '):s.slice(-1)[0]}
+
+function tablaGob(L){
+  var gs=G.periodos.filter(function(p){return p.fin>=X0}),ks=['politica','mixta','externa','carrera','nd'];
+  var h='<thead><tr><th>Gobierno</th><th>Nombramientos</th><th>Procedencia</th><th>Política o mixta</th>'+D.bloques.map(function(b){return '<th>'+esc(b.corto||b.nombre)+'</th>'}).join('')+'</tr></thead><tbody>';
+  gs.forEach(function(p){
+    var M=L.filter(function(n){return n.gob===p.presidente}),c={};M.forEach(function(n){c[n.proc]=(c[n.proc]||0)+1});
+    var años=dias(p.inicio<X0?X0:p.inicio,p.fin>HOY?HOY:p.fin)/365.25;
+    h+='<tr><td><span class="dot" style="background:'+G.colorPartido[p.partido]+'"></span>'+esc(p.presidente)+' <span class="tag">'+p.partido+'</span><br><small style="color:var(--mut)">'+fFmt(p.inicio)+' – '+(p.fin>HOY?'hoy':fFmt(p.fin))+(p.inicio<X0?' (desde 1996)':'')+'</small></td>'+
+      '<td class="n">'+M.length+'<br><small style="color:var(--mut)">'+(M.length/Math.max(años,.1)).toFixed(1)+'/año</small></td>'+
+      '<td><div class="stk">'+ks.map(function(q){return c[q]?'<i style="width:'+(c[q]*100/M.length)+'%;background:'+COL[q]+'" title="'+PROC[q]+': '+c[q]+'"></i>':''}).join('')+'</div></td>'+
+      '<td class="n">'+(M.length?Math.round(((c.politica||0)+(c.mixta||0))*100/M.length)+'%':'—')+'</td>'+
+      D.bloques.map(function(b){return '<td class="n">'+M.filter(function(n){return (CARGO[n.cargo]||{}).bloque===b.id}).length+'</td>'}).join('')+'</tr>';
+  });
+  $('gt').innerHTML=h+'</tbody>';
+}
+
+function listado(L){
+  var S=L.slice().sort(function(a,b){return (b.desde||'')<(a.desde||'')?-1:1});
+  $('lsc').textContent=S.length+' registros';
+  $('lt').innerHTML='<thead><tr><th>Persona</th><th>Cargo</th><th>Desde</th><th>Hasta</th><th>Nombrado bajo</th><th>Procedencia</th></tr></thead><tbody>'+
+    (S.map(function(n){return '<tr data-i="'+n.i+'" tabindex="0"><td><b>'+esc(n.persona)+'</b><br><small style="color:var(--mut)">'+esc(n.procedencia_nota||'')+'</small></td><td>'+esc((CARGO[n.cargo]||{}).nombre||n.cargo)+(n.propuesto_por?' <span class="tag">a propuesta del '+esc(n.propuesto_por)+'</span>':'')+'</td><td class="f">'+fFmt(n.desde,n.fecha_precision)+'</td><td class="f">'+(n.hasta?fFmt(n.hasta,n.fecha_precision):'en el cargo')+'</td><td>'+esc(n.gob||'—')+(n.gobDudoso?' <span class="tag" title="La fecha no es exacta y cae cerca de un cambio de Gobierno">dudoso</span>':'')+'</td><td><span class="pc" style="background:'+COL[n.proc]+'">'+PROC[n.proc]+'</span></td></tr>'}).join('')||'<tr><td colspan="6" class="empty">Sin nombramientos con este filtro.</td></tr>')+'</tbody>';
+}
+
+function ficha(i){
+  var n=D.nombramientos[i],c=CARGO[n.cargo]||{},g=n.gob&&G.periodos.filter(function(p){return p.presidente===n.gob})[0];
+  $('dName').textContent=n.persona;$('dSub').textContent=c.nombre||n.cargo;
+  var dur=n.desde?dias(n.desde,n.hasta||HOY)/365.25:null,b=url(n.boe),f=url(n.fuente);
+  $('dBody').innerHTML='<dl><dt>Mandato</dt><dd>'+fFmt(n.desde,n.fecha_precision)+' – '+(n.hasta?fFmt(n.hasta,n.fecha_precision):'en el cargo')+(dur!=null?' · '+dur.toFixed(1).replace('.',',')+' años':'')+'</dd>'+
+    '<dt>Nombrado bajo</dt><dd>'+(g?'<span class="dot" style="background:'+G.colorPartido[g.partido]+'"></span>'+esc(g.presidente)+' ('+g.partido+')':'—')+(n.gobDudoso?' · fecha aproximada, cerca de un cambio de Gobierno':'')+'</dd>'+
+    '<dt>Quién nombra</dt><dd>'+esc(n.nombrado_por||c.nombra||'—')+'</dd>'+(n.interino?'<dt>Tipo</dt><dd>Interinidad, sin nombramiento propio</dd>':'')+
+    (n.propuesto_por?'<dt>Propuesto por</dt><dd>'+esc(n.propuesto_por)+'</dd>':'')+
+    '<dt>Procedencia</dt><dd><span class="pc" style="background:'+COL[n.proc]+'">'+PROC[n.proc]+'</span></dd>'+
+    '<dt>Antecedente</dt><dd>'+esc(n.procedencia_nota||'—')+'</dd></dl>'+
+    (n.nota?'<p>'+esc(n.nota)+'</p>':'')+
+    '<p>'+(b?'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">Nombramiento en el BOE</a>':'')+(b&&f?' · ':'')+(f?'<a href="'+esc(f)+'" target="_blank" rel="noopener noreferrer">Fuente</a>':'')+'</p>';
+  $('dr').hidden=false;$('dName').focus();
+}
+})();
+</script>
+</body>
+</html>
