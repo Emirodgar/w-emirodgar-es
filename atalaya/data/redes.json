@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T21:29:52+00:00",
+ "actualizado": "2026-12-10T00:14:36+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -89,7 +89,7 @@
    "primero": "2026-11-16",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 23,
+    "dias": 25,
     "mensajes": 17,
     "por_dia": 0.7,
     "vistas_total": 43003,
@@ -213,22 +213,22 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 70,
+   "mensajes_archivados": 73,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
-    "dias": 13,
-    "mensajes": 70,
-    "por_dia": 5.4,
-    "vistas_total": 201007,
-    "vistas_mediana": 502,
+    "dias": 15,
+    "mensajes": 73,
+    "por_dia": 4.9,
+    "vistas_total": 214327,
+    "vistas_mediana": 643,
     "vistas_por_seguidor": null,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 70
+     "vídeo": 73
     },
     "reenviados": 0,
     "serie": [
@@ -267,10 +267,41 @@
      {
       "f": "2026-12-06",
       "n": 4
+     },
+     {
+      "f": "2026-12-09",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T15:20:36+00:00",
+     "t": "El compromiso antifascista tiene que traducirse en hechos",
+     "u": "https://www.youtube.com/watch?v=cYIgRfyYJW8",
+     "v": 1971,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-09T15:19:12+00:00",
+     "t": "Nos comprometimos a levantar un dique frente al fascismo. Y lo vamos a levantar",
+     "u": "https://www.youtube.com/watch?v=zcaw6BiCwdo",
+     "v": 1869,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-09T08:54:39+00:00",
+     "t": "Entrevista | OSKAR MATUTE en Radio Popular - Herri Irratia",
+     "u": "https://www.youtube.com/watch?v=H2AF2mqByNc",
+     "v": 9480,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-06T14:02:33+00:00",
      "t": "Denon artean ultraeskuinari aurre egingo dion ezkutu demokratikoa eraikitzeko garaia da.",
@@ -288,33 +319,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-06T12:00:26+00:00",
-     "t": "Declaraciones de IKER CASANOVA en Durango",
-     "u": "https://www.youtube.com/watch?v=FaJtioLZ2sQ",
-     "v": 807,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-06T11:49:46+00:00",
-     "t": "IKER CASANOVAren adierazpenak Durangon",
-     "u": "https://www.youtube.com/watch?v=APrevMPasAY",
-     "v": 162,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T13:34:54+00:00",
-     "t": "PELLO OTXANDIANOren hitzartzea Eusko Legebiltzarrean aurrekontuen inguruan",
-     "u": "https://www.youtube.com/watch?v=g7e8kUUOvxU",
-     "v": 810,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -327,20 +331,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 22,
+   "mensajes_archivados": 23,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
-    "dias": 13,
-    "mensajes": 22,
-    "por_dia": 1.7,
+    "dias": 15,
+    "mensajes": 23,
+    "por_dia": 1.5,
     "vistas_total": 7918,
     "vistas_mediana": 150,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 22
+     "vídeo": 23
     },
     "reenviados": 0,
     "serie": [
@@ -375,10 +379,23 @@
      {
       "f": "2026-12-06",
       "n": 1
+     },
+     {
+      "f": "2026-12-09",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T09:32:10+00:00",
+     "t": "Aitor Estebani elkarrizketa Onda Vasca irratian",
+     "u": "https://www.youtube.com/watch?v=-Zj63gXHvGM",
+     "v": 0,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-06T11:36:20+00:00",
      "t": "Otro año más, la Constitución Española mantiene los principales retos y déficits.",
@@ -414,15 +431,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-30T12:42:51+00:00",
-     "t": "Joseba Díez Antxustegiri elkarrizketa Euskadi Irratian",
-     "u": "https://www.youtube.com/watch?v=nr9I2tFV9bQ",
-     "v": 0,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -435,20 +443,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 18,
+   "mensajes_archivados": 19,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-09",
    "ventana": {
-    "dias": 13,
-    "mensajes": 18,
-    "por_dia": 1.4,
-    "vistas_total": 26235,
-    "vistas_mediana": 1530,
+    "dias": 15,
+    "mensajes": 19,
+    "por_dia": 1.3,
+    "vistas_total": 27410,
+    "vistas_mediana": 1510,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 18
+     "vídeo": 19
     },
     "reenviados": 0,
     "serie": [
@@ -475,10 +483,23 @@
      {
       "f": "2026-12-03",
       "n": 1
+     },
+     {
+      "f": "2026-12-09",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T19:42:55+00:00",
+     "t": "Cronoloxía do 𝒄𝒐𝒏𝒄𝒉𝒂𝒃𝒆𝒐 PP-PSOE.",
+     "u": "https://www.youtube.com/watch?v=am93E0G883k",
+     "v": 1175,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-03T09:36:01+00:00",
      "t": "En Galiza hai 440 mil persoas que pasan frío no inverno ❄️Mentres, Rueda regala 𝟮,𝟲 𝗠€ as eléctricas",
@@ -514,15 +535,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-27T22:45:21+00:00",
-     "t": "FIN DUNHA GRAN CAMPAÑA",
-     "u": "https://www.youtube.com/watch?v=XVnkPwkdg0Q",
-     "v": 1510,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -539,9 +551,9 @@
    "primero": "2025-04-06",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 26,
+    "dias": 28,
     "mensajes": 4,
-    "por_dia": 0.2,
+    "por_dia": 0.1,
     "vistas_total": 939,
     "vistas_mediana": 280,
     "vistas_por_seguidor": null,
@@ -767,7 +779,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18958,
+   "seguidores": 18968,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -808,6 +820,10 @@
     {
      "f": "2026-12-08",
      "n": 18958
+    },
+    {
+     "f": "2026-12-10",
+     "n": 18968
     }
    ],
    "mensajes_archivados": 207,
@@ -815,8 +831,8 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 69,
-    "por_dia": 2.3,
+    "mensajes": 67,
+    "por_dia": 2.2,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -832,16 +848,12 @@
     },
     "con_tema": 16,
     "formatos": {
-     "vídeo": 31,
      "imagen": 30,
+     "vídeo": 29,
      "enlace": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-09",
-      "n": 2
-     },
      {
       "f": "2026-11-11",
       "n": 1
@@ -983,7 +995,7 @@
    "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
    "nombre": "Podemos",
    "origen": "hallado_por_nombre",
-   "seguidores": 23842,
+   "seguidores": 23840,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1024,6 +1036,10 @@
     {
      "f": "2026-12-08",
      "n": 23842
+    },
+    {
+     "f": "2026-12-10",
+     "n": 23840
     }
    ],
    "mensajes_archivados": 195,
@@ -1031,8 +1047,8 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 89,
-    "por_dia": 3.0,
+    "mensajes": 81,
+    "por_dia": 2.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1045,20 +1061,12 @@
     },
     "con_tema": 21,
     "formatos": {
-     "vídeo": 51,
-     "enlace": 19,
-     "imagen": 19
+     "vídeo": 45,
+     "imagen": 19,
+     "enlace": 17
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 5
-     },
-     {
-      "f": "2026-11-09",
-      "n": 3
-     },
      {
       "f": "2026-11-10",
       "n": 3
@@ -1196,7 +1204,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15113,
+   "seguidores": 15111,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1237,14 +1245,18 @@
     {
      "f": "2026-12-08",
      "n": 15113
+    },
+    {
+     "f": "2026-12-10",
+     "n": 15111
     }
    ],
-   "mensajes_archivados": 86,
+   "mensajes_archivados": 88,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 24,
+    "mensajes": 25,
     "por_dia": 0.8,
     "vistas_total": 0,
     "vistas_mediana": null,
@@ -1257,17 +1269,13 @@
     },
     "con_tema": 7,
     "formatos": {
-     "imagen": 8,
-     "vídeo": 7,
+     "imagen": 9,
+     "vídeo": 6,
      "texto": 5,
-     "enlace": 4
+     "enlace": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 1
-     },
      {
       "f": "2026-11-10",
       "n": 2
@@ -1335,10 +1343,32 @@
      {
       "f": "2026-12-06",
       "n": 1
+     },
+     {
+      "f": "2026-12-09",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T09:52:42.066Z",
+     "t": "En 1948, el mundo dijo: nunca más. Hoy, 78 años después, la población palestina sufre un genocidio ante la mirada de una comunidad internacional que prometió que nunca volvería a ocurrir. El “nunca más” no puede tener ex",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n4a3psdbzk2f",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-09T09:15:59.764Z",
+     "t": "Negar las violencias machistas es también una forma de perpetuarlas. De no plantear soluciones, de normalizar situaciones abominables como esta. Basta ya. Las mujeres tenemos derecho a vivir libres y sin miedo.",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n47zo62bkc2f",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-06T11:04:30.351Z",
      "t": "Queda mucho por avanzar para construir un país más justo, más libre y más igualitario. Y las conquistas de tantas décadas de lucha no pueden perderse por el camino. Vamos a defenderlo. Ni un retroceso.",
@@ -1364,24 +1394,6 @@
      "v": null,
      "fmt": [
       "texto"
-     ]
-    },
-    {
-     "f": "2026-12-01T16:31:36.232Z",
-     "t": "Todo nuestro apoyo a Samantha Hudson. Frente al odio y la censura de la derecha, ahora más que nunca vamos a estar unidas. No vamos a permitir que nos hagan retroceder en los derechos y libertades que tanto nos ha costad",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n3mobpzw4s22",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-11-30T15:29:07.839Z",
-     "t": "Ahora, más que nunca, nos necesitamos unidas ✊🏼✊🏽✊🏿 Súmate en: movimientosumar.es/hazte-miembro/",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n3k2d3td2s22",
-     "v": null,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1434,6 +1446,10 @@
     {
      "f": "2026-12-08",
      "n": 6847
+    },
+    {
+     "f": "2026-12-10",
+     "n": 6847
     }
    ],
    "mensajes_archivados": 168,
@@ -1441,39 +1457,31 @@
    "ultimo": "2026-11-29",
    "ventana": {
     "dias": 30,
-    "mensajes": 168,
-    "por_dia": 5.6,
+    "mensajes": 144,
+    "por_dia": 4.8,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "vivienda": 34,
-     "empleo": 29,
-     "economía": 15,
+     "vivienda": 28,
+     "empleo": 22,
+     "economía": 14,
      "corrupción y justicia": 5,
      "inmigración": 3,
-     "seguridad": 2,
      "sanidad": 2,
      "educación": 2,
-     "medio ambiente": 2
+     "medio ambiente": 2,
+     "seguridad": 1
     },
-    "con_tema": 70,
+    "con_tema": 59,
     "formatos": {
-     "vídeo": 114,
-     "imagen": 43,
+     "vídeo": 92,
+     "imagen": 42,
      "enlace": 6,
-     "texto": 5
+     "texto": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 18
-     },
-     {
-      "f": "2026-11-09",
-      "n": 6
-     },
      {
       "f": "2026-11-10",
       "n": 13
@@ -1607,7 +1615,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6649,
+   "seguidores": 6653,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1648,15 +1656,19 @@
     {
      "f": "2026-12-08",
      "n": 6649
+    },
+    {
+     "f": "2026-12-10",
+     "n": 6653
     }
    ],
-   "mensajes_archivados": 176,
+   "mensajes_archivados": 181,
    "primero": "2026-11-17",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
-    "dias": 22,
-    "mensajes": 176,
-    "por_dia": 8.0,
+    "dias": 24,
+    "mensajes": 181,
+    "por_dia": 7.5,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1668,7 +1680,7 @@
     },
     "con_tema": 24,
     "formatos": {
-     "vídeo": 144,
+     "vídeo": 149,
      "imagen": 20,
      "texto": 9,
      "enlace": 3
@@ -1754,50 +1766,54 @@
      {
       "f": "2026-12-06",
       "n": 3
+     },
+     {
+      "f": "2026-12-09",
+      "n": 5
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-06T16:30:48.146Z",
-     "t": "Haien neguaren aurrean, Euskal Udaberria! Milaka gazte independentistak Durangoko kaleak hartu dituzte, Ernaik deituta, faxismoaren aurka eta Euskal Herriaren alde borrokatzeko konpromisoa berretsiz. Oso harro gazte mugi",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3zakvijv22f",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T13:53:17.065391548Z",
-     "t": "Iker Casanovak gaur Durangon adierazi du, hauteskundeen emaitzek agindu demokratiko bat ematen dietela Euskal Herriko indar politiko eta sozialei, eta elkarlanerako deia egin du ultraeskuinari aurre egiteko.",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3yxraqkxq2u",
+     "f": "2026-12-09T14:20:29.096Z",
+     "t": "Estaremos a la altura del momento histórico y responderemos con eficacia y garantías. EH Bildu es una fuerza en la que se puede confiar y un dique de contención contra el fascismo. @oskarmatute.bsky.social",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4akon223c2x",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-06T13:43:35.232465309Z",
-     "t": "Iker Casanova, ha comparecido esta mañana en Durango, donde ha realizado un llamamiento a las fuerzas políticas y sociales de Euskal Herria para construir conjuntamente un muro de resistencia antifascista ante los retos ",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3yx7vudu22f",
+     "f": "2026-12-09T14:13:52.733Z",
+     "t": "El 29N Euskal Herria le dijo alto y claro a PP y Vox que aquí su agenda reaccionaria no tiene lugar. Ahora toca estar a la altura de ese mandato. Ese es nuestro compromiso. Haremos frente a cualquier retroceso en nuestro",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4akcszxuc2x",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-05T09:11:38.936Z",
-     "t": "Igandeko hauteskundeen osteko agertokiaz luze eta zabal mintzatu da @aotegi.bsky.social idazkari nagusia @berria.eus egunkarian: «Gobernu autoritario bati herri bat jarri behar zaio ispiluan, bere nahi guztiekin». 🗞️ Ira",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3vxkphins2c",
+     "f": "2026-12-09T13:15:57.912739764Z",
+     "t": "A las municipales y forales de mayo vamos con la vocación de siempre. Queremos hacer de nuestros pueblos, ciudades y territorios lugares más habitables, seguros y felices. Así también construimos una Euskal Herria de per",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4ah3bp2xl2f",
      "v": null,
      "fmt": [
-      "imagen"
+      "vídeo"
      ]
     },
     {
-     "f": "2026-12-04T15:41:09.687855916Z",
-     "t": "Etxebizitza larrialdi batean egonik, ez da ulergarria 2027an etxebizitza publikoen promozioan egin daitekeen guztia ez egitea. EH Bilduren proposamenak 2.500 etxebizitza publiko abian jartzea ahalbidetuko lukeela nabarme",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n3u4ud2ubc2u",
+     "f": "2026-12-09T12:41:15.026508411Z",
+     "t": "Mientras Donostia ha dado marcha atrás por la presión social, Bilbao sigue abonada a la tesis de los macroeventos como fuente de riqueza. El PNV, nuevamente, se equivoca en Bilbao. @oskarmatute.bsky.social",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4af57cobs2m",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-09T11:34:46.530935037Z",
+     "t": "El 10 de enero, Gernika será el punto de partida para unir fuerzas plurinacionales y antifascistas en defensa de derechos y libertades. @oskarmatute.bsky.social: «Queremos optimizar las posiciones antifascistas para que ",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4abgdliqy2j",
      "v": null,
      "fmt": [
       "vídeo"
@@ -1853,15 +1869,19 @@
     {
      "f": "2026-12-08",
      "n": 4052
+    },
+    {
+     "f": "2026-12-10",
+     "n": 4052
     }
    ],
-   "mensajes_archivados": 223,
+   "mensajes_archivados": 224,
    "primero": "2026-11-16",
-   "ultimo": "2026-12-07",
+   "ultimo": "2026-12-09",
    "ventana": {
-    "dias": 23,
-    "mensajes": 223,
-    "por_dia": 9.7,
+    "dias": 25,
+    "mensajes": 224,
+    "por_dia": 9.0,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1875,7 +1895,7 @@
     "con_tema": 17,
     "formatos": {
      "imagen": 99,
-     "enlace": 67,
+     "enlace": 68,
      "vídeo": 56,
      "texto": 1
     },
@@ -1968,10 +1988,23 @@
      {
       "f": "2026-12-07",
       "n": 2
+     },
+     {
+      "f": "2026-12-09",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T13:56:11.424Z",
+     "t": "▶️ BNG denuncia o ‘conchabeo’ PP-PSOE: “Venden a lingua galega a cambio dun cargo” ▶️ Olalla Rodil: “O PSOE branquea o plan lingüicida do PP e a cambio obtén como premio a ‘vicevaledoría’ que lle corresponde por votos ao",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n4ajd6vfc22k",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-07T18:14:24.109Z",
      "t": "Fica claro que o avance do nacionalismo galego molesta, e hai quen responde con manipulacións e falsidades para intentar desacreditar o BNG. Fronte a isto: máis forza e máis determinación para defender Galiza. Non nos va",
@@ -2006,15 +2039,6 @@
      "v": null,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-05T12:46:11.357Z",
-     "t": "▶️ Ana Pontón reivindica o avance imparable do BNG co reto de disputarlle a hexemonía ao PP nas vindeiras citas electorais ▶️ Avanza unha axenda galega para defender Galiza en Madrid co obxectivo de darlles solucións ás ",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3wdkdkkdk2q",
-     "v": null,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -2066,6 +2090,10 @@
     },
     {
      "f": "2026-12-08",
+     "n": 206
+    },
+    {
+     "f": "2026-12-10",
      "n": 206
     }
    ],
@@ -2140,7 +2168,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4184,
+   "seguidores": 4185,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2181,6 +2209,10 @@
     {
      "f": "2026-12-08",
      "n": 4184
+    },
+    {
+     "f": "2026-12-10",
+     "n": 4185
     }
    ],
    "mensajes_archivados": 3,
@@ -2277,6 +2309,10 @@
     {
      "f": "2026-12-08",
      "n": 47840
+    },
+    {
+     "f": "2026-12-10",
+     "n": 47840
     }
    ],
    "mensajes_archivados": 126,
@@ -2350,7 +2386,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38923,
+   "seguidores": 38920,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2391,6 +2427,10 @@
     {
      "f": "2026-12-08",
      "n": 38923
+    },
+    {
+     "f": "2026-12-10",
+     "n": 38920
     }
    ],
    "mensajes_archivados": 40,

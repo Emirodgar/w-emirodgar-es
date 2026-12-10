@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T21:29:52+00:00",
+ "actualizado": "2026-12-10T00:14:36+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -59,13 +59,17 @@
     {
      "f": "2026-12-08",
      "n": 5800
+    },
+    {
+     "f": "2026-12-10",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 17,
+    "dias": 19,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 860,
@@ -139,7 +143,7 @@
    "url": "https://t.me/ahorapodemos",
    "nombre": "PODEMOS.",
    "origen": "enlazado_web",
-   "seguidores": 18600,
+   "seguidores": 18500,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -188,33 +192,33 @@
     {
      "f": "2026-12-08",
      "n": 18600
+    },
+    {
+     "f": "2026-12-10",
+     "n": 18500
     }
    ],
    "mensajes_archivados": 158,
    "primero": "2026-05-11",
    "ultimo": "2026-11-27",
    "ventana": {
-    "dias": 30,
-    "mensajes": 8,
-    "por_dia": 0.3,
-    "vistas_total": 37540,
-    "vistas_mediana": 5370,
-    "vistas_por_seguidor": 0.29,
+    "dias": 29,
+    "mensajes": 7,
+    "por_dia": 0.2,
+    "vistas_total": 31070,
+    "vistas_mediana": 5130,
+    "vistas_por_seguidor": 0.28,
     "temas": {
      "seguridad": 1
     },
     "con_tema": 1,
     "formatos": {
-     "enlace": 4,
+     "enlace": 3,
      "vídeo": 3,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-09",
-      "n": 1
-     },
      {
       "f": "2026-11-12",
       "n": 1
@@ -345,17 +349,21 @@
     {
      "f": "2026-12-08",
      "n": 3930
+    },
+    {
+     "f": "2026-12-10",
+     "n": 3930
     }
    ],
-   "mensajes_archivados": 169,
+   "mensajes_archivados": 170,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
-    "dias": 30,
-    "mensajes": 76,
+    "dias": 29,
+    "mensajes": 73,
     "por_dia": 2.5,
-    "vistas_total": 54463,
-    "vistas_mediana": 762,
+    "vistas_total": 50104,
+    "vistas_mediana": 755,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "economía": 1,
@@ -363,16 +371,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 40,
+     "imagen": 38,
      "enlace": 20,
-     "texto": 16
+     "texto": 15
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 4
-     },
      {
       "f": "2026-11-12",
       "n": 4
@@ -464,10 +468,23 @@
      {
       "f": "2026-12-06",
       "n": 1
+     },
+     {
+      "f": "2026-12-09",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T19:05:17+00:00",
+     "t": "",
+     "u": "https://t.me/juntsxcat/6081",
+     "v": 333,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-06T08:00:21+00:00",
      "t": "Per què Ramon Figuerola ha decidit presentar-se a l'alcaldia de Sant Just Desvern? Descobreix-ho aquí ☝️",
@@ -503,15 +520,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-12-03T09:47:27+00:00",
-     "t": "📰 ENTREVISTA 🗣 President Carles Puigdemont: \"El PSOE s'ha de comprometre ara a evitar que l'extrema dreta governi\" 🔗 Llegeix l'entrevista sencera al Corriere della Sera aquí",
-     "u": "https://t.me/juntsxcat/6071",
-     "v": 186,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -522,7 +530,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 544,
+   "seguidores": 543,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -571,38 +579,38 @@
     {
      "f": "2026-12-08",
      "n": 544
+    },
+    {
+     "f": "2026-12-10",
+     "n": 543
     }
    ],
-   "mensajes_archivados": 161,
+   "mensajes_archivados": 162,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 161,
-    "por_dia": 5.4,
-    "vistas_total": 16215,
+    "mensajes": 160,
+    "por_dia": 5.3,
+    "vistas_total": 16014,
     "vistas_mediana": 103,
     "vistas_por_seguidor": 0.19,
     "temas": {
-     "economía": 9,
+     "economía": 8,
      "empleo": 7,
      "vivienda": 6,
      "seguridad": 4,
      "inmigración": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 18,
+    "con_tema": 17,
     "formatos": {
-     "vídeo": 111,
+     "vídeo": 110,
      "imagen": 48,
      "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-09",
-      "n": 2
-     },
      {
       "f": "2026-11-10",
       "n": 6
@@ -702,10 +710,23 @@
      {
       "f": "2026-12-06",
       "n": 3
+     },
+     {
+      "f": "2026-12-09",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T07:01:59+00:00",
+     "t": "Gaurko agenda: 📻 8:30 | Ramiro González Arabako ahaldun nagusiari elkarrizketa Radio Vitorian. 📻 9:00 | Marijo Etxegoien legebiltzarkidearekin solasaldia Onda Vascan.",
+     "u": "https://t.me/eajpnveus/9921",
+     "v": 78,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-06T11:32:24+00:00",
      "t": "Otro año más, la Constitución Española mantiene los principales retos y déficits. Maribel Vaquero: “Defenderemos las instituciones y el autogobierno, y trabajaremos para garantizar los derechos y libertades de vascas y v",
@@ -740,15 +761,6 @@
      "v": 55,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T15:44:11+00:00",
-     "t": "Euskal kulturaren erakuslehio nagusia den Durangoko Azoka bueltan DA! Zain eta babes ditzagun euskal sortzaile, ekoizle eta kultur eragileak. Euskara gara!",
-     "u": "https://t.me/eajpnveus/9910",
-     "v": 79,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -809,17 +821,21 @@
     {
      "f": "2026-12-08",
      "n": 2850
+    },
+    {
+     "f": "2026-12-10",
+     "n": 2850
     }
    ],
-   "mensajes_archivados": 106,
+   "mensajes_archivados": 108,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
-    "dias": 27,
-    "mensajes": 106,
-    "por_dia": 3.9,
-    "vistas_total": 82357,
-    "vistas_mediana": 825,
+    "dias": 29,
+    "mensajes": 108,
+    "por_dia": 3.7,
+    "vistas_total": 83561,
+    "vistas_mediana": 819,
     "vistas_por_seguidor": 0.29,
     "temas": {
      "empleo": 3,
@@ -829,9 +845,9 @@
     },
     "con_tema": 4,
     "formatos": {
-     "imagen": 53,
+     "imagen": 54,
      "vídeo": 33,
-     "enlace": 18,
+     "enlace": 19,
      "texto": 2
     },
     "reenviados": 2,
@@ -931,10 +947,32 @@
      {
       "f": "2026-12-06",
       "n": 1
+     },
+     {
+      "f": "2026-12-09",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T10:15:09+00:00",
+     "t": "⚡️🎙 Entrevista en Radio Popular a Oskar Matute, portavoz de EH Bildu en el Congreso. «Hicimos todo lo posible, con más de medio millón de votantes, para evitar un gobierno reaccionario y poner freno a la amenaza autorita",
+     "u": "https://t.me/ehbildu/10782",
+     "v": 579,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-09T06:22:01+00:00",
+     "t": "🎙 ENTREVISTA Egun on! A partir de las 9:10, entrevistarán en Radio Popular al portavoz de EH Bildu en el Congreso, Oskar Matute. Sigue la entrevista en directo",
+     "u": "https://t.me/ehbildu/10781",
+     "v": 625,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-06T14:28:09+00:00",
      "t": "Iker Casanova: «Zubiak egiteko, euskal herritarren agindu demokratikoa betetzeko eta denon artean ultraeskuinari aurre egingo dion ezkutu demokratikoa eraikitzeko garaia da». Tendemos la mano al resto de fuerzas política",
@@ -960,24 +998,6 @@
      "v": 494,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-04T13:57:44+00:00",
-     "t": "Herri honek argi esan du ez duela faxistarik nahi gobernuetan. Oker dago uste duenak PPk bide moderatua hartuko duela: PP eta Vox bloke erreakzionario beraren parte dira. Etsaia Madrilen dago, ez Euskal Herrian. Gu ez ga",
-     "u": "https://t.me/ehbildu/10776",
-     "v": 635,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T11:43:54+00:00",
-     "t": "Euskal Herria nazio bat dela frogatu dugu. Balio eta printzipio ezberdinak ditugula frogatu dugu. Herri honetan badago inteligentzia kolektiboa, indarra, antolakuntza eta mobilizazio gaitasuna gobernu erreakzionarioari a",
-     "u": "https://t.me/ehbildu/10775",
-     "v": 673,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -1038,38 +1058,33 @@
     {
      "f": "2026-12-08",
      "n": 1420
+    },
+    {
+     "f": "2026-12-10",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 170,
+   "mensajes_archivados": 172,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 81,
-    "por_dia": 2.7,
-    "vistas_total": 26581,
-    "vistas_mediana": 340,
-    "vistas_por_seguidor": 0.24,
+    "mensajes": 78,
+    "por_dia": 2.6,
+    "vistas_total": 24500,
+    "vistas_mediana": 326,
+    "vistas_por_seguidor": 0.23,
     "temas": {
-     "empleo": 1,
      "economía": 1
     },
-    "con_tema": 2,
+    "con_tema": 1,
     "formatos": {
-     "imagen": 53,
-     "vídeo": 25,
+     "imagen": 51,
+     "vídeo": 24,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 2
-     },
-     {
-      "f": "2026-11-09",
-      "n": 3
-     },
      {
       "f": "2026-11-10",
       "n": 1
@@ -1161,10 +1176,32 @@
      {
       "f": "2026-12-06",
       "n": 2
+     },
+     {
+      "f": "2026-12-09",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T19:54:05+00:00",
+     "t": "Cronoloxía do 𝒄𝒐𝒏𝒄𝒉𝒂𝒃𝒆𝒐 PP-PSOE. 🗣️ Cóntacho Olalla Rodil. COMPÁRTEO POR REDES SOCIAIS Facebook https://www.facebook.com/reel/1802067177543177 X https://x.com/obloque/status/2130752099109466263 Instagram https://www.inst",
+     "u": "https://t.me/bloquenacionalistagalego/2916",
+     "v": 158,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-09T19:28:34+00:00",
+     "t": "📽️ O documental 1846 - Revolución Galega realizado pola Fundación Galiza Sempre é candidato aos premios Mestre Mateo na categoría a Mellor Longametraxe Documental.🏆 Por este motivo, o venres 11 de decembro ás 19:40 proxe",
+     "u": "https://t.me/bloquenacionalistagalego/2915",
+     "v": 173,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-06T15:37:22+00:00",
      "t": "BNG reivindica un status de nación para Galiza para gañar poder político e económico e mellorar a vida da xente 👉🏻https://t.co/OtvuX93UUs",
@@ -1190,24 +1227,6 @@
      "v": 235,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-01T17:03:55+00:00",
-     "t": "Galiza ten unha realidade política e electoral propia. Aquí non existe VOX. E a mocidade galega vota BNG. 🙂",
-     "u": "https://t.me/bloquenacionalistagalego/2911",
-     "v": 185,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-30T18:38:26+00:00",
-     "t": "▶️ Comunicación da Executiva Nacional á militancia do BNG sobre os resultados das eleccións Xerais https://f.mtr.cool/28sek6r3n4",
-     "u": "https://t.me/bloquenacionalistagalego/2910",
-     "v": 191,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -1268,13 +1287,17 @@
     {
      "f": "2026-12-08",
      "n": 83
+    },
+    {
+     "f": "2026-12-10",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
    "primero": "2025-11-12",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 17,
     "por_dia": 0.6,
     "vistas_total": 343,
@@ -1447,6 +1470,10 @@
     {
      "f": "2026-12-08",
      "n": 5070
+    },
+    {
+     "f": "2026-12-10",
+     "n": 5070
     }
    ],
    "mensajes_archivados": 175,
@@ -1454,36 +1481,28 @@
    "ultimo": "2026-12-08",
    "ventana": {
     "dias": 30,
-    "mensajes": 71,
-    "por_dia": 2.4,
-    "vistas_total": 65165,
-    "vistas_mediana": 964,
+    "mensajes": 67,
+    "por_dia": 2.2,
+    "vistas_total": 60095,
+    "vistas_mediana": 960,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "vivienda": 5,
-     "empleo": 4,
      "educación": 3,
-     "economía": 2,
+     "empleo": 3,
      "inmigración": 2,
-     "corrupción y justicia": 1
+     "corrupción y justicia": 1,
+     "economía": 1
     },
-    "con_tema": 13,
+    "con_tema": 12,
     "formatos": {
-     "texto": 32,
-     "enlace": 26,
+     "texto": 29,
+     "enlace": 25,
      "imagen": 11,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 2
-     },
-     {
-      "f": "2026-11-09",
-      "n": 2
-     },
      {
       "f": "2026-11-10",
       "n": 6
@@ -1629,7 +1648,7 @@
    "url": "https://t.me/canalPSOE",
    "nombre": "PSOE",
    "origen": "enlazado_web",
-   "seguidores": 6870,
+   "seguidores": 6860,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1678,6 +1697,10 @@
     {
      "f": "2026-12-08",
      "n": 6870
+    },
+    {
+     "f": "2026-12-10",
+     "n": 6860
     }
    ],
    "mensajes_archivados": 160,
@@ -1685,34 +1708,30 @@
    "ultimo": "2026-12-06",
    "ventana": {
     "dias": 30,
-    "mensajes": 62,
-    "por_dia": 2.1,
-    "vistas_total": 69349,
-    "vistas_mediana": 1190,
+    "mensajes": 59,
+    "por_dia": 2.0,
+    "vistas_total": 63829,
+    "vistas_mediana": 1180,
     "vistas_por_seguidor": 0.17,
     "temas": {
-     "educación": 7,
+     "educación": 6,
      "economía": 4,
      "vivienda": 3,
-     "sanidad": 2,
      "empleo": 2,
      "corrupción y justicia": 1,
      "inmigración": 1,
+     "sanidad": 1,
      "seguridad": 1
     },
-    "con_tema": 11,
+    "con_tema": 10,
     "formatos": {
-     "vídeo": 37,
+     "vídeo": 34,
      "imagen": 22,
      "texto": 2,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-09",
-      "n": 3
-     },
      {
       "f": "2026-11-11",
       "n": 1
@@ -1895,6 +1914,10 @@
     {
      "f": "2026-12-08",
      "n": 3220
+    },
+    {
+     "f": "2026-12-10",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -1902,9 +1925,9 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 76,
+    "mensajes": 74,
     "por_dia": 2.5,
-    "vistas_total": 44184,
+    "vistas_total": 42388,
     "vistas_mediana": 591,
     "vistas_por_seguidor": 0.18,
     "temas": {
@@ -1914,19 +1937,11 @@
     "formatos": {
      "vídeo": 37,
      "imagen": 28,
-     "enlace": 7,
+     "enlace": 5,
      "texto": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 1
-     },
-     {
-      "f": "2026-11-09",
-      "n": 1
-     },
      {
       "f": "2026-11-10",
       "n": 1
@@ -2125,6 +2140,10 @@
     {
      "f": "2026-12-08",
      "n": 1000
+    },
+    {
+     "f": "2026-12-10",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2162,7 +2181,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 588000,
+   "seguidores": 587000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2203,17 +2222,21 @@
     {
      "f": "2026-12-08",
      "n": 588000
+    },
+    {
+     "f": "2026-12-10",
+     "n": 587000
     }
    ],
-   "mensajes_archivados": 179,
+   "mensajes_archivados": 181,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-08",
+   "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 134,
+    "mensajes": 135,
     "por_dia": 4.5,
-    "vistas_total": 11733480,
-    "vistas_mediana": 92100,
+    "vistas_total": 11708880,
+    "vistas_mediana": 91700,
     "vistas_por_seguidor": 0.16,
     "temas": {
      "corrupción y justicia": 11,
@@ -2228,16 +2251,12 @@
     "formatos": {
      "imagen": 55,
      "vídeo": 55,
-     "texto": 12,
+     "texto": 13,
      "enlace": 8,
      "documento": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 1
-     },
      {
       "f": "2026-11-10",
       "n": 8
@@ -2345,10 +2364,32 @@
      {
       "f": "2026-12-08",
       "n": 1
+     },
+     {
+      "f": "2026-12-09",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T12:17:24+00:00",
+     "t": "🔴 La Audiencia Nacional abre pieza al PSOE por las cloacas y financiación ilegal.",
+     "u": "https://t.me/Alviseperez/15251",
+     "v": 59500,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-12-09T09:03:51+00:00",
+     "t": "¿Qué decían que era exactamente el voto útil? SE ACABÓ LA FIESTA",
+     "u": "https://t.me/Alviseperez/15250",
+     "v": 66900,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-08T12:05:50+00:00",
      "t": "SIGMA DOS | Candidato preferido para ocupar la SG del PSOE. Patxi López: 8,7% Salvador Illa: 6% Lastra: 5,8% Puente: 5,1% Bolaños: 5% Cuerpo: 3,6% NINGUNO/Ns-Nc: 41,3%",
@@ -2372,24 +2413,6 @@
      "t": "El día que se entienda por qué dedico tantos años, dinero, viajes, denuncias y tiempo contra José Bono, se entenderán muchas otras cosas. Hay quien piensa que la mafia es solo cosa de las películas.",
      "u": "https://t.me/Alviseperez/15246",
      "v": 47800,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T22:22:16+00:00",
-     "t": "HECHOS: El único país donde no entrevistan ni debaten con Alvise Pérez es en ESPAÑA. Motivo: El duopolio informativo de la partitocracia que SALF es el único que exige eliminar.",
-     "u": "https://t.me/Alviseperez/15245",
-     "v": 68200,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T19:11:17+00:00",
-     "t": "Alvise Pérez en directo en uno de los programas de máxima audiencia de EEUU de la mano del asesor de Donald J Trump, Mr Roger Stone. LISTEN LIVE, 10:30 PM MADRID, SPAIN: WABCRadio.com",
-     "u": "https://t.me/Alviseperez/15244",
-     "v": 70700,
      "fmt": [
       "imagen"
      ]
@@ -2444,18 +2467,22 @@
     {
      "f": "2026-12-08",
      "n": 2440
+    },
+    {
+     "f": "2026-12-10",
+     "n": 2440
     }
    ],
-   "mensajes_archivados": 140,
+   "mensajes_archivados": 141,
    "primero": "2024-05-03",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 57,
+    "mensajes": 56,
     "por_dia": 1.9,
-    "vistas_total": 55607,
-    "vistas_mediana": 975,
-    "vistas_por_seguidor": 0.4,
+    "vistas_total": 52898,
+    "vistas_mediana": 950,
+    "vistas_por_seguidor": 0.39,
     "temas": {
      "vivienda": 11,
      "empleo": 7,
@@ -2467,17 +2494,13 @@
     },
     "con_tema": 17,
     "formatos": {
-     "vídeo": 34,
+     "vídeo": 33,
      "imagen": 21,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-08",
-      "n": 2
-     },
      {
       "f": "2026-11-10",
       "n": 2
@@ -2557,10 +2580,23 @@
      {
       "f": "2026-12-04",
       "n": 2
+     },
+     {
+      "f": "2026-12-09",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-09T19:15:00+00:00",
+     "t": "Ada Colau estará mañana en Las Mañanas de RNE con Juan Ramon Lucas. En RNE a partir de las 9.05h.",
+     "u": "https://t.me/adacolau/2446",
+     "v": 641,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-04T15:16:49+00:00",
      "t": "Vienen tiempos duros donde la ultraderecha ya está señalando a las mujeres feministas, a los migrantes y a las personas LGTBI, entre muchos otros colectivos. 🏳️‍🌈🏳️‍⚧️ Precisamente por eso, las personas que tenemos ciert",
@@ -2595,15 +2631,6 @@
      "v": 733,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-30T00:30:57+00:00",
-     "t": "Nadie se va a quedar sola. Desde Frente Amplio nos comprometemos a reconstruir una alternativa ilusionante de futuro. No hemos venido a rendirnos, no hemos venido a bajar los brazos. Nos ponemos a trabajar desde ya a fav",
-     "u": "https://t.me/adacolau/2441",
-     "v": 824,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
