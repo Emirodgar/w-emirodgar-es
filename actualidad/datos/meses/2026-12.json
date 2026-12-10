@@ -155,7 +155,7 @@
         "titulo": "Sánchez y Feijóo se reunirán el lunes 14 en Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
         "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-09",
@@ -168,6 +168,34 @@
         "medio": "El Mundo",
         "titulo": "Pedraz abre una causa nueva para investigar a las 'cloacas' del PSOE e imputa a 15 personas",
         "url": "https://www.elmundo.es/espana/2026/12/09/6b193de3e9cf4a5b1d8b457e.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-10",
+      "edicion": "2026-12-10",
+      "titulo": "Gadi Eisenkot asume el cargo de primer ministro de Israel",
+      "categoria": "Internacional",
+      "descripcion": "Gadi Eisenkot sustituye a Benjamin Netanyahu al frente del Gobierno israelí tras recibir el respaldo del Parlamento.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "Eisenkot se convierte en primer ministro de Israel y pone fin a la era Netanyahu",
+        "url": "https://theobjective.com/internacional/2026-12-10/eisenkot-primer-ministro-israel/"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-10",
+      "edicion": "2026-12-10",
+      "titulo": "Inés Fernández-Ordóñez, primera directora de la RAE",
+      "categoria": "Cultura",
+      "descripcion": "La institución académica elige por primera vez en sus 313 años de historia a una mujer para ocupar el cargo de directora.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Inés Fernández-Ordóñez, nueva directora de la RAE, la primera mujer en el puesto en 313 años de historia",
+        "url": "https://www.elmundo.es/papel/2026/12/10/6b1a9cc1fdddff68678b459d.html"
       },
       "destacado": false
     }

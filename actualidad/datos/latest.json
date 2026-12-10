@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-09",
-  "generado_en": "2026-12-09T18:45:36+00:00",
-  "titular": "Sánchez y Feijóo se reunirán el lunes para iniciar el traspaso de poderes tras las elecciones",
+  "fecha": "2026-12-10",
+  "generado_en": "2026-12-10T20:42:57+00:00",
+  "titular": "Gadi Eisenkot asume como primer ministro de Israel tras la salida de Netanyahu",
   "por_medio": {
-    "El Mundo": 30,
-    "The Objective": 161
+    "El Mundo": 27,
+    "The Objective": 170
   },
   "temas": [
     {
-      "tema": "Traspaso de poderes entre Pedro Sánchez y Alberto Núñez Feijóo",
+      "tema": "Relevo político en el gobierno de Israel",
+      "categoria": "Internacional",
+      "descripcion": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel tras lograr el voto de confianza parlamentario, poniendo fin a la etapa de Benjamin Netanyahu."
+    },
+    {
+      "tema": "Aplazamiento del Consejo Europeo",
       "categoria": "Política",
-      "descripcion": "El presidente del Gobierno en funciones y el líder del Partido Popular se reunirán en el Palacio de la Moncloa para iniciar los trabajos de traspaso de poderes."
+      "descripcion": "El presidente del Gobierno en funciones, Pedro Sánchez, ha solicitado por carta a António Costa que posponga el Consejo Europeo previsto."
     },
     {
-      "tema": "Nuevos informes sobre las joyas atribuidas a José Luis Zapatero",
-      "categoria": "Sucesos",
-      "descripcion": "La UDEF ha remitido un informe al juez Calama señalando indicios de que las joyas intervenidas al ex presidente proceden de una joyería libanesa."
-    },
-    {
-      "tema": "Planes de Ford para la planta de Almussafes",
-      "categoria": "Economía",
-      "descripcion": "La compañía automovilística ha empezado a negociar un nuevo ERTE que afectará a más de 4.000 empleados a la espera de nuevos modelos."
-    },
-    {
-      "tema": "Reacciones de Vox tras los últimos comicios electorales",
+      "tema": "Negociaciones autonómicas entre PP y Vox",
       "categoria": "Política",
-      "descripcion": "La fundación Disenso y cargos de Vox reclaman una coalición de gobierno y plantean exigencias estratégicas tras los resultados electorales."
+      "descripcion": "Ambos partidos han mantenido nuevas reuniones presenciales para avanzar en la conformación de gobiernos, señalando una buena sintonía inicial."
+    },
+    {
+      "tema": "Inés Fernández-Ordóñez al frente de la RAE",
+      "categoria": "Cultura",
+      "descripcion": "La filóloga se ha impuesto en las votaciones y se convierte en la primera mujer en dirigir la Real Academia Española en sus más de tres siglos de historia."
     }
   ]
 }
