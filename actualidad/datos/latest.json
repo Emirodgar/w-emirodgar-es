@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-10",
-  "generado_en": "2026-12-10T20:42:57+00:00",
-  "titular": "Gadi Eisenkot asume como primer ministro de Israel tras la salida de Netanyahu",
+  "fecha": "2026-12-11",
+  "generado_en": "2026-12-11T21:50:05+00:00",
+  "titular": "Paralización de la disolución de la Fundación Franco y treguas internacionales marcan la jornada",
   "por_medio": {
-    "El Mundo": 27,
-    "The Objective": 170
+    "El Mundo": 31,
+    "The Objective": 183
   },
   "temas": [
     {
-      "tema": "Relevo político en el gobierno de Israel",
+      "tema": "Suspensión cautelar de la disolución de la Fundación Franco",
+      "categoria": "Política",
+      "descripcion": "La Audiencia Nacional ha paralizado los trámites del Ministerio de Cultura para extinguir la fundación, una decisión que el Ejecutivo recurrirá a través de la Abogacía del Estado."
+    },
+    {
+      "tema": "Anuncio de treguas navideñas en el conflicto entre Rusia y Ucrania",
       "categoria": "Internacional",
-      "descripcion": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel tras lograr el voto de confianza parlamentario, poniendo fin a la etapa de Benjamin Netanyahu."
+      "descripcion": "Donald Trump ha comunicado acuerdos para sendas treguas navideñas y canjes de prisioneros tras mantener una conversación con el presidente ruso, Vladímir Putin."
     },
     {
-      "tema": "Aplazamiento del Consejo Europeo",
+      "tema": "Decisiones de la Junta Electoral Central sobre Melilla",
       "categoria": "Política",
-      "descripcion": "El presidente del Gobierno en funciones, Pedro Sánchez, ha solicitado por carta a António Costa que posponga el Consejo Europeo previsto."
+      "descripcion": "La JEC ha desestimado los recursos del PP y Vox encaminados a repetir los comicios en Melilla, aunque se estudian nuevas vías legales y penales."
     },
     {
-      "tema": "Negociaciones autonómicas entre PP y Vox",
-      "categoria": "Política",
-      "descripcion": "Ambos partidos han mantenido nuevas reuniones presenciales para avanzar en la conformación de gobiernos, señalando una buena sintonía inicial."
-    },
-    {
-      "tema": "Inés Fernández-Ordóñez al frente de la RAE",
-      "categoria": "Cultura",
-      "descripcion": "La filóloga se ha impuesto en las votaciones y se convierte en la primera mujer en dirigir la Real Academia Española en sus más de tres siglos de historia."
+      "tema": "Operación policial contra el tráfico de drogas en puertos",
+      "categoria": "Sucesos",
+      "descripcion": "Desarticulación de una macrored de narcotráfico en Barcelona vinculada al puerto y detención del vicepresidente de Cosco Shipping Ports Spain por la trama de infiltración de narcos en Valencia."
     }
   ]
 }

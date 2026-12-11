@@ -183,7 +183,7 @@
         "titulo": "Eisenkot se convierte en primer ministro de Israel y pone fin a la era Netanyahu",
         "url": "https://theobjective.com/internacional/2026-12-10/eisenkot-primer-ministro-israel/"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-10",
@@ -196,6 +196,48 @@
         "medio": "El Mundo",
         "titulo": "Inés Fernández-Ordóñez, nueva directora de la RAE, la primera mujer en el puesto en 313 años de historia",
         "url": "https://www.elmundo.es/papel/2026/12/10/6b1a9cc1fdddff68678b459d.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-11",
+      "edicion": "2026-12-11",
+      "titulo": "Paralización de la disolución de la Fundación Francisco Franco",
+      "categoria": "Política",
+      "descripcion": "La Audiencia Nacional estima el recurso de la fundación y suspende de manera cautelar la resolución ministerial que pretendía su extinción.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "La Audiencia Nacional paraliza los trámites para disolver la Fundación Franco",
+        "url": "https://www.elmundo.es/espana/2026/12/11/6b1c2e0021efa099108b45b5.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-11",
+      "edicion": "2026-12-11",
+      "titulo": "Anuncio de treguas navideñas entre Rusia y Ucrania",
+      "categoria": "Internacional",
+      "descripcion": "Donald Trump anuncia un acuerdo entre las partes para sendas treguas durante las festividades y un intercambio de 3.400 prisioneros.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+        "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-11",
+      "edicion": "2026-12-11",
+      "titulo": "Operación contra el narcotráfico y detenciones en los puertos",
+      "categoria": "Sucesos",
+      "descripcion": "La desarticulación de una red de cocaína en Barcelona y el ingreso en prisión del vicepresidente de Cosco en Valencia marcan la ofensiva policial contra el narcotráfico portuario.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Un móvil y 27 cámaras en casa de Bubito, un ex estibador asesinado a tiros, permiten desmantelar la mayor estructura de tráfico de cocaína del puerto de Barcelona",
+        "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1be13b21efa073368b4573.html"
       },
       "destacado": false
     }
