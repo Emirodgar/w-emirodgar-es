@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T02:47:00+00:00",
+ "actualizado": "2026-12-12T02:39:30+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -89,7 +89,7 @@
    "primero": "2026-11-16",
    "ultimo": "2026-12-10",
    "ventana": {
-    "dias": 26,
+    "dias": 27,
     "mensajes": 18,
     "por_dia": 0.7,
     "vistas_total": 43320,
@@ -217,14 +217,14 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 77,
+   "mensajes_archivados": 81,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
-    "dias": 16,
-    "mensajes": 77,
+    "dias": 17,
+    "mensajes": 81,
     "por_dia": 4.8,
-    "vistas_total": 218311,
+    "vistas_total": 222522,
     "vistas_mediana": 643,
     "vistas_por_seguidor": null,
     "temas": {
@@ -233,7 +233,7 @@
     },
     "con_tema": 2,
     "formatos": {
-     "vídeo": 77
+     "vídeo": 81
     },
     "reenviados": 0,
     "serie": [
@@ -280,51 +280,55 @@
      {
       "f": "2026-12-10",
       "n": 4
+     },
+     {
+      "f": "2026-12-11",
+      "n": 4
      }
     ]
    },
    "ultimos": [
     {
+     "f": "2026-12-11T16:24:34+00:00",
+     "t": "En tiempos excepcionales, medidas excepcionales. Es hora de aplicar el legado de Agirre y Monzón",
+     "u": "https://www.youtube.com/watch?v=1nIAeq0WWLw",
+     "v": 1629,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-11T16:21:41+00:00",
+     "t": "Agirre eta Monzonen legatu politikoa gogoan! Salbuespenezko momentuetan, salbuespenezko neurriak",
+     "u": "https://www.youtube.com/watch?v=hTG7S5JrNLU",
+     "v": 68,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-11T11:31:40+00:00",
+     "t": "Declaraciones de PELLO OTXANDIANO en Bergara poniendo en valor las figuras de Agirre y Monzón",
+     "u": "https://www.youtube.com/watch?v=5PsfdHfgm1M",
+     "v": 2076,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-11T11:30:42+00:00",
+     "t": "PELLO OTXANDIANOren adierazpenak Bergaran, Agirre eta Monzonen legatua goraipatuz",
+     "u": "https://www.youtube.com/watch?v=U9fkTEmrXZ4",
+     "v": 438,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
      "f": "2026-12-10T21:18:48+00:00",
      "t": "Elkarrizketa | NEREA KORTAJARENA Programa idazkari eta Donostiako alkategaiari elkarrizketa ETB1en",
      "u": "https://www.youtube.com/watch?v=E8vXL3gAt5s",
      "v": 1159,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-10T14:57:01+00:00",
-     "t": "Zergatik aurkeztu zuten Donostia Mundialeko egoitza izateko hautagaitza zalantzak agerikoak baziren?",
-     "u": "https://www.youtube.com/watch?v=qmZDbK9mBmg",
-     "v": 124,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-10T12:44:44+00:00",
-     "t": "Iruñeko aurrekontuak, ultraeskuinari aurre egiteko antidotoa ere badira",
-     "u": "https://www.youtube.com/watch?v=LkccpzIfuIk",
-     "v": 117,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-10T12:44:38+00:00",
-     "t": "Los presupuestos de Iruñea también son un antídoto contra olas reaccionarias",
-     "u": "https://www.youtube.com/watch?v=jS3EIS-7iC8",
-     "v": 2584,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-09T15:20:36+00:00",
-     "t": "El compromiso antifascista tiene que traducirse en hechos",
-     "u": "https://www.youtube.com/watch?v=cYIgRfyYJW8",
-     "v": 1971,
      "fmt": [
       "vídeo"
      ]
@@ -340,20 +344,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 23,
+   "mensajes_archivados": 26,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-09",
+   "ultimo": "2026-12-11",
    "ventana": {
-    "dias": 16,
-    "mensajes": 23,
-    "por_dia": 1.4,
-    "vistas_total": 7918,
-    "vistas_mediana": 150,
+    "dias": 17,
+    "mensajes": 26,
+    "por_dia": 1.5,
+    "vistas_total": 11082,
+    "vistas_mediana": 254,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 23
+     "vídeo": 26
     },
     "reenviados": 0,
     "serie": [
@@ -391,11 +395,42 @@
      },
      {
       "f": "2026-12-09",
-      "n": 1
+      "n": 2
+     },
+     {
+      "f": "2026-12-11",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T11:01:53+00:00",
+     "t": "Eneko Andueza pretende desviar la atención tras una gran derrota a nivel del Estado",
+     "u": "https://www.youtube.com/watch?v=Ro7K6yvjEOs",
+     "v": 1961,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-11T10:25:02+00:00",
+     "t": "Las próximas elecciones serán un duelo entre EAJ-PNV y EH Bildu por el modelo de Euskadi",
+     "u": "https://www.youtube.com/watch?v=_2zpG9XWsh8",
+     "v": 1203,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-09T13:37:16+00:00",
+     "t": "Maribel Vaquerori elkarrizketa Euskadi Irratian",
+     "u": "https://www.youtube.com/watch?v=LCQAHlB-5EM",
+     "v": 0,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-09T09:32:10+00:00",
      "t": "Aitor Estebani elkarrizketa Onda Vasca irratian",
@@ -410,33 +445,6 @@
      "t": "Otro año más, la Constitución Española mantiene los principales retos y déficits.",
      "u": "https://www.youtube.com/watch?v=YWnlmzEVN-w",
      "v": 358,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T12:40:59+00:00",
-     "t": "Eneko Andueza ha estado bastante faltón, algo que sobra en política",
-     "u": "https://www.youtube.com/watch?v=GgDuUjlSwJc",
-     "v": 397,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T11:51:26+00:00",
-     "t": "Vamos a seguir liderando las instituciones vascas y marcando la pauta del futuro de este País",
-     "u": "https://www.youtube.com/watch?v=1f6jcO5ykEU",
-     "v": 2048,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-03T09:34:35+00:00",
-     "t": "Aitor Estebani elkarrizketa Radio Euskadin",
-     "u": "https://www.youtube.com/watch?v=2N_tIECsKxk",
-     "v": 0,
      "fmt": [
       "vídeo"
      ]
@@ -456,7 +464,7 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-10",
    "ventana": {
-    "dias": 16,
+    "dias": 17,
     "mensajes": 20,
     "por_dia": 1.2,
     "vistas_total": 27638,
@@ -564,7 +572,7 @@
    "primero": "2025-04-06",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 4,
     "por_dia": 0.1,
     "vistas_total": 939,
@@ -792,7 +800,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18970,
+   "seguidores": 18975,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -841,11 +849,15 @@
     {
      "f": "2026-12-11",
      "n": 18970
+    },
+    {
+     "f": "2026-12-12",
+     "n": 18975
     }
    ],
-   "mensajes_archivados": 207,
+   "mensajes_archivados": 208,
    "primero": "2026-08-16",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
     "mensajes": 67,
@@ -865,16 +877,12 @@
     },
     "con_tema": 16,
     "formatos": {
-     "imagen": 30,
-     "vídeo": 29,
+     "imagen": 31,
+     "vídeo": 28,
      "enlace": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 1
-     },
      {
       "f": "2026-11-12",
       "n": 4
@@ -954,10 +962,23 @@
      {
       "f": "2026-12-06",
       "n": 1
+     },
+     {
+      "f": "2026-12-11",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T15:24:34.461Z",
+     "t": "📢 ¡Ya está aquí ‘El Socialista’! 🌹 🌹 Ahora más que nunca: PSOE. 🗣️ Intervención de la presidenta de la Gestora, @f-armengol.bsky.social, ante el Comité Federal. Número completo aquí ⬇️ bit.ly/ElSocialista...",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n4fp736ubc2s",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-06T08:07:14.547Z",
      "t": "📜 Hoy celebramos 48 años de nuestra Constitución. Desde el PSOE renovamos nuestro compromiso con los principios y valores constitucionales que sustentan nuestra democracia, nuestra convivencia y nuestros derechos y liber",
@@ -993,15 +1014,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-01T08:45:48.078Z",
-     "t": "Reafirmamos el compromiso internacional de acabar con el sida como amenaza para la salud pública de aquí a 2030. Defendemos una sanidad pública que acerque la prevención, las pruebas y los tratamientos a las personas. ✍️",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3luasm6sc27",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1012,7 +1024,7 @@
    "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
    "nombre": "Podemos",
    "origen": "hallado_por_nombre",
-   "seguidores": 23839,
+   "seguidores": 23840,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1061,6 +1073,10 @@
     {
      "f": "2026-12-11",
      "n": 23839
+    },
+    {
+     "f": "2026-12-12",
+     "n": 23840
     }
    ],
    "mensajes_archivados": 195,
@@ -1068,30 +1084,26 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 78,
-    "por_dia": 2.6,
+    "mensajes": 74,
+    "por_dia": 2.5,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "empleo": 6,
-     "vivienda": 6,
+     "vivienda": 5,
      "economía": 5,
-     "seguridad": 4,
-     "inmigración": 3
+     "empleo": 4,
+     "inmigración": 3,
+     "seguridad": 2
     },
-    "con_tema": 19,
+    "con_tema": 15,
     "formatos": {
-     "vídeo": 42,
-     "imagen": 19,
+     "vídeo": 39,
+     "imagen": 18,
      "enlace": 17
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 4
-     },
      {
       "f": "2026-11-12",
       "n": 6
@@ -1221,7 +1233,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15109,
+   "seguidores": 15110,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1270,15 +1282,19 @@
     {
      "f": "2026-12-11",
      "n": 15109
+    },
+    {
+     "f": "2026-12-12",
+     "n": 15110
     }
    ],
-   "mensajes_archivados": 90,
+   "mensajes_archivados": 92,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 25,
-    "por_dia": 0.8,
+    "mensajes": 26,
+    "por_dia": 0.9,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1291,16 +1307,12 @@
     "con_tema": 8,
     "formatos": {
      "imagen": 10,
+     "enlace": 7,
      "vídeo": 6,
-     "enlace": 6,
      "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 1
-     },
      {
       "f": "2026-11-12",
       "n": 3
@@ -1368,10 +1380,32 @@
      {
       "f": "2026-12-10",
       "n": 2
+     },
+     {
+      "f": "2026-12-11",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T13:40:21.350Z",
+     "t": "Sabían que mentían, que no había pruebas, ni indicios. Su objetivo: poner en cuestión quién puede votar y quién no. Iba y va de autoritarismo. Celebremos cada una de sus derrotas y sigamos avanzando.",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n4fjepqxms2d",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-11T08:59:35.395Z",
+     "t": "Toda nuestra solidaridad con Enrique Santiago. ¿Condenaran PP y Vox esta expulsion arbitraria de un ciudadano español o correrán a apoyar a su amigo Milei?",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n4ezoo7cms26",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-10T13:48:24.677Z",
      "t": "Una pensión de poco más de 600€ le parece un “chollo” a un señor con un salario público de más 10.000€. Son unos vendepatrias con un solo objetivo: enriquecerse ellos y los suyos. Quieren acabar con el sistema público de",
@@ -1398,24 +1432,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-12-09T09:15:59.764Z",
-     "t": "Negar las violencias machistas es también una forma de perpetuarlas. De no plantear soluciones, de normalizar situaciones abominables como esta. Basta ya. Las mujeres tenemos derecho a vivir libres y sin miedo.",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n47zo62bkc2f",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-06T11:04:30.351Z",
-     "t": "Queda mucho por avanzar para construir un país más justo, más libre y más igualitario. Y las conquistas de tantas décadas de lucha no pueden perderse por el camino. Vamos a defenderlo. Ni un retroceso.",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n3yodgnil22e",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1426,7 +1442,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 6847,
+   "seguidores": 6853,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1475,6 +1491,10 @@
     {
      "f": "2026-12-11",
      "n": 6847
+    },
+    {
+     "f": "2026-12-12",
+     "n": 6853
     }
    ],
    "mensajes_archivados": 168,
@@ -1482,35 +1502,31 @@
    "ultimo": "2026-11-29",
    "ventana": {
     "dias": 30,
-    "mensajes": 131,
-    "por_dia": 4.4,
+    "mensajes": 127,
+    "por_dia": 4.2,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "vivienda": 26,
-     "empleo": 21,
+     "vivienda": 23,
+     "empleo": 20,
      "economía": 12,
-     "corrupción y justicia": 4,
      "inmigración": 3,
+     "corrupción y justicia": 3,
      "sanidad": 2,
      "educación": 2,
      "medio ambiente": 2,
      "seguridad": 1
     },
-    "con_tema": 54,
+    "con_tema": 51,
     "formatos": {
-     "vídeo": 83,
-     "imagen": 39,
+     "vídeo": 80,
+     "imagen": 38,
      "enlace": 6,
      "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 4
-     },
      {
       "f": "2026-11-12",
       "n": 14
@@ -1636,7 +1652,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6656,
+   "seguidores": 6658,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1685,15 +1701,19 @@
     {
      "f": "2026-12-11",
      "n": 6656
+    },
+    {
+     "f": "2026-12-12",
+     "n": 6658
     }
    ],
-   "mensajes_archivados": 187,
+   "mensajes_archivados": 189,
    "primero": "2026-11-17",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
-    "dias": 25,
-    "mensajes": 187,
-    "por_dia": 7.5,
+    "dias": 26,
+    "mensajes": 189,
+    "por_dia": 7.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1705,7 +1725,7 @@
     },
     "con_tema": 24,
     "formatos": {
-     "vídeo": 153,
+     "vídeo": 155,
      "imagen": 22,
      "texto": 9,
      "enlace": 3
@@ -1799,10 +1819,32 @@
      {
       "f": "2026-12-10",
       "n": 6
+     },
+     {
+      "f": "2026-12-11",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T12:45:54.040Z",
+     "t": "Las figuras políticas de Jose Antonio Agirre y Telesforo Monzón nos tienen que servir de inspiración en este momento histórico para hacer frente a la amenaza autoritaria e involutiva del Gobierno reaccionario. @pellootxa",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4fgddsl7c2u",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-11T12:41:59.050892963Z",
+     "t": "Jose Antonio Agirre eta Telesforo Monzonen figura politikoak inspirazio gisa balio digute, salbuespenezko momentuetan salbuespenezko politikoak egiteko eta gobernu erreakzionarioaren mehatxuari aurre egiteko. @pellootxan",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4fg4e7rae2y",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-10T15:13:36.541539412Z",
      "t": "EH Bildu propondrá a Jasone Agirre Garitaonandia como senadora por designación del Parlamento Vasco. https://ehbildu.eus/es/noticias/eh-bildu-propondra-a-jasone-agirre-garitaonandia-como-senadora-por-designacion-del-parl",
@@ -1829,24 +1871,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-10T11:29:02.751Z",
-     "t": "Lehia politikoaren gainetik, herritarren beharrei erantzungo dieten proposamen eta neurri zehatzak lehenestearen alde egin du @nereakortajarena.bsky.social|ek. Etxebizitza, bizitzaren garestitzea, herritarren eguneroko b",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4crkyogcs2h",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-10T11:21:55.934Z",
-     "t": "«Mundialaren inguruan zentzu komuna gailendu da. Erabakia ez da Donostian hartu, Sabin Etxean baizik». Emandako espektakulua eta kriterio aldaketak salatu ditu @nereakortajarena.bsky.social|ek, ezegonkortasuna sortzen du",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n4cr6bmytk2c",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -1857,7 +1881,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4054,
+   "seguidores": 4052,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1906,15 +1930,19 @@
     {
      "f": "2026-12-11",
      "n": 4054
+    },
+    {
+     "f": "2026-12-12",
+     "n": 4052
     }
    ],
    "mensajes_archivados": 225,
    "primero": "2026-11-16",
    "ultimo": "2026-12-10",
    "ventana": {
-    "dias": 26,
+    "dias": 27,
     "mensajes": 225,
-    "por_dia": 8.7,
+    "por_dia": 8.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -2136,6 +2164,10 @@
     {
      "f": "2026-12-11",
      "n": 206
+    },
+    {
+     "f": "2026-12-12",
+     "n": 206
     }
    ],
    "mensajes_archivados": 10,
@@ -2258,6 +2290,10 @@
     {
      "f": "2026-12-11",
      "n": 4193
+    },
+    {
+     "f": "2026-12-12",
+     "n": 4193
     }
    ],
    "mensajes_archivados": 3,
@@ -2361,6 +2397,10 @@
     },
     {
      "f": "2026-12-11",
+     "n": 47840
+    },
+    {
+     "f": "2026-12-12",
      "n": 47840
     }
    ],
@@ -2483,6 +2523,10 @@
     },
     {
      "f": "2026-12-11",
+     "n": 38919
+    },
+    {
+     "f": "2026-12-12",
      "n": 38919
     }
    ],

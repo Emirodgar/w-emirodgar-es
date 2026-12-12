@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T02:47:00+00:00",
+ "actualizado": "2026-12-12T02:39:30+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -67,15 +67,19 @@
     {
      "f": "2026-12-11",
      "n": 5800
+    },
+    {
+     "f": "2026-12-12",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 20,
+    "dias": 21,
     "mensajes": 1,
-    "por_dia": 0.1,
+    "por_dia": 0.0,
     "vistas_total": 860,
     "vistas_mediana": 860,
     "vistas_por_seguidor": 0.15,
@@ -203,6 +207,10 @@
     },
     {
      "f": "2026-12-11",
+     "n": 18500
+    },
+    {
+     "f": "2026-12-12",
      "n": 18500
     }
    ],
@@ -365,17 +373,21 @@
     {
      "f": "2026-12-11",
      "n": 3930
+    },
+    {
+     "f": "2026-12-12",
+     "n": 3930
     }
    ],
-   "mensajes_archivados": 173,
+   "mensajes_archivados": 174,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 76,
-    "por_dia": 2.5,
-    "vistas_total": 51559,
-    "vistas_mediana": 745,
+    "mensajes": 77,
+    "por_dia": 2.6,
+    "vistas_total": 52026,
+    "vistas_mediana": 739,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "economía": 1,
@@ -383,7 +395,7 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 40,
+     "imagen": 41,
      "enlace": 20,
      "texto": 16
     },
@@ -488,10 +500,23 @@
      {
       "f": "2026-12-10",
       "n": 3
+     },
+     {
+      "f": "2026-12-11",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T11:07:36+00:00",
+     "t": "Demà és el dia. Després de 9 anys d’exili, el president torna a Catalunya. Omplim el parc de la Ciutadella!💛💛💛 📍 Parc de la Ciutadella · 🕐 11h",
+     "u": "https://t.me/juntsxcat/6085",
+     "v": 467,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-10T09:48:33+00:00",
      "t": "Secretari general Jordi Turull al Cafè d'Idees de la 2cat👇 🗣️“Que el PSC no rebi el president Puigdemont al Parlament forma part de la seva lògica i coherència. Van estar al costat dels qui van dissoldre el Parlament i e",
@@ -527,15 +552,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-12-06T08:00:21+00:00",
-     "t": "Per què Ramon Figuerola ha decidit presentar-se a l'alcaldia de Sant Just Desvern? Descobreix-ho aquí ☝️",
-     "u": "https://t.me/juntsxcat/6080",
-     "v": 377,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -546,7 +562,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 543,
+   "seguidores": 542,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -603,38 +619,38 @@
     {
      "f": "2026-12-11",
      "n": 543
+    },
+    {
+     "f": "2026-12-12",
+     "n": 542
     }
    ],
-   "mensajes_archivados": 163,
+   "mensajes_archivados": 166,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 155,
-    "por_dia": 5.2,
-    "vistas_total": 15342,
-    "vistas_mediana": 102,
+    "mensajes": 152,
+    "por_dia": 5.1,
+    "vistas_total": 14859,
+    "vistas_mediana": 101,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "economía": 8,
      "empleo": 7,
-     "vivienda": 6,
+     "vivienda": 4,
      "seguridad": 4,
      "inmigración": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 17,
+    "con_tema": 15,
     "formatos": {
      "vídeo": 109,
-     "imagen": 44,
+     "imagen": 41,
      "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 6
-     },
      {
       "f": "2026-11-12",
       "n": 6
@@ -734,10 +750,41 @@
      {
       "f": "2026-12-10",
       "n": 1
+     },
+     {
+      "f": "2026-12-11",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T10:45:02+00:00",
+     "t": "Eneko Andueza pretende desviar la atención tras una gran derrota a nivel del Estado. Aitor Esteban: “Cuando el PSE se presenta a las elecciones con Sánchez o Zapatero tienen buenos resultados, pero cuando el candidato es",
+     "u": "https://t.me/eajpnveus/9925",
+     "v": 81,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-11T10:23:03+00:00",
+     "t": "Las próximas elecciones serán un duelo entre EAJ-PNV y EH Bildu por el modelo de Euskadi. Aitor Esteban: “Tenemos las pilas cargadas. Veo mucha unidad en el Partido y una clara determinación de enfrentar los próximos mes",
+     "u": "https://t.me/eajpnveus/9924",
+     "v": 84,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-11T07:01:08+00:00",
+     "t": "Gaurko agenda: 📰 Joseba Díez Antxustegi legebiltzarrean bozeramaile eta EBBren burukidearen iritzi artikulua El Correo egunkarian. 📻 8:30 | Aitor Esteban EBBren presidenteari elkarrizketa Onda Vascan. Zuzenean: https://y",
+     "u": "https://t.me/eajpnveus/9923",
+     "v": 78,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-10T07:34:50+00:00",
      "t": "Gaurko agenda: 📻 9:00 | Ibone Bengoetxea lehendakariordeari elkarrizketa Radio Euskadin. 📻 9:00 | Mikel Irujo sailburuari elkarrizketa Euskalerria Irratian.",
@@ -752,33 +799,6 @@
      "t": "Gaurko agenda: 📻 8:30 | Ramiro González Arabako ahaldun nagusiari elkarrizketa Radio Vitorian. 📻 9:00 | Marijo Etxegoien legebiltzarkidearekin solasaldia Onda Vascan.",
      "u": "https://t.me/eajpnveus/9921",
      "v": 78,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-06T11:32:24+00:00",
-     "t": "Otro año más, la Constitución Española mantiene los principales retos y déficits. Maribel Vaquero: “Defenderemos las instituciones y el autogobierno, y trabajaremos para garantizar los derechos y libertades de vascas y v",
-     "u": "https://t.me/eajpnveus/9920",
-     "v": 55,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-06T07:38:56+00:00",
-     "t": "\"La sociedad espera unidad del PNV y que se presente nuestro modelo con claridad y liberado de los equilibrios con Sánchez\". Aitor Estebani Noticias Taldeko egunkarietan egindako elkarrizketa hemen irakurgai. ENTREVISTA ",
-     "u": "https://t.me/eajpnveus/9919",
-     "v": 69,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T07:04:34+00:00",
-     "t": "Gaurko agenda: 📰 Aitor Esteban EBBren presidenteari elkarrizketa Noticias Taldeko egunkarietan. 📹📷 10:30 | Maribel Vaquero diputatuaren adierazpenak Donostian.",
-     "u": "https://t.me/eajpnveus/9918",
-     "v": 73,
      "fmt": [
       "vídeo"
      ]
@@ -849,17 +869,21 @@
     {
      "f": "2026-12-11",
      "n": 2850
+    },
+    {
+     "f": "2026-12-12",
+     "n": 2850
     }
    ],
-   "mensajes_archivados": 111,
+   "mensajes_archivados": 112,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 111,
+    "mensajes": 112,
     "por_dia": 3.7,
-    "vistas_total": 85279,
-    "vistas_mediana": 810,
+    "vistas_total": 85769,
+    "vistas_mediana": 809,
     "vistas_por_seguidor": 0.28,
     "temas": {
      "empleo": 3,
@@ -869,7 +893,7 @@
     },
     "con_tema": 4,
     "formatos": {
-     "imagen": 56,
+     "imagen": 57,
      "vídeo": 33,
      "enlace": 20,
      "texto": 2
@@ -979,10 +1003,23 @@
      {
       "f": "2026-12-10",
       "n": 3
+     },
+     {
+      "f": "2026-12-11",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T14:12:20+00:00",
+     "t": "'Agirre–Monzon. Bi bide, lotura bat' eskulturaren inaugurazio ekitaldi hunkigarrian parte hartu dugu gaur Bergaran, Jose Antonio Agirre eta Telesforo Monzonen laguntasun eta herri konpromiso sendoa gogoratzeko. Haien ezi",
+     "u": "https://t.me/ehbildu/10786",
+     "v": 490,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-10T15:05:35+00:00",
      "t": "Jasone Agirre Garitaonandia proposatuko du EH Bilduk Eusko Legebiltzarrak aukeratutako senatari izateko Lehen aldiz historian Bizkaiko senatari eserlekua eskuratu eta ia 200.000 bizkaitarren babesa jaso ostean, senatari ",
@@ -1017,15 +1054,6 @@
      "v": 579,
      "fmt": [
       "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-09T06:22:01+00:00",
-     "t": "🎙 ENTREVISTA Egun on! A partir de las 9:10, entrevistarán en Radio Popular al portavoz de EH Bildu en el Congreso, Oskar Matute. Sigue la entrevista en directo",
-     "u": "https://t.me/ehbildu/10781",
-     "v": 625,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1094,6 +1122,10 @@
     {
      "f": "2026-12-11",
      "n": 1420
+    },
+    {
+     "f": "2026-12-12",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 172,
@@ -1101,26 +1133,22 @@
    "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 77,
-    "por_dia": 2.6,
-    "vistas_total": 24151,
-    "vistas_mediana": 323,
-    "vistas_por_seguidor": 0.23,
+    "mensajes": 75,
+    "por_dia": 2.5,
+    "vistas_total": 23336,
+    "vistas_mediana": 319,
+    "vistas_por_seguidor": 0.22,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 51,
+     "imagen": 49,
      "vídeo": 23,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 2
-     },
      {
       "f": "2026-11-12",
       "n": 5
@@ -1323,6 +1351,10 @@
     {
      "f": "2026-12-11",
      "n": 83
+    },
+    {
+     "f": "2026-12-12",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
@@ -1330,28 +1362,24 @@
    "ultimo": "2026-12-03",
    "ventana": {
     "dias": 30,
-    "mensajes": 16,
+    "mensajes": 15,
     "por_dia": 0.5,
-    "vistas_total": 309,
-    "vistas_mediana": 22,
-    "vistas_por_seguidor": 0.27,
+    "vistas_total": 275,
+    "vistas_mediana": 19,
+    "vistas_por_seguidor": 0.23,
     "temas": {
      "corrupción y justicia": 2,
      "empleo": 1
     },
     "con_tema": 3,
     "formatos": {
-     "vídeo": 6,
      "imagen": 6,
+     "vídeo": 5,
      "enlace": 2,
      "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 1
-     },
      {
       "f": "2026-11-12",
       "n": 1
@@ -1449,7 +1477,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5070,
+   "seguidores": 5060,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1506,17 +1534,21 @@
     {
      "f": "2026-12-11",
      "n": 5070
+    },
+    {
+     "f": "2026-12-12",
+     "n": 5060
     }
    ],
-   "mensajes_archivados": 176,
+   "mensajes_archivados": 177,
    "primero": "2026-09-28",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
     "mensajes": 62,
     "por_dia": 2.1,
-    "vistas_total": 52806,
-    "vistas_mediana": 923,
+    "vistas_total": 51939,
+    "vistas_mediana": 902,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "vivienda": 5,
@@ -1535,10 +1567,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 1
-     },
      {
       "f": "2026-11-12",
       "n": 2
@@ -1622,10 +1650,23 @@
      {
       "f": "2026-12-10",
       "n": 1
+     },
+     {
+      "f": "2026-12-11",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T18:03:05+00:00",
+     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda del fin de semana: 📣 📆 Sábado, 12 de diciembre. ⏰ 12:30. La ministra de Juventud e Infancia, Sira Rego, interviene en una charla junto a la secretaria general de la Confederació",
+     "u": "https://t.me/Sumar_Oficial/4994",
+     "v": 433,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-10T18:01:35+00:00",
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Viernes, 11 de diciembre ⏰ 10:30. La ministra de Juventud e Infancia, Sira Rego, interviene en un coloquio. 📍Parlamento Federal de Alemania. ⏰ 13:00. La ministra ",
@@ -1660,15 +1701,6 @@
      "v": 30,
      "fmt": [
       "enlace"
-     ]
-    },
-    {
-     "f": "2026-11-30T19:30:01+00:00",
-     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Martes, 1 de diciembre ⏰ 09:30. Las ministras y ministros de Sumar participan en la reunión del Consejo de Ministros. 🌳 Complejo de la Moncloa.",
-     "u": "https://t.me/Sumar_Oficial/4989",
-     "v": 462,
-     "fmt": [
-      "texto"
      ]
     }
    ]
@@ -1737,18 +1769,22 @@
     {
      "f": "2026-12-11",
      "n": 6860
+    },
+    {
+     "f": "2026-12-12",
+     "n": 6860
     }
    ],
-   "mensajes_archivados": 160,
+   "mensajes_archivados": 161,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-06",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
     "mensajes": 59,
     "por_dia": 2.0,
-    "vistas_total": 63829,
-    "vistas_mediana": 1180,
-    "vistas_por_seguidor": 0.17,
+    "vistas_total": 62741,
+    "vistas_mediana": 1130,
+    "vistas_por_seguidor": 0.16,
     "temas": {
      "educación": 6,
      "economía": 4,
@@ -1761,17 +1797,13 @@
     },
     "con_tema": 10,
     "formatos": {
-     "vídeo": 34,
-     "imagen": 22,
+     "vídeo": 33,
+     "imagen": 23,
      "texto": 2,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 1
-     },
      {
       "f": "2026-11-12",
       "n": 6
@@ -1843,10 +1875,23 @@
      {
       "f": "2026-12-06",
       "n": 1
+     },
+     {
+      "f": "2026-12-11",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T15:23:34+00:00",
+     "t": "📢 ¡Ya está aquí ‘El Socialista’! 🌹 🌹 Ahora más que nunca: PSOE. 🗣️ Intervención de la presidenta de la Gestora, Francina Armengol, ante el Comité Federal. Número completo aquí ⬇️ https://bit.ly/ElSocialista342",
+     "u": "https://t.me/canalPSOE/11504",
+     "v": 482,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-06T08:08:12+00:00",
      "t": "📜 Hoy celebramos 48 años de nuestra Constitución. Desde el PSOE renovamos nuestro compromiso con los principios y valores constitucionales que sustentan nuestra democracia, nuestra convivencia y nuestros derechos y liber",
@@ -1881,15 +1926,6 @@
      "v": 471,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-11-29T09:45:54+00:00",
-     "t": "🌹 Pedro Sánchez: “El mayor de los poderes de la democracia es el voto” Más información: https://www.psoe.es/actualidad/noticias-actualidad/pedro-sanchez-el-mayor-de-los-poderes-de-la-democracia-es-el-voto/",
-     "u": "https://t.me/canalPSOE/11499",
-     "v": 558,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1957,6 +1993,10 @@
     },
     {
      "f": "2026-12-11",
+     "n": 3220
+    },
+    {
+     "f": "2026-12-12",
      "n": 3220
     }
    ],
@@ -2184,6 +2224,10 @@
     {
      "f": "2026-12-11",
      "n": 1000
+    },
+    {
+     "f": "2026-12-12",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2270,17 +2314,21 @@
     {
      "f": "2026-12-11",
      "n": 586000
+    },
+    {
+     "f": "2026-12-12",
+     "n": 586000
     }
    ],
-   "mensajes_archivados": 184,
+   "mensajes_archivados": 185,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 130,
+    "mensajes": 129,
     "por_dia": 4.3,
-    "vistas_total": 10807780,
-    "vistas_mediana": 88500,
+    "vistas_total": 10590680,
+    "vistas_mediana": 86500,
     "vistas_por_seguidor": 0.15,
     "temas": {
      "corrupción y justicia": 11,
@@ -2293,18 +2341,14 @@
     },
     "con_tema": 24,
     "formatos": {
-     "imagen": 55,
-     "vídeo": 53,
+     "imagen": 54,
+     "vídeo": 52,
      "texto": 12,
-     "enlace": 8,
+     "enlace": 9,
      "documento": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-11",
-      "n": 2
-     },
      {
       "f": "2026-11-12",
       "n": 3
@@ -2412,10 +2456,23 @@
      {
       "f": "2026-12-10",
       "n": 3
+     },
+     {
+      "f": "2026-12-11",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-11T11:40:38+00:00",
+     "t": "Alvise decía la verdad. El Alcalde Landaluce está jodido: https://x.com/theobjective_es/status/2131304276471230826?s=46",
+     "u": "https://t.me/Alviseperez/15257",
+     "v": 51900,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-10T20:23:41+00:00",
      "t": "",
@@ -2450,15 +2507,6 @@
      "v": 59500,
      "fmt": [
       "texto"
-     ]
-    },
-    {
-     "f": "2026-12-09T09:03:51+00:00",
-     "t": "¿Qué decían que era exactamente el voto útil? SE ACABÓ LA FIESTA",
-     "u": "https://t.me/Alviseperez/15250",
-     "v": 66900,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -2518,6 +2566,10 @@
     },
     {
      "f": "2026-12-11",
+     "n": 2440
+    },
+    {
+     "f": "2026-12-12",
      "n": 2440
     }
    ],
