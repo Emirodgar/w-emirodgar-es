@@ -225,7 +225,7 @@
         "titulo": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
         "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-11",
@@ -238,6 +238,48 @@
         "medio": "El Mundo",
         "titulo": "Un móvil y 27 cámaras en casa de Bubito, un ex estibador asesinado a tiros, permiten desmantelar la mayor estructura de tráfico de cocaína del puerto de Barcelona",
         "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1be13b21efa073368b4573.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-12",
+      "edicion": "2026-12-12",
+      "titulo": "Regreso a España de Carles Puigdemont",
+      "categoria": "Política",
+      "descripcion": "El expresidente catalán vuelve a territorio español tras nueve años de estancia en el extranjero.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "La foto de familia con los ex presidentes; Valtònyc, chófer por sorpresa con matrícula del 1-O y otros detalles de la bienvenida",
+        "url": "https://www.elmundo.es/album/espana/2026/12/12/6b1d0796fdddffb74f8b458e.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-12",
+      "edicion": "2026-12-12",
+      "titulo": "Explosión en complejo industrial militar en Serbia",
+      "categoria": "Internacional",
+      "descripcion": "Una serie de fuertes detonaciones en una fábrica de explosivos causa once muertos y más de mil heridos.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Una explosión en una fábrica de explosivos deja 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+        "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-12",
+      "edicion": "2026-12-12",
+      "titulo": "Localización de los tripulantes de la avioneta en Pontevedra",
+      "categoria": "Sociedad",
+      "descripcion": "Los equipos de rescate hallan los cuerpos de los tres ocupantes de la aeronave accidentada en Oia tras una semana de búsqueda.",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Localizan los cuerpos de los tripulantes de la avioneta caída al mar en Oia (Pontevedra) tras una semana de búsqueda",
+        "url": "https://www.elmundo.es/galicia/2026/12/12/6b1d5b18fdddff6e798b459f.html"
       },
       "destacado": false
     }
