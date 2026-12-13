@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T02:39:30+00:00",
+ "actualizado": "2026-12-13T01:22:22+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -71,13 +71,17 @@
     {
      "f": "2026-12-12",
      "n": 5800
+    },
+    {
+     "f": "2026-12-13",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 21,
+    "dias": 22,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 860,
@@ -212,6 +216,10 @@
     {
      "f": "2026-12-12",
      "n": 18500
+    },
+    {
+     "f": "2026-12-13",
+     "n": 18500
     }
    ],
    "mensajes_archivados": 158,
@@ -219,26 +227,20 @@
    "ultimo": "2026-11-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 7,
+    "mensajes": 6,
     "por_dia": 0.2,
-    "vistas_total": 31070,
-    "vistas_mediana": 5130,
-    "vistas_por_seguidor": 0.28,
-    "temas": {
-     "seguridad": 1
-    },
-    "con_tema": 1,
+    "vistas_total": 25060,
+    "vistas_mediana": 4155,
+    "vistas_por_seguidor": 0.22,
+    "temas": {},
+    "con_tema": 0,
     "formatos": {
-     "enlace": 3,
      "vídeo": 3,
+     "enlace": 2,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 1
-     },
      {
       "f": "2026-11-14",
       "n": 1
@@ -316,7 +318,7 @@
    "url": "https://t.me/juntsxcat",
    "nombre": "Junts per Catalunya🎗",
    "origen": "enlazado_web",
-   "seguidores": 3930,
+   "seguidores": 3940,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -377,6 +379,10 @@
     {
      "f": "2026-12-12",
      "n": 3930
+    },
+    {
+     "f": "2026-12-13",
+     "n": 3940
     }
    ],
    "mensajes_archivados": 174,
@@ -384,10 +390,10 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 77,
-    "por_dia": 2.6,
-    "vistas_total": 52026,
-    "vistas_mediana": 739,
+    "mensajes": 73,
+    "por_dia": 2.4,
+    "vistas_total": 48417,
+    "vistas_mediana": 731,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "economía": 1,
@@ -395,16 +401,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 41,
+     "imagen": 38,
      "enlace": 20,
-     "texto": 16
+     "texto": 15
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 4
-     },
      {
       "f": "2026-11-13",
       "n": 6
@@ -623,38 +625,38 @@
     {
      "f": "2026-12-12",
      "n": 542
+    },
+    {
+     "f": "2026-12-13",
+     "n": 542
     }
    ],
-   "mensajes_archivados": 166,
+   "mensajes_archivados": 167,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-12",
    "ventana": {
     "dias": 30,
-    "mensajes": 152,
-    "por_dia": 5.1,
-    "vistas_total": 14859,
-    "vistas_mediana": 101,
-    "vistas_por_seguidor": 0.19,
+    "mensajes": 147,
+    "por_dia": 4.9,
+    "vistas_total": 14103,
+    "vistas_mediana": 100,
+    "vistas_por_seguidor": 0.18,
     "temas": {
      "economía": 8,
      "empleo": 7,
-     "vivienda": 4,
-     "seguridad": 4,
+     "vivienda": 3,
+     "seguridad": 3,
      "inmigración": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 15,
+    "con_tema": 14,
     "formatos": {
-     "vídeo": 109,
-     "imagen": 41,
+     "vídeo": 107,
+     "imagen": 38,
      "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 6
-     },
      {
       "f": "2026-11-13",
       "n": 7
@@ -754,10 +756,23 @@
      {
       "f": "2026-12-11",
       "n": 3
+     },
+     {
+      "f": "2026-12-12",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-12T07:33:32+00:00",
+     "t": "Gaurko agenda: 📰 Mikel Jauregi sailburuari elkarrizketa Expansión egunkarian. 📻 9:00 | Jonatan Moreno legebiltzarkidearekin eztabaida 'Parlamento en las Ondas' saioan (Radio Euskadin).",
+     "u": "https://t.me/eajpnveus/9926",
+     "v": 71,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-11T10:45:02+00:00",
      "t": "Eneko Andueza pretende desviar la atención tras una gran derrota a nivel del Estado. Aitor Esteban: “Cuando el PSE se presenta a las elecciones con Sánchez o Zapatero tienen buenos resultados, pero cuando el candidato es",
@@ -790,15 +805,6 @@
      "t": "Gaurko agenda: 📻 9:00 | Ibone Bengoetxea lehendakariordeari elkarrizketa Radio Euskadin. 📻 9:00 | Mikel Irujo sailburuari elkarrizketa Euskalerria Irratian.",
      "u": "https://t.me/eajpnveus/9922",
      "v": 83,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-09T07:01:59+00:00",
-     "t": "Gaurko agenda: 📻 8:30 | Ramiro González Arabako ahaldun nagusiari elkarrizketa Radio Vitorian. 📻 9:00 | Marijo Etxegoien legebiltzarkidearekin solasaldia Onda Vascan.",
-     "u": "https://t.me/eajpnveus/9921",
-     "v": 78,
      "fmt": [
       "vídeo"
      ]
@@ -873,6 +879,10 @@
     {
      "f": "2026-12-12",
      "n": 2850
+    },
+    {
+     "f": "2026-12-13",
+     "n": 2850
     }
    ],
    "mensajes_archivados": 112,
@@ -880,10 +890,10 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 112,
+    "mensajes": 110,
     "por_dia": 3.7,
-    "vistas_total": 85769,
-    "vistas_mediana": 809,
+    "vistas_total": 83659,
+    "vistas_mediana": 806,
     "vistas_por_seguidor": 0.28,
     "temas": {
      "empleo": 3,
@@ -893,17 +903,13 @@
     },
     "con_tema": 4,
     "formatos": {
-     "imagen": 57,
+     "imagen": 55,
      "vídeo": 33,
      "enlace": 20,
      "texto": 2
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 2
-     },
      {
       "f": "2026-11-13",
       "n": 5
@@ -1126,6 +1132,10 @@
     {
      "f": "2026-12-12",
      "n": 1420
+    },
+    {
+     "f": "2026-12-13",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 172,
@@ -1133,26 +1143,22 @@
    "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 75,
-    "por_dia": 2.5,
-    "vistas_total": 23336,
-    "vistas_mediana": 319,
+    "mensajes": 70,
+    "por_dia": 2.3,
+    "vistas_total": 21304,
+    "vistas_mediana": 312,
     "vistas_por_seguidor": 0.22,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 49,
-     "vídeo": 23,
+     "imagen": 45,
+     "vídeo": 22,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 5
-     },
      {
       "f": "2026-11-13",
       "n": 4
@@ -1355,35 +1361,35 @@
     {
      "f": "2026-12-12",
      "n": 83
+    },
+    {
+     "f": "2026-12-13",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
    "primero": "2025-11-12",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 30,
-    "mensajes": 15,
+    "dias": 29,
+    "mensajes": 14,
     "por_dia": 0.5,
-    "vistas_total": 275,
-    "vistas_mediana": 19,
-    "vistas_por_seguidor": 0.23,
+    "vistas_total": 245,
+    "vistas_mediana": 16,
+    "vistas_por_seguidor": 0.2,
     "temas": {
      "corrupción y justicia": 2,
      "empleo": 1
     },
     "con_tema": 3,
     "formatos": {
-     "imagen": 6,
+     "imagen": 5,
      "vídeo": 5,
      "enlace": 2,
      "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 1
-     },
      {
       "f": "2026-11-15",
       "n": 4
@@ -1538,6 +1544,10 @@
     {
      "f": "2026-12-12",
      "n": 5060
+    },
+    {
+     "f": "2026-12-13",
+     "n": 5060
     }
    ],
    "mensajes_archivados": 177,
@@ -1545,32 +1555,28 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 62,
-    "por_dia": 2.1,
-    "vistas_total": 51939,
-    "vistas_mediana": 902,
+    "mensajes": 60,
+    "por_dia": 2.0,
+    "vistas_total": 49559,
+    "vistas_mediana": 889,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "vivienda": 5,
      "empleo": 3,
-     "educación": 2,
      "inmigración": 2,
      "corrupción y justicia": 1,
-     "economía": 1
+     "economía": 1,
+     "educación": 1
     },
-    "con_tema": 11,
+    "con_tema": 10,
     "formatos": {
-     "texto": 26,
-     "enlace": 23,
+     "texto": 25,
+     "enlace": 22,
      "imagen": 11,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 2
-     },
      {
       "f": "2026-11-13",
       "n": 3
@@ -1773,6 +1779,10 @@
     {
      "f": "2026-12-12",
      "n": 6860
+    },
+    {
+     "f": "2026-12-13",
+     "n": 6860
     }
    ],
    "mensajes_archivados": 161,
@@ -1780,34 +1790,29 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 59,
-    "por_dia": 2.0,
-    "vistas_total": 62741,
-    "vistas_mediana": 1130,
+    "mensajes": 53,
+    "por_dia": 1.8,
+    "vistas_total": 55051,
+    "vistas_mediana": 1105,
     "vistas_por_seguidor": 0.16,
     "temas": {
      "educación": 6,
      "economía": 4,
-     "vivienda": 3,
      "empleo": 2,
+     "vivienda": 2,
      "corrupción y justicia": 1,
      "inmigración": 1,
      "sanidad": 1,
      "seguridad": 1
     },
-    "con_tema": 10,
+    "con_tema": 9,
     "formatos": {
-     "vídeo": 33,
-     "imagen": 23,
-     "texto": 2,
-     "enlace": 1
+     "vídeo": 31,
+     "imagen": 21,
+     "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 6
-     },
      {
       "f": "2026-11-13",
       "n": 5
@@ -1998,6 +2003,10 @@
     {
      "f": "2026-12-12",
      "n": 3220
+    },
+    {
+     "f": "2026-12-13",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -2005,10 +2014,10 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 73,
+    "mensajes": 71,
     "por_dia": 2.4,
-    "vistas_total": 41518,
-    "vistas_mediana": 591,
+    "vistas_total": 39914,
+    "vistas_mediana": 586,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "sanidad": 3
@@ -2016,16 +2025,12 @@
     "con_tema": 3,
     "formatos": {
      "vídeo": 37,
-     "imagen": 28,
-     "enlace": 4,
-     "texto": 4
+     "imagen": 27,
+     "texto": 4,
+     "enlace": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 2
-     },
      {
       "f": "2026-11-13",
       "n": 2
@@ -2228,6 +2233,10 @@
     {
      "f": "2026-12-12",
      "n": 1000
+    },
+    {
+     "f": "2026-12-13",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2318,41 +2327,41 @@
     {
      "f": "2026-12-12",
      "n": 586000
+    },
+    {
+     "f": "2026-12-13",
+     "n": 586000
     }
    ],
-   "mensajes_archivados": 185,
+   "mensajes_archivados": 186,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-12",
    "ventana": {
     "dias": 30,
-    "mensajes": 129,
-    "por_dia": 4.3,
-    "vistas_total": 10590680,
-    "vistas_mediana": 86500,
+    "mensajes": 127,
+    "por_dia": 4.2,
+    "vistas_total": 10276280,
+    "vistas_mediana": 86300,
     "vistas_por_seguidor": 0.15,
     "temas": {
-     "corrupción y justicia": 11,
-     "seguridad": 8,
+     "corrupción y justicia": 8,
+     "seguridad": 6,
      "empleo": 5,
      "educación": 4,
      "inmigración": 3,
      "vivienda": 1,
      "economía": 1
     },
-    "con_tema": 24,
+    "con_tema": 21,
     "formatos": {
      "imagen": 54,
-     "vídeo": 52,
+     "vídeo": 51,
      "texto": 12,
      "enlace": 9,
-     "documento": 3
+     "documento": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 3
-     },
      {
       "f": "2026-11-13",
       "n": 4
@@ -2460,10 +2469,23 @@
      {
       "f": "2026-12-11",
       "n": 1
+     },
+     {
+      "f": "2026-12-12",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-12T16:46:15+00:00",
+     "t": "",
+     "u": "https://t.me/Alviseperez/15258",
+     "v": 43600,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-11T11:40:38+00:00",
      "t": "Alvise decía la verdad. El Alcalde Landaluce está jodido: https://x.com/theobjective_es/status/2131304276471230826?s=46",
@@ -2498,15 +2520,6 @@
      "v": 63300,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-09T12:17:24+00:00",
-     "t": "🔴 La Audiencia Nacional abre pieza al PSOE por las cloacas y financiación ilegal.",
-     "u": "https://t.me/Alviseperez/15251",
-     "v": 59500,
-     "fmt": [
-      "texto"
      ]
     }
    ]
@@ -2571,6 +2584,10 @@
     {
      "f": "2026-12-12",
      "n": 2440
+    },
+    {
+     "f": "2026-12-13",
+     "n": 2440
     }
    ],
    "mensajes_archivados": 143,
@@ -2578,11 +2595,11 @@
    "ultimo": "2026-12-10",
    "ventana": {
     "dias": 30,
-    "mensajes": 56,
-    "por_dia": 1.9,
-    "vistas_total": 52078,
-    "vistas_mediana": 950,
-    "vistas_por_seguidor": 0.39,
+    "mensajes": 53,
+    "por_dia": 1.8,
+    "vistas_total": 48429,
+    "vistas_mediana": 936,
+    "vistas_por_seguidor": 0.38,
     "temas": {
      "vivienda": 11,
      "empleo": 7,
@@ -2594,17 +2611,13 @@
     },
     "con_tema": 17,
     "formatos": {
-     "vídeo": 33,
-     "imagen": 21,
+     "vídeo": 31,
+     "imagen": 20,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 3
-     },
      {
       "f": "2026-11-13",
       "n": 3

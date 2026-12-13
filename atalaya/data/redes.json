@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T02:39:30+00:00",
+ "actualizado": "2026-12-13T01:22:22+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -85,20 +85,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 18,
+   "mensajes_archivados": 20,
    "primero": "2026-11-16",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-12",
    "ventana": {
-    "dias": 27,
-    "mensajes": 18,
+    "dias": 28,
+    "mensajes": 20,
     "por_dia": 0.7,
-    "vistas_total": 43320,
+    "vistas_total": 45299,
     "vistas_mediana": 1758,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 18
+     "vídeo": 20
     },
     "reenviados": 0,
     "serie": [
@@ -157,10 +157,32 @@
      {
       "f": "2026-12-10",
       "n": 1
+     },
+     {
+      "f": "2026-12-12",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-12T17:07:59+00:00",
+     "t": "12 de desembre del 2026",
+     "u": "https://www.youtube.com/watch?v=sWZjCT-3Yes",
+     "v": 119,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-12T17:07:46+00:00",
+     "t": "12 de desembre del 2026",
+     "u": "https://www.youtube.com/watch?v=XhwOwFHCvto",
+     "v": 1860,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-10T10:55:51+00:00",
      "t": "2 dies.",
@@ -187,24 +209,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-28T08:40:58+00:00",
-     "t": "Acte Final de Campanya a Barcelona · 27.11.2026",
-     "u": "https://www.youtube.com/watch?v=pfPDdBTcyL0",
-     "v": 2917,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-11-27T08:00:47+00:00",
-     "t": "🎙 Acte final de campanya a Tarragona - 26.11.2026",
-     "u": "https://www.youtube.com/watch?v=NDwugclVG-M",
-     "v": 1758,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -217,15 +221,15 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 81,
+   "mensajes_archivados": 82,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-12",
    "ventana": {
-    "dias": 17,
-    "mensajes": 81,
-    "por_dia": 4.8,
-    "vistas_total": 222522,
-    "vistas_mediana": 643,
+    "dias": 18,
+    "mensajes": 82,
+    "por_dia": 4.6,
+    "vistas_total": 224912,
+    "vistas_mediana": 651,
     "vistas_por_seguidor": null,
     "temas": {
      "empleo": 1,
@@ -233,7 +237,7 @@
     },
     "con_tema": 2,
     "formatos": {
-     "vídeo": 81
+     "vídeo": 82
     },
     "reenviados": 0,
     "serie": [
@@ -284,10 +288,23 @@
      {
       "f": "2026-12-11",
       "n": 4
+     },
+     {
+      "f": "2026-12-12",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-12T09:21:14+00:00",
+     "t": "La dignidad no se puede arrebatar y la credibilidad hay que ganársela",
+     "u": "https://www.youtube.com/watch?v=b5uEEL3FoGI",
+     "v": 2390,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-11T16:24:34+00:00",
      "t": "En tiempos excepcionales, medidas excepcionales. Es hora de aplicar el legado de Agirre y Monzón",
@@ -323,15 +340,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-10T21:18:48+00:00",
-     "t": "Elkarrizketa | NEREA KORTAJARENA Programa idazkari eta Donostiako alkategaiari elkarrizketa ETB1en",
-     "u": "https://www.youtube.com/watch?v=E8vXL3gAt5s",
-     "v": 1159,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -348,9 +356,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-11",
    "ventana": {
-    "dias": 17,
+    "dias": 18,
     "mensajes": 26,
-    "por_dia": 1.5,
+    "por_dia": 1.4,
     "vistas_total": 11082,
     "vistas_mediana": 254,
     "vistas_por_seguidor": null,
@@ -464,9 +472,9 @@
    "primero": "2026-11-26",
    "ultimo": "2026-12-10",
    "ventana": {
-    "dias": 17,
+    "dias": 18,
     "mensajes": 20,
-    "por_dia": 1.2,
+    "por_dia": 1.1,
     "vistas_total": 27638,
     "vistas_mediana": 1506,
     "vistas_por_seguidor": null,
@@ -800,7 +808,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18975,
+   "seguidores": 18978,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -853,40 +861,40 @@
     {
      "f": "2026-12-12",
      "n": 18975
+    },
+    {
+     "f": "2026-12-13",
+     "n": 18978
     }
    ],
-   "mensajes_archivados": 208,
+   "mensajes_archivados": 209,
    "primero": "2026-08-16",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-12",
    "ventana": {
     "dias": 30,
-    "mensajes": 67,
-    "por_dia": 2.2,
+    "mensajes": 64,
+    "por_dia": 2.1,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "vivienda": 5,
      "educación": 5,
      "economía": 5,
      "empleo": 4,
+     "vivienda": 4,
      "corrupción y justicia": 2,
      "sanidad": 2,
      "inmigración": 1,
      "seguridad": 1
     },
-    "con_tema": 16,
+    "con_tema": 15,
     "formatos": {
-     "imagen": 31,
-     "vídeo": 28,
-     "enlace": 8
+     "imagen": 30,
+     "vídeo": 27,
+     "enlace": 7
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 4
-     },
      {
       "f": "2026-11-13",
       "n": 7
@@ -966,10 +974,23 @@
      {
       "f": "2026-12-11",
       "n": 1
+     },
+     {
+      "f": "2026-12-12",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-12T09:18:47.620Z",
+     "t": "Frente a quienes quieren devolvernos al pasado, nuestra obligación es conquistar el futuro. Para que mañana, cuando despertemos, sigamos reconociendo nuestro país, nuestra Europa y, sobre todo, nuestros derechos. 🖋️ Trib",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n4hl7wj3gc2z",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-11T15:24:34.461Z",
      "t": "📢 ¡Ya está aquí ‘El Socialista’! 🌹 🌹 Ahora más que nunca: PSOE. 🗣️ Intervención de la presidenta de la Gestora, @f-armengol.bsky.social, ante el Comité Federal. Número completo aquí ⬇️ bit.ly/ElSocialista...",
@@ -1001,15 +1022,6 @@
      "f": "2026-12-05T13:08:21.478Z",
      "t": "Tenemos que estar orgullosos y orgullosas de haber dejado una España mejor que la que nos encontramos. Hemos sido conscientes de lo que es España: un país plural que defiende y necesita los servicios públicos. Y todo lo ",
      "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3wery2mms2a",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-05T12:22:58.859Z",
-     "t": "Este partido tiene la esperanza más viva que nunca. Y nuestra ciudadanía también tiene esperanza en este gran partido. Porque somos el instrumento útil en nuestra sociedad y porque servimos a la gente. Y hoy, por supuest",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n3wcatkxws2d",
      "v": null,
      "fmt": [
       "vídeo"
@@ -1077,6 +1089,10 @@
     {
      "f": "2026-12-12",
      "n": 23840
+    },
+    {
+     "f": "2026-12-13",
+     "n": 23840
     }
    ],
    "mensajes_archivados": 195,
@@ -1084,8 +1100,8 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 74,
-    "por_dia": 2.5,
+    "mensajes": 68,
+    "por_dia": 2.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1093,21 +1109,16 @@
      "vivienda": 5,
      "economía": 5,
      "empleo": 4,
-     "inmigración": 3,
-     "seguridad": 2
+     "inmigración": 3
     },
-    "con_tema": 15,
+    "con_tema": 13,
     "formatos": {
-     "vídeo": 39,
-     "imagen": 18,
-     "enlace": 17
+     "vídeo": 36,
+     "imagen": 17,
+     "enlace": 15
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 6
-     },
      {
       "f": "2026-11-13",
       "n": 4
@@ -1286,6 +1297,10 @@
     {
      "f": "2026-12-12",
      "n": 15110
+    },
+    {
+     "f": "2026-12-13",
+     "n": 15110
     }
    ],
    "mensajes_archivados": 92,
@@ -1293,30 +1308,26 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 26,
-    "por_dia": 0.9,
+    "mensajes": 23,
+    "por_dia": 0.8,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "vivienda": 3,
      "empleo": 3,
      "economía": 2,
+     "vivienda": 1,
      "inmigración": 1
     },
-    "con_tema": 8,
+    "con_tema": 6,
     "formatos": {
      "imagen": 10,
-     "enlace": 7,
-     "vídeo": 6,
-     "texto": 3
+     "enlace": 6,
+     "vídeo": 5,
+     "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 3
-     },
      {
       "f": "2026-11-13",
       "n": 3
@@ -1442,7 +1453,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 6853,
+   "seguidores": 6855,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1495,6 +1506,10 @@
     {
      "f": "2026-12-12",
      "n": 6853
+    },
+    {
+     "f": "2026-12-13",
+     "n": 6855
     }
    ],
    "mensajes_archivados": 168,
@@ -1502,15 +1517,15 @@
    "ultimo": "2026-11-29",
    "ventana": {
     "dias": 30,
-    "mensajes": 127,
-    "por_dia": 4.2,
+    "mensajes": 113,
+    "por_dia": 3.8,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "vivienda": 23,
-     "empleo": 20,
-     "economía": 12,
+     "vivienda": 20,
+     "empleo": 17,
+     "economía": 11,
      "inmigración": 3,
      "corrupción y justicia": 3,
      "sanidad": 2,
@@ -1518,19 +1533,15 @@
      "medio ambiente": 2,
      "seguridad": 1
     },
-    "con_tema": 51,
+    "con_tema": 46,
     "formatos": {
-     "vídeo": 80,
-     "imagen": 38,
-     "enlace": 6,
+     "vídeo": 70,
+     "imagen": 35,
+     "enlace": 5,
      "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-12",
-      "n": 14
-     },
      {
       "f": "2026-11-13",
       "n": 13
@@ -1652,7 +1663,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6658,
+   "seguidores": 6657,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1705,15 +1716,19 @@
     {
      "f": "2026-12-12",
      "n": 6658
+    },
+    {
+     "f": "2026-12-13",
+     "n": 6657
     }
    ],
    "mensajes_archivados": 189,
    "primero": "2026-11-17",
    "ultimo": "2026-12-11",
    "ventana": {
-    "dias": 26,
+    "dias": 27,
     "mensajes": 189,
-    "por_dia": 7.3,
+    "por_dia": 7.0,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1934,15 +1949,19 @@
     {
      "f": "2026-12-12",
      "n": 4052
+    },
+    {
+     "f": "2026-12-13",
+     "n": 4052
     }
    ],
-   "mensajes_archivados": 225,
+   "mensajes_archivados": 226,
    "primero": "2026-11-16",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-12",
    "ventana": {
-    "dias": 27,
-    "mensajes": 225,
-    "por_dia": 8.3,
+    "dias": 28,
+    "mensajes": 226,
+    "por_dia": 8.1,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1956,7 +1975,7 @@
     "con_tema": 17,
     "formatos": {
      "imagen": 100,
-     "enlace": 68,
+     "enlace": 69,
      "vídeo": 56,
      "texto": 1
     },
@@ -2057,10 +2076,23 @@
      {
       "f": "2026-12-10",
       "n": 1
+     },
+     {
+      "f": "2026-12-12",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-12T11:08:16.336Z",
+     "t": "▶️ BNG esixirá no Pleno explicacións ao PP polo aumento do eucalipto e a falta de transparencia sobre a superficie forestal ▶️ Montse Valcárcel denuncia que a Xunta oculta os datos actualizados do Inventario Forestal Con",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n4hrdowd6s2c",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-10T11:42:27.584741066Z",
      "t": "🛍️ Mellor local, mellor galego! Cada compra conta e cada rúa gaña vida! Fronte ao modelo do PP que favorece as grandes superficies, desde o BNG apostamos polo comercio de proximidade, prezos xustos e apoio real ás persoa",
@@ -2092,15 +2124,6 @@
      "f": "2026-12-07T14:26:17.096Z",
      "t": "▶️ BNG denuncia que Rueda só entregou 98 das 1.800 vivendas prometidas en 2026 mentres deixou de mercar 7.000 protexidas ▶️ Alexandra Fernández acusa o PP de “aporofobia institucional” por utilizar a “desesperación das f",
      "u": "https://bsky.app/profile/obloque.gal/post/3n43k35ymu22j",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-06T14:12:57.679Z",
-     "t": "▶️ BNG reivindica un status de nación para Galiza para gañar poder político e económico e mellorar a vida da xente ▶️ Ana Pontón: “Ofrecemos unha alternativa de esperanza e un proxecto de futuro para este País” www.bng.g",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n3yyug5m6s2z",
      "v": null,
      "fmt": [
       "enlace"
@@ -2167,6 +2190,10 @@
     },
     {
      "f": "2026-12-12",
+     "n": 206
+    },
+    {
+     "f": "2026-12-13",
      "n": 206
     }
    ],
@@ -2241,7 +2268,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4193,
+   "seguidores": 4195,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2294,6 +2321,10 @@
     {
      "f": "2026-12-12",
      "n": 4193
+    },
+    {
+     "f": "2026-12-13",
+     "n": 4195
     }
    ],
    "mensajes_archivados": 3,
@@ -2349,7 +2380,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47840,
+   "seguidores": 47839,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2402,6 +2433,10 @@
     {
      "f": "2026-12-12",
      "n": 47840
+    },
+    {
+     "f": "2026-12-13",
+     "n": 47839
     }
    ],
    "mensajes_archivados": 126,
@@ -2475,7 +2510,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38919,
+   "seguidores": 38917,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2528,6 +2563,10 @@
     {
      "f": "2026-12-12",
      "n": 38919
+    },
+    {
+     "f": "2026-12-13",
+     "n": 38917
     }
    ],
    "mensajes_archivados": 40,
