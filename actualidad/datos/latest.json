@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-12",
-  "generado_en": "2026-12-12T20:32:23+00:00",
-  "titular": "El regreso de Carles Puigdemont a Cataluña tras nueve años y la actualidad internacional dominan la jornada",
+  "fecha": "2026-12-13",
+  "generado_en": "2026-12-13T19:48:23+00:00",
+  "titular": "Traspaso de poderes, tensión territorial y tragedia industrial en Serbia",
   "por_medio": {
-    "El Mundo": 25,
-    "The Objective": 89
+    "El Mundo": 28,
+    "The Objective": 102
   },
   "temas": [
     {
-      "tema": "Regreso de Carles Puigdemont a Cataluña tras nueve años",
+      "tema": "Reunión para el traspaso de poderes y negociaciones políticas",
       "categoria": "Política",
-      "descripcion": "El expresidente de la Generalitat ha aterrizado en Barcelona-El Prat y se ha dirigido al Parlament, donde ha sido recibido entre muestras de apoyo del independentismo."
+      "descripcion": "El líder del Partido Popular, Alberto Núñez Feijóo, se reúne con el presidente del Gobierno en funciones, Pedro Sánchez, para reclamar un equipo negociador formal, mientras prosiguen las conversaciones con Vox."
     },
     {
-      "tema": "Explosión en una planta de explosivos en Serbia",
+      "tema": "Reacción institucional ante el retorno de Carles Puigdemont",
+      "categoria": "Política",
+      "descripcion": "El Govern catalán ha calificado el discurso del expresidente de la Generalitat en su regreso de confrontación con el pasado, lo que ha generado diversas valoraciones entre las formaciones políticas."
+    },
+    {
+      "tema": "Tragedia en la industria militar de Serbia",
       "categoria": "Internacional",
-      "descripcion": "Una sucesión de detonaciones en un complejo industrial cercano a Belgrado ha provocado al menos once víctimas mortales y más de mil heridos."
+      "descripcion": "Las autoridades serbias han elevado a catorce el número de fallecidos tras la fuerte explosión registrada en una fábrica de explosivos del país."
     },
     {
-      "tema": "Goleada del FC Barcelona en LaLiga",
-      "categoria": "Deportes",
-      "descripcion": "El conjunto azulgrana se ha impuso al Málaga con seis goles a domicilio, consolidando su posición al frente de la clasificación."
-    },
-    {
-      "tema": "Rescate de los tripulantes de la avioneta en Galicia",
-      "categoria": "Sociedad",
-      "descripcion": "Los equipos de emergencia han localizado los cuerpos sin vida de los tres ocupantes de la aeronave que cayó al mar en Oia, en la provincia de Pontevedra."
+      "tema": "Restablecimiento diplomático de Israel con España e Irlanda",
+      "categoria": "Internacional",
+      "descripcion": "El nuevo ministro de Exteriores israelí ha anunciado la vuelta de la embajadora a Madrid y la reapertura de la embajada en Irlanda tras años de tensiones."
     }
   ]
 }
