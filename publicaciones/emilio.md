@@ -60,7 +60,7 @@ Actualmente doy clases en el **Máster de Marketing Digital** de la Universidad 
   <li><code>2025</code> - Digital Growth Hacking / The Valley (<a href="https://lms.thevalley.es/certificaciones/hash-e9f4dc1504d620bb0938c3901eb0d04c">ver credencial</a>)</li>
   <li><code>2025</code> - Programa de IA Generativa para Marketing Digital (<a href="https://eu.badgr.com/public/assertions/unwgh3pBS_6VzFPPOgHthw">ver credencial</a>)</li>
   <li><code>2023</code> - Certificación SCRUM Manager (<a href="https://www.scrummanager.com/website/c/profile/member.php?id=42726">ver credencial</a>)</li>
-  <li><code>2015</code> - <code>2019</code> - <code>2021</code> - <code>2022</code> - <code>2023</code> - Certificación de Google Analytics (<a href="https://skillshop.exceedlms.com/student/award/u2PraBhQfWWhDpes6j8tzLug">ver credencial</a>)</li>
+  <li><code>2015</code> - <code>2019</code> - <code>2021</code> - <code>2022</code> - <code>2023</code> - <code>2026</code> - Certificación de Google Analytics (<a href="https://skillshop.credential.net/461d5803-ee25-4aae-841a-4c29e5c0e784">ver credencial</a>)</li>
   <li><code>2016</code>- <code>2019</code>- Certificación de Inbound Marketing de Hubspot</li>
   <li><code>2018</code> - Certificación Woorank Expert (<a href="https://experts.woorank.com/en/experts/emilio-rodriguez-garcia">ver credencial</a>)</li>
   <li><code>2014</code> - Asesor SEO homologado por ICEX España</li>
