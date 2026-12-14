@@ -6,3 +6,6 @@ _site/
 
 # Atalaya: base de datos local (no publicar)
 data-private/
+
+# Observatorio del gasto público: descargas en caché
+scripts/gasto_publico/.cache/

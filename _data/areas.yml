@@ -76,9 +76,21 @@ areas:
   - slug: gasto-publico
     nombre: Gasto público
     icono: wallet
-    estado: en-construccion
+    estado: activa
     descripcion: Presupuestos, deuda, subvenciones y en qué se gasta el dinero público.
-    paneles: []
+    paneles:
+      - titulo: Observatorio del gasto público
+        url: /gasto-publico-espana/
+        desc: En qué se gasta el dinero de tus impuestos. Gasto por función, administración y ministerio desde 1995, ejecución del presupuesto, comunidades, subvenciones, deuda e intereses.
+        fuente: Eurostat, IGAE, INE, Banco de España y BDNS
+      - titulo: Brújula, empleo público
+        url: /brujula/funcionarios/
+        desc: Plantilla de las administraciones y lo que cuesta pagarla.
+        fuente: Registro Central de Personal y Eurostat
+      - titulo: Panel económico CyL
+        url: /panel-economico-cyl/
+        desc: Presupuesto y subvenciones de la Junta de Castilla y León.
+        fuente: Junta de Castilla y León
 
   - slug: vivienda
     nombre: Vivienda

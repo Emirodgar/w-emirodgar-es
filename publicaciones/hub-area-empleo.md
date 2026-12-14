@@ -35,6 +35,6 @@ Paro, salarios, empleo público y oposiciones.
 
 ## Otras áreas del observatorio
 
-<a href="https://emirodgar.es/politica/">Política</a> · <a href="https://emirodgar.es/economia/">Economía</a> · <a href="https://emirodgar.es/vivienda/">Vivienda</a> · <a href="https://emirodgar.es/territorio/">Territorio</a> · <a href="https://emirodgar.es/ayudas/">Ayudas</a>
+<a href="https://emirodgar.es/politica/">Política</a> · <a href="https://emirodgar.es/economia/">Economía</a> · <a href="https://emirodgar.es/gasto-publico/">Gasto público</a> · <a href="https://emirodgar.es/vivienda/">Vivienda</a> · <a href="https://emirodgar.es/territorio/">Territorio</a> · <a href="https://emirodgar.es/ayudas/">Ayudas</a>
 
 <p class="obs-note">Cómo se obtienen y actualizan los datos, en la <a href="https://emirodgar.es/metodologia/">metodología</a>.</p>

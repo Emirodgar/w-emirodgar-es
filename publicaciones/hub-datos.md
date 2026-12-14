@@ -34,6 +34,14 @@ Los paneles del observatorio, agrupados por área. Todos son gratuitos y enseña
 <li><a class="hub-card" href="https://emirodgar.es/panel-economico-cyl/"><strong>Panel económico CyL</strong><span>Presupuesto, subvenciones y mercado laboral de Castilla y León.</span></a><p class="hub-card__meta">Fuente: Junta de Castilla y León, INE y SEPE</p></li>
 </ul>
 
+## <a href="https://emirodgar.es/gasto-publico/">Gasto público</a>
+
+<ul class="hub-grid">
+<li><a class="hub-card" href="https://emirodgar.es/gasto-publico-espana/"><strong>Observatorio del gasto público</strong><span>En qué se gasta el dinero de tus impuestos. Gasto por función, administración y ministerio desde 1995, ejecución del presupuesto, comunidades, subvenciones, deuda e intereses.</span></a><p class="hub-card__meta">Fuente: Eurostat, IGAE, INE, Banco de España y BDNS</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/brujula/funcionarios/"><strong>Brújula, empleo público</strong><span>Plantilla de las administraciones y lo que cuesta pagarla.</span></a><p class="hub-card__meta">Fuente: Registro Central de Personal y Eurostat</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/panel-economico-cyl/"><strong>Panel económico CyL</strong><span>Presupuesto y subvenciones de la Junta de Castilla y León.</span></a><p class="hub-card__meta">Fuente: Junta de Castilla y León</p></li>
+</ul>
+
 ## <a href="https://emirodgar.es/vivienda/">Vivienda</a>
 
 <ul class="hub-grid">

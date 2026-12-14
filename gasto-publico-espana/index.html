@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Observatorio del Gasto Público en España | En qué se gasta el dinero de tus impuestos</title>
+<meta name="description" content="Panel con datos oficiales del gasto público en España: por función, ministerio y administración, evolución desde 1995, gasto por habitante, presupuesto frente a ejecución, subvenciones, comunidades autónomas, deuda e intereses.">
+<link rel="canonical" href="https://emirodgar.es/gasto-publico-espana/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Emirodgar">
+<meta property="og:title" content="Observatorio del Gasto Público en España">
+<meta property="og:description" content="En qué se gasta el dinero de los contribuyentes, quién lo gasta y cuánto se debe. Datos oficiales de Eurostat, IGAE, Hacienda y Banco de España.">
+<meta property="og:url" content="https://emirodgar.es/gasto-publico-espana/">
+<meta property="og:image" content="https://emirodgar.es/assets/images/og-home.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("dark","");document.documentElement.classList.add("dark-mode")}}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/chrome.css?v=20734e1b">
+<link rel="stylesheet" href="/gasto-publico-espana/gasto.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Observatorio del Gasto Público en España","description":"Gasto de las administraciones públicas españolas por función (COFOG), por administración y por ministerio, ejecución presupuestaria, subvenciones, comparativa por comunidades autónomas, deuda pública e intereses.","url":"https://emirodgar.es/gasto-publico-espana/","inLanguage":"es","isAccessibleForFree":true,"spatialCoverage":"España","temporalCoverage":"1995/..","creator":{"@type":"Person","name":"Emilio Rodríguez García","url":"https://emirodgar.com/emilio-rodriguez"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://emirodgar.es/gasto-publico-espana/data.json"}],"isBasedOn":["https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table","https://www.igae.pap.hacienda.gob.es/","https://www.sepg.pap.hacienda.gob.es/","https://www.pap.hacienda.gob.es/bdnstrans/","https://www.bde.es/"]}
+</script>
+<script type="application/ld+json" id="faqLd"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" defer></script>
+<script src="/gasto-publico-espana/espana.js?v=1" defer></script>
+<script src="/gasto-publico-espana/app.js?v=1" defer></script>
+</head>
+<body>
+<header class="sg-header" role="banner">
+  <div class="sg-header__inner">
+    <a class="sg-logo" href="/" aria-label="Emirodgar, inicio">Emirodgar<i aria-hidden="true"></i></a>
+    <button class="sg-hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="sg-nav"><span></span></button>
+    <nav class="sg-nav" id="sg-nav" aria-label="Áreas del observatorio">
+      <ul class="sg-nav__list">
+        <li><a class="sg-nav__link" href="/politica/">Política</a></li>
+        <li><a class="sg-nav__link" href="/economia/">Economía</a></li>
+        <li><a class="sg-nav__link" href="/gasto-publico/">Gasto público</a></li>
+        <li><a class="sg-nav__link" href="/vivienda/">Vivienda</a></li>
+        <li><a class="sg-nav__link" href="/empleo/">Empleo</a></li>
+        <li><a class="sg-nav__link" href="/territorio/">Territorio</a></li>
+        <li><a class="sg-nav__link" href="/ayudas/">Ayudas</a></li>
+      </ul>
+      <div class="sg-nav__tools">
+        <a class="sg-icon-btn sg-search" href="/buscar/" aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Buscar</span></a>
+        <button class="sg-icon-btn sg-theme" type="button" aria-label="Activar modo oscuro">
+          <span class="sg-moon" aria-hidden="true"><svg viewBox="0 0 1472 1536"><path fill="currentColor" d="M1464 1090q-94 203-283 323.5T768 1536q-157-1-299-62t-244.5-163.5T61 1066T0 768q0-205 97.5-378t267-276.5T738 2q43-2 62 38q17 42-16 72q-176 164-176 400q0 111 43 211.5t115 173t172.5 116T1151 1056q119 0 228-51q41-18 72 13t13 72"/></svg>Oscuro</span>
+          <span class="sg-sun" aria-hidden="true"><svg viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="4"><path stroke-linecap="round" d="m9.15 9.15l2.228 2.228M3 24h3.15m3 14.85l2.228-2.228M38.85 38.85l-2.228-2.228M45 24h-3.15m-3-14.85l-2.228 2.228M24 3v3.15"/><path fill="currentColor" d="M24 36c6.627 0 12-5.373 12-12s-5.373-12-12-12s-12 5.373-12 12s5.373 12 12 12Z"/><path stroke-linecap="round" d="M24 45v-3.15"/></g></svg>Claro</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="gp" id="gp">
+  <div class="gp-wrap">
+    <nav class="gp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/gasto-publico/">Gasto público</a><span>/</span><span>Observatorio del gasto público</span></nav>
+    <header class="gp-hero">
+      <h1>En qué se gasta el dinero de tus impuestos</h1>
+      <p class="gp-lead" id="lead">Todo el gasto de las administraciones públicas españolas, de dónde sale y a dónde va: por función, por administración y por ministerio, durante tres décadas. Con datos oficiales y la fuente de cada cifra.</p>
+      <p class="gp-updated" id="updated"></p>
+    </header>
+  </div>
+
+  <nav class="gp-toc" aria-label="Secciones del panel">
+    <div class="gp-wrap"><ul>
+      <li><a href="#funciones">En qué se gasta</a></li>
+      <li><a href="#administraciones">Quién gasta</a></li>
+      <li><a href="#evolucion">Evolución</a></li>
+      <li><a href="#habitante">Por habitante</a></li>
+      <li><a href="#ministerios">Ministerios</a></li>
+      <li><a href="#ejecucion">Presupuesto y ejecución</a></li>
+      <li><a href="#subvenciones">Subvenciones</a></li>
+      <li><a href="#ccaa">Comunidades</a></li>
+      <li><a href="#deuda">Deuda e intereses</a></li>
+      <li><a href="#metodologia">Metodología</a></li>
+    </ul></div>
+  </nav>
+
+  <div class="gp-wrap">
+    <p class="gp-err" id="err" hidden></p>
+    <section class="gp-kpis" id="kpis" aria-label="Cifras clave"></section>
+
+    <!-- 1. Funciones -->
+    <section class="gp-sec" id="funciones" aria-labelledby="h-funciones">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-funciones">En qué se gasta</h2>
+        <p class="gp-sec__d">Cada rectángulo es proporcional al dinero que las administraciones destinan a esa función. Pasa el ratón para ver la cifra y su peso; pulsa una función para entrar en su desglose.</p>
+      </div></div>
+      <div class="gp-card">
+        <div class="gp-ctrls">
+          <span class="gp-lab">Unidades</span>
+          <div class="gp-seg" data-ctrl="unidad" role="group" aria-label="Unidades">
+            <button type="button" data-v="nominal" aria-pressed="true">€ de ese año</button>
+            <button type="button" data-v="real" aria-pressed="false">€ de hoy</button>
+            <button type="button" data-v="habn" aria-pressed="false">€ por habitante</button>
+            <button type="button" data-v="pib" aria-pressed="false">% del PIB</button>
+          </div>
+          <label class="gp-year"><span class="gp-lab">Año</span><input class="gp-range" type="range" id="anioTree" min="1995" max="2024" step="1"><output id="anioTreeOut"></output></label>
+        </div>
+        <div class="gp-chart gp-chart--xl" id="chTree" role="img" aria-label="Gasto público por función"></div>
+        <p class="gp-insight" id="insTree"></p>
+        <details class="gp-data"><summary>Ver los datos en tabla</summary><div class="gp-table-wrap" id="tabTree"></div></details>
+      </div>
+    </section>
+
+    <!-- 2. Administraciones -->
+    <section class="gp-sec" id="administraciones" aria-labelledby="h-admin">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-admin">Quién gasta y en qué</h2>
+        <p class="gp-sec__d">El Estado recauda la mayor parte de los impuestos, pero buena parte del gasto lo hacen las comunidades autónomas (sanidad y educación) y la Seguridad Social (pensiones). El flujo muestra qué administración paga cada función.</p>
+      </div></div>
+      <div class="gp-card">
+        <div class="gp-ctrls">
+          <label class="gp-year"><span class="gp-lab">Año</span><input class="gp-range" type="range" id="anioSankey" min="1995" max="2024" step="1"><output id="anioSankeyOut"></output></label>
+        </div>
+        <div class="gp-chart gp-chart--tall" id="chSankey" role="img" aria-label="Flujo del gasto de cada administración a cada función"></div>
+        <p class="gp-insight" id="insSankey"></p>
+        <p class="gp-note">Para no contar dos veces el mismo euro se restan las transferencias generales entre administraciones (por ejemplo, el dinero del sistema de financiación que el Estado entrega a las comunidades). La suma resultante coincide con el total consolidado con un margen inferior al 1 %.</p>
+      </div>
+      <div class="gp-grid">
+        <div class="gp-card">
+          <h3>Gasto de cada administración</h3>
+          <p class="gp-card__d">Millones de euros de hoy, sin transferencias generales a otras administraciones.</p>
+          <div class="gp-chart" id="chAdminEvo" role="img" aria-label="Evolución del gasto por administración"></div>
+        </div>
+        <div class="gp-card">
+          <h3>Cómo se gasta: tipo de gasto</h3>
+          <p class="gp-card__d">Clasificación económica del gasto total del último año: qué se paga (pensiones, nóminas, compras, inversión...).</p>
+          <div class="gp-chart" id="chEcon" role="img" aria-label="Gasto por tipo"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Evolución -->
+    <section class="gp-sec" id="evolucion" aria-labelledby="h-evo">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-evo">Evolución del gasto desde 1995</h2>
+        <p class="gp-sec__d">Gasto total por función a lo largo del tiempo. Las bandas grises marcan cada presidente del Gobierno como referencia temporal: el gasto depende también de las comunidades, los ayuntamientos y el ciclo económico, así que no implica causalidad.</p>
+      </div></div>
+      <div class="gp-card">
+        <div class="gp-ctrls">
+          <span class="gp-lab">Unidades</span>
+          <div class="gp-seg" data-ctrl="unidadEvo" role="group" aria-label="Unidades">
+            <button type="button" data-v="real" aria-pressed="true">€ de hoy</button>
+            <button type="button" data-v="nominal" aria-pressed="false">€ corrientes</button>
+            <button type="button" data-v="hab" aria-pressed="false">€ por habitante</button>
+            <button type="button" data-v="pib" aria-pressed="false">% del PIB</button>
+          </div>
+        </div>
+        <div class="gp-chart gp-chart--tall" id="chEvo" role="img" aria-label="Evolución del gasto por función"></div>
+      </div>
+      <div class="gp-grid">
+        <div class="gp-card">
+          <h3>Qué ha crecido más en 20 años</h3>
+          <p class="gp-card__d" id="dCrec"></p>
+          <div class="gp-chart" id="chCrec" role="img" aria-label="Crecimiento real del gasto por función"></div>
+        </div>
+        <div class="gp-card">
+          <h3>Ingresos, gastos y déficit</h3>
+          <p class="gp-card__d">Millones de euros de hoy. La diferencia entre las dos líneas es el déficit de cada año.</p>
+          <div class="gp-chart" id="chIngGas" role="img" aria-label="Ingresos y gastos públicos"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Por habitante y Europa -->
+    <section class="gp-sec" id="habitante" aria-labelledby="h-hab">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-hab">Cuánto se gasta por habitante</h2>
+        <p class="gp-sec__d">El gasto público dividido entre la población, y comparado con otros países europeos. El % del PIB mide el tamaño del sector público respecto a la economía; el gasto por habitante, el esfuerzo en euros.</p>
+      </div></div>
+      <div class="gp-grid">
+        <div class="gp-card">
+          <h3 id="hHabFun"></h3>
+          <p class="gp-card__d">Euros por habitante y año.</p>
+          <div class="gp-chart" id="chHab" role="img" aria-label="Gasto por habitante por función"></div>
+        </div>
+        <div class="gp-card">
+          <div class="gp-ctrls" style="margin-bottom:4px">
+            <h3 style="margin:0;flex:1" id="hUe"></h3>
+            <div class="gp-seg" data-ctrl="unidadUe" role="group" aria-label="Medida">
+              <button type="button" data-v="pib" aria-pressed="true">% PIB</button>
+              <button type="button" data-v="hab" aria-pressed="false">€/hab.</button>
+            </div>
+          </div>
+          <p class="gp-card__d">Gasto total de las administraciones públicas. El de Irlanda parece bajo porque su PIB está inflado por las multinacionales allí domiciliadas.</p>
+          <div class="gp-chart" id="chUe" role="img" aria-label="Comparativa europea"></div>
+        </div>
+      </div>
+      <div class="gp-card">
+        <h3>España frente a la UE, función a función</h3>
+        <p class="gp-card__d" id="dUeFun"></p>
+        <div class="gp-chart" id="chUeFun" role="img" aria-label="España frente a la UE por función"></div>
+      </div>
+    </section>
+
+    <!-- 5. Ministerios -->
+    <section class="gp-sec" id="ministerios" aria-labelledby="h-min">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-min">Gasto por ministerio</h2>
+        <p class="gp-sec__d">Créditos de los Presupuestos Generales del Estado por sección presupuestaria. Incluye solo al Estado: no la Seguridad Social, ni comunidades ni ayuntamientos.</p>
+      </div></div>
+      <div id="ministeriosBody"></div>
+    </section>
+
+    <!-- 6. Ejecución -->
+    <section class="gp-sec" id="ejecucion" aria-labelledby="h-eje">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-eje">Presupuesto aprobado frente a ejecutado</h2>
+        <p class="gp-sec__d">Lo que se aprueba no es lo que se gasta: durante el año los créditos se amplían o recortan (presupuesto definitivo) y al cierre solo una parte se convierte en obligaciones reconocidas (gasto ejecutado).</p>
+      </div></div>
+      <div id="ejecucionBody"></div>
+    </section>
+
+    <!-- 7. Subvenciones -->
+    <section class="gp-sec" id="subvenciones" aria-labelledby="h-sub">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-sub">Subvenciones y ayudas</h2>
+        <p class="gp-sec__d">Las subvenciones son dinero público que se entrega a empresas, entidades o personas sin contraprestación directa.</p>
+      </div></div>
+      <div id="subvencionesBody"></div>
+    </section>
+
+    <!-- 8. CCAA -->
+    <section class="gp-sec" id="ccaa" aria-labelledby="h-ccaa">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-ccaa">Comparativa entre comunidades autónomas</h2>
+        <p class="gp-sec__d">Las comunidades gestionan la sanidad, la educación y los servicios sociales. Comparar su gasto por habitante muestra diferencias de servicios, de financiación y de coste.</p>
+      </div></div>
+      <div id="ccaaBody"></div>
+    </section>
+
+    <!-- 9. Deuda -->
+    <section class="gp-sec" id="deuda" aria-labelledby="h-deuda">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-deuda">Deuda pública e intereses</h2>
+        <p class="gp-sec__d">Cuando se gasta más de lo que se ingresa, la diferencia se financia con deuda. Su coste son los intereses, que compiten con el resto de políticas por el mismo presupuesto.</p>
+      </div></div>
+      <div class="gp-grid">
+        <div class="gp-card">
+          <h3>Deuda de las administraciones</h3>
+          <p class="gp-card__d">Porcentaje del PIB, según el Protocolo de Déficit Excesivo.</p>
+          <div class="gp-chart" id="chDeuda" role="img" aria-label="Deuda pública en % del PIB"></div>
+        </div>
+        <div class="gp-card">
+          <h3>Intereses pagados cada año</h3>
+          <p class="gp-card__d">Millones de euros corrientes.</p>
+          <div class="gp-chart" id="chInt" role="img" aria-label="Intereses de la deuda"></div>
+        </div>
+      </div>
+      <p class="gp-insight" id="insDeuda"></p>
+      <div class="gp-grid" style="margin-top:16px">
+        <div class="gp-card">
+          <h3>Quién tiene la deuda española</h3>
+          <p class="gp-card__d" id="dTen"></p>
+          <div class="gp-chart" id="chTen" role="img" aria-label="Tenedores de la deuda"></div>
+        </div>
+        <div class="gp-card">
+          <h3>Deuda de cada administración</h3>
+          <p class="gp-card__d">Millones de euros. Sin consolidar: incluye la deuda que una administración debe a otra (por ejemplo, el FLA que las comunidades deben al Estado).</p>
+          <div class="gp-chart" id="chDeudaAdm" role="img" aria-label="Deuda por administración"></div>
+        </div>
+      </div>
+      <div id="deudaCcaaBody"></div>
+    </section>
+
+    <!-- Metodología -->
+    <section class="gp-sec" id="metodologia" aria-labelledby="h-met">
+      <h2 id="h-met">Metodología y fuentes</h2>
+      <div class="gp-grid">
+        <div class="gp-card">
+          <h3>Cómo se calcula</h3>
+          <p class="gp-card__d"><b>Gasto por función.</b> Clasificación COFOG de Naciones Unidas que Eurostat publica a partir de los datos de la IGAE. Es la única fuente que reúne Estado, comunidades, ayuntamientos y Seguridad Social con criterios homogéneos desde 1995, y por eso es la base del panel.</p>
+          <p class="gp-card__d"><b>Euros de hoy.</b> Las cifras «reales» se expresan en euros del último año disponible usando el deflactor del PIB, para que la comparación entre años no la distorsione la inflación.</p>
+          <p class="gp-card__d"><b>Por habitante.</b> Gasto dividido entre la población media del año (Eurostat).</p>
+          <p class="gp-card__d"><b>Consolidación.</b> El gasto total de las administraciones es consolidado: no cuenta dos veces lo que una transfiere a otra. Al repartirlo por administración se restan las transferencias generales entre ellas.</p>
+          <p class="gp-card__d"><b>Presupuesto frente a contabilidad nacional.</b> Los presupuestos (ministerios, ejecución, comunidades) siguen criterios de caja y de capítulos presupuestarios; Eurostat sigue la contabilidad nacional (SEC 2010). Las cifras de ambos mundos no son sumables entre sí.</p>
+        </div>
+        <div class="gp-card">
+          <h3>Fuentes</h3>
+          <ul class="gp-sources" id="fuentes"></ul>
+          <p style="margin-top:16px"><a class="gp-btn" href="/gasto-publico-espana/data.json" download>Descargar los datos (JSON)</a></p>
+          <p class="gp-note">Los datos se descargan de las fuentes con un script reproducible y se validan antes de publicarse (por ejemplo, que la suma de funciones coincida con el total). Si ves un error, escríbeme.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gp-sec gp-faq" id="faq" aria-labelledby="h-faq">
+      <h2 id="h-faq">Preguntas frecuentes</h2>
+      <div id="faqBody"></div>
+    </section>
+    <div style="height:40px"></div>
+  </div>
+</main>
+<footer class="sg-footer">
+  <div class="sg-footer__inner">
+    <div>
+      <a class="sg-logo" href="/" aria-label="Emirodgar, inicio">Emirodgar<i aria-hidden="true"></i></a>
+      <p class="sg-footer__about">Observatorio independiente de información pública. España, explicada con datos oficiales y con la fuente de cada cifra.</p>
+    </div>
+    <nav class="sg-footer__nav" aria-label="Pie de página">
+      <a href="/observatorio/">Qué es el observatorio</a>
+      <a href="/metodologia/">Metodología y fuentes</a>
+      <a href="/datos/">Todos los paneles</a>
+      <a href="/laboratorio/">Laboratorio</a>
+      <a href="/elecciones/">Elecciones</a>
+      <a href="/castilla-y-leon/">Castilla y León</a>
+      <a href="/actualidad/">Actualidad</a>
+      <a href="/mapa">Publicaciones</a>
+      <a href="/publicaciones-analisis">Análisis</a>
+      <a href="/publicaciones-inteligencia-artificial">Inteligencia artificial</a>
+      <a href="/servicios/">Servicios</a>
+      <a href="/emilio">Sobre mí</a>
+      <a href="/buscar/">Buscar</a>
+    </nav>
+    <div class="sg-footer__social">
+      <a href="https://www.linkedin.com/in/emirodgar/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+      <a href="mailto:emirodgar@gmail.com" aria-label="Correo electrónico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+  </div>
+  <div class="sg-copyright">© 2026 <a href="/">Emirodgar</a> · Web de <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a> · <a href="https://emirodgar.com">emirodgar.com</a></div>
+</footer>
+<script src="/assets/js/theme.js?v=20261028" defer></script>
+</body>
+</html>
