@@ -9,6 +9,7 @@ feed: 1
 date: 2025-09-02
 folder: espana
 permalink: deuda-autonomias
+area: [gasto-publico, territorio]
 ---
 
 # Análisis de la deuda de las Comunidades Autónomas en España

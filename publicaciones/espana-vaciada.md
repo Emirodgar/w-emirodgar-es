@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-15
 folder: analisis
 permalink: analisis-espana-vaciada-despoblacion
+area: [demografia, territorio]
 ---
 
 # La España vaciada en cifras, qué pueblos se están quedando sin nadie y por qué

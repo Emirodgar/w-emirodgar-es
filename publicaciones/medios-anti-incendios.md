@@ -9,6 +9,7 @@ feed: 1
 date: 2025-08-18
 folder: analisis
 permalink: medios-anti-incendios
+area: [seguridad]
 ---
 
 # Medios estatales para combatir incendios forestales en España: evolución y financiación (2015-2025)

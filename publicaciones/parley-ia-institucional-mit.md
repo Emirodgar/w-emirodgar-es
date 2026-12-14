@@ -9,6 +9,7 @@ feed: 1
 date: 2026-11-22
 folder: ia
 permalink: parley-ia-institucional-mit
+area: [digitalizacion]
 ---
 
 # Parley: la plataforma de IA del MIT y lo que puede aprender una administración

@@ -9,6 +9,7 @@ feed: 1
 date: 2026-11-04
 folder: elecciones
 permalink: candidatos-salamanca-elecciones-29n
+area: [politica]
 ---
 
 # Candidatos de Salamanca al Congreso y al Senado el 29N

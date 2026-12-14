@@ -9,6 +9,7 @@ feed: 1
 date: 2025-09-02
 folder: analisis
 permalink: analisis-autonomos
+area: [economia, empleo]
 ---
 
 # Evolución de los autónomos en España: análisis integral 2005-2025

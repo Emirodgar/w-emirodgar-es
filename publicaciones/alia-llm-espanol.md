@@ -10,6 +10,7 @@ date: 2026-02-09
 date_modified: 2026-11-22
 folder: espana
 permalink: alia-promesa-fallida-ia-publica-espana
+area: [digitalizacion]
 ---
 
 # ALIA y el problema de construir una IA pública sin usuarios

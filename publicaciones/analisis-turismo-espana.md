@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-15
 folder: analisis
 permalink: analisis-turismo-espana-masificacion
+area: [economia]
 ---
 
 # Turismo en España, ¿el modelo aguanta o ya está en el límite?

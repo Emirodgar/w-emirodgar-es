@@ -1,0 +1,214 @@
+# Observatorio: áreas, paneles y laboratorio.
+# Fuente de verdad de la cabecera, el pie, la home y los hubs de área.
+# Tras cambiar este fichero o el campo `area:` de una publicación, ejecutar:
+#   python scripts/observatorio/build.py
+#
+# estado: activa          -> hub publicado, entra en la cabecera y en la home
+#         en-construccion -> no se publica (hace falta al menos un panel propio)
+# Las publicaciones se asignan a un área con `area: [slug, ...]` en su front matter.
+# No enlazar las maquetas de Brújula ni sus secciones con «Datos de muestra»
+# (vivienda, educacion, inmigracion, trabajadores, energia, economia-sumergida, comparativas).
+# Con datos reales (dic-2026): macro, ibex, bancos, empresas, patrimonios, funcionarios, smi.
+
+areas:
+  - slug: politica
+    nombre: Política
+    icono: landmark
+    estado: activa
+    descripcion: Elecciones, encuestas, Congreso, Senado, partidos y cargos públicos, con la fuente de cada dato.
+    paneles:
+      - titulo: Atalaya
+        url: /atalaya/
+        desc: Inteligencia electoral. Encuestas, Congreso, Senado, partidos, políticos, nombramientos y verificaciones.
+        fuente: Congreso, Senado, BOE, CIS, Ministerio del Interior y empresas demoscópicas
+      - titulo: Elecciones en España
+        url: /elecciones-espana/
+        desc: Calendario, candidatos, media de encuestas, simulador D’Hondt y resultados.
+        fuente: Ministerio del Interior, Junta Electoral Central y encuestas publicadas
+      - titulo: ¿A quién votar? Test de afinidad
+        url: /a-quien-votar/
+        desc: Contesta sobre políticas concretas y mira tu coincidencia con cada partido.
+        fuente: Programas electorales de cada partido
+      - titulo: Encuestas de las elecciones generales
+        url: /encuestas-elecciones-generales/
+        desc: Media ponderada de sondeos, evolución y tabla por empresa.
+        fuente: Encuestas publicadas y CIS
+      - titulo: Comparador de programas electorales
+        url: /programas-electorales/
+        desc: Posiciones de cada partido por temas, con su fuente.
+        fuente: Programas electorales de cada partido
+      - titulo: ¿Quién gobierna CyL?
+        url: /quien-gobierna-cyl/
+        desc: Presidente, vicepresidencias y consejerías de la Junta de Castilla y León.
+        fuente: BOCyL y Junta de Castilla y León
+      - titulo: Cómo votar por correo
+        url: /como-votar-por-correo/
+        desc: Plazos oficiales, pasos y documentación.
+        fuente: Correos y Junta Electoral Central
+    enlaces:
+      - titulo: Elecciones
+        url: /elecciones/
+        desc: Todo lo publicado sobre las elecciones generales.
+
+  - slug: economia
+    nombre: Economía
+    icono: chart
+    estado: activa
+    descripcion: Indicadores macroeconómicos, empresas, energía y bolsa, con datos oficiales actualizados.
+    paneles:
+      - titulo: MacroData España
+        url: /macrodata-espana/
+        desc: IPC, prima de riesgo, tipos del BCE, Euríbor, PIB y paro, con un termómetro de riesgo de recesión.
+        fuente: INE, Banco de España, BCE y Eurostat
+      - titulo: Brújula
+        url: /brujula/
+        desc: Inteligencia económica de España. Macro, IBEX 35, bancos, grandes empresas y patrimonios.
+        fuente: INE, Banco de España, CNMV, Eurostat y memorias de empresas
+      - titulo: IBEX 35, radar de oportunidades
+        url: /ibex35/
+        desc: Evolución diaria de las 35 empresas del índice.
+        fuente: Cotizaciones de BME
+      - titulo: Panel económico CyL
+        url: /panel-economico-cyl/
+        desc: Presupuesto, subvenciones y mercado laboral de Castilla y León.
+        fuente: Junta de Castilla y León, INE y SEPE
+
+  - slug: gasto-publico
+    nombre: Gasto público
+    icono: wallet
+    estado: en-construccion
+    descripcion: Presupuestos, deuda, subvenciones y en qué se gasta el dinero público.
+    paneles: []
+
+  - slug: vivienda
+    nombre: Vivienda
+    icono: house
+    estado: activa
+    descripcion: Precios, hipotecas y acceso a la vivienda en España.
+    paneles:
+      - titulo: Simulador de hipotecas
+        url: /simulador-hipotecas-espana/
+        desc: Calcula tu cuota, compara bancos y mira cómo cambiaría si suben o bajan los tipos.
+        fuente: INE y ofertas publicadas por los bancos
+
+  - slug: sanidad
+    nombre: Sanidad
+    icono: heart-pulse
+    estado: en-construccion
+    descripcion: Sistema sanitario, listas de espera y salud pública.
+    paneles: []
+
+  - slug: educacion
+    nombre: Educación
+    icono: graduation
+    estado: en-construccion
+    descripcion: Sistema educativo, universidades y resultados.
+    paneles: []   # /brujula/educacion/ es maqueta con datos de muestra
+    enlaces:
+      - titulo: Becas y ayudas al estudio
+        url: /catalogo-ayudas-espana/
+        desc: Becas MEC y otras ayudas estatales en el catálogo de ayudas.
+
+  - slug: demografia
+    nombre: Demografía
+    icono: users
+    estado: en-construccion
+    descripcion: Población, natalidad, envejecimiento e inmigración.
+    paneles: []   # /brujula/inmigracion/ es maqueta con datos de muestra
+
+  - slug: empleo
+    nombre: Empleo
+    icono: briefcase
+    estado: activa
+    descripcion: Paro, salarios, empleo público y oposiciones.
+    paneles:
+      - titulo: Radar de empleo público CyL
+        url: /radar-empleo-publico-cyl/
+        desc: Convocatorias, plazas, bolsas de empleo y plantilla de la Junta.
+        fuente: BOCyL y Junta de Castilla y León
+      - titulo: Brújula · Empleo público
+        url: /brujula/funcionarios/
+        desc: Cuántos empleados públicos hay y dónde trabajan.
+        fuente: Boletín Estadístico del Personal al Servicio de las AA. PP.
+      - titulo: Brújula · SMI y salarios
+        url: /brujula/smi/
+        desc: Salario mínimo y salarios en España.
+        fuente: BOE, INE y Eurostat
+
+  - slug: seguridad
+    nombre: Seguridad
+    icono: shield
+    estado: en-construccion
+    descripcion: Criminalidad, defensa, emergencias y justicia.
+    paneles: []
+
+  - slug: territorio
+    nombre: Territorio
+    icono: map
+    estado: activa
+    descripcion: Comunidades autónomas, provincias y municipios. Castilla y León, la primera con cobertura completa.
+    paneles:
+      - titulo: Panel económico CyL
+        url: /panel-economico-cyl/
+        desc: Presupuesto, subvenciones y mercado laboral de Castilla y León, con detalle por provincia.
+        fuente: Junta de Castilla y León, INE y SEPE
+      - titulo: ¿Quién gobierna CyL?
+        url: /quien-gobierna-cyl/
+        desc: Composición de la Junta de Castilla y León.
+        fuente: BOCyL y Junta de Castilla y León
+      - titulo: BOCyL en Salamanca
+        url: /bocyl-salamanca/
+        desc: Qué publica el Boletín de Castilla y León sobre la provincia de Salamanca.
+        fuente: BOCyL
+      - titulo: Ayudas de Castilla y León y Salamanca
+        url: /ayudas-castilla-leon-salamanca/
+        desc: Ayudas de la Junta, el Ayuntamiento de Salamanca y la Diputación.
+        fuente: Junta de Castilla y León, Ayuntamiento y Diputación de Salamanca
+    enlaces:
+      - titulo: Castilla y León
+        url: /castilla-y-leon/
+        desc: Todo lo publicado sobre Castilla y León.
+
+  - slug: ayudas
+    nombre: Ayudas
+    icono: heart
+    estado: activa
+    descripcion: Prestaciones y ayudas públicas, con cuantías, requisitos y dónde pedirlas.
+    paneles:
+      - titulo: Catálogo de ayudas sociales en España
+        url: /catalogo-ayudas-espana/
+        desc: Prestaciones estatales con cuantías, requisitos, estado de la convocatoria y enlace oficial.
+        fuente: BOE, Seguridad Social, SEPE y ministerios
+      - titulo: Ayudas de Castilla y León y Salamanca
+        url: /ayudas-castilla-leon-salamanca/
+        desc: Ayudas autonómicas y locales, con calculadora de elegibilidad.
+        fuente: Junta de Castilla y León, Ayuntamiento y Diputación de Salamanca
+
+  - slug: digitalizacion
+    nombre: Digitalización
+    icono: cpu
+    estado: en-construccion
+    descripcion: Digitalización e inteligencia artificial en las administraciones públicas.
+    paneles: []
+    enlaces:
+      - titulo: Publicaciones sobre inteligencia artificial
+        url: /publicaciones-inteligencia-artificial
+        desc: Todos los artículos sobre IA, también los que no tratan de lo público.
+
+# Proyectos que siguen publicados pero no forman parte del observatorio.
+laboratorio:
+  - titulo: Lo más leído en Wikipedia
+    url: /lo-mas-leido-wikipedia/
+    desc: Cada semana, un resumen en español de los 25 artículos más leídos de la Wikipedia en inglés.
+  - titulo: FARO, salud mental en redes
+    url: /faro-monitorizacion-salud-mental/
+    desc: Monitorización de la conversación sobre salud mental en redes sociales. No son datos oficiales.
+  - titulo: Medición de audiencias digitales
+    url: /medicion-audiencias-digitales/
+    desc: Dashboard de medición de audiencias digitales.
+  - titulo: Radar Porsche
+    url: /radar-porsche/
+    desc: Opinión de propietarios, precios y noticias.
+  - titulo: Argos
+    url: /argos/
+    desc: Maqueta de un centro de mando de drones para fuerzas de seguridad. Todos los datos son ficticios.

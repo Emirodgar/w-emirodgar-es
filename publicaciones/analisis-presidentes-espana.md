@@ -9,6 +9,7 @@ feed: 1
 date: 2025-07-25
 folder: analisis
 permalink: analisis-presidentes-espana
+area: [politica]
 ---
 
 

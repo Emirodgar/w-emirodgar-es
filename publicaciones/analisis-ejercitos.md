@@ -9,6 +9,7 @@ feed: 1
 date: 2025-08-30
 folder: europa
 permalink: analisis-ejercitos
+area: [seguridad]
 ---
 
 # Análisis comparativo de las Fuerzas Armadas Españolas en la Unión Europea

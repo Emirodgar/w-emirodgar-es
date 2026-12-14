@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-10
 folder: analisis
 permalink: analisis-precio-electricidad-espana
+area: [economia]
 ---
 
 # Por qué España tiene la luz más barata de Europa y la factura más cara

@@ -9,6 +9,7 @@ feed: 1
 date: 2025-10-21
 folder: analisis
 permalink: analisis-universidades
+area: [educacion]
 ---
 
 # El imparable avance de la universidad privada en España

@@ -10,6 +10,7 @@ date: 2026-01-21
 date_modified: 2026-11-30
 folder: analisis
 permalink: analisis-sector-ferroviario
+area: [economia]
 ---
 
 # Inversión, mantenimiento y estado de los trenes en España 

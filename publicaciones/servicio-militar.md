@@ -9,6 +9,7 @@ feed: 1
 date: 2025-08-29
 folder: espana
 permalink: servicio-militar-obligatorio
+area: [seguridad]
 ---
 
 # Servicio militar obligatorio en España

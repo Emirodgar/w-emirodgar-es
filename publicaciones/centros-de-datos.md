@@ -9,7 +9,8 @@ feed: 1
 date: 2025-09-29
 date_modified: 2026-11-10
 folder: ia
-permalink: centros-de-datos  
+permalink: centros-de-datos
+area: [digitalizacion]
 ---
 
 # Inversión, burbujas y consumo eléctrico. Lecciones del auge de los centros de datos  

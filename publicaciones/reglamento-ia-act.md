@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-10
 folder: europa
 permalink: reglamento-europeo-ia-act
+area: [digitalizacion]
 ---
 
 # Qué es el AI Act y qué cambia realmente en 2026

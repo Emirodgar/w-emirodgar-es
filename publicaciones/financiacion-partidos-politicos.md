@@ -10,6 +10,7 @@ date: 2026-09-10
 date_modified: 2026-11-26
 folder: politica
 permalink: financiacion-partidos-politicos-espana
+area: [politica]
 ---
 
 # Cómo se financian los partidos políticos en España

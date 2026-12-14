@@ -9,6 +9,7 @@ feed: 1
 date: 2025-08-29
 folder: politica
 permalink: asesores-politicos
+area: [politica]
 ---
 
 # Análisis de los asesores de los Gobiernos de España (2010-2025)

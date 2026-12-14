@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-10
 folder: analisis
 permalink: analisis-endeudamiento-hogares-espana
+area: [economia]
 ---
 
 # Endeudamiento de los hogares en España

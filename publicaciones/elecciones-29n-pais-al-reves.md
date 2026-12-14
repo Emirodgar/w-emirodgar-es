@@ -9,6 +9,7 @@ feed: 1
 date: 2026-10-12
 folder: elecciones
 permalink: elecciones-29n-pais-al-reves
+area: [politica]
 ---
 
 # Elecciones del 29N: un país al revés y un polvorín por heredar

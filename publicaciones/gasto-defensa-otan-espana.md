@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-10
 folder: europa
 permalink: gasto-defensa-otan-espana
+area: [gasto-publico, seguridad]
 ---
 
 # España y el pulso del 5% de la OTAN

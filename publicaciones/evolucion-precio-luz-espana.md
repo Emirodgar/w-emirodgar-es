@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-15
 folder: analisis
 permalink: analisis-evolucion-precio-luz-15-anos
+area: [economia]
 ---
 
 # Cómo ha evolucionado el precio de la luz en España en los últimos 15 años

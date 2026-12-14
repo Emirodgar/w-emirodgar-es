@@ -9,6 +9,7 @@ feed: 1
 date: 2025-07-25
 folder: politica
 permalink: cv-politicos
+area: [politica]
 ---
 
 # Análisis de los currículums vitae de los políticos españoles

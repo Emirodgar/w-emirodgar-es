@@ -10,6 +10,7 @@ date: 2025-11-28
 date_modified: 2026-10-21
 folder: espana
 permalink: analisis-vivienda-espana
+area: [vivienda]
 ---
 
 # Análisis de la evolución del mercado de vivienda en España (2005-2026)

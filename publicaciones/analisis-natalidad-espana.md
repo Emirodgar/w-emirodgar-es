@@ -10,6 +10,7 @@ date: 2026-09-10
 date_modified: 2026-11-04
 folder: analisis
 permalink: analisis-natalidad-envejecimiento-espana
+area: [demografia]
 ---
 
 # Natalidad y envejecimiento en España

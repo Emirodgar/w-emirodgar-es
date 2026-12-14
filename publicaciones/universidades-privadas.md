@@ -9,7 +9,7 @@ feed: 1
 date: 2025-10-21
 folder: espana
 permalink: /universidades-privadas-espana/
-
+area: [educacion]
 ---
 
 # Universidades privadas en España un negocio en expansión entre religión y capital

@@ -11,7 +11,7 @@ date: 2025-04-09
 date_modified: 2025-05-15
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: ideologias-politicas-europa
-
+area: [politica]
 ---
 
 # Comparación de las ideologías políticas en España y Europa

@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-15
 folder: analisis
 permalink: analisis-justicia-espana-colapso-tiempos
+area: [seguridad]
 ---
 
 # Colapso o eficiencia, cuánto tarda de verdad la Justicia española en resolver un caso

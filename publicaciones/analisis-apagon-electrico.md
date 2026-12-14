@@ -10,6 +10,7 @@ date: 2025-04-30
 date_modified: 2025-08-29
 folder: analisis
 permalink: analisis-apagon-electrico
+area: [economia]
 ---
 
 # Análisis del gran apagón eléctrico en España 

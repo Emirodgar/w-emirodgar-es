@@ -10,6 +10,7 @@ date: 2025-09-02
 date_modified: 2026-10-28
 folder: analisis
 permalink: analisis-funcionarios
+area: [gasto-publico, empleo]
 ---
 
 # Análisis de la evolución de los funcionarios en España (2015-2024)

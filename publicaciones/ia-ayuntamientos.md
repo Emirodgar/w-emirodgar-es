@@ -10,6 +10,7 @@ date: 2025-08-08
 date_modified: 2026-11-13
 folder: espana
 permalink: ia-ayuntamientos
+area: [digitalizacion]
 ---
 
 # Ventajas de la integración de la inteligencia artificial en ayuntamientos

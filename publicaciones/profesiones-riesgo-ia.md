@@ -9,6 +9,7 @@ feed: 1
 date: 2025-10-15
 folder: ia
 permalink: 40-profesiones-en-riesgo-por-la-inteligencia-artificial
+area: [empleo]
 ---
 
 # ¿Qué profesiones están en riesgo por la inteligencia artificial?

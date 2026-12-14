@@ -10,6 +10,7 @@ date: 2026-11-05
 date_modified: 2026-11-22
 folder: ia
 permalink: informe-mit-ia-educacion
+area: [educacion]
 ---
 
 # El informe del MIT sobre cómo adaptar la universidad a la IA

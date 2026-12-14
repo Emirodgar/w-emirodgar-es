@@ -9,6 +9,7 @@ feed: 1
 date: 2026-02-09
 folder: espana
 permalink: prohibir-redes-sociales-menores-16-anos
+area: [educacion]
 ---
 
 # Prohibir redes sociales a menores de 16 años ¿protección real o gesto político?
