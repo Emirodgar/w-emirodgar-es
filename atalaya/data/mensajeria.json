@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T01:22:22+00:00",
+ "actualizado": "2026-12-14T01:11:57+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -75,13 +75,17 @@
     {
      "f": "2026-12-13",
      "n": 5800
+    },
+    {
+     "f": "2026-12-14",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 22,
+    "dias": 23,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 860,
@@ -219,6 +223,10 @@
     },
     {
      "f": "2026-12-13",
+     "n": 18500
+    },
+    {
+     "f": "2026-12-14",
      "n": 18500
     }
    ],
@@ -383,6 +391,10 @@
     {
      "f": "2026-12-13",
      "n": 3940
+    },
+    {
+     "f": "2026-12-14",
+     "n": 3940
     }
    ],
    "mensajes_archivados": 174,
@@ -390,27 +402,22 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 73,
-    "por_dia": 2.4,
-    "vistas_total": 48417,
-    "vistas_mediana": 731,
-    "vistas_por_seguidor": 0.19,
+    "mensajes": 67,
+    "por_dia": 2.2,
+    "vistas_total": 43184,
+    "vistas_mediana": 675,
+    "vistas_por_seguidor": 0.17,
     "temas": {
-     "economía": 1,
      "empleo": 1
     },
-    "con_tema": 2,
+    "con_tema": 1,
     "formatos": {
-     "imagen": 38,
-     "enlace": 20,
-     "texto": 15
+     "imagen": 36,
+     "enlace": 18,
+     "texto": 13
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 6
-     },
      {
       "f": "2026-11-14",
       "n": 2
@@ -629,38 +636,38 @@
     {
      "f": "2026-12-13",
      "n": 542
+    },
+    {
+     "f": "2026-12-14",
+     "n": 542
     }
    ],
-   "mensajes_archivados": 167,
+   "mensajes_archivados": 169,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-12",
+   "ultimo": "2026-12-13",
    "ventana": {
     "dias": 30,
-    "mensajes": 147,
-    "por_dia": 4.9,
-    "vistas_total": 14103,
-    "vistas_mediana": 100,
+    "mensajes": 142,
+    "por_dia": 4.7,
+    "vistas_total": 13522,
+    "vistas_mediana": 99,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "economía": 8,
      "empleo": 7,
-     "vivienda": 3,
      "seguridad": 3,
+     "vivienda": 2,
      "inmigración": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 14,
+    "con_tema": 13,
     "formatos": {
-     "vídeo": 107,
+     "vídeo": 103,
      "imagen": 38,
-     "texto": 2
+     "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 7
-     },
      {
       "f": "2026-11-14",
       "n": 8
@@ -760,10 +767,32 @@
      {
       "f": "2026-12-12",
       "n": 1
+     },
+     {
+      "f": "2026-12-13",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-13T08:26:48+00:00",
+     "t": "“Nos hemos desdibujado con Sánchez pero nunca hemos renunciado a nuestra ideología”. Aitor Estebani El Correo egunkarian egindako elkarrizketa hemen irakurgai. ENTREVISTA COMPLETA",
+     "u": "https://t.me/eajpnveus/9928",
+     "v": 81,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-13T07:01:02+00:00",
+     "t": "Gaurko agenda: 📰 Aitor Esteban EBBren presidenteari elkarrizketa El Correo egunkarian.",
+     "u": "https://t.me/eajpnveus/9927",
+     "v": 84,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-12T07:33:32+00:00",
      "t": "Gaurko agenda: 📰 Mikel Jauregi sailburuari elkarrizketa Expansión egunkarian. 📻 9:00 | Jonatan Moreno legebiltzarkidearekin eztabaida 'Parlamento en las Ondas' saioan (Radio Euskadin).",
@@ -790,24 +819,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-11T07:01:08+00:00",
-     "t": "Gaurko agenda: 📰 Joseba Díez Antxustegi legebiltzarrean bozeramaile eta EBBren burukidearen iritzi artikulua El Correo egunkarian. 📻 8:30 | Aitor Esteban EBBren presidenteari elkarrizketa Onda Vascan. Zuzenean: https://y",
-     "u": "https://t.me/eajpnveus/9923",
-     "v": 78,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-10T07:34:50+00:00",
-     "t": "Gaurko agenda: 📻 9:00 | Ibone Bengoetxea lehendakariordeari elkarrizketa Radio Euskadin. 📻 9:00 | Mikel Irujo sailburuari elkarrizketa Euskalerria Irratian.",
-     "u": "https://t.me/eajpnveus/9922",
-     "v": 83,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -818,7 +829,7 @@
    "url": "https://t.me/ehbildu",
    "nombre": "EH Bildu",
    "origen": "enlazado_web",
-   "seguidores": 2850,
+   "seguidores": 2840,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -883,37 +894,38 @@
     {
      "f": "2026-12-13",
      "n": 2850
+    },
+    {
+     "f": "2026-12-14",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 112,
+   "mensajes_archivados": 113,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-13",
    "ventana": {
     "dias": 30,
-    "mensajes": 110,
-    "por_dia": 3.7,
-    "vistas_total": 83659,
-    "vistas_mediana": 806,
+    "mensajes": 106,
+    "por_dia": 3.5,
+    "vistas_total": 79483,
+    "vistas_mediana": 790,
     "vistas_por_seguidor": 0.28,
     "temas": {
      "empleo": 3,
      "vivienda": 2,
      "economía": 2,
-     "corrupción y justicia": 1
+     "corrupción y justicia": 1,
+     "seguridad": 1
     },
-    "con_tema": 4,
+    "con_tema": 5,
     "formatos": {
      "imagen": 55,
-     "vídeo": 33,
-     "enlace": 20,
+     "vídeo": 30,
+     "enlace": 19,
      "texto": 2
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 5
-     },
      {
       "f": "2026-11-14",
       "n": 7
@@ -1013,10 +1025,23 @@
      {
       "f": "2026-12-11",
       "n": 1
+     },
+     {
+      "f": "2026-12-13",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-13T15:19:36+00:00",
+     "t": "GALen estatu terrorismoa: egia osoa, erantzukizunak eta Euskal Herriari aterabide demokratikoa EH Bildu eta EH Bairen agiri bateratua GALen estatu terrorismoari buruz argitaratu diren azken informazioen harira. El terror",
+     "u": "https://t.me/ehbildu/10796",
+     "v": 492,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-11T14:12:20+00:00",
      "t": "'Agirre–Monzon. Bi bide, lotura bat' eskulturaren inaugurazio ekitaldi hunkigarrian parte hartu dugu gaur Bergaran, Jose Antonio Agirre eta Telesforo Monzonen laguntasun eta herri konpromiso sendoa gogoratzeko. Haien ezi",
@@ -1051,15 +1076,6 @@
      "v": 649,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-09T10:15:09+00:00",
-     "t": "⚡️🎙 Entrevista en Radio Popular a Oskar Matute, portavoz de EH Bildu en el Congreso. «Hicimos todo lo posible, con más de medio millón de votantes, para evitar un gobierno reaccionario y poner freno a la amenaza autorita",
-     "u": "https://t.me/ehbildu/10782",
-     "v": 579,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -1136,6 +1152,10 @@
     {
      "f": "2026-12-13",
      "n": 1420
+    },
+    {
+     "f": "2026-12-14",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 172,
@@ -1143,26 +1163,22 @@
    "ultimo": "2026-12-09",
    "ventana": {
     "dias": 30,
-    "mensajes": 70,
-    "por_dia": 2.3,
-    "vistas_total": 21304,
-    "vistas_mediana": 312,
+    "mensajes": 66,
+    "por_dia": 2.2,
+    "vistas_total": 19713,
+    "vistas_mediana": 307,
     "vistas_por_seguidor": 0.22,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 45,
-     "vídeo": 22,
+     "imagen": 43,
+     "vídeo": 20,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 4
-     },
      {
       "f": "2026-11-14",
       "n": 4
@@ -1365,13 +1381,17 @@
     {
      "f": "2026-12-13",
      "n": 83
+    },
+    {
+     "f": "2026-12-14",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
    "primero": "2025-11-12",
    "ultimo": "2026-12-03",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 14,
     "por_dia": 0.5,
     "vistas_total": 245,
@@ -1548,6 +1568,10 @@
     {
      "f": "2026-12-13",
      "n": 5060
+    },
+    {
+     "f": "2026-12-14",
+     "n": 5060
     }
    ],
    "mensajes_archivados": 177,
@@ -1555,32 +1579,28 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 60,
-    "por_dia": 2.0,
-    "vistas_total": 49559,
-    "vistas_mediana": 889,
-    "vistas_por_seguidor": 0.18,
+    "mensajes": 57,
+    "por_dia": 1.9,
+    "vistas_total": 46079,
+    "vistas_mediana": 859,
+    "vistas_por_seguidor": 0.17,
     "temas": {
-     "vivienda": 5,
-     "empleo": 3,
-     "inmigración": 2,
+     "vivienda": 4,
+     "empleo": 2,
+     "inmigración": 1,
      "corrupción y justicia": 1,
      "economía": 1,
      "educación": 1
     },
-    "con_tema": 10,
+    "con_tema": 9,
     "formatos": {
-     "texto": 25,
-     "enlace": 22,
-     "imagen": 11,
+     "texto": 24,
+     "enlace": 21,
+     "imagen": 10,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 3
-     },
      {
       "f": "2026-11-14",
       "n": 1
@@ -1783,6 +1803,10 @@
     {
      "f": "2026-12-13",
      "n": 6860
+    },
+    {
+     "f": "2026-12-14",
+     "n": 6860
     }
    ],
    "mensajes_archivados": 161,
@@ -1790,10 +1814,10 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 53,
-    "por_dia": 1.8,
-    "vistas_total": 55051,
-    "vistas_mediana": 1105,
+    "mensajes": 48,
+    "por_dia": 1.6,
+    "vistas_total": 47331,
+    "vistas_mediana": 1090,
     "vistas_por_seguidor": 0.16,
     "temas": {
      "educación": 6,
@@ -1807,16 +1831,12 @@
     },
     "con_tema": 9,
     "formatos": {
-     "vídeo": 31,
-     "imagen": 21,
+     "vídeo": 28,
+     "imagen": 19,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 5
-     },
      {
       "f": "2026-11-15",
       "n": 3
@@ -2007,6 +2027,10 @@
     {
      "f": "2026-12-13",
      "n": 3220
+    },
+    {
+     "f": "2026-12-14",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -2014,10 +2038,10 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 71,
-    "por_dia": 2.4,
-    "vistas_total": 39914,
-    "vistas_mediana": 586,
+    "mensajes": 69,
+    "por_dia": 2.3,
+    "vistas_total": 38370,
+    "vistas_mediana": 584,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "sanidad": 3
@@ -2026,15 +2050,11 @@
     "formatos": {
      "vídeo": 37,
      "imagen": 27,
-     "texto": 4,
-     "enlace": 3
+     "enlace": 3,
+     "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 2
-     },
      {
       "f": "2026-11-14",
       "n": 1
@@ -2237,6 +2257,10 @@
     {
      "f": "2026-12-13",
      "n": 1000
+    },
+    {
+     "f": "2026-12-14",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2331,41 +2355,41 @@
     {
      "f": "2026-12-13",
      "n": 586000
+    },
+    {
+     "f": "2026-12-14",
+     "n": 586000
     }
    ],
-   "mensajes_archivados": 186,
+   "mensajes_archivados": 190,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-12",
+   "ultimo": "2026-12-13",
    "ventana": {
     "dias": 30,
     "mensajes": 127,
     "por_dia": 4.2,
-    "vistas_total": 10276280,
-    "vistas_mediana": 86300,
-    "vistas_por_seguidor": 0.15,
+    "vistas_total": 10036480,
+    "vistas_mediana": 84700,
+    "vistas_por_seguidor": 0.14,
     "temas": {
-     "corrupción y justicia": 8,
-     "seguridad": 6,
+     "corrupción y justicia": 7,
+     "seguridad": 5,
      "empleo": 5,
      "educación": 4,
      "inmigración": 3,
      "vivienda": 1,
      "economía": 1
     },
-    "con_tema": 21,
+    "con_tema": 20,
     "formatos": {
-     "imagen": 54,
-     "vídeo": 51,
-     "texto": 12,
-     "enlace": 9,
+     "imagen": 55,
+     "vídeo": 50,
+     "texto": 11,
+     "enlace": 10,
      "documento": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 4
-     },
      {
       "f": "2026-11-14",
       "n": 5
@@ -2473,51 +2497,55 @@
      {
       "f": "2026-12-12",
       "n": 1
+     },
+     {
+      "f": "2026-12-13",
+      "n": 4
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-12T16:46:15+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15258",
-     "v": 43600,
+     "f": "2026-12-13T20:34:26+00:00",
+     "t": "🔴 ÚLTIMA HORA: La senadora del PP Carmen Pérez rompe su silencio y se suma a la lista de víctimas de Landaluce. Feijóo y Juanma Moreno intentaron tapar el caso.",
+     "u": "https://t.me/Alviseperez/15262",
+     "v": 36400,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-11T11:40:38+00:00",
-     "t": "Alvise decía la verdad. El Alcalde Landaluce está jodido: https://x.com/theobjective_es/status/2131304276471230826?s=46",
-     "u": "https://t.me/Alviseperez/15257",
-     "v": 51900,
+     "f": "2026-12-13T11:46:58+00:00",
+     "t": "Feijóo y Juanma Moreno intentando tapar el escándalo sexual que destapó Alvise Pérez",
+     "u": "https://t.me/Alviseperez/15261",
+     "v": 61100,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-13T11:45:00+00:00",
+     "t": "https://elfarodemelilla.es/salf-lleva-a-bruselas-la-ausencia-de-doble-nacionalidad-entre-espana-y-marruecos-y-sus-implicaciones-en-melilla/",
+     "u": "https://t.me/Alviseperez/15260",
+     "v": 59300,
      "fmt": [
       "enlace"
      ]
     },
     {
-     "f": "2026-12-10T20:23:41+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15256",
-     "v": 34100,
+     "f": "2026-12-13T09:46:51+00:00",
+     "t": "Dos noticias que se entienden mejor juntas: La persecución del PSOE a Alvise Pérez no era por interés general",
+     "u": "https://t.me/Alviseperez/15259",
+     "v": 62400,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-10T13:01:09+00:00",
+     "f": "2026-12-12T16:46:15+00:00",
      "t": "",
-     "u": "https://t.me/Alviseperez/15254",
-     "v": 58500,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-10T11:11:21+00:00",
-     "t": "🔴 LA POLICÍA CERTIFICA EN UN INFORME LA PARTICIPACIÓN DE MARRUECOS QUE UNA JUEZ RECHAZÓ PARA RETIRAR LA DENUNCIA DE ALVISE PÉREZ: Información certifica la participación de Marruecos en la invasión de Ceuta.",
-     "u": "https://t.me/Alviseperez/15252",
-     "v": 63300,
+     "u": "https://t.me/Alviseperez/15258",
+     "v": 43600,
      "fmt": [
       "imagen"
      ]
@@ -2588,6 +2616,10 @@
     {
      "f": "2026-12-13",
      "n": 2440
+    },
+    {
+     "f": "2026-12-14",
+     "n": 2440
     }
    ],
    "mensajes_archivados": 143,
@@ -2595,33 +2627,28 @@
    "ultimo": "2026-12-10",
    "ventana": {
     "dias": 30,
-    "mensajes": 53,
-    "por_dia": 1.8,
-    "vistas_total": 48429,
-    "vistas_mediana": 936,
+    "mensajes": 50,
+    "por_dia": 1.7,
+    "vistas_total": 45131,
+    "vistas_mediana": 923,
     "vistas_por_seguidor": 0.38,
     "temas": {
-     "vivienda": 11,
-     "empleo": 7,
+     "vivienda": 10,
      "economía": 6,
+     "empleo": 5,
      "sanidad": 3,
      "educación": 2,
      "seguridad": 1,
      "inmigración": 1
     },
-    "con_tema": 17,
+    "con_tema": 15,
     "formatos": {
-     "vídeo": 31,
-     "imagen": 20,
-     "enlace": 1,
+     "vídeo": 30,
+     "imagen": 19,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-13",
-      "n": 3
-     },
      {
       "f": "2026-11-14",
       "n": 2
