@@ -10,7 +10,7 @@ date: 2025-11-28
 date_modified: 2026-10-12
 folder: espana
 permalink: /la-maquinaria-mediatica-del-psoe-bajo-pedro-sanchez
-
+area: [politica]
 ---
 
 ## ¿Por qué hablar de la maquinaria mediática del PSOE ahora?

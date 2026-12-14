@@ -9,6 +9,7 @@ feed: 1
 date: 2026-10-15
 folder: europa
 permalink: stackit-nube-europea-soberania
+area: [digitalizacion]
 ---
 
 # STACKIT, la nube europea que nació en un supermercado y por qué Europa la necesita

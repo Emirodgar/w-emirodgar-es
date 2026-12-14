@@ -9,7 +9,7 @@ folder: elecciones
 date: 2025-04-10
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: ley-dhondt
-
+area: [politica]
 ---
 
 # ¿Qué es la Ley D’Hondt y cómo afecta a los resultados electorales?

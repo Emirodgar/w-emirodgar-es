@@ -9,6 +9,7 @@ feed: 1
 date: 2025-08-08
 folder: analisis
 permalink: muertes-salud-mental
+area: [sanidad]
 ---
 
 

@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-15
 folder: analisis
 permalink: analisis-smi-2026-2027
+area: [empleo]
 ---
 
 # El SMI camino a 2027, qué deja la subida de 2026 y qué se juega en la negociación

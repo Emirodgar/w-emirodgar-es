@@ -9,6 +9,7 @@ feed: 1
 date: 2026-02-10
 folder: elecciones
 permalink: analisis-salf-elecciones
+area: [politica]
 ---
 
 # Análisis de los resultados de Se Acabó La Fiesta en Aragón

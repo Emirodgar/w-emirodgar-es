@@ -9,6 +9,7 @@ feed: 1
 date: 2025-09-25
 folder: analisis
 permalink: salario-minimo-espana
+area: [empleo]
 ---
 
 # Análisis del impacto económico del salario mínimo en España

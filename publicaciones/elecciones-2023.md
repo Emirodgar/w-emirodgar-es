@@ -10,7 +10,7 @@ date: 2025-04-09
 date_modified: 2025-08-29
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: elecciones-generales
-
+area: [politica]
 ---
 
 # Resultados elecciones generales 2023

@@ -9,7 +9,7 @@ folder: elecciones
 date: 2025-04-15
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: elecciones-generales-comunidades
-
+area: [politica, territorio]
 ---
 
 # Resultados elecciones generales 2023 por Comunidad Autónoma

@@ -9,7 +9,7 @@ folder: elecciones
 date: 2025-04-16
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: cis
-
+area: [politica]
 ---
 
 # Centro de Investigaciones Sociológicas - CIS

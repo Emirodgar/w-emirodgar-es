@@ -10,6 +10,7 @@ date: 2025-04-30
 date_modified: 2026-10-28
 folder: espana
 permalink: ia-en-la-administracion-publica
+area: [digitalizacion]
 ---
 
 # La IA en la administración pública española

@@ -10,6 +10,7 @@ date: 2025-08-13
 date_modified: 2026-10-12
 folder: analisis
 permalink: analisis-burbuja-inmobiliaria
+area: [economia, vivienda]
 ---
 
 # Análisis de la situación financiera actual de España y comparación con las burbujas inmobiliarias históricas

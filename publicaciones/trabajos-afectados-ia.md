@@ -9,6 +9,7 @@ feed: 1
 date: 2025-05-21
 folder: formacion
 permalink: trabajos-afectados-ia
+area: [empleo]
 ---
 
 # Puestos de trabajo que podrían verse afectados por la IA (en 5-10 años)

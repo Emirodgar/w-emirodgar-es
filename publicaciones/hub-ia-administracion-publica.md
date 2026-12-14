@@ -6,6 +6,7 @@ author: Emirodgar
 lang: es_ES
 schema: CollectionPage
 permalink: guia-ia-administracion-publica
+area: [digitalizacion]
 ---
 
 # IA en la administración pública

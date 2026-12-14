@@ -9,6 +9,7 @@ feed: 1
 date: 2026-11-22
 folder: ia
 permalink: estrategia-adopcion-ia-administracion-publica
+area: [digitalizacion]
 ---
 
 # Cómo adoptar la IA en una administración: lo que enseña el MIT

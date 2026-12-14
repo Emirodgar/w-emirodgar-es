@@ -9,6 +9,7 @@ feed: 1
 date: 2025-09-26
 folder: analisis
 permalink: analisis-muertes-cancer
+area: [sanidad]
 ---
 
 # Análisis de las muertes por cáncer en España: evolución, impacto de la pandemia y distribución territorial

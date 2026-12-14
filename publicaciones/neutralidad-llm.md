@@ -10,6 +10,7 @@ date: 2025-05-21
 date_modified: 2026-11-26
 folder: ia
 permalink: neutralidad-llm
+area: [politica]
 ---
 
 # Análisis de la neutralidad política en los modelos de lenguaje de gran escala (LLM): Sesgo y entrenamiento en la era actual

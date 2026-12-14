@@ -1,70 +1,67 @@
 ---
-title: "Datos y dashboards sobre España: economía, ayudas, elecciones y Castilla y León"
-description: "Paneles públicos con datos oficiales de España y Castilla y León: indicadores económicos, hipotecas, ayudas sociales, elecciones, empleo público y más."
-image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
+title: "Todos los paneles del observatorio, datos oficiales de España por área"
+description: "Paneles gratuitos con datos oficiales de España, agrupados por área. Política, economía, vivienda, empleo, territorio y ayudas."
+image: https://emirodgar.es/assets/images/og-home.png
 author: Emirodgar
 lang: es_ES
 schema: CollectionPage
 permalink: /datos/
 ---
+<!-- Generado por scripts/observatorio/build.py desde _data/areas.yml. No editar a mano. -->
 
-# Datos y dashboards
+# Todos los paneles
 
-Paneles públicos que reúnen en un solo sitio datos que normalmente están dispersos entre el INE, el BOE, las webs de las administraciones y los medios. Todos son gratuitos y enseñan de dónde sale cada cifra. Si buscas algo concreto, empieza por el tema que te interese.
+Los paneles del observatorio, agrupados por área. Todos son gratuitos y enseñan de dónde sale cada cifra.
 
-## Economía y vivienda
-
-<ul class="hub-grid">
-<li><a class="hub-card" href="https://emirodgar.es/macrodata-espana/"><strong>MacroData España</strong><span>IPC, prima de riesgo, tipos del BCE, Euríbor, PIB y paro, con un termómetro propio de riesgo de recesión.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/macrodata-espana/">Cómo está hecho →</a></p></li>
-<li><a class="hub-card" href="https://emirodgar.es/ibex35/"><strong>IBEX 35: radar de oportunidades</strong><span>Evolución diaria de las 35 empresas del índice, con aviso de las que llevan meses cayendo y empiezan a recuperarse.</span></a></li>
-<li><a class="hub-card" href="https://emirodgar.es/simulador-hipotecas-espana/"><strong>Simulador de hipotecas</strong><span>Calcula tu cuota, compara bancos y mira cómo cambiaría si suben o bajan los tipos.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/simulador-hipotecas-espana/">Cómo está hecho →</a></p></li>
-</ul>
-
-## Ayudas sociales
+## <a href="https://emirodgar.es/politica/">Política</a>
 
 <ul class="hub-grid">
-<li><a class="hub-card" href="https://emirodgar.es/catalogo-ayudas-espana/"><strong>Catálogo de ayudas sociales en España</strong><span>Prestaciones estatales con cuantías, requisitos, estado de la convocatoria y enlace oficial.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/catalogo-ayudas-espana/">Cómo está hecho →</a></p></li>
-<li><a class="hub-card" href="https://emirodgar.es/ayudas-castilla-leon-salamanca/"><strong>Ayudas de Castilla y León y Salamanca</strong><span>Ayudas de la Junta, el Ayuntamiento de Salamanca y la Diputación, con calculadora de elegibilidad.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/ayudas-castilla-leon-salamanca/">Cómo está hecho →</a></p></li>
+<li><a class="hub-card" href="https://emirodgar.es/atalaya/"><strong>Atalaya</strong><span>Inteligencia electoral. Encuestas, Congreso, Senado, partidos, políticos, nombramientos y verificaciones.</span></a><p class="hub-card__meta">Fuente: Congreso, Senado, BOE, CIS, Ministerio del Interior y empresas demoscópicas</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/elecciones-espana/"><strong>Elecciones en España</strong><span>Calendario, candidatos, media de encuestas, simulador D’Hondt y resultados.</span></a><p class="hub-card__meta">Fuente: Ministerio del Interior, Junta Electoral Central y encuestas publicadas</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/a-quien-votar/"><strong>¿A quién votar? Test de afinidad</strong><span>Contesta sobre políticas concretas y mira tu coincidencia con cada partido.</span></a><p class="hub-card__meta">Fuente: Programas electorales de cada partido</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/encuestas-elecciones-generales/"><strong>Encuestas de las elecciones generales</strong><span>Media ponderada de sondeos, evolución y tabla por empresa.</span></a><p class="hub-card__meta">Fuente: Encuestas publicadas y CIS</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/programas-electorales/"><strong>Comparador de programas electorales</strong><span>Posiciones de cada partido por temas, con su fuente.</span></a><p class="hub-card__meta">Fuente: Programas electorales de cada partido</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/quien-gobierna-cyl/"><strong>¿Quién gobierna CyL?</strong><span>Presidente, vicepresidencias y consejerías de la Junta de Castilla y León.</span></a><p class="hub-card__meta">Fuente: BOCyL y Junta de Castilla y León</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/como-votar-por-correo/"><strong>Cómo votar por correo</strong><span>Plazos oficiales, pasos y documentación.</span></a><p class="hub-card__meta">Fuente: Correos y Junta Electoral Central</p></li>
 </ul>
 
-## Elecciones
+## <a href="https://emirodgar.es/economia/">Economía</a>
 
 <ul class="hub-grid">
-<li><a class="hub-card" href="https://emirodgar.es/elecciones-espana/"><strong>Elecciones en España</strong><span>Calendario, candidatos, media de encuestas, test de afinidad y cómo se vota en las generales del 29 de noviembre de 2026.</span></a></li>
+<li><a class="hub-card" href="https://emirodgar.es/macrodata-espana/"><strong>MacroData España</strong><span>IPC, prima de riesgo, tipos del BCE, Euríbor, PIB y paro, con un termómetro de riesgo de recesión.</span></a><p class="hub-card__meta">Fuente: INE, Banco de España, BCE y Eurostat</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/brujula/"><strong>Brújula</strong><span>Inteligencia económica de España. Macro, IBEX 35, bancos, grandes empresas y patrimonios.</span></a><p class="hub-card__meta">Fuente: INE, Banco de España, CNMV, Eurostat y memorias de empresas</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/ibex35/"><strong>IBEX 35, radar de oportunidades</strong><span>Evolución diaria de las 35 empresas del índice.</span></a><p class="hub-card__meta">Fuente: Cotizaciones de BME</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/panel-economico-cyl/"><strong>Panel económico CyL</strong><span>Presupuesto, subvenciones y mercado laboral de Castilla y León.</span></a><p class="hub-card__meta">Fuente: Junta de Castilla y León, INE y SEPE</p></li>
 </ul>
 
-Todo el material electoral (guías, encuestas, programas y test de afinidad) está reunido en el [hub de elecciones](https://emirodgar.es/elecciones/).
-
-## Castilla y León
+## <a href="https://emirodgar.es/vivienda/">Vivienda</a>
 
 <ul class="hub-grid">
-<li><a class="hub-card" href="https://emirodgar.es/panel-economico-cyl/"><strong>Panel económico CyL</strong><span>Presupuesto autonómico, subvenciones, ayudas y mercado laboral de la comunidad, con detalle por provincia.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/panel-economico-cyl/">Cómo está hecho →</a></p></li>
-<li><a class="hub-card" href="https://emirodgar.es/radar-empleo-publico-cyl/"><strong>Radar de empleo público CyL</strong><span>Convocatorias, plazas ofertadas, oposiciones y plantilla de la Junta.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/radar-empleo-publico-cyl/">Cómo está hecho →</a></p></li>
-<li><a class="hub-card" href="https://emirodgar.es/quien-gobierna-cyl/"><strong>¿Quién gobierna CyL?</strong><span>Presidente, vicepresidentes y consejeros: competencias, partido y trayectoria.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/quien-gobierna-cyl/">Cómo está hecho →</a></p></li>
+<li><a class="hub-card" href="https://emirodgar.es/simulador-hipotecas-espana/"><strong>Simulador de hipotecas</strong><span>Calcula tu cuota, compara bancos y mira cómo cambiaría si suben o bajan los tipos.</span></a><p class="hub-card__meta">Fuente: INE y ofertas publicadas por los bancos</p></li>
 </ul>
 
-Estos paneles, junto con las ayudas de la comunidad y los análisis relacionados, están en el [hub de Castilla y León](https://emirodgar.es/castilla-y-leon/).
-
-## Sociedad y medios
+## <a href="https://emirodgar.es/empleo/">Empleo</a>
 
 <ul class="hub-grid">
-<li><a class="hub-card" href="https://emirodgar.es/lo-mas-leido-wikipedia/"><strong>Lo más leído en Wikipedia</strong><span>Cada semana, un resumen en español de los 25 artículos más leídos y qué temas mueven el interés.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/lo-mas-leido-wikipedia/">Cómo está hecho →</a></p></li>
-<li><a class="hub-card" href="https://emirodgar.es/faro-monitorizacion-salud-mental/"><strong>FARO: salud mental en redes</strong><span>Sistema de monitorización de la conversación sobre salud mental en redes sociales.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/faro-monitorizacion-salud-mental/">Cómo está hecho →</a></p></li>
-<li><a class="hub-card" href="https://emirodgar.es/medicion-audiencias-digitales/"><strong>Medición de audiencias digitales</strong><span>Dashboard de medición de audiencias digitales.</span></a><p class="hub-card__meta"><a href="https://emirodgar.es/medicion-audiencias-digitales/">Cómo está hecho →</a></p></li>
+<li><a class="hub-card" href="https://emirodgar.es/radar-empleo-publico-cyl/"><strong>Radar de empleo público CyL</strong><span>Convocatorias, plazas, bolsas de empleo y plantilla de la Junta.</span></a><p class="hub-card__meta">Fuente: BOCyL y Junta de Castilla y León</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/brujula/funcionarios/"><strong>Brújula · Empleo público</strong><span>Cuántos empleados públicos hay y dónde trabajan.</span></a><p class="hub-card__meta">Fuente: Boletín Estadístico del Personal al Servicio de las AA. PP.</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/brujula/smi/"><strong>Brújula · SMI y salarios</strong><span>Salario mínimo y salarios en España.</span></a><p class="hub-card__meta">Fuente: BOE, INE y Eurostat</p></li>
 </ul>
 
-## Qué está pasando ahora
+## <a href="https://emirodgar.es/territorio/">Territorio</a>
 
 <ul class="hub-grid">
-<li><a class="hub-card" href="https://emirodgar.es/actualidad/"><strong>Actualidad</strong><span>Qué ha pasado en las últimas 24 horas, con hemeroteca diaria.</span></a></li>
-<li><a class="hub-card" href="https://emirodgar.es/timeline/"><strong>Línea de tiempo</strong><span>Los hechos del día ordenados cronológicamente.</span></a></li>
-<li><a class="hub-card" href="https://emirodgar.es/publicaciones-analisis"><strong>Análisis con datos</strong><span>Artículos que cruzan cifras oficiales sobre vivienda, empleo, sanidad, energía y más.</span></a></li>
+<li><a class="hub-card" href="https://emirodgar.es/panel-economico-cyl/"><strong>Panel económico CyL</strong><span>Presupuesto, subvenciones y mercado laboral de Castilla y León, con detalle por provincia.</span></a><p class="hub-card__meta">Fuente: Junta de Castilla y León, INE y SEPE</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/quien-gobierna-cyl/"><strong>¿Quién gobierna CyL?</strong><span>Composición de la Junta de Castilla y León.</span></a><p class="hub-card__meta">Fuente: BOCyL y Junta de Castilla y León</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/bocyl-salamanca/"><strong>BOCyL en Salamanca</strong><span>Qué publica el Boletín de Castilla y León sobre la provincia de Salamanca.</span></a><p class="hub-card__meta">Fuente: BOCyL</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/ayudas-castilla-leon-salamanca/"><strong>Ayudas de Castilla y León y Salamanca</strong><span>Ayudas de la Junta, el Ayuntamiento de Salamanca y la Diputación.</span></a><p class="hub-card__meta">Fuente: Junta de Castilla y León, Ayuntamiento y Diputación de Salamanca</p></li>
 </ul>
 
-## Preguntas frecuentes
+## <a href="https://emirodgar.es/ayudas/">Ayudas</a>
 
-**¿De dónde salen los datos?** De fuentes oficiales (INE, BOE, BOCYL, Banco de España, BCE, Junta de Castilla y León, organismos electorales) y de medios y agregadores citados en cada panel.
+<ul class="hub-grid">
+<li><a class="hub-card" href="https://emirodgar.es/catalogo-ayudas-espana/"><strong>Catálogo de ayudas sociales en España</strong><span>Prestaciones estatales con cuantías, requisitos, estado de la convocatoria y enlace oficial.</span></a><p class="hub-card__meta">Fuente: BOE, Seguridad Social, SEPE y ministerios</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/ayudas-castilla-leon-salamanca/"><strong>Ayudas de Castilla y León y Salamanca</strong><span>Ayudas autonómicas y locales, con calculadora de elegibilidad.</span></a><p class="hub-card__meta">Fuente: Junta de Castilla y León, Ayuntamiento y Diputación de Salamanca</p></li>
+</ul>
 
-**¿Puedo reutilizarlos?** Cada panel indica su fuente. Consulta siempre la fuente original antes de usar una cifra en un documento oficial.
-
-**¿Quién está detrás?** [Emilio Rodríguez García](https://emirodgar.es/emilio), especialista en datos e IA aplicada a la gestión pública.
+<p class="obs-note">Los proyectos experimentales están en el <a href="https://emirodgar.es/laboratorio/">Laboratorio</a>.</p>

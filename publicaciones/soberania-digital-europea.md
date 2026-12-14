@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-15
 folder: europa
 permalink: soberania-digital-europea-nube-chips
+area: [digitalizacion]
 ---
 
 # Soberanía digital europea, por qué Europa no tiene su propia nube ni sus propios chips

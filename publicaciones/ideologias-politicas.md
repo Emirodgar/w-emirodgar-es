@@ -9,7 +9,7 @@ folder: politica
 date: 2025-04-09
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: ideologias-politicas
-
+area: [politica]
 ---
 
 # Qué ideologías políticas existen en España 

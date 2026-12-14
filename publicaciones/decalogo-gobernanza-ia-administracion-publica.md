@@ -9,6 +9,7 @@ feed: 1
 date: 2026-11-22
 folder: ia
 permalink: decalogo-gobernanza-ia-administracion-publica
+area: [digitalizacion]
 ---
 
 # Decálogo de gobernanza de IA para la administración pública

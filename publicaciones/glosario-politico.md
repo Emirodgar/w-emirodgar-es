@@ -10,7 +10,7 @@ date: 2025-04-15
 date_modified: 2026-11-26
 image: 
 permalink: glosario-politico
-
+area: [politica]
 ---
 
 

@@ -10,6 +10,7 @@ date: 2025-10-08
 date_modified: 2026-10-08
 folder: espana
 permalink: evolucion-poder-adquisitivo
+area: [economia]
 ---
 
 # Evolución del poder adquisitivo de los españoles: anatomía de una crisis silenciosa

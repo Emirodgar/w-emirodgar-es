@@ -10,6 +10,7 @@ date: 2026-10-12
 date_modified: 2026-11-30
 folder: analisis
 permalink: impacto-moviles-jovenes
+area: [educacion]
 ---
 
 # ¿Qué está haciendo el móvil a los jóvenes? Lo que dicen los datos

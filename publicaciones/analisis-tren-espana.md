@@ -10,6 +10,7 @@ date: 2025-09-01
 date_modified: 2026-11-09
 folder: analisis
 permalink: analisis-ferroviario
+area: [economia]
 ---
 
 # Análisis de los problemas ferroviarios en España: Una década de crisis y modernización

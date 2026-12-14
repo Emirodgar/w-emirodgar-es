@@ -9,6 +9,7 @@ feed: 1
 date: 2025-09-30
 folder: espana
 permalink: pensiones-smi
+area: [gasto-publico, empleo]
 ---
 
 # Análisis de la evolución y coste de las pensiones frente al salario mínimo interprofesional en España

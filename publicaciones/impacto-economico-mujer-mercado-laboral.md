@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-21
 folder: analisis
 permalink: impacto-economico-mujer-mercado-laboral
+area: [empleo]
 ---
 
 # Qué gana un país cuando la mujer puede trabajar en igualdad de condiciones

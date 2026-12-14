@@ -9,6 +9,7 @@ feed: 1
 date: 2025-08-18
 folder: analisis
 permalink: analisis-incendios-forestales
+area: [seguridad]
 ---
 
 

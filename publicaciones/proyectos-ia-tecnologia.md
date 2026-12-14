@@ -9,6 +9,7 @@ feed: 1
 date: 2025-04-30
 folder: espana
 permalink: proyectos-ia-tecnologia
+area: [digitalizacion]
 ---
 
 # Oportunidades para España - Proyectos IA y tecnología

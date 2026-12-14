@@ -9,6 +9,7 @@ feed: 1
 date: 2025-06-25
 folder: espana
 permalink: ia-publica-contenido-entrenamiento
+area: [digitalizacion]
 ---
 
 # El saqueo digital y la cara oscura de la Inteligencia Artificial Española

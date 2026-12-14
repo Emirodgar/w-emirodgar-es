@@ -9,6 +9,7 @@ feed: 1
 date: 2026-11-22
 folder: ia
 permalink: modelos-abiertos-administracion-publica
+area: [digitalizacion]
 ---
 
 # Parley con ALIA: ¿IA pública gratuita? Y qué otros modelos abiertos hay

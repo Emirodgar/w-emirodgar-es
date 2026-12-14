@@ -10,7 +10,7 @@ date: 2025-04-25
 date_modified: 2026-10-21
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 permalink: analisis-barranco-poyo
-
+area: [seguridad]
 ---
 
 # Análisis del desastre del Barranco del Poyo: Confrontación Política y Cobertura Mediática

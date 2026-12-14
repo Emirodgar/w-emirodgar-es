@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-15
 folder: proyectos
 permalink: macrodata-espana-primer-balance
+area: [economia]
 ---
 
 # MacroData España, primer balance, qué indicador se ha movido más desde el lanzamiento

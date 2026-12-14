@@ -9,6 +9,7 @@ feed: 1
 date: 2026-09-10
 folder: analisis
 permalink: analisis-sanidad-publica-privada
+area: [sanidad]
 ---
 
 # Sanidad pública vs. privada en España

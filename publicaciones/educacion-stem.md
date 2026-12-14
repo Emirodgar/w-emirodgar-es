@@ -9,7 +9,7 @@ feed: 1
 date: 2025-09-29
 folder: ia
 permalink: educacion-stem
-
+area: [educacion]
 ---
 
 # El enfoque educativo STEM y su impacto en la educación española
