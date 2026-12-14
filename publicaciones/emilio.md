@@ -8,12 +8,12 @@ sitemap: 1
 feed: 1
 schema: ProfilePage
 permalink: emilio
-date_modified: 2026-11-29
+date_modified: 2026-12-14
 ---
 
 # Sobre mí
 
-*Actualizado el 29 de noviembre de 2026*
+*Actualizado el 14 de diciembre de 2026*
 
 Soy **Ingeniero Informático**, nací en Salamanca, tengo 40 años y trabajo como **Director Adjunto de Producción en Smartup**, agencia internacional especializada en data-driven growth, automatización de procesos, inteligencia artificial aplicada al negocio y transformación digital. Llevo más de {{ "now" | date: "%Y" | minus: 2007 }} años entre SEO, analítica web y datos, doy clases en universidades y escribo sobre cómo la tecnología puede mejorar lo público.
 
@@ -85,6 +85,7 @@ Actualmente doy clases en el **Máster de Marketing Digital** de la Universidad 
 <em>Mesa redonda sobre IA en empresas y administraciones, Ávila (noviembre de 2026).</em>
 
 <ul>
+  <li><code>Diciembre 2026</code> - Universidad Rey Juan Carlos - Webinar / <a href="https://cursoderevenuemanagement.es/evento/inteligencia-artificial-y-futuro-de-la-comercializacion-turistica-webinars-de-la-universidad-rey-juan-carlos/">Inteligencia Artificial y Futuro de la Comercialización Turística: GEO y visibilidad de la oferta turística</a> (14 de diciembre, online). Ciclo organizado por la URJC con CEITUR y la Comunidad de Madrid. Participo como especialista en SEO y GEO para el sector turístico junto a Carlos Lopezosa (Universidad de Barcelona), Marco Tatta (Mirai) y Jaime Campoamor (Omnicom Media).</li>
   <li><code>Noviembre 2026</code> - Tribuna Eventos - Mesa redonda / <a href="/evento-impacto-ia-empresas-administraciones-avila">El impacto de la Inteligencia Artificial en las empresas y las administraciones</a> (23 de noviembre, Ávila). Participo junto a Luis Collado (Google España), Juan Zafra (CEPYME) y la periodista Sara Martín como moderadora, con Cristina Sanchidrián Blázquez (Junta de Castilla y León) y Miguel López-Valverde Argüeso (Comunidad de Madrid).</li>
   <li><code>Noviembre 2025</code> - EITB / GEO para Medios Digitales: el nuevo escenario (privada)</li>
   <li><code>Noviembre 2025</code> - SEGITTUR / <a href="https://es.slideshare.net/slideshow/smartup-_-formacion-segittur-ia-seo-a-geo-pdf/284474183">El SEO del futuro en el sector turismo</a> - <a href="https://www.youtube.com/watch?v=Imvyzi7TJko">Grabación en Youtube del evento</a></li>
