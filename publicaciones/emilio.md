@@ -57,6 +57,7 @@ Actualmente doy clases en el **Máster de Marketing Digital** de la Universidad 
 <p>A lo largo de los años he apostado por seguir formándome y aprendiendo. Estos son algunas de las certificaciones y formaciones que he cursado.</p>
 
 <ul>
+  <li><code>2026</code> - Technical SEO and AI Search Essentials with Semrush / Semrush Academy (<a href="https://static.semrush.com/academy/certificates/02f87e9418/emilio-rodriguez-garcia_25.pdf">ver credencial</a>)</li>
   <li><code>2025</code> - Digital Growth Hacking / The Valley (<a href="https://lms.thevalley.es/certificaciones/hash-e9f4dc1504d620bb0938c3901eb0d04c">ver credencial</a>)</li>
   <li><code>2025</code> - Programa de IA Generativa para Marketing Digital (<a href="https://eu.badgr.com/public/assertions/unwgh3pBS_6VzFPPOgHthw">ver credencial</a>)</li>
   <li><code>2023</code> - Certificación SCRUM Manager (<a href="https://www.scrummanager.com/website/c/profile/member.php?id=42726">ver credencial</a>)</li>
