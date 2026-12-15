@@ -292,6 +292,10 @@ def valida(d):
     # la suma de administraciones sin transferencias generales debe parecerse al total consolidado
     sub = sum(c[s]["TOTAL"][str(ult)] - c[s]["GF0108"][str(ult)] for s in ("S1311", "S1312", "S1313", "S1314"))
     assert abs(sub - total) / total < 0.03, f"subsectores {sub} vs total {total}"
+    e = d.get("espana", {})
+    for bloque in ("estado", "ccaa", "bdns"):
+        assert e.get(bloque), f"falta el bloque espana.{bloque}"
+    assert len(e["ccaa"]["cofog"][max(e["ccaa"]["cofog"])]) == 17, "faltan comunidades en el último año"
     return ult
 
 
@@ -299,6 +303,13 @@ if __name__ == "__main__":
     datos = construye()
     ult = valida(datos)
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
+    # Si solo cambiaría la fecha de generación, no se reescribe (evita commits vacíos cada mes)
+    if os.path.exists(SALIDA):
+        with open(SALIDA, encoding="utf-8") as f:
+            viejo = json.load(f)
+        if {k: v for k, v in viejo.items() if k != "generado"} == {k: v for k, v in datos.items() if k != "generado"}:
+            print(f"Sin cambios en los datos · último año COFOG {ult}")
+            sys.exit(0)
     with open(SALIDA, "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, separators=(",", ":"))
     print(f"OK {SALIDA} · último año COFOG {ult} · {os.path.getsize(SALIDA)//1024} KB")

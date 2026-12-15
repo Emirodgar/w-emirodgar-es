@@ -1,0 +1,56 @@
+name: Observatorio del gasto público · actualización mensual
+
+# Regenera gasto-publico-espana/data.json (Eurostat, IGAE, INE, Banco de España y BDNS) y su imagen OG.
+# Las fuentes publican con ritmos distintos: Eurostat (COFOG) una vez al año, la IGAE la ejecución del Estado
+# cada mes y el Banco de España la deuda autonómica cada trimestre. Una pasada al mes recoge todo lo nuevo.
+# Si una fuente española falla, el script conserva sus datos anteriores; si falla Eurostat o la validación,
+# no se hace commit: mejor datos anteriores que datos rotos.
+
+on:
+  schedule:
+    # Día 5 de cada mes a las 06:37 UTC (fuera de las ventanas de los demás workflows).
+    - cron: '37 6 5 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gasto-publico
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Dependencias
+        run: pip install --quiet pandas openpyxl xlrd pillow fonttools brotli
+
+      - name: Datos del panel (descarga, valida y escribe solo si hay cambios)
+        run: python3 scripts/gasto_publico/build_gasto.py
+
+      - name: Imagen para redes con el reparto actualizado
+        run: python3 scripts/gasto_publico/og.py
+
+      - name: Commit y push de lo que haya cambiado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add gasto-publico-espana/data.json assets/images/og-gasto-publico-espana.png
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "Actualiza el Observatorio del gasto público ($(date -u '+%F'))"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

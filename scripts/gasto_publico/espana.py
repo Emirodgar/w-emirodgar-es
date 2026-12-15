@@ -260,36 +260,61 @@ def bdns_conteos(desde=2022):  # la BDNS solo muestra las concesiones de los úl
 
 
 # ------------------------------------------------------------------ ensamblado
+def fusiona(viejo, nuevo):
+    """Mezcla recursiva: lo nuevo gana, pero no se pierde lo que solo estaba en lo viejo
+    (un año o una comunidad que esta vez no se pudo descargar)."""
+    if not isinstance(viejo, dict) or not isinstance(nuevo, dict):
+        return nuevo if nuevo is not None else viejo
+    out = dict(viejo)
+    for k, v in nuevo.items():
+        out[k] = fusiona(viejo.get(k), v)
+    return out
+
+
+def anterior():
+    ruta = os.path.join(os.path.dirname(__file__), "..", "..", "gasto-publico-espana", "data.json")
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return json.load(f).get("espana", {})
+    except Exception:
+        return {}
+
+
 def anade(datos):
+    """Añade datos["espana"]. Si una fuente falla (las webs de la Administración a veces cortan
+    las IP de GitHub Actions), se conservan sus datos de la versión publicada."""
     print("Fuentes españolas:")
+    prev = anterior()
     esp = {}
-    try:
-        est = igae_estado()
-        if est:
-            esp["estado"] = {str(k): v for k, v in est.items()}
-            datos["fuentes"].append({"id": "igae_ejecucion", "nombre": "IGAE · Ejecución y liquidación del presupuesto del Estado (Anexo I, por secciones)",
-                                     "url": EJEC + "ialiquidacionestado.aspx", "actualizado": ""})
-    except Exception as e:
-        print("  IGAE estado falló:", e)
-    try:
-        cof, pag = igae_cofog_ccaa()
-        pob = ine_poblacion()
-        deuda = bde_deuda()
-        esp["ccaa"] = {"nombres": {v[0]: v[1] for v in CCAA.values()},
-                       "cofog": {str(k): v for k, v in cof.items()}, "poblacion": pob, "deuda": deuda}
-        datos["fuentes"] += [
-            {"id": "igae_cofog_ccaa", "nombre": "IGAE · Gasto de las comunidades autónomas por función (COFOG)", "url": pag, "actualizado": ""},
-            {"id": "ine_ecp", "nombre": "INE · Estadística Continua de Población (tabla 56940)", "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=56940", "actualizado": ""},
-            {"id": "bde_ccaa", "nombre": "Banco de España · Deuda de las comunidades autónomas según el PDE (be1309, be1310)",
-             "url": "https://www.bde.es/webbe/es/estadisticas/temas/administraciones-publicas.html", "actualizado": ""},
-        ]
-    except Exception as e:
-        print("  CCAA falló:", e)
-    try:
-        esp["bdns"] = {"concesiones": bdns_conteos(),
-                       "tipos": {"C": "Estado", "A": "Comunidades autónomas", "L": "Entidades locales", "O": "Otros órganos"}}
-        datos["fuentes"].append({"id": "bdns", "nombre": "Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas (BDNS)",
-                                 "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/concesiones", "actualizado": ""})
-    except Exception as e:
-        print("  BDNS falló:", e)
+
+    def bloque(clave, fn):
+        try:
+            nuevo = fn()
+            esp[clave] = fusiona(prev.get(clave), nuevo)
+        except Exception as e:
+            print(f"  {clave} falló ({e}); se conservan los datos anteriores")
+            if clave in prev:
+                esp[clave] = prev[clave]
+
+    bloque("estado", lambda: {str(k): v for k, v in igae_estado().items()})
+
+    def ccaa():
+        cof, _ = igae_cofog_ccaa()
+        return {"nombres": {v[0]: v[1] for v in CCAA.values()}, "cofog": {str(k): v for k, v in cof.items()},
+                "poblacion": ine_poblacion(), "deuda": bde_deuda()}
+    bloque("ccaa", ccaa)
+    bloque("bdns", lambda: {"concesiones": bdns_conteos(),
+                            "tipos": {"C": "Estado", "A": "Comunidades autónomas", "L": "Entidades locales", "O": "Otros órganos"}})
+
+    datos["fuentes"] += [
+        {"id": "igae_ejecucion", "nombre": "IGAE · Ejecución y liquidación del presupuesto del Estado (Anexo I, por secciones)",
+         "url": EJEC + "ialiquidacionestado.aspx", "actualizado": ""},
+        {"id": "igae_cofog_ccaa", "nombre": "IGAE · Gasto de las comunidades autónomas por función (COFOG)",
+         "url": IGAE + "/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/iacofogCA.aspx", "actualizado": ""},
+        {"id": "ine_ecp", "nombre": "INE · Estadística Continua de Población (tabla 56940)", "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=56940", "actualizado": ""},
+        {"id": "bde_ccaa", "nombre": "Banco de España · Deuda de las comunidades autónomas según el PDE (be1309, be1310)",
+         "url": "https://www.bde.es/webbe/es/estadisticas/temas/administraciones-publicas.html", "actualizado": ""},
+        {"id": "bdns", "nombre": "Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas (BDNS)",
+         "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/concesiones", "actualizado": ""},
+    ]
     datos["espana"] = esp
