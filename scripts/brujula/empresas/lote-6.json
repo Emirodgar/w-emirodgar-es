@@ -1,0 +1,54 @@
+[
+  {
+    "nombre": "VidaCaixa",
+    "razon_social": "Vida-Caixa, S.A.U. de Seguros y Reaseguros",
+    "sector": "Seguros (vida y pensiones)",
+    "sede_municipio": "Madrid",
+    "sede_ccaa": "Comunidad de Madrid",
+    "propiedad": "otra",
+    "ticker": null,
+    "ejercicio": "2025",
+    "fecha_cierre": "2025-12-31",
+    "perimetro": "consolidado",
+    "facturacion_meur": 11855.1,
+    "tipo_cifra": "primas",
+    "tipo_cifra_detalle": "Primas brutas devengadas del seguro directo (base Solvencia II) del Grupo VidaCaixa consolidado (VidaCaixa y BPI Vida e Pensões): Vida 11.827,1 M€ y No Vida 28,0 M€. No incluye aportaciones a planes de pensiones",
+    "facturacion_anterior_meur": 11132.3,
+    "resultado_neto_meur": 1312.3,
+    "empleados": 1012,
+    "pct_espana": null,
+    "fuentes": [
+      {
+        "campo": "facturacion_meur",
+        "url": "https://www.vidacaixa.es/documents/18549598/67022671/Informe+de+situaci%C3%B3n+financiera+y+solvencia+a+nivel+consolidado+VidaCaixa+2025.pdf/138b9ad2-aa52-f1e0-2866-cc4f81bb5c95?t=1779282984200",
+        "documento": "Informe sobre la Situación Financiera y de Solvencia 2025 de VidaCaixa a nivel consolidado, apartado 1.2 (resultados en materia de suscripción)",
+        "pagina": "21-22"
+      },
+      {
+        "campo": "anterior",
+        "url": "https://www.vidacaixa.es/documents/18549598/67022671/Informe+de+situaci%C3%B3n+financiera+y+solvencia+a+nivel+consolidado+VidaCaixa+2025.pdf/138b9ad2-aa52-f1e0-2866-cc4f81bb5c95?t=1779282984200",
+        "documento": "Informe sobre la Situación Financiera y de Solvencia 2025 consolidado, comparativo a 31-12-2024",
+        "pagina": 23
+      },
+      {
+        "campo": "resultado_neto_meur",
+        "url": "https://vidacaixa.es/documents/18549598/18689831/Cuentas+Anuales+Consolidadas+VidaCaixa+2025.pdf/bc63eb94-c332-4cb0-9c5f-38b5852a262c?t=1780927502069",
+        "documento": "Cuentas Anuales Consolidadas 2025 de VidaCaixa, balance y cuenta de pérdidas y ganancias",
+        "pagina": "11 y 14"
+      },
+      {
+        "campo": "empleados",
+        "url": "https://vidacaixa.es/documents/18549598/18689831/Cuentas+Anuales+Consolidadas+VidaCaixa+2025.pdf/bc63eb94-c332-4cb0-9c5f-38b5852a262c?t=1780927502069",
+        "documento": "Cuentas Anuales Consolidadas 2025 de VidaCaixa, informe de gestión (plantilla a cierre)",
+        "pagina": 181
+      },
+      {
+        "campo": "razon_social, sede, propiedad",
+        "url": "https://vidacaixa.es/documents/18549598/18689831/Cuentas+Anuales+Consolidadas+VidaCaixa+2025.pdf/bc63eb94-c332-4cb0-9c5f-38b5852a262c?t=1780927502069",
+        "documento": "Cuentas Anuales Consolidadas 2025 de VidaCaixa, memoria, nota 1.1",
+        "pagina": 20
+      }
+    ],
+    "notas": "Filial al 100 % de CaixaBank (accionista único). Las cuentas consolidadas aplican NIIF 17 y no publican primas; la cifra sale de las tablas de suscripción del SFCR consolidado (ingresos del servicio de seguro NIIF 17: 3.261,5 M€). Perímetro consolidado (VidaCaixa y BPI Vida e Pensões, Portugal); SegurCaixa Adeslas (49,92 %) no integra primas. VidaCaixa individual: 10.642,0 M€ en 2025 y 10.386,5 M€ en 2024. Primas y aportaciones comercializadas: 13.711 M€ (12.885 M€ en 2024). Resultado = consolidado atribuido a la dominante (1.238,7 M€ en 2024). Empleados = plantilla a cierre del grupo (media 2025: 959). pct_espana null: no hay segmentación geográfica (las cuentas dicen que Portugal «no es significativa»). Su negocio también se integra en las cuentas de CaixaBank, cuyo margen bruto ya incluye el resultado asegurador: no sumar ambas cifras como si fueran independientes."
+  }
+]
