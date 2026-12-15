@@ -34,6 +34,7 @@
 ## Economía y vivienda
 
 - [Observatorio del gasto público](https://emirodgar.es/gasto-publico-espana/): gasto de las administraciones españolas por función, administración y ministerio desde 1995, presupuesto frente a ejecución, gasto por habitante y por comunidad, subvenciones, deuda e intereses (Eurostat, IGAE, INE, Banco de España y BDNS). Datos en JSON: https://emirodgar.es/gasto-publico-espana/data.json
+- [¿A dónde van mis impuestos?](https://emirodgar.es/a-donde-van-mis-impuestos/): calculadora que estima los impuestos y cotizaciones de un asalariado a partir de su sueldo y los reparte entre las funciones del gasto público español (pensiones, sanidad, educación, intereses de la deuda…) con datos de Eurostat COFOG. Datos en JSON: https://emirodgar.es/a-donde-van-mis-impuestos/data.json
 - [MacroData España](https://emirodgar.es/macrodata-espana/): IPC, prima de riesgo, tipos del BCE, Euríbor, PIB y paro, con un termómetro propio de riesgo de recesión.
 - [Simulador de hipotecas](https://emirodgar.es/simulador-hipotecas-espana/): calculadora de cuota y comparativa de bancos con los datos hipotecarios del INE.
 - [Panel Económico CyL](https://emirodgar.es/panel-economico-cyl/): presupuesto autonómico, subvenciones, ayudas y mercado laboral de Castilla y León, con detalle por provincia.

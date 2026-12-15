@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿A dónde van mis impuestos? Calculadora con datos oficiales del gasto público</title>
+<meta name="description" content="Calcula cuántos euros de tus impuestos van a pensiones, sanidad, educación, intereses de la deuda o defensa. Introduce tu sueldo y descubre el reparto con los datos oficiales del gasto de todas las administraciones españolas.">
+<link rel="canonical" href="https://emirodgar.es/a-donde-van-mis-impuestos/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Emirodgar">
+<meta property="og:title" content="¿A dónde van mis impuestos?">
+<meta property="og:description" content="Pon tu sueldo y mira cuántos euros de lo que pagas van a pensiones, sanidad, educación, deuda o defensa. Con datos oficiales del gasto público en España.">
+<meta property="og:url" content="https://emirodgar.es/a-donde-van-mis-impuestos/">
+<meta property="og:image" content="https://emirodgar.es/assets/images/og-a-donde-van-mis-impuestos.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="¿A dónde van mis impuestos? Reparto de cada 100 euros de gasto público en España por función">
+<meta name="twitter:image" content="https://emirodgar.es/assets/images/og-a-donde-van-mis-impuestos.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("dark","");document.documentElement.classList.add("dark-mode")}}catch(e){}if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add("is-embed")</script>
+<link rel="stylesheet" href="/assets/css/chrome.css?v=20734e1b">
+<link rel="stylesheet" href="/gasto-publico-espana/gasto.css?v=2">
+<link rel="stylesheet" href="/a-donde-van-mis-impuestos/impuestos.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"¿A dónde van mis impuestos?","url":"https://emirodgar.es/a-donde-van-mis-impuestos/","applicationCategory":"FinanceApplication","operatingSystem":"Cualquiera (navegador web)","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Calculadora que estima los impuestos y cotizaciones que pagas a partir de tu sueldo y los reparte entre las funciones del gasto público español según los datos oficiales de Eurostat (COFOG).","creator":{"@type":"Person","name":"Emilio Rodríguez García","url":"https://emirodgar.com/emilio-rodriguez"},"isBasedOn":"https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=es"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://emirodgar.es/"},{"@type":"ListItem","position":2,"name":"Gasto público","item":"https://emirodgar.es/gasto-publico/"},{"@type":"ListItem","position":3,"name":"¿A dónde van mis impuestos?","item":"https://emirodgar.es/a-donde-van-mis-impuestos/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Mis impuestos van de verdad a esas partidas?","acceptedAnswer":{"@type":"Answer","text":"No de forma individual. Salvo algunas cotizaciones, los impuestos no están asignados a un fin concreto: entran en una caja común con la que se paga todo el gasto. La calculadora reparte tu aportación en la misma proporción en que las administraciones reparten su gasto total, que es la forma habitual de responder a la pregunta."}},
+{"@type":"Question","name":"¿De dónde salen los porcentajes?","acceptedAnswer":{"@type":"Answer","text":"Del gasto consolidado de todas las administraciones públicas españolas (Estado, comunidades autónomas, ayuntamientos y Seguridad Social) clasificado por funciones según el estándar COFOG de Naciones Unidas. Lo publica Eurostat a partir de los datos de la IGAE y se usa el último año disponible."}},
+{"@type":"Question","name":"¿Cómo se calculan los impuestos que pago?","acceptedAnswer":{"@type":"Answer","text":"Para un asalariado soltero sin hijos se estima el IRPF con la escala general (estatal más autonómica de referencia), la reducción por rendimientos del trabajo y el mínimo personal; se suman las cotizaciones a la Seguridad Social a cargo del trabajador y, si lo marcas, una estimación del IVA y los impuestos especiales que pagas al consumir y la cotización que paga la empresa por ti. Es una aproximación: si conoces la cifra exacta, puedes introducirla directamente."}},
+{"@type":"Question","name":"¿Por qué cuentan las cotizaciones a la Seguridad Social?","acceptedAnswer":{"@type":"Answer","text":"Porque son la principal vía de ingresos de las administraciones y financian sobre todo pensiones, desempleo e incapacidad. Puedes desmarcarlas si solo quieres ver el reparto del IRPF y el IVA."}},
+{"@type":"Question","name":"¿Por qué el gasto público es mayor que lo que se recauda?","acceptedAnswer":{"@type":"Answer","text":"Porque las administraciones españolas gastan más de lo que ingresan y cubren la diferencia, el déficit, emitiendo deuda. La calculadora muestra cuánto habría que añadir a tu aportación si el déficit se repartiera en la misma proporción."}},
+{"@type":"Question","name":"¿Se guardan los datos que introduzco?","acceptedAnswer":{"@type":"Answer","text":"No. Todos los cálculos se hacen en tu navegador y nada se envía a ningún servidor. Solo si copias el enlace con tus cifras, el sueldo viaja dentro de la dirección que compartes."}}
+]}
+]}
+</script>
+<script src="/a-donde-van-mis-impuestos/app.js?v=1" defer></script>
+</head>
+<body>
+<header class="sg-header" role="banner">
+  <div class="sg-header__inner">
+    <a class="sg-logo" href="/" aria-label="Emirodgar, inicio">Emirodgar<i aria-hidden="true"></i></a>
+    <button class="sg-hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="sg-nav"><span></span></button>
+    <nav class="sg-nav" id="sg-nav" aria-label="Áreas del observatorio">
+      <ul class="sg-nav__list">
+        <li><a class="sg-nav__link" href="/politica/">Política</a></li>
+        <li><a class="sg-nav__link" href="/economia/">Economía</a></li>
+        <li><a class="sg-nav__link" href="/gasto-publico/">Gasto público</a></li>
+        <li><a class="sg-nav__link" href="/vivienda/">Vivienda</a></li>
+        <li><a class="sg-nav__link" href="/empleo/">Empleo</a></li>
+        <li><a class="sg-nav__link" href="/territorio/">Territorio</a></li>
+        <li><a class="sg-nav__link" href="/ayudas/">Ayudas</a></li>
+      </ul>
+      <div class="sg-nav__tools">
+        <a class="sg-icon-btn sg-search" href="/buscar/" aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Buscar</span></a>
+        <button class="sg-icon-btn sg-theme" type="button" aria-label="Activar modo oscuro">
+          <span class="sg-moon" aria-hidden="true"><svg viewBox="0 0 1472 1536"><path fill="currentColor" d="M1464 1090q-94 203-283 323.5T768 1536q-157-1-299-62t-244.5-163.5T61 1066T0 768q0-205 97.5-378t267-276.5T738 2q43-2 62 38q17 42-16 72q-176 164-176 400q0 111 43 211.5t115 173t172.5 116T1151 1056q119 0 228-51q41-18 72 13t13 72"/></svg>Oscuro</span>
+          <span class="sg-sun" aria-hidden="true"><svg viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="4"><path stroke-linecap="round" d="m9.15 9.15l2.228 2.228M3 24h3.15m3 14.85l2.228-2.228M38.85 38.85l-2.228-2.228M45 24h-3.15m-3-14.85l-2.228 2.228M24 3v3.15"/><path fill="currentColor" d="M24 36c6.627 0 12-5.373 12-12s-5.373-12-12-12s-12 5.373-12 12s5.373 12 12 12Z"/><path stroke-linecap="round" d="M24 45v-3.15"/></g></svg>Claro</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="gp im" id="gp">
+  <div class="gp-wrap">
+    <nav class="gp-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/gasto-publico/">Gasto público</a><span>/</span><span>¿A dónde van mis impuestos?</span></nav>
+    <header class="gp-hero">
+      <h1>¿A dónde van mis impuestos?</h1>
+      <p class="gp-lead">Pon tu sueldo bruto y mira cuántos euros de lo que pagas en IRPF, cotizaciones e IVA acaban en pensiones, sanidad, educación, intereses de la deuda o defensa. El reparto sale del <strong>gasto real de todas las administraciones españolas</strong>, no de porcentajes inventados. Nada sale de tu navegador.</p>
+      <p class="gp-updated" id="updated"></p>
+    </header>
+  </div>
+
+  <div class="gp-wrap">
+    <p class="gp-err" id="err" hidden></p>
+
+    <section class="im-calc" id="calculadora" aria-label="Calculadora">
+      <div class="gp-card im-in">
+        <div class="gp-seg im-modo" role="group" aria-label="Cómo quieres calcularlo">
+          <button type="button" data-modo="s" aria-pressed="true">Con mi sueldo</button>
+          <button type="button" data-modo="c" aria-pressed="false">Ya sé lo que pago</button>
+        </div>
+
+        <div class="im-field" id="fSueldo">
+          <label for="bruto" class="im-lab">Sueldo bruto anual</label>
+          <div class="im-num"><input id="bruto" type="text" inputmode="numeric" autocomplete="off" value="25.000"><span>€</span></div>
+          <input id="brutoR" class="gp-range" type="range" min="0" max="150000" step="500" value="25000" aria-label="Sueldo bruto anual">
+          <div class="im-checks">
+            <label><input type="checkbox" id="cSS" checked> Mis cotizaciones a la Seguridad Social</label>
+            <label><input type="checkbox" id="cIVA" checked> <span>IVA e impuestos especiales al consumir <small>(estimación)</small></span></label>
+            <label><input type="checkbox" id="cEmp"> La cotización que paga la empresa por mí</label>
+          </div>
+          <table class="im-desg" aria-label="Impuestos estimados">
+            <tbody id="desglose"></tbody>
+          </table>
+          <p class="gp-note">Asalariado soltero, sin hijos y menor de 65 años, con la escala general del IRPF. Cada comunidad aplica su tramo autonómico, así que tu cifra real puede variar unos cientos de euros.</p>
+        </div>
+
+        <div class="im-field" id="fCuota" hidden>
+          <label for="cuota" class="im-lab">Impuestos que pagas al año</label>
+          <div class="im-num"><input id="cuota" type="text" inputmode="numeric" autocomplete="off" value="6.000"><span>€</span></div>
+          <input id="cuotaR" class="gp-range" type="range" min="0" max="60000" step="100" value="6000" aria-label="Impuestos que pagas al año">
+          <p class="gp-note">Suma lo que quieras contar: la cuota del IRPF de tu declaración, las cotizaciones de tu nómina, el IBI, el impuesto de circulación…</p>
+        </div>
+      </div>
+
+      <div class="gp-card im-out" id="resultado" aria-live="polite">
+        <div class="im-out__h">
+          <div>
+            <p class="im-lab">Tu aportación</p>
+            <p class="im-total" id="total">–</p>
+          </div>
+          <div class="gp-seg im-unid" role="group" aria-label="Unidad">
+            <button type="button" data-u="anio" aria-pressed="true">Al año</button>
+            <button type="button" data-u="mes" aria-pressed="false">Al mes</button>
+            <button type="button" data-u="dia" aria-pressed="false">Al día</button>
+          </div>
+        </div>
+        <div class="im-bar" id="bar" role="img" aria-label="Reparto de tus impuestos por función"></div>
+        <ul class="im-list" id="lista"></ul>
+        <p class="gp-note">Pulsa una partida para ver su desglose.</p>
+      </div>
+    </section>
+
+    <section class="im-share" aria-label="Compartir">
+      <p class="im-share__t" id="shareText"></p>
+      <div class="im-share__b">
+        <button type="button" class="gp-btn" id="bCopy">Copiar enlace con mis cifras</button>
+        <button type="button" class="gp-btn" id="bImg">Descargar imagen</button>
+        <a class="gp-btn" id="bWa" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="gp-btn" id="bX" target="_blank" rel="noopener">X</a>
+        <a class="gp-btn" id="bIn" target="_blank" rel="noopener">LinkedIn</a>
+        <button type="button" class="gp-btn" id="bShare" hidden>Compartir…</button>
+      </div>
+    </section>
+
+    <section class="gp-sec" id="destacados" aria-labelledby="h-dest">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-dest">Tu ticket, partida a partida</h2>
+        <p class="gp-sec__d">Lo que tu aportación paga en algunas de las partidas más grandes o más comentadas del gasto público.</p>
+      </div></div>
+      <div class="im-tiles" id="tiles"></div>
+    </section>
+
+    <section class="gp-sec" id="contexto" aria-labelledby="h-ctx">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-ctx">Tus impuestos frente a lo que gasta el Estado</h2>
+        <p class="gp-sec__d">Las administraciones no solo gastan lo que recaudan: la diferencia se pide prestada y se paga después, con intereses.</p>
+      </div></div>
+      <div class="gp-kpis" id="kpis"></div>
+      <p class="gp-insight" id="ctxText"></p>
+    </section>
+
+    <section class="gp-sec" id="insertar" aria-labelledby="h-emb">
+      <div class="gp-sec__h"><div>
+        <h2 id="h-emb">Insértala en tu web</h2>
+        <p class="gp-sec__d">Puedes poner la calculadora en tu web o en tu artículo. Es gratuita; solo te pido que mantengas el enlace a la fuente.</p>
+      </div></div>
+      <div class="gp-card">
+        <textarea class="im-code" id="embedCode" readonly rows="3" aria-label="Código para insertar"></textarea>
+        <p style="margin:10px 0 0"><button type="button" class="gp-btn" id="bEmbed">Copiar código</button></p>
+      </div>
+    </section>
+
+    <section class="gp-sec" id="metodologia" aria-labelledby="h-met">
+      <h2 id="h-met">Cómo se calcula</h2>
+      <div class="gp-grid">
+        <div class="gp-card">
+          <h3>El reparto</h3>
+          <p class="gp-card__d"><b>Gasto por función.</b> Se usa el gasto consolidado de todas las administraciones públicas (Estado, comunidades, ayuntamientos y Seguridad Social) clasificado según el estándar COFOG de Naciones Unidas, que Eurostat publica a partir de los datos de la IGAE. Consolidado significa que no se cuenta dos veces lo que una administración transfiere a otra.</p>
+          <p class="gp-card__d"><b>Tu parte.</b> Los impuestos no tienen un destino fijo: van a una caja común. Por eso tu aportación se reparte en la misma proporción que el gasto total. Es una forma de ver el peso de cada partida, no una asignación real de tu dinero.</p>
+          <p class="gp-card__d"><b>Año.</b> El último cerrado por Eurostat. Los datos se actualizan solos cada mes junto con el <a href="/gasto-publico-espana/">Observatorio del gasto público</a>.</p>
+        </div>
+        <div class="gp-card">
+          <h3>Tus impuestos</h3>
+          <p class="gp-card__d"><b>IRPF.</b> Rendimiento neto del trabajo (sueldo menos cotizaciones y 2.000 € de otros gastos), reducción por rendimientos del trabajo, escala general estatal más autonómica de referencia y mínimo personal de 5.550 €. Incluye la deducción para sueldos cercanos al salario mínimo.</p>
+          <p class="gp-card__d"><b>Cotizaciones.</b> 6,5 % del sueldo a cargo del trabajador (contingencias comunes, desempleo, formación y mecanismo de equidad intergeneracional), con el tope de la base máxima. La parte de la empresa se estima en un 32 %.</p>
+          <p class="gp-card__d"><b>IVA e impuestos especiales.</b> Se supone que consumes el 85 % de tu sueldo neto y que de cada euro que gastas unos 12 céntimos son IVA o impuestos especiales (carburantes, electricidad, alcohol, tabaco), una media aproximada que sale de comparar lo que se recauda por esos impuestos con el consumo de los hogares.</p>
+        </div>
+      </div>
+      <div class="gp-card">
+        <h3>Fuentes</h3>
+        <ul class="gp-sources" id="fuentes"></ul>
+        <p style="margin-top:16px"><a class="gp-btn" href="/a-donde-van-mis-impuestos/data.json" download>Descargar los datos (JSON)</a> <a class="gp-btn" href="/gasto-publico-espana/">Ver el Observatorio del gasto público</a></p>
+      </div>
+    </section>
+
+    <section class="gp-sec gp-faq" id="faq" aria-labelledby="h-faq">
+      <h2 id="h-faq">Preguntas frecuentes</h2>
+      <details><summary>¿Mis impuestos van de verdad a esas partidas?</summary><p>No de forma individual. Salvo algunas cotizaciones, los impuestos no están asignados a un fin concreto: entran en una caja común con la que se paga todo el gasto. La calculadora reparte tu aportación en la misma proporción en que las administraciones reparten su gasto total, que es la forma habitual de responder a la pregunta.</p></details>
+      <details><summary>¿De dónde salen los porcentajes?</summary><p>Del gasto consolidado de todas las administraciones públicas españolas (Estado, comunidades autónomas, ayuntamientos y Seguridad Social) clasificado por funciones según el estándar COFOG de Naciones Unidas. Lo publica Eurostat a partir de los datos de la IGAE y se usa el último año disponible.</p></details>
+      <details><summary>¿Cómo se calculan los impuestos que pago?</summary><p>Para un asalariado soltero sin hijos se estima el IRPF con la escala general (estatal más autonómica de referencia), la reducción por rendimientos del trabajo y el mínimo personal; se suman las cotizaciones a la Seguridad Social a cargo del trabajador y, si lo marcas, una estimación del IVA y los impuestos especiales que pagas al consumir y la cotización que paga la empresa por ti. Es una aproximación: si conoces la cifra exacta, puedes introducirla directamente.</p></details>
+      <details><summary>¿Por qué cuentan las cotizaciones a la Seguridad Social?</summary><p>Porque son la principal vía de ingresos de las administraciones y financian sobre todo pensiones, desempleo e incapacidad. Puedes desmarcarlas si solo quieres ver el reparto del IRPF y el IVA.</p></details>
+      <details><summary>¿Por qué el gasto público es mayor que lo que se recauda?</summary><p>Porque las administraciones españolas gastan más de lo que ingresan y cubren la diferencia, el déficit, emitiendo deuda. La calculadora muestra cuánto habría que añadir a tu aportación si el déficit se repartiera en la misma proporción.</p></details>
+      <details><summary>¿Se guardan los datos que introduzco?</summary><p>No. Todos los cálculos se hacen en tu navegador y nada se envía a ningún servidor. Solo si copias el enlace con tus cifras, el sueldo viaja dentro de la dirección que compartes.</p></details>
+    </section>
+    <p class="im-embed-credit"><a href="https://emirodgar.es/a-donde-van-mis-impuestos/" target="_blank" rel="noopener">¿A dónde van mis impuestos? · Calculadora de emirodgar.es con datos de Eurostat</a></p>
+    <div style="height:40px"></div>
+  </div>
+</main>
+<footer class="sg-footer">
+  <div class="sg-footer__inner">
+    <div>
+      <a class="sg-logo" href="/" aria-label="Emirodgar, inicio">Emirodgar<i aria-hidden="true"></i></a>
+      <p class="sg-footer__about">Observatorio independiente de información pública. España, explicada con datos oficiales y con la fuente de cada cifra.</p>
+    </div>
+    <nav class="sg-footer__nav" aria-label="Pie de página">
+      <a href="/observatorio/">Qué es el observatorio</a>
+      <a href="/metodologia/">Metodología y fuentes</a>
+      <a href="/datos/">Todos los paneles</a>
+      <a href="/laboratorio/">Laboratorio</a>
+      <a href="/elecciones/">Elecciones</a>
+      <a href="/castilla-y-leon/">Castilla y León</a>
+      <a href="/actualidad/">Actualidad</a>
+      <a href="/mapa">Publicaciones</a>
+      <a href="/publicaciones-analisis">Análisis</a>
+      <a href="/publicaciones-inteligencia-artificial">Inteligencia artificial</a>
+      <a href="/servicios/">Servicios</a>
+      <a href="/emilio">Sobre mí</a>
+      <a href="/buscar/">Buscar</a>
+    </nav>
+    <div class="sg-footer__social">
+      <a href="https://www.linkedin.com/in/emirodgar/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+      <a href="mailto:emirodgar@gmail.com" aria-label="Correo electrónico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+  </div>
+  <div class="sg-copyright">© 2026 <a href="/">Emirodgar</a> · Web de <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a> · <a href="https://emirodgar.com">emirodgar.com</a></div>
+</footer>
+<script src="/assets/js/theme.js?v=20261028" defer></script>
+</body>
+</html>

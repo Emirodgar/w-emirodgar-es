@@ -36,6 +36,11 @@ jobs:
       - name: Datos del panel (descarga, valida y escribe solo si hay cambios)
         run: python3 scripts/gasto_publico/build_gasto.py
 
+      - name: Reparto para la calculadora «¿A dónde van mis impuestos?»
+        run: |
+          python3 scripts/gasto_publico/impuestos.py
+          cd scripts/gasto_publico && python3 og_impuestos.py
+
       - name: Imagen para redes con el reparto actualizado
         run: python3 scripts/gasto_publico/og.py
 
@@ -43,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add gasto-publico-espana/data.json assets/images/og-gasto-publico-espana.png
+          git add gasto-publico-espana/data.json a-donde-van-mis-impuestos/data.json assets/images/og-gasto-publico-espana.png assets/images/og-a-donde-van-mis-impuestos.png
           if git diff --cached --quiet; then
             echo "Sin cambios."
             exit 0

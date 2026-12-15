@@ -83,6 +83,10 @@ areas:
         url: /gasto-publico-espana/
         desc: En qué se gasta el dinero de tus impuestos. Gasto por función, administración y ministerio desde 1995, ejecución del presupuesto, comunidades, subvenciones, deuda e intereses.
         fuente: Eurostat, IGAE, INE, Banco de España y BDNS
+      - titulo: ¿A dónde van mis impuestos?
+        url: /a-donde-van-mis-impuestos/
+        desc: Calculadora que estima lo que pagas en IRPF, cotizaciones e IVA a partir de tu sueldo y lo reparte entre pensiones, sanidad, educación, deuda y el resto del gasto público.
+        fuente: Eurostat (COFOG) y normativa del IRPF y la Seguridad Social
       - titulo: Brújula, empleo público
         url: /brujula/funcionarios/
         desc: Plantilla de las administraciones y lo que cuesta pagarla.
