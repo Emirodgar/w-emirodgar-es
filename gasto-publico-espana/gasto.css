@@ -1,4 +1,7 @@
 /* Observatorio del Gasto Público · estilos propios (la cabecera y el pie vienen de chrome.css) */
+/* chrome.css no reinicia el body: sin esto el navegador deja 8 px de margen blanco alrededor */
+body { margin: 0; background: #f6f5f2; }
+:root[dark] body { background: #16171a; }
 .gp {
   color-scheme: light;
   --surface: #ffffff;
