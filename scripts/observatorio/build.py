@@ -14,6 +14,7 @@ Uso (desde la raíz del repo):
 Ejecutar tras cambiar _data/areas.yml, publicar un artículo con `area:` o tocar chrome.css.
 Las áreas con `estado: en-construccion` no generan hub, ni tarjeta, ni entrada de menú.
 Las subáreas (`padre: <slug>`) tienen hub y tarjeta en la home, pero no entrada de menú; su área madre las destaca arriba.
+Con `menu: false` un área activa conserva hub y tarjeta en la home, pero sale del menú superior.
 """
 import hashlib
 import html
@@ -307,7 +308,7 @@ def home(activas, arts):
 def main():
     data, areas, arts = load()
     activas = [a for a in areas if a["estado"] == "activa"]
-    head, foot = header([a for a in activas if not a.get("padre")]), footer()
+    head, foot = header([a for a in activas if not a.get("padre") and a.get("menu", True)]), footer()
     (ROOT / "_includes" / "site-header.html").write_bytes(head.encode("utf-8"))
     (ROOT / "_includes" / "footer.html").write_bytes(foot.encode("utf-8"))
     n = sync_chrome(head, foot)
