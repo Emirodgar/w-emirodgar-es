@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actividad parlamentaria | Atalaya</title>
+<meta name="description" content="Participación en votaciones, disciplina de grupo, responsabilidades y retribuciones de los diputados del Congreso, comparadas por grupo, provincia y legislatura con datos oficiales.">
+<link rel="canonical" href="https://emirodgar.es/atalaya/actividad-parlamentaria/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/atalaya/assets/shell.css">
+<link rel="stylesheet" href="/atalaya/assets/fonts.css">
+<style>
+:root{--bg:#07090d;--panel:#0e1219;--panel2:#131a24;--line:#1f2937;--txt:#e5e9f0;--mut:#8b97a8;--acc:#22d3ee;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.45}
+button,select,input{font:inherit;color:inherit}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px 16px;min-height:56px;border-bottom:1px solid var(--line);background:#05070a;position:sticky;top:0;z-index:1000}
+.pt{font-size:18px;font-weight:700}.pt small{font-size:13px;font-weight:400;color:var(--mut);margin-left:8px}
+.tabs{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);color:#04222a;border-color:var(--acc);font-weight:600}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:end;padding:12px 16px 0}
+.bar label{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
+.bar select,.bar input{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:7px 10px;min-width:150px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:12px 16px 0}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.kpi b{display:block;font-family:var(--mono);font-size:24px;font-weight:600}
+.kpi span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.kpi small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.aviso{margin:12px 16px 0;padding:10px 14px;border:1px solid #3a3115;background:#17140a;border-radius:8px;color:#e8d9a8;font-size:13px}
+.wrap{padding:12px 16px 24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:12px}
+.card>h2{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:10px 14px;border-bottom:1px solid var(--line)}
+.card>h2 em{font-style:normal;text-transform:none;letter-spacing:0;font-family:Inter,system-ui,sans-serif;font-weight:400;margin-left:6px}
+.body{padding:12px 14px}
+.note{color:var(--mut);font-size:12px;margin-top:10px}
+.scroll{overflow-x:auto}
+.gt{width:100%;border-collapse:collapse;font-size:13px}
+.gt th,.gt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.gt th{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600;white-space:nowrap}
+.gt th.s{cursor:pointer}.gt th.s:hover{color:var(--txt)}.gt th[aria-sort]{color:var(--acc)}
+.gt td.n,.gt th.n{font-family:var(--mono);text-align:right;white-space:nowrap}
+.gt tbody tr:hover{background:var(--panel2)}
+.gt a{color:var(--acc);text-decoration:none}.gt a:hover{text-decoration:underline}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.mut{color:var(--mut)}
+.strip{display:block}
+.stk{display:flex;height:10px;border-radius:3px;overflow:hidden;min-width:120px;background:var(--panel2)}
+.stk i{display:block;height:100%}
+.hm{border-collapse:collapse;font-size:12px}
+.hm th{font-weight:600;color:var(--mut);padding:6px;text-align:right;white-space:nowrap}
+.hm thead th{writing-mode:vertical-rl;transform:rotate(180deg);text-align:left;height:110px;vertical-align:bottom}
+.hm td{width:54px;height:34px;text-align:center;font-family:var(--mono);border:1px solid var(--bg)}
+.met p,.met li{margin:.5em 0;max-width:820px}.met ul{padding-left:20px}.met h3{margin:1.2em 0 .3em;font-size:15px}
+.met a{color:var(--acc)}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<script src="/atalaya/assets/shell.js?v=10"></script>
+<header class="top">
+  <h1 class="pt">Actividad parlamentaria <small>qué hace cada diputado en el Pleno, con datos oficiales del Congreso</small></h1>
+  <div class="tabs" role="tablist">
+    <button role="tab" data-t="gr" aria-selected="true">Por grupo</button><button role="tab" data-t="pv" aria-selected="false">Por provincia</button>
+    <button role="tab" data-t="dp" aria-selected="false">Diputados</button><button role="tab" data-t="co" aria-selected="false">Coincidencias</button>
+    <button role="tab" data-t="me" aria-selected="false">Método</button>
+  </div>
+</header>
+
+<div class="bar" role="group" aria-label="Filtros">
+  <div><label for="fl">Legislatura</label><select id="fl"></select></div>
+  <div><label for="fv">Diputados</label><select id="fv"><option value="t">Todos los que tuvieron escaño</option><option value="v">Con escaño al disolverse</option></select></div>
+  <div><label for="fg">Grupo</label><select id="fg"></select></div>
+  <div><label for="fp">Provincia</label><select id="fp"></select></div>
+  <div><label for="fq">Nombre</label><input id="fq" type="search" placeholder="Buscar…"></div>
+</div>
+
+<section class="kpis" id="kpis" aria-label="Resumen"></section>
+<p class="aviso">Contar no es valorar. Votar más o intervenir más no significa trabajar mejor: los miembros del Gobierno, las bajas médicas o por maternidad y las suspensiones bajan la participación, y en el Congreso lo normal es votar con el grupo. Por eso aquí no hay ranking de «mejores» ni índice de productividad, solo datos comparables y su contexto.</p>
+
+<main class="wrap">
+  <div id="tGr">
+    <section class="card"><h2>Participación en votaciones por grupo <em id="grc"></em></h2>
+      <div class="body scroll"><table class="gt" id="gt"></table>
+      <p class="note">Cada punto es un diputado; la raya blanca marca la mediana del grupo. La escala va del 80 al 100 % para que se distingan los puntos; quien queda por debajo (sobre todo miembros del Gobierno) aparece pegado al borde izquierdo. Las medianas excluyen a quienes figuraron en menos de 50 votaciones (sustitutos de última hora).</p></div></section>
+  </div>
+  <div id="tPv" hidden>
+    <section class="card"><h2>Por provincia <em>circunscripción por la que fue elegido cada diputado</em></h2>
+      <div class="body scroll"><table class="gt" id="pt"></table>
+      <p class="note">En las provincias pequeñas la mediana sale de dos o tres diputados: una baja larga la mueve mucho. Sirve para ver quién representa a cada provincia, no para comparar provincias entre sí.</p></div></section>
+  </div>
+  <div id="tDp" hidden>
+    <section class="card"><h2>Diputados <em id="dpc"></em></h2>
+      <div class="body scroll"><table class="gt" id="dt"></table>
+      <p class="note">Ordenado por nombre. Pulsa en una columna para reordenar. La retribución es una estimación mensual bruta con las tablas oficiales del año más reciente y los cargos que tenía al final de su mandato; no es su nómina. Solo se calcula para quien tuvo escaño ese año.</p></div></section>
+  </div>
+  <div id="tCo" hidden>
+    <section class="card"><h2>Coincidencia entre grupos <em>% de votaciones nominales en que la mayoría de dos grupos votó lo mismo</em></h2>
+      <div class="body scroll"><table class="hm" id="hm"></table>
+      <p class="note">Se compara el voto mayoritario de cada grupo (sí, no o abstención). Muchas votaciones son de trámite y casi todos votan igual, así que incluso grupos enfrentados coinciden en una parte. El Grupo Mixto no aparece: reúne partidos distintos y no tiene un voto común.</p></div></section>
+  </div>
+  <div id="tMe" hidden>
+    <section class="card"><h2>Método y fuentes</h2><div class="body met" id="met"></div></section>
+  </div>
+</main>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var nf=function(x,d){return x==null?'–':Number(x).toLocaleString('es-ES',{minimumFractionDigits:d||0,maximumFractionDigits:d||0})};
+var ROM={15:'XV',16:'XVI',14:'XIV'};
+var COL=[[/popular/i,'#3b9cff','PP'],[/socialista/i,'#ef4444','PSOE'],[/vox/i,'#7ac943','VOX'],[/sumar/i,'#d6246e','Sumar'],[/republicano/i,'#f95838','ERC'],
+         [/junts/i,'#00c3b2','Junts'],[/bildu/i,'#03cfb5','EH Bildu'],[/vasco|pnv/i,'#046e44','PNV'],[/mixto/i,'#94a3b8','Mixto']];
+var gInfo=function(g){for(var i=0;i<COL.length;i++)if(COL[i][0].test(g||''))return {c:COL[i][1],s:COL[i][2],o:i};return {c:'#64748b',s:g||'—',o:99}};
+var CODE={GP:'Popular',GS:'Socialista',GVOX:'VOX',GSUMAR:'Sumar',GR:'Republicano',GJxCAT:'Junts','GEH Bildu':'Bildu','GV (EAJ-PNV)':'PNV',GMx:'Mixto'};
+var med=function(a){a=a.filter(function(x){return x!=null}).sort(function(x,y){return x-y});var n=a.length;return n?(n%2?a[n>>1]:(a[n/2-1]+a[n/2])/2):null};
+var q=function(a,p){a=a.filter(function(x){return x!=null}).sort(function(x,y){return x-y});if(!a.length)return null;var i=(a.length-1)*p,l=Math.floor(i);return a[l]+(a[Math.min(l+1,a.length-1)]-a[l])*(i-l)};
+var D,R={},tab='gr',sort={k:'n',d:1};
+
+function cargar(){
+  var l=$('fl').value;
+  Promise.all([fetch('/atalaya/data/parlamento/actividad_congreso_panel_'+l+'.json').then(function(r){return r.json()}),
+               fetch('/atalaya/data/parlamento/fichas_diputados.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})])
+  .then(function(x){D=x[0];R=x[1];filtros();pintar()});
+}
+function filtros(){
+  var gs={},ps={};D.diputados.forEach(function(d){gs[d.g]=1;if(d.cn)ps[d.cn]=1});
+  $('fg').innerHTML='<option value="">Todos</option>'+Object.keys(gs).sort(function(a,b){return gInfo(a).o-gInfo(b).o}).map(function(g){return '<option>'+esc(g)+'</option>'}).join('');
+  $('fp').innerHTML='<option value="">Todas</option>'+Object.keys(ps).sort(function(a,b){return a.localeCompare(b,'es')}).map(function(p){return '<option>'+esc(p)+'</option>'}).join('');
+}
+function sel(){
+  var v=$('fv').value,g=$('fg').value,p=$('fp').value,t=$('fq').value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  return D.diputados.filter(function(d){return (v==='t'||d.vig)&&(!g||d.g===g)&&(!p||d.cn===p)&&(!t||d.n.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').indexOf(t)>=0)});
+}
+var ok=function(d){return d.vt>=50};
+function kpis(S){
+  var f=function(x){return new Date(x).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'})};
+  $('kpis').innerHTML=
+    '<div class="kpi"><span>Votaciones nominales</span><b>'+nf(D.n_nominales)+'</b><small>'+nf(D.dias)+' días de Pleno · '+f(D.periodo.desde)+' – '+f(D.periodo.hasta)+'</small></div>'+
+    '<div class="kpi"><span>Diputados</span><b>'+nf(S.length)+'</b><small>incluidos sustitutos y bajas</small></div>'+
+    '<div class="kpi"><span>Participación mediana</span><b>'+nf(med(S.filter(ok).map(function(d){return d.part})),1)+' %</b><small>de las votaciones en que tenían escaño</small></div>'+
+    '<div class="kpi"><span>Voto con su grupo</span><b>'+nf(med(S.filter(ok).map(function(d){return d.disc})),1)+' %</b><small>mediana · '+nf(S.reduce(function(a,d){return a+d.rup},0))+' votos distintos en total</small></div>';
+}
+function strip(ds){
+  var W=260,H=26,x=function(v){return 4+(W-8)*Math.max(0,Math.min(1,(v-80)/20))},s='<svg class="strip" width="'+W+'" height="'+H+'" role="img" aria-label="Distribución de la participación"><line x1="4" x2="'+(W-4)+'" y1="13" y2="13" stroke="#1f2937"/>';
+  ds.forEach(function(d,i){if(d.part==null)return;s+='<circle cx="'+x(d.part).toFixed(1)+'" cy="'+(13+((i*7)%11)-5)+'" r="2.4" fill="'+gInfo(d.g).c+'" fill-opacity=".75"><title>'+esc(d.n)+': '+nf(d.part,1)+' %</title></circle>'});
+  var m=med(ds.filter(ok).map(function(d){return d.part}));if(m!=null)s+='<line x1="'+x(m)+'" x2="'+x(m)+'" y1="2" y2="24" stroke="#fff" stroke-width="2"/>';
+  return s+'</svg>';
+}
+function grupos(S){
+  var by={};S.forEach(function(d){(by[d.g]=by[d.g]||[]).push(d)});
+  var ks=Object.keys(by).sort(function(a,b){return gInfo(a).o-gInfo(b).o});
+  $('grc').textContent=nf(S.length)+' diputados';
+  $('gt').innerHTML='<thead><tr><th>Grupo</th><th class="n">Diputados</th><th>Participación de cada diputado (80-100 %)</th><th class="n">Mediana</th><th class="n">Rango central</th><th class="n">Voto con el grupo</th><th class="n">Votos distintos</th><th class="n">Abstenciones</th></tr></thead><tbody>'+
+  ks.map(function(g){var ds=by[g],o=ds.filter(ok),gi=gInfo(g),sv=ds.reduce(function(a,d){return a+d.si+d.no+d.ab},0),ab=ds.reduce(function(a,d){return a+d.ab},0);
+    return '<tr><td><span class="dot" style="background:'+gi.c+'"></span>'+esc(g)+'</td><td class="n">'+ds.length+'</td><td>'+strip(ds)+'</td><td class="n">'+nf(med(o.map(function(d){return d.part})),1)+' %</td>'+
+    '<td class="n">'+nf(q(o.map(function(d){return d.part}),.25),1)+'–'+nf(q(o.map(function(d){return d.part}),.75),1)+'</td><td class="n">'+nf(med(o.map(function(d){return d.disc})),1)+' %</td>'+
+    '<td class="n">'+nf(ds.reduce(function(a,d){return a+d.rup},0))+'</td><td class="n">'+nf(sv?100*ab/sv:null,1)+' %</td></tr>'}).join('')+'</tbody>';
+}
+function provincias(S){
+  var by={};S.forEach(function(d){(by[d.cn||'—']=by[d.cn||'—']||[]).push(d)});
+  $('pt').innerHTML='<thead><tr><th>Circunscripción</th><th class="n">Diputados</th><th>Reparto por grupo</th><th class="n">Participación mediana</th><th class="n">Voto con el grupo</th><th>Diputados</th></tr></thead><tbody>'+
+  Object.keys(by).sort(function(a,b){return a.localeCompare(b,'es')}).map(function(p){var ds=by[p].sort(function(a,b){return gInfo(a.g).o-gInfo(b.g).o}),o=ds.filter(ok);
+    return '<tr><td>'+esc(p)+'</td><td class="n">'+ds.length+'</td><td><div class="stk">'+ds.map(function(d){return '<i style="width:'+(100/ds.length)+'%;background:'+gInfo(d.g).c+'" title="'+esc(d.n)+'"></i>'}).join('')+'</div></td>'+
+    '<td class="n">'+nf(med(o.map(function(d){return d.part})),1)+' %</td><td class="n">'+nf(med(o.map(function(d){return d.disc})),1)+' %</td>'+
+    '<td>'+ds.map(function(d){return nombre(d)}).join(', ')+'</td></tr>'}).join('')+'</tbody>';
+}
+function nombre(d){var r=R[d.p];return r?'<a href="'+esc(r)+'">'+esc(d.n)+'</a>':esc(d.n)}
+var COLS=[['n','Nombre'],['g','Grupo'],['cn','Provincia'],['vt','Votaciones',1],['part','Participación',1],['disc','Con su grupo',1],['rup','Votos distintos',1],['nc','Comisiones',1],['cargo','Cargo principal'],['ret','Retribución estimada',1]];
+function diputados(S){
+  var k=sort.k,dd=sort.d;
+  S=S.slice().sort(function(a,b){var x=a[k],y=b[k];if(x==null)return 1;if(y==null)return -1;return (typeof x==='string'?x.localeCompare(y,'es'):x-y)*dd});
+  $('dpc').textContent=nf(S.length)+' diputados';
+  $('dt').innerHTML='<thead><tr>'+COLS.map(function(c){return '<th class="s'+(c[2]?' n':'')+'" data-k="'+c[0]+'"'+(c[0]===k?' aria-sort="'+(dd>0?'ascending':'descending')+'"':'')+' tabindex="0">'+c[1]+'</th>'}).join('')+'</tr></thead><tbody>'+
+  S.map(function(d){var gi=gInfo(d.g);return '<tr><td>'+nombre(d)+(d.vig?'':' <span class="mut">(baja '+esc((d.baja||'').slice(0,7))+')</span>')+'</td><td><span class="dot" style="background:'+gi.c+'"></span>'+esc(gi.s)+'</td><td>'+esc(d.cn)+'</td>'+
+    '<td class="n">'+nf(d.vt)+'</td><td class="n">'+(d.vt?nf(d.part,1)+' %':'–')+'</td><td class="n">'+(d.disc!=null?nf(d.disc,1)+' %':'–')+'</td><td class="n">'+nf(d.rup)+'</td><td class="n">'+nf(d.nc)+'</td>'+
+    '<td class="mut">'+esc(d.cargo||'')+'</td><td class="n">'+(d.ret?nf(d.ret,0)+' €':'–')+'</td></tr>'}).join('')+'</tbody>';
+  [].forEach.call($('dt').querySelectorAll('th.s'),function(th){var go=function(){var kk=th.dataset.k;sort={k:kk,d:sort.k===kk?-sort.d:(['n','g','cn','cargo'].indexOf(kk)>=0?1:-1)};diputados(sel())};
+    th.onclick=go;th.onkeydown=function(e){if(e.key==='Enter')go()}});
+}
+function coinc(){
+  var gs=Object.keys(D.grupos).filter(function(g){return D.acuerdo_grupos[g+'|'+g]!=null}).sort(function(a,b){return gInfo(CODE[a]||a).o-gInfo(CODE[b]||b).o});
+  var col=function(v){var t=Math.max(0,Math.min(1,(v-30)/70));return 'rgba(34,211,238,'+(0.08+t*0.8).toFixed(2)+')'};
+  $('hm').innerHTML='<thead><tr><th></th>'+gs.map(function(g){return '<th scope="col">'+esc(D.grupos[g])+'</th>'}).join('')+'</tr></thead><tbody>'+
+  gs.map(function(a){return '<tr><th scope="row">'+esc(D.grupos[a])+'</th>'+gs.map(function(b){var v=D.acuerdo_grupos[a+'|'+b];return a===b?'<td class="mut">–</td>':'<td style="background:'+col(v)+';color:'+(v>70?'#04222a':'var(--txt)')+'" title="'+esc(D.grupos[a]+' y '+D.grupos[b])+'">'+nf(v,0)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody>';
+}
+function metodo(){
+  $('met').innerHTML=
+  '<p>Datos de la '+ROM[D.legislatura]+' Legislatura, del '+new Date(D.periodo.desde).toLocaleDateString('es-ES')+' al '+new Date(D.periodo.hasta).toLocaleDateString('es-ES')+'. Descargados el '+new Date(D.capturado).toLocaleDateString('es-ES')+' y recalculados cada semana.</p>'+
+  '<h3>Qué se mide</h3><ul>'+
+  '<li><b>Participación en votaciones.</b> De las votaciones nominales del Pleno celebradas mientras el diputado tenía escaño, en cuántas votó sí, no o abstención, en el hemiciclo o por vía telemática. El Congreso no publica la asistencia como tal; esto es lo más parecido que hay en datos abiertos. Las '+nf(D.n_asentimiento)+' votaciones por asentimiento no tienen voto nominal y no cuentan.</li>'+
+  '<li><b>Voto con su grupo.</b> Porcentaje de sus votos que coinciden con lo que votó la mayoría de su grupo en esa misma votación. Los votos distintos incluyen errores que luego se corrigieron en el acta, votaciones en que el grupo se dividió y diputados que cambiaron de grupo.</li>'+
+  '<li><b>Responsabilidades.</b> Cargos en la Mesa, la Junta de Portavoces y las comisiones, con sus fechas, según el «histórico de cargos» de la ficha oficial de cada diputado.</li>'+
+  '<li><b>Retribución estimada.</b> Asignación constitucional, indemnización (distinta para los elegidos por Madrid) y los complementos que publica el Congreso para cada cargo; los de Cámara y los de Comisión no se acumulan entre sí, así que se toma el mayor de cada tipo. Es un cálculo, no una nómina, y no incluye transporte ni dietas. Los diputados que son miembros del Gobierno cobran según otro régimen.</li></ul>'+
+  '<h3>Qué no se mide</h3><ul><li>La calidad de una intervención, una enmienda o una negociación no cabe en un número. Un portavoz interviene mucho por su cargo; un diputado de base puede hacer un trabajo decisivo en ponencias que no dejan rastro en estas cifras.</li>'+
+  '<li>Las iniciativas, preguntas e intervenciones de cada diputado llegarán en la siguiente fase, junto con el Senado. Muchas iniciativas las firma el grupo y no la persona: se separará quién firma de quién es autor.</li>'+
+  '<li>De momento solo está cargada la '+ROM[D.legislatura]+' Legislatura. Al añadir otras, el selector permitirá compararlas.</li></ul>'+
+  '<h3>Fuentes</h3><ul><li><a href="'+esc(D.fuentes.votaciones)+'" rel="noopener">Votaciones, datos abiertos del Congreso de los Diputados</a></li>'+
+  '<li><a href="'+esc(D.fuentes.cargos)+'" rel="noopener">Fichas de diputados del Congreso</a></li>'+(D.fuentes.retribuciones?'<li><a href="'+esc(D.fuentes.retribuciones)+'" rel="noopener">Régimen económico de los diputados</a></li>':'')+'</ul>';
+}
+function pintar(){
+  var S=sel();kpis(S);
+  if(tab==='gr')grupos(S);else if(tab==='pv')provincias(S);else if(tab==='dp')diputados(S);else if(tab==='co')coinc();else metodo();
+}
+[].forEach.call(document.querySelectorAll('.tabs button'),function(b){b.onclick=function(){
+  tab=b.dataset.t;[].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.setAttribute('aria-selected',x===b)});
+  ['gr','pv','dp','co','me'].forEach(function(t){$('t'+t.charAt(0).toUpperCase()+t.slice(1)).hidden=t!==tab});pintar()}});
+['fv','fg','fp'].forEach(function(i){$(i).onchange=pintar});$('fq').oninput=pintar;$('fl').onchange=cargar;
+fetch('/atalaya/data/parlamento/actividad_congreso_indice.json').then(function(r){return r.json()}).then(function(ix){
+  ix.legislaturas.slice().reverse().forEach(function(l){var o=document.createElement('option');o.value=l;o.textContent=(ROM[l]||l)+' Legislatura';$('fl').appendChild(o)});cargar()});
+})();
+</script>
+</body>
+</html>

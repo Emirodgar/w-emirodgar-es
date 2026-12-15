@@ -1,0 +1,30 @@
+{
+ "fuente": "https://www.congreso.es/cem/regecodip",
+ "nota": "Cuantías mensuales brutas publicadas por el Congreso. La asignación y los complementos de Mesa tributan; los gastos de representación y de libre disposición y la indemnización se publican como compensación de gastos (la indemnización está exenta, art. 17.2 b) de la Ley 35/2006). Los complementos de cada grupo (Cámara / Comisión) no son acumulables. No incluye transporte, dietas de viajes oficiales ni tarjeta de taxi, que se pagan contra gasto.",
+ "anios": {
+  "2026": {
+   "capturado": "2026-12-15",
+   "asignacion": 3366.99,
+   "indemnizacion_resto": 2162.85,
+   "indemnizacion_madrid": 1032.38,
+   "nombres": {
+    "presidente": "Presidencia del Congreso", "vicepresidente_mesa": "Vicepresidencia de la Mesa", "secretario_mesa": "Secretaría de la Mesa",
+    "portavoz": "Portavoz de grupo", "portavoz_adjunto": "Portavoz adjunto de grupo",
+    "presidente_comision": "Presidencia de Comisión", "vicepresidente_comision": "Vicepresidencia de Comisión", "secretario_comision": "Secretaría de Comisión",
+    "portavoz_comision": "Portavoz de Comisión", "portavoz_adjunto_comision": "Portavoz adjunto de Comisión"
+   },
+   "complementos": {
+    "presidente": {"Complemento de miembro de la Mesa": 3683.74, "Gastos de representación": 4000.26, "Gastos de libre disposición": 3279.85},
+    "vicepresidente_mesa": {"Complemento de miembro de la Mesa": 1449.9, "Gastos de representación": 1211.65, "Gastos de libre disposición": 847.57},
+    "secretario_mesa": {"Complemento de miembro de la Mesa": 1132.08, "Gastos de representación": 981.04, "Gastos de libre disposición": 811.91},
+    "portavoz": {"Gastos de representación": 2087.08, "Gastos de libre disposición": 1110.33},
+    "portavoz_adjunto": {"Gastos de representación": 1704.48, "Gastos de libre disposición": 792.57},
+    "presidente_comision": {"Gastos de representación": 1712.5},
+    "vicepresidente_comision": {"Gastos de representación": 1252.04},
+    "secretario_comision": {"Gastos de representación": 834.71},
+    "portavoz_comision": {"Gastos de representación": 1252.04},
+    "portavoz_adjunto_comision": {"Gastos de representación": 834.71}
+   }
+  }
+ }
+}

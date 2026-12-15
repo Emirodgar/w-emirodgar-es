@@ -20,6 +20,7 @@
     ['Preocupaciones', '/atalaya/preocupaciones/', I('<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h0"/>')],
     ['Encuestas', '/atalaya/encuestas/', I('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>')],
     ['Congreso', '/atalaya/congreso/', I('<path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M3 10l9-6 9 6z"/>')],
+    ['Actividad parlamentaria', '/atalaya/actividad-parlamentaria/', I('<path d="M4 20V13M9 20V8M14 20v-5M19 20V5M2 20h20"/><circle cx="19" cy="5" r="0"/>')],
     ['Senado', '/atalaya/senado/', I('<path d="M4 20h16M6 20v-8a6 6 0 0 1 12 0v8M12 6V3M9 20v-6M15 20v-6"/>')],
     ['Parlamento Europeo', '/atalaya/europarlamento/', I('<circle cx="12" cy="12" r="8.5"/><path d="M12 5l.9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1L9 7.2l2.1-.3zM12 15v3"/>')],
     ['Nombramientos', '/atalaya/nombramientos/', I('<circle cx="12" cy="7" r="3"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M4 4l2 2M20 4l-2 2M12 1v2"/>')],
@@ -40,7 +41,7 @@
   var GROUPS = [
     [null, ['Panel']],
     ['Elecciones', ['Escenarios', 'Encuestas', 'CIS', 'Tendencias', 'Embudo', "Ley d'Hondt", 'Voto CERA']],
-    ['Instituciones', ['Congreso', 'Senado', 'Parlamento Europeo', 'Nombramientos']],
+    ['Instituciones', ['Congreso', 'Actividad parlamentaria', 'Senado', 'Parlamento Europeo', 'Nombramientos']],
     ['Partidos y personas', ['Partidos', 'Políticos', 'Programas', 'Compromisos', 'Debates', 'Red']],
     ['Opinión y medios', ['Medios', 'Mensajería', 'Preocupaciones', 'Verificaciones']]
   ];

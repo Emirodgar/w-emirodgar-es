@@ -119,6 +119,15 @@ jobs:
           MAX_FICHAS: '300'
         run: python3 scripts/atalaya/build_parlamento.py
 
+      - name: Actividad parlamentaria del Congreso (votaciones nominales, cargos y retribuciones; solo añade)
+        # Solo descarga los días de Pleno nuevos. Con la legislatura abierta, los cargos se releen los lunes (SEMANAL=1).
+        if: steps.hoy.outputs.ejecutar == 'true'
+        continue-on-error: true
+        timeout-minutes: 45
+        env:
+          SEMANAL: ${{ steps.sem.outputs.semanal == 'true' && '1' || '0' }}
+        run: python3 scripts/atalaya/build_actividad_congreso.py
+
       - name: Parlamento Europeo (eurodiputados de España; solo añade)
         if: steps.hoy.outputs.ejecutar == 'true'
         continue-on-error: true
