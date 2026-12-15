@@ -226,7 +226,28 @@
       });
     }
     pintar();
+    contrasteExterno(d.contraste_externo || []);
     $('#nota').innerHTML = esc(d.criterio) + ' Cada cifra enlaza, en su <a href="/brujula/fichas/">ficha</a>, con el documento original. Información divulgativa; no es asesoramiento financiero. Ver <a href="/brujula/fichas/metodologia/">metodología</a>.';
+  }
+
+  /* Contraste con rankings de prensa: solo nombres y puestos, nunca cifras */
+  function contrasteExterno(lista) {
+    var box = $('#contraste');
+    if (!box || !lista.length) return;
+    var EST = { en_ranking: ['ok', 'En el ranking'], excluida: ['warn', 'Excluida'], fuera_del_top: ['warn', 'Fuera del top'], no_candidata: ['bad', 'Falta'] };
+    box.hidden = false;
+    box.querySelector('.body').innerHTML = lista.map(function (r) {
+      return '<p class="note" style="margin-top:0">Ranking de <a href="' + esc(r.url) + '" rel="nofollow noopener" target="_blank">' + esc(r.medio) + '</a> (' + esc(r.fecha) + '). ' + esc(r.base) +
+        ' Coinciden <b>' + r.n_coinciden + ' de ' + r.n_menciones + '</b> empresas citadas.</p>' +
+        '<div class="scroll"><table class="t"><thead><tr><th>Lista en el medio</th><th>Empresa</th><th>Puesto en Brújula</th><th>Estado</th></tr></thead><tbody>' +
+        r.menciones.map(function (m) {
+          var e = EST[m.estado] || ['', m.estado];
+          var nom = m.estado === 'en_ranking' ? '<a href="/brujula/fichas/gran-empresa/' + esc(m.slug) + '/">' + esc(m.nombre) + '</a>' : esc(m.nombre);
+          return '<tr><td>' + esc(m.lista) + (m.puesto ? ' · ' + m.puesto + 'ª' : '') + '</td><td>' + nom + '</td><td>' + (m.rank_brujula || '–') +
+            '</td><td><span class="pill ' + e[0] + '" title="' + esc(m.detalle) + '">' + e[1] + '</span></td></tr>';
+        }).join('') + '</tbody></table></div>' +
+        '<p class="note">' + esc(r.diferencia_metodo) + ' ' + esc(r.nota) + '</p>';
+    }).join('');
   }
 
   /* ---------- Patrimonios ---------- */

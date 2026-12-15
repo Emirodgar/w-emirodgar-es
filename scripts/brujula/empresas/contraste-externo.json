@@ -1,0 +1,25 @@
+[
+  {
+    "id": "actualidad-economica-2026",
+    "medio": "Actualidad Económica (El Mundo)",
+    "titulo": "Las mayores empresas de España en 2026: cuáles son, cuánto facturan y quién las dirige",
+    "fecha": "2026-12-14",
+    "url": "https://www.elmundo.es/economia/empresas/2026/12/14/6b1af532fdddff425b8b45a9.html",
+    "base": "Base de datos de Informa D&B y cuentas depositadas en el Registro Mercantil (ejercicios 2024 y 2025); ordena sociedades por ingresos por ventas y publica listas aparte de grupos, banca y seguros.",
+    "diferencia_metodo": "Ese ranking ordena sociedades (cuentas individuales) y, por separado, grupos; el de Brújula ordena siempre grupos consolidados con la cifra del último informe anual. Por eso Mercadona, cuya actividad se concentra en una sola sociedad española, encabeza su lista de sociedades y aquí aparece detrás de grupos multinacionales. En banca, Brújula usa margen bruto y en seguros primas, que no se comparan con ventas.",
+    "menciones": [
+      {"lista": "Sociedades por facturación", "puesto": 1, "nombre": "Mercadona"},
+      {"lista": "Grupos empresariales", "puesto": null, "nombre": "Repsol"},
+      {"lista": "Grupos empresariales", "puesto": null, "nombre": "ACS"},
+      {"lista": "Grupos empresariales", "puesto": null, "nombre": "Iberdrola"},
+      {"lista": "Grupos empresariales", "puesto": null, "nombre": "Inditex"},
+      {"lista": "Banca", "puesto": null, "nombre": "Banco Santander"},
+      {"lista": "Banca", "puesto": null, "nombre": "BBVA"},
+      {"lista": "Banca", "puesto": null, "nombre": "CaixaBank"},
+      {"lista": "Seguros", "puesto": null, "nombre": "VidaCaixa"},
+      {"lista": "Seguros", "puesto": null, "nombre": "Mapfre"},
+      {"lista": "Seguros", "puesto": null, "nombre": "Mutua Madrileña"}
+    ],
+    "nota": "El artículo solo nombra a las primeras de cada lista; sus cifras están en un buscador interactivo que no se ha incorporado. Ninguna cifra de Brújula procede de este ranking: se usa para contrastar el orden y para detectar empresas que faltan entre las candidatas."
+  }
+]

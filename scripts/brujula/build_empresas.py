@@ -78,6 +78,35 @@ def provisional(e):
     return any(re.search(r"provisional", (f.get("documento") or ""), re.I) for f in e.get("fuentes", []) or [])
 
 
+def contraste(validas, excluidas, crudas):
+    """Cruza los rankings de prensa (scripts/brujula/empresas/contraste-externo.json) con el propio: solo nombres y posiciones,
+    nunca cifras (la prensa no es fuente válida para una cifra). Marca las mencionadas que faltan aquí y por qué."""
+    p = ENT / "contraste-externo.json"
+    if not p.exists():
+        return []
+    por_slug = {e["slug"]: e for e in validas}
+    excl = {slug(e["nombre"]): e["motivo"] for e in excluidas}
+    cand = {slug(e["nombre"]) for e in crudas}
+    salida = []
+    for r in json.loads(p.read_text(encoding="utf8")):
+        filas = []
+        for m in r["menciones"]:
+            s = slug(m["nombre"])
+            e = por_slug.get(s)
+            if e:
+                estado, detalle = "en_ranking", f"Puesto {e['rank']} en Brújula"
+            elif s in excl:
+                estado, detalle = "excluida", excl[s]
+            elif s in cand:
+                estado, detalle = "fuera_del_top", "Candidata fuera del top"
+            else:
+                estado, detalle = "no_candidata", "No está entre las candidatas: pendiente de incorporar"
+            filas.append(dict(m, slug=s, estado=estado, detalle=detalle, rank_brujula=e["rank"] if e else None))
+        salida.append(dict(r, menciones=filas,
+                           n_coinciden=sum(f["estado"] == "en_ranking" for f in filas), n_menciones=len(filas)))
+    return salida
+
+
 def main():
     crudas = []
     for p in sorted(ENT.glob("lote-*.json")):
@@ -145,6 +174,7 @@ def main():
         "empresas": top,
         "fuera_del_top": [{"nombre": e["nombre"], "facturacion_meur": e["facturacion_meur"], "rank": e["rank"]} for e in fuera],
         "excluidas": excluidas,
+        "contraste_externo": contraste(validas, excluidas, crudas),
     }
     OUT.write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
     print(f"candidatas {len(crudas)} · válidas {len(validas)} · ranking {len(top)} · excluidas {len(excluidas)}")
