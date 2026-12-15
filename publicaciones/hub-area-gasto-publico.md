@@ -14,6 +14,8 @@ area_hub: gasto-publico
 
 Presupuestos, deuda, subvenciones y en qué se gasta el dinero público.
 
+<p class="obs-note">Forma parte del área de <a href="https://emirodgar.es/economia/">Economía</a>.</p>
+
 ## Paneles
 
 <ul class="hub-grid">

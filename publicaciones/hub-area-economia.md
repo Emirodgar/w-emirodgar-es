@@ -1,6 +1,6 @@
 ---
 title: "Economía en España, paneles y análisis con datos oficiales"
-description: "Indicadores macroeconómicos, empresas, energía y bolsa, con datos oficiales actualizados."
+description: "Indicadores macroeconómicos, gasto público, empresas, energía y bolsa, con datos oficiales actualizados."
 image: https://emirodgar.es/assets/images/og-home.png
 author: Emirodgar
 lang: es_ES
@@ -12,7 +12,14 @@ area_hub: economia
 
 # Economía
 
-Indicadores macroeconómicos, empresas, energía y bolsa, con datos oficiales actualizados.
+Indicadores macroeconómicos, gasto público, empresas, energía y bolsa, con datos oficiales actualizados.
+
+## Gasto público
+
+<ul class="hub-grid">
+<li><a class="hub-card" href="https://emirodgar.es/gasto-publico/"><strong>Gasto público</strong><span>Presupuestos, deuda, subvenciones y en qué se gasta el dinero público.</span></a><p class="hub-card__meta">4 paneles · 4 análisis</p></li>
+<li><a class="hub-card" href="https://emirodgar.es/gasto-publico-espana/"><strong>Observatorio del gasto público</strong><span>En qué se gasta el dinero de tus impuestos. Gasto por función, administración y ministerio desde 1995, ejecución del presupuesto, comunidades, subvenciones, deuda e intereses.</span></a><p class="hub-card__meta">Fuente: Eurostat, IGAE, INE, Banco de España y BDNS</p></li>
+</ul>
 
 ## Paneles
 

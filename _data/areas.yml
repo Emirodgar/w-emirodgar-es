@@ -4,6 +4,8 @@
 #   python scripts/observatorio/build.py
 #
 # estado: activa          -> hub publicado, entra en la cabecera y en la home
+# padre: <slug>          -> (opcional) subárea de otra área activa: tiene hub y tarjeta en la home, pero no entra
+#                            en el menú; el hub del área madre la destaca arriba.
 #         en-construccion -> no se publica (hace falta al menos un panel propio)
 # Las publicaciones se asignan a un área con `area: [slug, ...]` en su front matter.
 # No enlazar las maquetas de Brújula ni sus secciones con «Datos de muestra»
@@ -54,7 +56,7 @@ areas:
     nombre: Economía
     icono: chart
     estado: activa
-    descripcion: Indicadores macroeconómicos, empresas, energía y bolsa, con datos oficiales actualizados.
+    descripcion: Indicadores macroeconómicos, gasto público, empresas, energía y bolsa, con datos oficiales actualizados.
     paneles:
       - titulo: MacroData España
         url: /macrodata-espana/
@@ -77,6 +79,7 @@ areas:
     nombre: Gasto público
     icono: wallet
     estado: activa
+    padre: economia       # subárea: no sale en el menú; Economía la destaca arriba (como /elecciones/ en Política)
     descripcion: Presupuestos, deuda, subvenciones y en qué se gasta el dinero público.
     paneles:
       - titulo: Observatorio del gasto público

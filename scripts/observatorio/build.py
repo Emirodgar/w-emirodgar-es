@@ -13,6 +13,7 @@ Uso (desde la raíz del repo):
 
 Ejecutar tras cambiar _data/areas.yml, publicar un artículo con `area:` o tocar chrome.css.
 Las áreas con `estado: en-construccion` no generan hub, ni tarjeta, ni entrada de menú.
+Las subáreas (`padre: <slug>`) tienen hub y tarjeta en la home, pero no entrada de menú; su área madre las destaca arriba.
 """
 import hashlib
 import html
@@ -89,6 +90,12 @@ def load():
         assert a["icono"] in ICONS, a["icono"]
         if a["estado"] == "activa":
             assert a.get("paneles"), f"El área activa {a['slug']} no tiene paneles"
+    por_slug = {a["slug"]: a for a in areas}
+    for a in areas:
+        if a.get("padre"):
+            madre = por_slug.get(a["padre"])
+            assert madre and madre["estado"] == "activa" and not madre.get("padre"), \
+                f"{a['slug']}: el área madre «{a['padre']}» no existe, no está activa o es a su vez subárea"
     arts = {s: [] for s in slugs}
     for f in sorted((ROOT / "publicaciones").glob("*.md")):
         fm = front_matter(f.read_text(encoding="utf-8"))
@@ -202,6 +209,19 @@ def q(s):
 
 def hub_area(a, activas, arts):
     partes = [f"# {a['nombre']}", "", esc(a["descripcion"]), ""]
+    madre = next((o for o in activas if o["slug"] == a.get("padre")), None)
+    if madre:
+        partes += [f'<p class="obs-note">Forma parte del área de <a href="{SITE}/{madre["slug"]}/">{esc(madre["nombre"])}</a>.</p>', ""]
+    hijas = [o for o in activas if o.get("padre") == a["slug"]]
+    for h in hijas:
+        meta = f'{len(h["paneles"])} paneles' if len(h["paneles"]) != 1 else "1 panel"
+        if arts[h["slug"]]:
+            meta += f' · {len(arts[h["slug"]])} análisis'
+        partes += [f"## {esc(h['nombre'])}", "", '<ul class="hub-grid">',
+                   card(h["nombre"], f'/{h["slug"]}/', h["descripcion"], meta),
+                   card(h["paneles"][0]["titulo"], h["paneles"][0]["url"], h["paneles"][0]["desc"],
+                        f'Fuente: {esc(h["paneles"][0]["fuente"])}' if h["paneles"][0].get("fuente") else ""),
+                   "</ul>", ""]
     partes += ["## Paneles", "", '<ul class="hub-grid">']
     for p in a["paneles"]:
         meta = f'Fuente: {esc(p["fuente"])}' if p.get("fuente") else ""
@@ -287,7 +307,7 @@ def home(activas, arts):
 def main():
     data, areas, arts = load()
     activas = [a for a in areas if a["estado"] == "activa"]
-    head, foot = header(activas), footer()
+    head, foot = header([a for a in activas if not a.get("padre")]), footer()
     (ROOT / "_includes" / "site-header.html").write_bytes(head.encode("utf-8"))
     (ROOT / "_includes" / "footer.html").write_bytes(foot.encode("utf-8"))
     n = sync_chrome(head, foot)
@@ -300,7 +320,7 @@ def main():
     hub_laboratorio(data.get("laboratorio", []))
     hub_datos(activas)
     home(activas, arts)
-    print(f"Áreas activas: {', '.join(a['slug'] for a in activas)}")
+    print(f"Áreas activas: {', '.join(a['slug'] + (' (en ' + a['padre'] + ')' if a.get('padre') else '') for a in activas)}")
     print(f"En construcción: {', '.join(a['slug'] for a in areas if a['estado'] != 'activa')}")
     print(f"Páginas estáticas con cabecera/pie actualizados: {n}")
     for a in areas:
