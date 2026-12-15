@@ -172,6 +172,11 @@
       return { name: D.nombres.funciones[f], value: conv(g('S13', f, y), y, u), children: hijos, itemStyle: { color: col }, label: { color: tx }, upperLabel: { color: tx } };
     }).filter(function (n) { return n.value > 0; });
     var total = conv(g('S13', 'TOTAL', y), y, u);
+    var corto = function (v) {
+      if (u === 'pib') return num(v, 1) + ' % PIB';
+      if (u === 'habn') return num(v, 0) + ' €/hab.';
+      return v >= 1000 ? num(v / 1000, 1) + ' mil M€' : num(v, 0) + ' M€';
+    };
     var c = chart('chTree'); if (!c) return;
     var o = base();
     o.tooltip.formatter = function (p) {
@@ -183,9 +188,9 @@
       breadcrumb: { bottom: 0, itemStyle: { color: css('--surface'), borderColor: css('--line'), textStyle: { color: css('--ink') } } },
       leafDepth: 2, visibleMin: 300,
       label: { show: true, color: '#fff', fontSize: 12, overflow: 'truncate',
-        formatter: function (p) { return p.name + '\n' + num(p.value / total * 100, 1) + ' %'; } },
+        formatter: function (p) { return p.name + '\n' + corto(p.value); } },
       upperLabel: { show: true, height: 22, color: '#fff', fontWeight: 600, fontSize: 12,
-        formatter: function (p) { return p.name + '  ' + num(p.value / total * 100, 1) + ' %'; } },
+        formatter: function (p) { return p.treePathInfo.length < 2 ? 'Total: ' + fmtU(p.value, u) : p.name + '  ' + corto(p.value); } },
       levels: [
         { itemStyle: { borderColor: css('--surface'), borderWidth: 0, gapWidth: 4 } },
         { itemStyle: { borderColor: css('--surface'), borderWidth: 0, gapWidth: 2 },
