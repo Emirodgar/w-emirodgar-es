@@ -1,0 +1,2333 @@
+{
+ "id": "xv-sanchez-2023",
+ "prefijo": "xv",
+ "nombre": "Gobierno de coalición PSOE–Sumar (XV legislatura)",
+ "corto": "2023-2026 · PSOE–Sumar",
+ "presidente": "Pedro Sánchez",
+ "partidos": [
+  "PSOE",
+  "SUMAR"
+ ],
+ "legislatura": "XV",
+ "estado": "cerrado",
+ "inicio": "2023-11-17",
+ "fin": "2026-12-01",
+ "fecha_corte": "2026-12-01",
+ "nota": "Evaluación al cierre del mandato: el 1 de diciembre de 2026 el BOE publicó el cese del Gobierno, que sigue en funciones hasta la toma de posesión del siguiente. Se siguen los compromisos concretos del acuerdo de coalición, del discurso de investidura y de los programas de 2023 de los dos partidos del Gobierno. Es una muestra de los compromisos más relevantes y comprobables, no el acuerdo completo; se irá ampliando con el mismo método.",
+ "fuentes": [
+  {
+   "tipo": "acuerdo_coalicion",
+   "titulo": "Acuerdo de coalición PSOE–Sumar «España avanza» (copia no oficial)",
+   "url": "https://clientes.franciscomorales.es/wp-content/uploads/ACUERDO_GOBIERNO_COALICION_2023-DEF.pdf",
+   "fecha": "2023-10-24"
+  },
+  {
+   "tipo": "investidura",
+   "titulo": "Discurso de investidura de Pedro Sánchez (Diario de Sesiones)",
+   "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-7.PDF",
+   "fecha": "2023-11-15"
+  },
+  {
+   "tipo": "programa",
+   "titulo": "Programa electoral del PSOE (23J)",
+   "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+   "fecha": "2023-07-07"
+  },
+  {
+   "tipo": "programa",
+   "titulo": "Programa de Sumar, «Un programa para ti» (23J)",
+   "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+   "fecha": "2023-07-07"
+  }
+ ],
+ "actualizado": "2026-12-15",
+ "compromisos": [
+  {
+   "titulo": "Reducir por ley la jornada laboral máxima a 37,5 horas semanales sin reducción salarial",
+   "tema": "Empleo",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Reduciremos la jornada laboral máxima legal sin reducción salarial para establecerla en 37 horas y media semanales. Su aplicación se producirá de forma progresiva reduciéndose hasta las 38,5 horas en 2024 y culminándose en 2025.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Trabajo y Economía Social",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "2025",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-05-06",
+     "texto": "El 6-5-2025 el Consejo de Ministros aprobó y remitió al Congreso el proyecto de ley para reducir la jornada máxima de 40 a 37,5 horas semanales.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2025/060525-rueda-de-prensa-ministros.aspx"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2025-09-10",
+     "texto": "El 10-9-2025 el Pleno del Congreso aprobó las enmiendas a la totalidad de PP, Vox y Junts (178 a favor, 170 en contra) y el proyecto fue devuelto al Gobierno.",
+     "url": "https://www.elsaltodiario.com/reduccion-jornada/congreso-rechaza-reduccion-jornada-laboral-diaz-promete-volver-intentarlo"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa sin gasto público directo.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Al cierre la jornada máxima legal del Estatuto de los Trabajadores seguía en 40 horas semanales de promedio anual.",
+     "url": "https://www.elsaltodiario.com/reduccion-jornada/congreso-rechaza-reduccion-jornada-laboral-diaz-promete-volver-intentarlo"
+    }
+   },
+   "descartado": {
+    "fecha": "2025-09-10",
+    "texto": "El Congreso aprobó las enmiendas a la totalidad y devolvió el proyecto de ley al Gobierno.",
+    "url": "https://www.elsaltodiario.com/reduccion-jornada/congreso-rechaza-reduccion-jornada-laboral-diaz-promete-volver-intentarlo"
+   },
+   "verificable": true,
+   "justificacion": "El Gobierno aprobó el proyecto de ley el 6-5-2025, tras un acuerdo con CCOO y UGT de diciembre de 2024. El 10-9-2025 el Congreso aprobó las enmiendas a la totalidad (178-170) y el proyecto decayó; no se presentó otro texto antes del cierre.",
+   "evidencias": [
+    {
+     "fecha": "2025-05-06",
+     "texto": "El Consejo de Ministros aprueba el proyecto de ley de reducción de la jornada a 37,5 horas, registro de jornada y desconexión digital.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2025/060525-rueda-de-prensa-ministros.aspx"
+    },
+    {
+     "fecha": "2025-09-10",
+     "texto": "El Congreso devuelve el proyecto al aprobar las enmiendas a la totalidad de PP, Vox y Junts (178-170).",
+     "url": "https://www.elsaltodiario.com/reduccion-jornada/congreso-rechaza-reduccion-jornada-laboral-diaz-promete-volver-intentarlo"
+    },
+    {
+     "fecha": "2025-09-30",
+     "texto": "Tras la votación, el Consejo de Ministros acuerda tramitar por vía urgente un real decreto separado de registro horario.",
+     "url": "https://www.elindependiente.com/economia/2025/09/30/el-gobierno-aprueba-la-tramitacion-urgente-del-registro-horario-para-acortar-a-la-mitad-los-plazos/amp/"
+    }
+   ],
+   "id": "xv-001",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Subir el SMI y garantizar en el Estatuto de los Trabajadores que se mantenga en el 60 % del salario medio",
+   "tema": "Empleo",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "El SMI seguirá creciendo a lo largo de la legislatura para asegurar su poder adquisitivo, garantizándose en el Estatuto de los Trabajadores que aumentará acompasado al 60% del salario medio.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Trabajo y Economía Social",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-02-11",
+     "texto": "El Gobierno aprobó cada año un real decreto de SMI; el de 2025 (RD 87/2025) mantiene el objetivo del 60 % del salario medio.",
+     "url": "https://www.boe.es/eli/es/rd/2025/02/11/87"
+    },
+    "aprobacion": {
+     "estado": "parcial",
+     "fecha": "2026-11-18",
+     "texto": "Se publicaron los RD de SMI de 2025, 2026 y 2027; no se aprobó la reforma del Estatuto de los Trabajadores que fijara por ley la referencia del 60 %.",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "El SMI lo pagan los empleadores; no requiere crédito presupuestario específico.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-02-19",
+     "texto": "El SMI pasó a 1.184 € (2025) y 1.221 € al mes en 14 pagas (2026), y se fijó en 1.286 € para 2027; la garantía legal del 60 % no se incorporó al Estatuto.",
+     "url": "https://boe.es/buscar/act.php?id=BOE-A-2026-3815"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El SMI subió por real decreto cada año de la legislatura (1.184 € en 2025, 1.221 € en 2026 y 1.286 € fijados el 18-11-2026 para 2027), y los preámbulos mantienen el objetivo del 60 % del salario medio. La parte del compromiso que pedía fijar esa referencia en el Estatuto de los Trabajadores no se aprobó antes del cierre.",
+   "evidencias": [
+    {
+     "fecha": "2025-02-12",
+     "texto": "BOE: Real Decreto 87/2025 fija el SMI de 2025 en 1.184 € al mes.",
+     "url": "https://www.boe.es/eli/es/rd/2025/02/11/87"
+    },
+    {
+     "fecha": "2026-02-19",
+     "texto": "BOE: Real Decreto 126/2026 fija el SMI de 2026 en 1.221 € al mes.",
+     "url": "https://boe.es/buscar/act.php?id=BOE-A-2026-3815"
+    },
+    {
+     "fecha": "2026-11-19",
+     "texto": "BOE: Real Decreto 1013/2026 fija el SMI de 2027 en 1.286 € al mes (+5,3 %).",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24189"
+    },
+    {
+     "fecha": "2026-11-19",
+     "texto": "La Moncloa recoge el objetivo de que el SMI alcance el 60 % del salario medio, vinculado a la Carta Social Europea.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/Paginas/2023/140223-salario-minimo-interprofesional.aspx"
+    }
+   ],
+   "id": "xv-002",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Ampliar el permiso por nacimiento y cuidado hasta 20 semanas y retribuir parte del permiso parental",
+   "tema": "Igualdad",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Extenderemos el permiso de paternidad y maternidad hasta las 20 semanas, incorporando mayor flexibilidad con el trabajo a tiempo parcial desde la semana 16 y avanzaremos en la implantación de permisos retribuidos para los cuidados de acuerdo con la Directiva 2019/1158 del Parlamento Europeo, con el objetivo de remunerar al menos 4 semanas por hijo/a",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Trabajo y Economía Social y Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "agosto de 2024 (parte retribuida del permiso parental)",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-07-29",
+     "texto": "El 29-7-2025 el Consejo de Ministros aprobó el real decreto-ley que amplía el permiso a 19 semanas por progenitor (17 + 2 de cuidado).",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/paginas/2025/090925-real-decreto-ley-permisos-nacimientos.aspx"
+    },
+    "aprobacion": {
+     "estado": "parcial",
+     "fecha": "2026-11-25",
+     "texto": "RDL 9/2025 (19 semanas) convalidado el 9-9-2025; el RDL 42/2026 (20 semanas) se publicó el 25-11-2026 y estaba pendiente de convalidación al cierre.",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2026-04-30",
+     "texto": "Prestación contributiva de la Seguridad Social: 888,9 millones de euros abonados en 2026 hasta el 30-4-2026.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/300426-balance-trimestral-permiso-nacimiento.aspx"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-11-26",
+     "texto": "19 semanas retribuidas en vigor; las 20 semanas rigen desde el 26-11-2026 para nacimientos posteriores, con la semana adicional solicitable desde el 1-3-2027; se retribuyen 2 semanas de cuidado, no 4.",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El RDL 9/2025, convalidado el 9-9-2025, llevó el permiso a 19 semanas por progenitor (32 en familias monoparentales), con efectos desde agosto de 2024. El RDL 42/2026, de 24-11-2026, lo eleva a 20 semanas (34 en monoparentales) desde el 26-11-2026, pero al cierre no estaba convalidado y la semana adicional solo puede pedirse desde marzo de 2027.",
+   "evidencias": [
+    {
+     "fecha": "2025-09-09",
+     "texto": "El Congreso convalida el real decreto-ley que amplía el permiso a 17 semanas más 2 semanas retribuidas de cuidado (19 en total; 32 en monoparentales).",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/paginas/2025/090925-real-decreto-ley-permisos-nacimientos.aspx"
+    },
+    {
+     "fecha": "2026-04-30",
+     "texto": "La Seguridad Social informa de 115.107 permisos disfrutados en el primer trimestre de 2026 y 888,9 millones de gasto en el año.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/300426-balance-trimestral-permiso-nacimiento.aspx"
+    },
+    {
+     "fecha": "2026-11-25",
+     "texto": "BOE: Real Decreto-ley 42/2026 amplía la suspensión por nacimiento a 20 semanas por progenitor (34 en monoparentales).",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24700"
+    }
+   ],
+   "id": "xv-003",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Prestación por crianza: unificar el complemento de ayuda a la infancia y la deducción por maternidad (prestación universal por crianza)",
+   "tema": "Derechos",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Revisaremos la prestación por crianza para las familias con menores a cargo, unificando el actual Complemento de Ayuda a la Infancia del Ingreso Mínimo Vital y la deducción por maternidad en el IRPF.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Derechos Sociales, Consumo y Agenda 2030; Ministerio de Hacienda; Ministerio de Inclusión",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "parcial",
+     "fecha": "2026-02-10",
+     "texto": "El 10-2-2026 el Consejo de Ministros incluyó la prestación universal por crianza como objetivo en la Estrategia de Desarrollo Sostenible, sin norma, cuantía ni fecha.",
+     "url": "https://www.elespanol.com/espana/politica/20260210/gobierno-aprueba-prestacion-universal-crianza-mes-hijo-erradicar-pobreza-infantil/1003744123635_0.html"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "No se aprobó ninguna norma que unifique el CAI y la deducción por maternidad ni que cree una prestación universal.",
+     "url": null
+    },
+    "financiacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Sin crédito asignado; el Gobierno vinculó la medida a unos nuevos PGE.",
+     "url": "https://www.elespanol.com/espana/politica/20260210/gobierno-aprueba-prestacion-universal-crianza-mes-hijo-erradicar-pobreza-infantil/1003744123635_0.html"
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Al cierre no existía la prestación unificada ni la universal.",
+     "url": null
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El proyecto de Ley de Familias (27-2-2024) incluía una asignación de 100 € al mes por hijo de 0 a 3 años, pero decayó sin aprobarse. El 10-2-2026 la prestación universal por crianza se incorporó como objetivo de la Estrategia de Desarrollo Sostenible, sin norma ni financiación antes del cierre.",
+   "evidencias": [
+    {
+     "fecha": "2024-02-27",
+     "texto": "El proyecto de Ley de Familias aprobado en Consejo de Ministros recoge una asignación por crianza de 100 € al mes para hijos de 0 a 3 años.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2024/refc20240227.aspx"
+    },
+    {
+     "fecha": "2024-06-18",
+     "texto": "El ministro Bustinduy propone una prestación universal de 200 € al mes por hijo hasta los 18 años, a negociar en los siguientes PGE.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/derechos-sociales-consumo-agenda-2030/Paginas/2024/180624-prestacion-universal-crianza-200-euros.aspx"
+    },
+    {
+     "fecha": "2026-02-10",
+     "texto": "El Consejo de Ministros aprueba la Estrategia de Desarrollo Sostenible, que incluye la prestación universal por crianza sin cuantía ni fecha.",
+     "url": "https://www.elespanol.com/espana/politica/20260210/gobierno-aprueba-prestacion-universal-crianza-mes-hijo-erradicar-pobreza-infantil/1003744123635_0.html"
+    },
+    {
+     "fecha": "2026-10-11",
+     "texto": "El proyecto de Ley de Familias (121/000011) decae con la disolución de las Cortes.",
+     "url": "https://www.eldebate.com/familia/20261011/ley-familias-nunca-vera-luz-simbolo-desprecio-sanchez-natalidad-familia_468291.html"
+    }
+   ],
+   "id": "xv-004",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Aprobar el Estatuto del becario",
+   "tema": "Empleo",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Aprobaremos el estatuto del becario.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Trabajo y Economía Social",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2026-03-03",
+     "texto": "El 3-3-2026 el Consejo de Ministros aprobó en segunda vuelta el proyecto de ley del Estatuto de las personas en formación práctica no laboral y lo remitió al Congreso.",
+     "url": "https://www.eldebate.com/economia/20260303/gobierno-da-luz-verde-estatuto-becario-manda-congreso-aprobacion-definitiva-cambia_391589.html"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2026-10-06",
+     "texto": "El proyecto (121/000087) seguía en plazo de enmiendas cuando se disolvieron las Cortes el 6-10-2026 y decayó.",
+     "url": "https://www.legaltoday.com/opinion/articulos-de-opinion/a-vueltas-con-el-estatuto-del-becario-no-era-tan-urgente-ni-necesario-2026-07-21/"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa; las compensaciones a cargo de las entidades no requieren crédito estatal específico.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Al cierre no existía estatuto en vigor.",
+     "url": null
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El anteproyecto se aprobó el 4-11-2025 y el proyecto de ley el 3-3-2026, con el acuerdo de CCOO y UGT pero sin el de las patronales. En el Congreso se amplió varias veces el plazo de enmiendas sin votación, y el texto decayó con la disolución de las Cortes en octubre de 2026.",
+   "evidencias": [
+    {
+     "fecha": "2025-11-04",
+     "texto": "El Consejo de Ministros aprueba en primera vuelta el anteproyecto del Estatuto del Becario.",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-gobierno-aprueba-hoy-el-anteproyecto-del-estatuto-del-becario-menos-practicas-extracurriculares-y-mas-compensacion-de-gastos-para-los-estudiantes-2025-11-04/"
+    },
+    {
+     "fecha": "2026-03-03",
+     "texto": "El Consejo de Ministros aprueba el proyecto de ley en segunda vuelta y lo envía al Congreso.",
+     "url": "https://www.eldebate.com/economia/20260303/gobierno-da-luz-verde-estatuto-becario-manda-congreso-aprobacion-definitiva-cambia_391589.html"
+    },
+    {
+     "fecha": "2026-03-10",
+     "texto": "El Congreso califica el Proyecto de Ley del Estatuto de las personas en formación práctica no laboral (121/000087).",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-87-1.PDF"
+    },
+    {
+     "fecha": "2026-07-21",
+     "texto": "El proyecto sigue en las Cortes con sucesivas ampliaciones del plazo de enmiendas; la STC 40/2026 anuló la disposición del RDL 32/2021 que preveía el estatuto.",
+     "url": "https://www.legaltoday.com/opinion/articulos-de-opinion/a-vueltas-con-el-estatuto-del-becario-no-era-tan-urgente-ni-necesario-2026-07-21/"
+    }
+   ],
+   "id": "xv-005",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Reformar y mejorar el subsidio por desempleo (nivel asistencial)",
+   "tema": "Empleo",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Simplificaremos y mejoraremos el nivel asistencial por desempleo, facilitando el acceso, la compatibilidad con el trabajo, dotándolo de las prestaciones suficientes y reforzando los incentivos al empleo.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Trabajo y Economía Social",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-05-21",
+     "texto": "El 21-5-2024 el Consejo de Ministros aprobó el Real Decreto-ley 2/2024 de reforma del nivel asistencial.",
+     "url": "https://www.boe.es/eli/es/rdl/2024/05/21/2"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2024-06-20",
+     "texto": "El Congreso convalidó el RDL 2/2024 el 20-6-2024, sin votos en contra.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/Paginas/2024/200624-diaz-pleno-congreso-diputados.aspx"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2024-05-22",
+     "texto": "El RDL 2/2024 fija las nuevas cuantías del subsidio, que paga el SEPE.",
+     "url": "https://www.boe.es/eli/es/rdl/2024/05/21/2"
+    },
+    "ejecucion": {
+     "estado": "si",
+     "fecha": "2024-11-01",
+     "texto": "El nuevo régimen se aplica desde el 1-11-2024 (el anterior rigió hasta el 30-10-2024): más cuantía, acceso de menores de 45 sin cargas y complemento de apoyo al empleo.",
+     "url": "https://www.boe.es/eli/es/rdl/2024/05/21/2"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El primer decreto (RDL 7/2023) no fue convalidado en enero de 2024. El RDL 2/2024, de 21-5-2024, se convalidó el 20-6-2024 y se aplica desde noviembre de 2024: amplía cuantías y colectivos y permite compatibilizar el subsidio con un empleo.",
+   "evidencias": [
+    {
+     "fecha": "2024-05-22",
+     "texto": "BOE: Real Decreto-ley 2/2024 de simplificación y mejora del nivel asistencial de la protección por desempleo.",
+     "url": "https://www.boe.es/eli/es/rdl/2024/05/21/2"
+    },
+    {
+     "fecha": "2024-06-20",
+     "texto": "El Congreso convalida la reforma con 0 votos en contra; PP y Vox se abstienen. El decreto anterior se había rechazado en enero.",
+     "url": "https://www.eldiario.es/economia/congreso-aprueba-reforma-subsidio-desempleo-segunda-voto_1_11463123.html"
+    },
+    {
+     "fecha": "2024-06-20",
+     "texto": "Trabajo detalla las medidas: 90 € más al mes, acceso sin requisito de edad y complemento de apoyo al empleo.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/trabajo14/Paginas/2024/200624-diaz-pleno-congreso-diputados.aspx"
+    }
+   ],
+   "id": "xv-006",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "cumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "cumplido"
+  },
+  {
+   "titulo": "Aprobar una Ley de Familias",
+   "tema": "Derechos",
+   "partido": "PSOE",
+   "origen": "programa",
+   "texto_original": "Garantizar que todas las familias son iguales en derechos, y a promover el apoyo y la protección social que necesitan mediante el impulso de la Ley de Familias.",
+   "fuente": {
+    "nombre": "Programa electoral del PSOE, elecciones generales 2023",
+    "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+    "pagina": 173
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-02-27",
+     "texto": "El 27-2-2024 el Consejo de Ministros aprobó y remitió a las Cortes el proyecto de Ley de Familias, por la vía de urgencia.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2024/refc20240227.aspx"
+    },
+    "aprobacion": {
+     "estado": "parcial",
+     "fecha": "2026-11-18",
+     "texto": "La ley no se aprobó y decayó con la disolución; parte de su contenido (título de familia monoparental y ampliación de familia numerosa) se aprobó por el RDL 35/2026, convalidado el 18-11-2026.",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/congreso-convalida-real-decreto-ley-que-crea-titulo-familias"
+    },
+    "financiacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Sin crédito específico verificado; el Gobierno estimó el coste del RDL 35/2026 en más de 820 millones al año.",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobierno-aprueba-real-decreto-ley-ampliar-proteccion-familias"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-11-11",
+     "texto": "Desde noviembre de 2026 rigen el título estatal de familia monoparental y la ampliación de familia numerosa; el resto de la ley no está en vigor.",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/congreso-convalida-real-decreto-ley-que-crea-titulo-familias"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El proyecto de Ley de Familias, aprobado el 27-2-2024, acumuló más de 60 prórrogas del plazo de enmiendas en el Congreso y decayó con la disolución de octubre de 2026. El 10-11-2026 el Gobierno aprobó el RDL 35/2026 con parte de su contenido (familias monoparentales y numerosas), convalidado por la Diputación Permanente el 18-11-2026.",
+   "evidencias": [
+    {
+     "fecha": "2024-02-27",
+     "texto": "El Consejo de Ministros aprueba el proyecto de Ley de Familias.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2024/refc20240227.aspx"
+    },
+    {
+     "fecha": "2026-09-23",
+     "texto": "El Pleno rechaza una proposición no de ley de Podemos que pedía aprobar de inmediato la ley; el proyecto sigue paralizado por prórrogas de enmiendas.",
+     "url": "https://www.infobae.com/america/agencias/2026/09/23/ni-psoe-ni-pp-vox-pnv-o-junts-apoyan-en-el-congreso-pedir-al-gobierno-a-aprobar-de-forma-inmediata-la-ley-de-familia/"
+    },
+    {
+     "fecha": "2026-11-10",
+     "texto": "El Consejo de Ministros aprueba un real decreto-ley de protección de familias monomarentales y numerosas (más de 820 millones al año, según el ministerio).",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/gobierno-aprueba-real-decreto-ley-ampliar-proteccion-familias"
+    },
+    {
+     "fecha": "2026-11-18",
+     "texto": "La Diputación Permanente convalida el Real Decreto-ley 35/2026.",
+     "url": "https://www.dsca.gob.es/es/comunicacion/notas-prensa/congreso-convalida-real-decreto-ley-que-crea-titulo-familias"
+    }
+   ],
+   "id": "xv-007",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Reformar el despido para cumplir la Carta Social Europea",
+   "tema": "Empleo",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Establecer garantías para las personas trabajadoras frente al despido, dando cumplimiento a la Carta Social Europea y reforzando la causalidad en los supuestos de extinción de la relación laboral.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Trabajo y Economía Social",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Trabajo anunció en junio de 2025 una mesa de diálogo social, pero al cierre no había anteproyecto ni propuesta formal aprobada.",
+     "url": "https://www.articulo14.es/actualidad/las-ultimas-balas-de-yolanda-diaz-el-registro-horario-y-la-reforma-del-despido-a-la-vuelta-del-verano-20260824.html"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "No se modificó la indemnización por despido improcedente (33 días por año, máximo 24 mensualidades).",
+     "url": null
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa sin gasto público directo.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "El régimen del despido improcedente seguía igual al cierre.",
+     "url": "https://www.eldiario.es/economia/consejo-europa-reitera-espana-debe-reformar-despido-improcedente-hacerlo-restaurativo_1_13312399.html"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El Comité Europeo de Derechos Sociales concluyó en 2024 y 2025 que la indemnización española vulnera el art. 24 de la Carta Social Europea, y en junio de 2026 el Comité de Ministros del Consejo de Europa pidió reformarla. Trabajo anunció una mesa de diálogo social, pero en agosto de 2026 aún no había presentado una propuesta escrita, y no se aprobó ninguna reforma antes del cierre.",
+   "evidencias": [
+    {
+     "fecha": "2025-04-30",
+     "texto": "BOE: la Ley 2/2025 elimina la extinción automática del contrato por incapacidad permanente (medida relacionada con la causalidad, no con la indemnización).",
+     "url": "https://www.boe.es/eli/es/l/2025/04/29/2"
+    },
+    {
+     "fecha": "2025-06-27",
+     "texto": "El CEDS concluye, tras una reclamación de CCOO, que la indemnización vulnera el art. 24 de la Carta, como ya hizo en 2024 tras la de UGT; Díaz anuncia una mesa de diálogo social.",
+     "url": "https://forbes.es/economia/750095/diaz-confirma-que-abrira-una-mesa-de-dialogo-social-sobre-el-despido-improcedente-tras-el-fallo-europeo/"
+    },
+    {
+     "fecha": "2026-06-17",
+     "texto": "El Comité de Ministros del Consejo de Europa recomienda a España reformar la indemnización por despido improcedente.",
+     "url": "https://www.eldiario.es/economia/consejo-europa-reitera-espana-debe-reformar-despido-improcedente-hacerlo-restaurativo_1_13312399.html"
+    },
+    {
+     "fecha": "2026-08-24",
+     "texto": "La reforma del despido sigue sin fecha; Trabajo aún no ha presentado una propuesta escrita a sindicatos y patronal.",
+     "url": "https://www.articulo14.es/actualidad/las-ultimas-balas-de-yolanda-diaz-el-registro-horario-y-la-reforma-del-despido-a-la-vuelta-del-verano-20260824.html"
+    }
+   ],
+   "id": "xv-008",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Reforzar el registro horario con medios digitales",
+   "tema": "Empleo",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Reforzaremos los instrumentos de registro horario con el uso de nuevas tecnologías para asegurar el cumplimiento de las normas en todas las empresas.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "http://web.archive.org/web/20260721170854/https://loentiendo.com/texto-completo-del-acuerdo-de-gobierno-psoe-sumar/",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Trabajo y Economía Social",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-09-30",
+     "texto": "El 30-9-2025 el Consejo de Ministros acordó tramitar por vía urgente el proyecto de real decreto de registro horario digital, consultable en remoto por la Inspección.",
+     "url": "https://www.elindependiente.com/economia/2025/09/30/el-gobierno-aprueba-la-tramitacion-urgente-del-registro-horario-para-acortar-a-la-mitad-los-plazos/amp/"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "El real decreto no se aprobó: dictamen desfavorable del Consejo de Estado (marzo de 2026) y aplazamientos posteriores.",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-ministerios-de-trabajo-y-economia-social-y-de-economia-comercio-y-empresa-acuerdan-tramitar-el-registro-horario-en-septeimbre-2026-07-27/"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa; los costes recaen en las empresas.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Al cierre seguía vigente el registro de jornada del RDL 8/2019, sin exigencia de formato digital.",
+     "url": null
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El registro horario reforzado iba primero en el proyecto de ley de jornada, devuelto por el Congreso el 10-9-2025. El 30-9-2025 se inició un real decreto por vía urgente, pero el Consejo de Estado emitió dictamen desfavorable en marzo de 2026, Trabajo y Economía lo aplazaron en julio, y no se aprobó antes del cierre.",
+   "evidencias": [
+    {
+     "fecha": "2025-05-06",
+     "texto": "El proyecto de ley de reducción de jornada incluye la garantía del registro de jornada.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2025/060525-rueda-de-prensa-ministros.aspx"
+    },
+    {
+     "fecha": "2025-09-30",
+     "texto": "El Consejo de Ministros aprueba la tramitación urgente del real decreto de registro horario digital.",
+     "url": "https://www.elindependiente.com/economia/2025/09/30/el-gobierno-aprueba-la-tramitacion-urgente-del-registro-horario-para-acortar-a-la-mitad-los-plazos/amp/"
+    },
+    {
+     "fecha": "2026-03-23",
+     "texto": "El Consejo de Estado concluye que «no procede aprobar el real decreto proyectado».",
+     "url": "https://www.elespanol.com/invertia/economia/empleo/20260323/consejo-critica-tumba-registro-horario-yolanda-diaz/1003744181041_0.html"
+    },
+    {
+     "fecha": "2026-07-27",
+     "texto": "Trabajo y Economía acuerdan aplazar la aprobación hasta septiembre.",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/los-ministerios-de-trabajo-y-economia-social-y-de-economia-comercio-y-empresa-acuerdan-tramitar-el-registro-horario-en-septeimbre-2026-07-27/"
+    }
+   ],
+   "id": "xv-009",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Aprobar la Ley de Servicios de Atención a la Clientela",
+   "tema": "Derechos",
+   "partido": "PSOE",
+   "origen": "programa",
+   "texto_original": "Aprobaremos una ley que regule los servicios de atención a la clientela. El proyecto de ley que presentamos desde el gobierno ha decaído como consecuencia del adelanto electoral. Nos comprometemos a volver a presentarlo, incorporando los mismos parámetros de calidad: que las reclamaciones se resuelvan en un plazo inferior a quince días",
+   "fuente": {
+    "nombre": "Programa electoral del PSOE, elecciones generales 2023",
+    "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+    "pagina": 210
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Derechos Sociales, Consumo y Agenda 2030",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-02-27",
+     "texto": "El 27-2-2024 el Consejo de Ministros aprobó el proyecto de Ley por la que se regulan los servicios de atención a la clientela.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2024/refc20240227.aspx"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2025-12-27",
+     "texto": "Ley 10/2025, de 26 de diciembre, publicada en el BOE el 27-12-2025 tras la aprobación definitiva del Congreso el 11-12-2025.",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26698"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa sin gasto público directo.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2025-12-28",
+     "texto": "En vigor desde el 28-12-2025; las empresas tienen 12 meses para adaptar sus servicios, así que al cierre las obligaciones aún no eran plenamente exigibles.",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26698"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El proyecto se aprobó el 27-2-2024, el Congreso lo aprobó de forma definitiva el 11-12-2025 y se publicó como Ley 10/2025 el 27-12-2025. Recoge los parámetros prometidos (95 % de llamadas atendidas en menos de tres minutos, reclamaciones resueltas en 15 días hábiles), con 12 meses de adaptación que terminan después del cierre.",
+   "evidencias": [
+    {
+     "fecha": "2024-03-04",
+     "texto": "El ministro Bustinduy pide consenso para tramitar el proyecto aprobado en el último Consejo de Ministros.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/derechos-sociales-consumo-agenda-2030/Paginas/2024/040324-bustinduy-leyes-familias-clientela.aspx"
+    },
+    {
+     "fecha": "2025-12-11",
+     "texto": "El Congreso aprueba de forma definitiva la ley tras el paso por el Senado.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/derechos-sociales-consumo-agenda-2030/Paginas/2025/111225-ley-atencion-consumidores.aspx"
+    },
+    {
+     "fecha": "2025-12-27",
+     "texto": "BOE: Ley 10/2025 regula los servicios de atención a la clientela; entra en vigor al día siguiente, con 12 meses de adaptación.",
+     "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-26698"
+    }
+   ],
+   "id": "xv-010",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Habilitar 183.000 viviendas públicas para alquiler asequible y crear una entidad pública de vivienda (SEPES → Casa 47)",
+   "tema": "Vivienda",
+   "partido": "PSOE",
+   "origen": "investidura",
+   "texto_original": "Y vamos a acometer la habilitación de 183.000 viviendas públicas para alquiler asequible",
+   "fuente": {
+    "nombre": "Discurso de investidura de Pedro Sánchez, Congreso de los Diputados (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2023/prsp15112023.aspx",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-11-15",
+   "administracion": "Estado · Ministerio de Vivienda y Agenda Urbana",
+   "competencia": "compartida",
+   "presupuesto_previsto": "Casa 47: 13.000 millones de euros en 10 años de inversión prevista (nota de La Moncloa, 12-02-2026)",
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-12-09",
+     "texto": "El Consejo de Ministros acuerda el 9-12-2025 transformar SEPES en CASA47, empresa estatal de vivienda.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2026/solicitud-casa-47.aspx"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2025-12-11",
+     "texto": "Real Decreto 1123/2025, de 10 de diciembre (BOE 11-12-2025), modifica el estatuto de SEPES, que pasa a llamarse CASA 47 Entidad Pública Empresarial.",
+     "url": "https://www.boe.es/eli/es/rd/2025/12/10/1123"
+    },
+    "financiacion": {
+     "estado": "parcial",
+     "fecha": "2026-04-23",
+     "texto": "El Plan Estatal de Vivienda 2026-2030 (RD 326/2026) dota 7.000 millones (60 % Estado, 40 % CCAA); los 13.000 millones de Casa 47 son una previsión a diez años sin crédito específico en el RD 1123/2025.",
+     "url": "https://www.boe.es/eli/es/rd/2026/04/22/326"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-10-11",
+     "texto": "Según el recuento de elDiario.es (11-10-2026), en la legislatura se han entregado unas 47.000 viviendas públicas y Casa 47 oferta unas 600.",
+     "url": "https://www.eldiario.es/1_cf21aa"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El 9-12-2025 el Gobierno transformó SEPES en Casa 47 (RD 1123/2025) y en abril de 2026 aprobó el Plan Estatal de Vivienda con 7.000 millones. No hay una cifra oficial de viviendas terminadas y entregadas; el recuento periodístico de octubre de 2026 sitúa las entregas de la legislatura en unas 47.000, por debajo de las 183.000 anunciadas.",
+   "evidencias": [
+    {
+     "fecha": "2023-11-15",
+     "texto": "Sánchez anuncia en la investidura la habilitación de 183.000 viviendas públicas para alquiler asequible.",
+     "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2023/prsp15112023.aspx"
+    },
+    {
+     "fecha": "2025-12-11",
+     "texto": "BOE publica el RD 1123/2025: SEPES pasa a ser CASA 47 Entidad Pública Empresarial.",
+     "url": "https://www.boe.es/eli/es/rd/2025/12/10/1123"
+    },
+    {
+     "fecha": "2026-02-12",
+     "texto": "La Moncloa detalla Casa 47: inversión prevista de 13.000 millones en 10 años, activos de la Sareb y Operación Campamento (10.700 viviendas).",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2026/solicitud-casa-47.aspx"
+    },
+    {
+     "fecha": "2026-10-11",
+     "texto": "elDiario.es cifra en 47.000 las viviendas públicas entregadas en la legislatura.",
+     "url": "https://www.eldiario.es/1_cf21aa"
+    }
+   ],
+   "id": "xv-011",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Nuevo Plan Estatal de Vivienda (2026-2030)",
+   "tema": "Vivienda",
+   "partido": "PSOE",
+   "origen": "programa",
+   "texto_original": "Reforzaremos los programas de los Planes Estatales de Vivienda.",
+   "fuente": {
+    "nombre": "Programa electoral PSOE elecciones generales 2023",
+    "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+    "pagina": 224
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Vivienda y Agenda Urbana",
+   "competencia": "compartida",
+   "presupuesto_previsto": "7.000 millones de euros (60 % Estado, 40 % comunidades autónomas)",
+   "plazo": "2026-2030",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-09-17",
+     "texto": "El Gobierno presenta las líneas maestras del Plan 2026-2030 y abre a consulta pública el proyecto de real decreto (17-09-2025).",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2025/plan-estatal-de-vivienda-2026-2030.aspx"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2026-04-23",
+     "texto": "Real Decreto 326/2026, de 22 de abril, por el que se regula el Plan Estatal de Vivienda 2026-2030 (BOE 23-04-2026).",
+     "url": "https://www.boe.es/eli/es/rd/2026/04/22/326"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2026-04-23",
+     "texto": "El RD 326/2026 fija 7.000 millones: 4.200 del Estado y 2.800 de las CCAA.",
+     "url": "https://www.boe.es/eli/es/rd/2026/04/22/326"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-07-08",
+     "texto": "El 8-07-2026 el ministerio remite a las CCAA la documentación para pagar la primera anualidad (800 millones); el pago depende de que las CCAA firmen.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El plan se presentó en septiembre de 2025 y se aprobó por el RD 326/2026 (BOE 23-04-2026) con 7.000 millones. Al cierre estaba en vigor y en fase de transferencia de la primera anualidad a las comunidades autónomas, que gestionan las convocatorias.",
+   "evidencias": [
+    {
+     "fecha": "2025-09-17",
+     "texto": "Presentación de las líneas maestras del Plan Estatal de Vivienda 2026-2030 y consulta pública.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2025/plan-estatal-de-vivienda-2026-2030.aspx"
+    },
+    {
+     "fecha": "2026-04-23",
+     "texto": "BOE publica el RD 326/2026 (BOE-A-2026-8872).",
+     "url": "https://www.boe.es/eli/es/rd/2026/04/22/326"
+    },
+    {
+     "fecha": "2026-04-28",
+     "texto": "Primer desembolso previsto de 800 millones; criterios de reparto pendientes de la Conferencia Sectorial.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2026/280426-reparto-plan-estatal-vivienda.aspx"
+    },
+    {
+     "fecha": "2026-07-08",
+     "texto": "Remisión a las CCAA de la documentación para el pago de la primera anualidad.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx"
+    }
+   ],
+   "id": "xv-012",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Abono único de transporte y rebajas permanentes de los abonos",
+   "tema": "Infraestructuras",
+   "partido": "SUMAR",
+   "origen": "programa",
+   "texto_original": "Transformaremos en una política de transporte permanente la reducción del precio de los abonos de transporte para desplazamientos recurrentes, al trabajo o a los centros de estudio y con la cofinanciación de las comunidades autónomas y la Administración local.",
+   "fuente": {
+    "nombre": "Programa electoral Sumar 2023 «Un programa para ti»",
+    "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+    "pagina": 9
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Transportes y Movilidad Sostenible",
+   "competencia": "compartida",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-12-23",
+     "texto": "El Consejo de Ministros aprueba el RDL 17/2025, que crea el abono nominativo de tarifa única (Abono Único) y prorroga las bonificaciones en 2026.",
+     "url": "https://www.boe.es/eli/es/rdl/2025/12/23/17"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2026-01-27",
+     "texto": "El Congreso convalida el RDL 17/2025 el 27-01-2026.",
+     "url": "https://www.eldiario.es/politica/congreso-convalida-abono-unico-prorroga-ayudas-transporte-publico_1_12938953.html"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2025-12-24",
+     "texto": "El RDL 17/2025 incluye créditos y anticipos para operadores y CCAA; el conjunto de medidas se valora en más de 1.300 millones.",
+     "url": "https://www.boe.es/eli/es/rdl/2025/12/23/17"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-08-24",
+     "texto": "El Abono Único (60 €; 30 € menores de 26) funciona desde enero de 2026 en Cercanías, Rodalies, Media Distancia y autobuses estatales: 4,5 millones de viajes a 24-08-2026. Las rebajas se renuevan cada año por decreto-ley.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/240826-balance-abono-unico.aspx"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El RDL 17/2025, convalidado el 27-01-2026, creó el Abono Único para servicios estatales y prorrogó las bonificaciones. El 24-11-2026 el Gobierno aprobó otro decreto-ley para mantenerlo en 2027. Las rebajas se aprueban año a año por decreto-ley, no como política permanente por ley, y el abono no incluye metro ni autobuses urbanos o autonómicos.",
+   "evidencias": [
+    {
+     "fecha": "2023-11-15",
+     "texto": "En la investidura, Sánchez anuncia transporte gratuito para menores, jóvenes y desempleados y dice querer que sea permanente.",
+     "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2023/prsp15112023.aspx"
+    },
+    {
+     "fecha": "2025-12-24",
+     "texto": "BOE publica el RDL 17/2025 (BOE-A-2025-26459).",
+     "url": "https://www.boe.es/eli/es/rdl/2025/12/23/17"
+    },
+    {
+     "fecha": "2026-01-27",
+     "texto": "El Congreso convalida el decreto del Abono Único.",
+     "url": "https://www.eldiario.es/politica/congreso-convalida-abono-unico-prorroga-ayudas-transporte-publico_1_12938953.html"
+    },
+    {
+     "fecha": "2026-08-24",
+     "texto": "Balance oficial: 4,5 millones de viajes con el Abono Único en 2026.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/240826-balance-abono-unico.aspx"
+    },
+    {
+     "fecha": "2026-11-24",
+     "texto": "El Consejo de Ministros prorroga las ayudas al transporte para 2027 y mantiene el Abono Único.",
+     "url": "https://www.articulo14.es/economia/el-gobierno-prorroga-las-ayudas-al-transporte-publico-para-2027-20261124.html"
+    }
+   ],
+   "id": "xv-013",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Aprobar la Ley de Movilidad Sostenible",
+   "tema": "Infraestructuras",
+   "partido": "PSOE",
+   "origen": "programa",
+   "texto_original": "Retomaremos y aprobaremos la Ley de Movilidad Sostenible, en la que consolidaremos la movilidad como un derecho esencial de la ciudadanía.",
+   "fuente": {
+    "nombre": "Programa electoral PSOE elecciones generales 2023",
+    "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+    "pagina": 77
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Transportes y Movilidad Sostenible",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-02-13",
+     "texto": "El Consejo de Ministros aprueba de nuevo el proyecto de Ley de Movilidad Sostenible y lo remite a las Cortes (febrero de 2024).",
+     "url": "https://www.esmartcity.es/2024/02/14/proyecto-ley-movilidad-sostenible-se-retoma-aprobacion-largo-ano"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2025-12-04",
+     "texto": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible (BOE 4-12-2025), en vigor desde el 5-12-2025.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545"
+    },
+    "financiacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "La ley crea el Fondo Estatal de Contribución a la Movilidad Sostenible, pero su sistema de financiación se aplica en el ejercicio siguiente a la publicación de las bases reguladoras; no consta dotación al cierre.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2025-12-05",
+     "texto": "La ley está en vigor desde el 5-12-2025; el nuevo sistema de financiación del transporte urbano queda diferido.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El Gobierno remitió el proyecto en febrero de 2024; el Congreso lo aprobó el 8-10-2025 y, tras el paso por el Senado, se publicó como Ley 9/2025 (BOE 4-12-2025). El fondo estatal y el sistema de financiación del transporte urbano que prevé quedan pendientes de bases reguladoras.",
+   "evidencias": [
+    {
+     "fecha": "2024-02-14",
+     "texto": "El Consejo de Ministros da luz verde al proyecto de Ley de Movilidad Sostenible.",
+     "url": "https://www.esmartcity.es/2024/02/14/proyecto-ley-movilidad-sostenible-se-retoma-aprobacion-largo-ano"
+    },
+    {
+     "fecha": "2025-10-08",
+     "texto": "El Congreso aprueba el proyecto (174 votos a favor, 4 abstenciones) y lo remite al Senado.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/paginas/2025/081025-proyecto-ley-movilidad-sostenible.aspx"
+    },
+    {
+     "fecha": "2025-12-04",
+     "texto": "BOE publica la Ley 9/2025 de Movilidad Sostenible.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545"
+    }
+   ],
+   "id": "xv-014",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Mantener el gravamen a la banca después de que expire el temporal",
+   "tema": "Impuestos",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "revisaremos los gravámenes sobre la banca y las empresas energéticas con el objetivo de readaptarlos y mantenerlos una vez que expire su periodo de aplicación actual, para que ambos sectores sigan contribuyendo a la justicia fiscal y al sostenimiento del Estado de bienestar",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://www.economistjurist.es/?p=169886",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Hacienda",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-12-20",
+     "texto": "La Ley 7/2024 establece el impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-26694"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2024-12-21",
+     "texto": "Ley 7/2024, de 20 de diciembre (BOE 21-12-2024), con vigencia inicial para 2024, 2025 y 2026.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-26694"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida tributaria; no requiere gasto.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-11-26",
+     "texto": "El impuesto se aplica en 2024-2026 y el RDL 43/2026 lo extiende a 2027 (pendiente de convalidación); no tiene carácter permanente.",
+     "url": "https://www.cuatrecasas.com/es/latam/fiscalidad/art/rdl43-2026-impuesto-entidades-credito"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El gravamen temporal de 2022 se sustituyó por el impuesto de la Ley 7/2024 (BOE 21-12-2024), aplicable a 2024, 2025 y 2026. El 24-11-2026 el Gobierno lo prorrogó un ejercicio más (2027) por decreto-ley, pendiente de convalidación al cierre. El impuesto sigue vigente, pero con plazo.",
+   "evidencias": [
+    {
+     "fecha": "2023-10-27",
+     "texto": "El acuerdo de coalición prevé readaptar y mantener los gravámenes a banca y energéticas.",
+     "url": "https://www.economistjurist.es/?p=169886"
+    },
+    {
+     "fecha": "2024-12-21",
+     "texto": "BOE publica la Ley 7/2024 con el impuesto sobre el margen de intereses y comisiones.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-26694"
+    },
+    {
+     "fecha": "2026-11-24",
+     "texto": "Hacienda anuncia la extensión del impuesto a 2027; recaudación estimada de 1.400 millones.",
+     "url": "https://www.hacienda.gob.es/en-GB/Prensa/Noticias/Paginas/2026/20261124-NP-IMPUESTO-BANCA.aspx"
+    },
+    {
+     "fecha": "2026-11-25",
+     "texto": "BOE publica el RDL 43/2026, que extiende el impuesto a 2027 y destina lo recaudado a vivienda autonómica.",
+     "url": "https://www.cuatrecasas.com/es/latam/fiscalidad/art/rdl43-2026-impuesto-entidades-credito"
+    }
+   ],
+   "id": "xv-015",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Mantener el gravamen a las grandes energéticas después de que expire el temporal",
+   "tema": "Impuestos",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "revisaremos los gravámenes sobre la banca y las empresas energéticas con el objetivo de readaptarlos y mantenerlos una vez que expire su periodo de aplicación actual, para que ambos sectores sigan contribuyendo a la justicia fiscal y al sostenimiento del Estado de bienestar",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://www.economistjurist.es/?p=169886",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Hacienda",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-12-23",
+     "texto": "El Gobierno aprueba el RDL 10/2024, gravamen temporal energético para 2025 (1,2 % sobre ingresos netos).",
+     "url": "https://www.boe.es/eli/es/rdl/2024/12/23/10"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2025-01-22",
+     "texto": "El Congreso no convalida el RDL 10/2024 (165 a favor, 183 en contra, 1 abstención).",
+     "url": "https://www.energias-renovables.com/panorama/ayqui-n-ha-votado-en-contra-del-20250724"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida tributaria; no requiere gasto.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": "2025-01-23",
+     "texto": "El RDL 10/2024 queda derogado (BOE 23-01-2025); no hay gravamen energético desde 2025.",
+     "url": "https://www.boe.es/eli/es/rdl/2024/12/23/10"
+    }
+   },
+   "descartado": {
+    "fecha": "2025-01-22",
+    "texto": "El Pleno del Congreso rechaza convalidar el RDL 10/2024 con los votos de PP, Vox, Junts, PNV y UPN; queda derogado.",
+    "url": "https://www.cuatrecasas.com/es/spain/art/congreso-no-convalida-rdl-9-2024-10-2024"
+   },
+   "verificable": true,
+   "justificacion": "El Gobierno intentó prorrogar el gravamen energético para 2025 con el RDL 10/2024, pero el Congreso no lo convalidó el 22-01-2025 y quedó derogado. El RDL 1/2025 posterior no lo recuperó, y no consta otra norma aprobada antes del cierre.",
+   "evidencias": [
+    {
+     "fecha": "2023-10-27",
+     "texto": "El acuerdo de coalición prevé readaptar y mantener los gravámenes a banca y energéticas.",
+     "url": "https://www.economistjurist.es/?p=169886"
+    },
+    {
+     "fecha": "2024-12-24",
+     "texto": "BOE publica el RDL 10/2024 (gravamen temporal energético 2025).",
+     "url": "https://www.boe.es/eli/es/rdl/2024/12/23/10"
+    },
+    {
+     "fecha": "2025-01-22",
+     "texto": "El Congreso no convalida el RDL 10/2024.",
+     "url": "https://www.cuatrecasas.com/es/spain/art/congreso-no-convalida-rdl-9-2024-10-2024"
+    },
+    {
+     "fecha": "2025-01-23",
+     "texto": "BOE publica la resolución de derogación (BOE-A-2025-1137).",
+     "url": "https://www.boe.es/eli/es/rdl/2024/12/23/10"
+    }
+   ],
+   "id": "xv-016",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Mantener el impuesto de solidaridad de las grandes fortunas y avanzar hacia una nueva tributación de la riqueza",
+   "tema": "Impuestos",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "avanzar hacia una nueva tributación de la riqueza en el marco del modelo de financiación autonómica para acabar con la competencia fiscal desleal entre territorios",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://www.economistjurist.es/?p=169886",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Hacienda",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2023-12-27",
+     "texto": "El RDL 8/2023 prorroga el Impuesto Temporal de Solidaridad de las Grandes Fortunas.",
+     "url": "https://www.boe.es/eli/es/rdl/2023/12/27/8"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2024-01-10",
+     "texto": "El Congreso convalida el RDL 8/2023 el 10-01-2024.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-666"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida tributaria; no requiere gasto.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2024-01-10",
+     "texto": "El impuesto se aplica sin fecha de fin 'en tanto no se produzca la revisión de la tributación patrimonial' en la reforma de la financiación autonómica, que no se aprobó en la legislatura.",
+     "url": "https://www.boe.es/eli/es/rdl/2023/12/27/8"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El RDL 8/2023, convalidado el 10-01-2024, prorrogó el impuesto hasta la revisión de la tributación patrimonial en la reforma de la financiación autonómica. Ese nuevo modelo no se presentó ni se aprobó antes de la disolución de octubre de 2026, por lo que el impuesto sigue vigente sin la nueva tributación de la riqueza prevista.",
+   "evidencias": [
+    {
+     "fecha": "2023-10-27",
+     "texto": "El acuerdo de coalición prevé avanzar hacia una nueva tributación de la riqueza en el marco de la financiación autonómica.",
+     "url": "https://www.economistjurist.es/?p=169886"
+    },
+    {
+     "fecha": "2023-12-28",
+     "texto": "BOE publica el RDL 8/2023 (BOE-A-2023-26452), que prorroga el impuesto.",
+     "url": "https://www.boe.es/eli/es/rdl/2023/12/27/8"
+    },
+    {
+     "fecha": "2024-01-10",
+     "texto": "El Congreso convalida el RDL 8/2023 (BOE-A-2024-666).",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-666"
+    },
+    {
+     "fecha": "2024-02-23",
+     "texto": "Garrigues: el impuesto se prorroga 'de forma indefinida' desde 2024.",
+     "url": "https://www.garrigues.com/es_ES/noticia/esta-es-situacion-actual-impuesto-grandes-fortunas"
+    },
+    {
+     "fecha": "2026-10-05",
+     "texto": "Con la disolución de las Cortes, el nuevo modelo de financiación autonómica queda para el próximo Gobierno.",
+     "url": "https://es.ara.cat/politica/descarrila-congreso-elecciones_1_5870195.html"
+    }
+   ],
+   "id": "xv-017",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Aprobar una nueva Ley de Industria",
+   "tema": "Economía",
+   "partido": "PSOE",
+   "origen": "programa",
+   "texto_original": "Aceleraremos una propuesta para reformar y aprobar en el parlamento cuanto antes la Ley de Industria, ya que la actual data de 1992, diseñada con todo el sector, los agentes sociales y todas las profesiones implicadas.",
+   "fuente": {
+    "nombre": "Programa electoral PSOE elecciones generales 2023",
+    "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+    "pagina": 49
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Industria y Turismo",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-12-10",
+     "texto": "El Consejo de Ministros aprueba el proyecto de Ley de Industria y Autonomía Estratégica.",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-gobierno-aprueba-la-nueva-ley-de-industria-y-autonomia-estrategica-como-cambio-de-paradigma-tras-32-anos-2024-12-10/"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "El proyecto sigue en la Comisión de Industria con ampliaciones sucesivas del plazo de enmiendas (abril de 2026) y decae con la disolución.",
+     "url": "https://forbes.es/economia/906195/el-gobierno-admite-que-la-ley-de-industria-ha-quedado-desactualizada-tras-dos-anos-encallada-en-el-congreso/"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Norma regulatoria; no se ha identificado dotación asociada.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Sigue vigente la Ley de Industria de 1992.",
+     "url": null
+    }
+   },
+   "verificable": true,
+   "justificacion": "El Gobierno aprobó el proyecto el 10-12-2024 y lo remitió al Congreso, donde el plazo de enmiendas se amplió repetidas veces. En abril de 2026 el secretario de Estado reconoció que el texto había quedado desactualizado, y el proyecto decayó con la disolución de octubre de 2026.",
+   "evidencias": [
+    {
+     "fecha": "2024-12-10",
+     "texto": "El Consejo de Ministros aprueba el proyecto de Ley de Industria y Autonomía Estratégica.",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-gobierno-aprueba-la-nueva-ley-de-industria-y-autonomia-estrategica-como-cambio-de-paradigma-tras-32-anos-2024-12-10/"
+    },
+    {
+     "fecha": "2026-04-15",
+     "texto": "El Gobierno admite que el proyecto ha quedado desactualizado tras casi dos años en el Congreso.",
+     "url": "https://forbes.es/economia/906195/el-gobierno-admite-que-la-ley-de-industria-ha-quedado-desactualizada-tras-dos-anos-encallada-en-el-congreso/"
+    },
+    {
+     "fecha": "2026-10-05",
+     "texto": "La disolución de las Cortes hace decaer la reforma de la Ley de Industria.",
+     "url": "https://es.ara.cat/politica/descarrila-congreso-elecciones_1_5870195.html"
+    },
+    {
+     "fecha": "2026-10-05",
+     "texto": "Con la disolución de las Cortes por las elecciones del 29-11-2026 decaen las iniciativas en tramitación, entre ellas la reforma de la Ley de Industria.",
+     "url": "https://es.ara.cat/politica/descarrila-congreso-elecciones_1_5870195.html"
+    }
+   ],
+   "id": "xv-018",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "descartado": null,
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Revalorizar las pensiones con el IPC (mantener la ley de 2021)",
+   "tema": "Pensiones",
+   "partido": "PSOE",
+   "origen": "investidura",
+   "texto_original": "vamos a seguir revalorizando las pensiones conforme al IPC.",
+   "fuente": {
+    "nombre": "Discurso de investidura de Pedro Sánchez, Congreso de los Diputados (La Moncloa)",
+    "url": "https://www.lamoncloa.gob.es/presidente/intervenciones/paginas/2023/prsp15112023.aspx",
+    "pagina": null
+   },
+   "fecha_compromiso": "2023-11-15",
+   "administracion": "Estado · Ministerio de Inclusión, Seguridad Social y Migraciones",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2023-12-27",
+     "texto": "El RDL 8/2023 fija una subida general del 3,8 % para las pensiones contributivas en 2024.",
+     "url": "https://www.boe.es/eli/es/rdl/2023/12/27/8"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2026-02-26",
+     "texto": "Cada año se aprueba por decreto-ley convalidado: RDL 8/2023 (10-01-2024), RDL 1/2025 (12-02-2025) y RDL 3/2026 (26-02-2026).",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/260226-convalidacion-revalorizacion-pensiones.aspx"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2026-02-03",
+     "texto": "Las subidas se aplican con cargo al presupuesto de la Seguridad Social, con los presupuestos de 2023 prorrogados, mediante los decretos-ley anuales.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/260226-convalidacion-revalorizacion-pensiones.aspx"
+    },
+    "ejecucion": {
+     "estado": "si",
+     "fecha": "2026-02-26",
+     "texto": "Subidas según el IPC medio: 3,8 % en 2024, 2,8 % en 2025 y 2,7 % en 2026, para unos 13 millones de pensiones y prestaciones.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/260226-convalidacion-revalorizacion-pensiones.aspx"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "Las pensiones contributivas subieron según la fórmula del IPC medio en 2024 (3,8 %), 2025 (2,8 %) y 2026 (2,7 %). En 2025 y 2026 el primer decreto no se convalidó y el Gobierno aprobó otro que sí lo fue. La subida de 2027 estaba pendiente del IPC de noviembre de 2026 al cierre.",
+   "evidencias": [
+    {
+     "fecha": "2023-12-28",
+     "texto": "RDL 8/2023: subida del 3,8 % para 2024.",
+     "url": "https://www.boe.es/eli/es/rdl/2023/12/27/8"
+    },
+    {
+     "fecha": "2025-01-22",
+     "texto": "El Congreso no convalida el RDL 9/2024, que incluía la subida del 2,8 % para 2025.",
+     "url": "https://www.cuatrecasas.com/es/spain/art/congreso-no-convalida-rdl-9-2024-10-2024"
+    },
+    {
+     "fecha": "2025-02-12",
+     "texto": "El Congreso convalida el nuevo decreto con la subida del 2,8 % (315 votos a favor).",
+     "url": "https://www.eldiario.es/politica/congreso-convalida-revalorizacion-pensiones-ayudas-transporte-publico-segundo_1_12047053.amp.html"
+    },
+    {
+     "fecha": "2026-02-26",
+     "texto": "El Congreso convalida el RDL 3/2026: subida del 2,7 % para 2026.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/260226-convalidacion-revalorizacion-pensiones.aspx"
+    }
+   ],
+   "id": "xv-019",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "cumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "cumplido"
+  },
+  {
+   "titulo": "Reducir la temporalidad en el empleo público por debajo del 8 %",
+   "tema": "Empleo",
+   "partido": "SUMAR",
+   "origen": "programa",
+   "texto_original": "haciendo realidad los procesos de estabilización abiertos al respecto e intensificando sus efectos, para que, al final de la legislatura, el porcentaje de temporalidad del empleo público sea análogo al del empleo privado, o incluso menor.",
+   "fuente": {
+    "nombre": "Programa electoral Sumar 2023 «Un programa para ti»",
+    "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+    "pagina": 35
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio para la Transformación Digital y de la Función Pública",
+   "competencia": "compartida",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "El instrumento es la Ley 20/2021, anterior a la legislatura; el Gobierno lo mantiene como compromiso en su rendición de cuentas (dic. 2025).",
+     "url": "https://www.lamoncloa.gob.es/Documents/2025/anexo-II-mapa-compromisos-cumpliendo-diciembre.pdf"
+    },
+    "aprobacion": {
+     "estado": "no_aplica",
+     "fecha": "2021-12-29",
+     "texto": "El objetivo del 8 % ya estaba en la Ley 20/2021, anterior al mandato; el compromiso es de resultado, no de aprobar una norma.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida de organización del empleo público; no requiere crédito específico.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": "2026-07-28",
+     "texto": "Según la EPA citada por CSIF (28-07-2026), la temporalidad en las administraciones públicas se mantiene en el 27 %; Función Pública pidió más plazo a la Comisión Europea.",
+     "url": "https://www.csif.es/es/articulo/nacional/general/94953"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "La Ley 20/2021 fijaba el 8 % de cobertura temporal y el 31-12-2024 como plazo para resolver la estabilización. En julio de 2026 la temporalidad en las administraciones públicas, medida por la EPA, rondaba el 27 %, frente al 12 % del sector privado.",
+   "evidencias": [
+    {
+     "fecha": "2021-12-29",
+     "texto": "BOE publica la Ley 20/2021 con el objetivo del 8 % y el plazo del 31-12-2024.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-21651"
+    },
+    {
+     "fecha": "2025-12-31",
+     "texto": "El mapa de compromisos de La Moncloa recoge 'Culminar el proceso de estabilización... porcentaje máximo de temporalidad del 8%'.",
+     "url": "https://www.lamoncloa.gob.es/Documents/2025/anexo-II-mapa-compromisos-cumpliendo-diciembre.pdf"
+    },
+    {
+     "fecha": "2026-07-28",
+     "texto": "CSIF: la temporalidad en las administraciones se estanca en el 27 % (EPA).",
+     "url": "https://www.csif.es/es/articulo/nacional/general/94953"
+    }
+   ],
+   "id": "xv-020",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Reformar la Ley de Seguridad Ciudadana («ley mordaza»)",
+   "tema": "Derechos",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Reformaremos, y derogaremos, aquellos aspectos de la normativa vigente que limita los derechos de reunión y libertad de expresión (la «ley mordaza» y el Código Penal). En concreto, garantizaremos el ejercicio del derecho a la libertad de expresión y reunión pacífica.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://clientes.franciscomorales.es/wp-content/uploads/ACUERDO_GOBIERNO_COALICION_2023-DEF.pdf",
+    "pagina": 43
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Cortes Generales (proposición de ley de grupos) · Ministerio del Interior",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-10-11",
+     "texto": "Los grupos Socialista, Plurinacional SUMAR, EH Bildu, Republicano y PNV registran la Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana (122/000131), publicada en el BOCG el 11-10-2024.",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-148-1.PDF"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2026-06-30",
+     "texto": "Tomada en consideración el 29-10-2024; en junio de 2026 la ponencia seguía sin reunirse y la tramitación estaba parada. Decayó con la disolución de las Cortes (5-10-2026).",
+     "url": "https://www.eldiario.es/1_caa1d7"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Reforma normativa sin gasto asociado.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": "2026-06-30",
+     "texto": "La Ley Orgánica 4/2015 seguía vigente sin cambios al cierre del mandato.",
+     "url": "https://www.eldiario.es/1_caa1d7"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "La reforma se tramitó como proposición de ley de los grupos que apoyaban al Gobierno, tomada en consideración el 29-10-2024. La tramitación se detuvo en ponencia por desacuerdos entre los grupos proponentes (junio de 2026) y la iniciativa decayó con la disolución de las Cortes el 5-10-2026, sin que se modificara la Ley Orgánica 4/2015.",
+   "evidencias": [
+    {
+     "fecha": "2024-10-11",
+     "texto": "BOCG publica la Proposición de Ley Orgánica de protección de las libertades y seguridad ciudadana (122/000131).",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-148-1.PDF"
+    },
+    {
+     "fecha": "2024-10-29",
+     "texto": "El Pleno del Congreso toma en consideración la proposición.",
+     "url": "https://www.congreso.es/docu/tramit/LegXV/tramit_pleno20241029_71.pdf"
+    },
+    {
+     "fecha": "2026-06-30",
+     "texto": "elDiario.es informa de que la ponencia no se ha reunido en 2026 y de desacuerdos entre PNV, EH Bildu, Podemos y PSOE.",
+     "url": "https://www.eldiario.es/1_caa1d7"
+    },
+    {
+     "fecha": "2026-10-05",
+     "texto": "Real decreto de disolución de las Cortes y convocatoria de elecciones para el 29-11-2026; decaen las iniciativas en tramitación.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261005-referencia-convocatoria-elecciones.aspx"
+    }
+   ],
+   "id": "xv-021",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Sustituir la Ley de Secretos Oficiales de 1968 por una ley de información clasificada",
+   "tema": "Derechos",
+   "partido": "SUMAR",
+   "origen": "programa",
+   "texto_original": "la garantía del derecho al libre acceso y consulta gratuita de los archivos públicos y privados con la reforma de la Ley de Secretos Oficiales",
+   "fuente": {
+    "nombre": "Sumar, «Un programa para ti» (elecciones generales 2023)",
+    "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+    "pagina": 134
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-07-22",
+     "texto": "El Consejo de Ministros aprueba el Proyecto de Ley de Información Clasificada, que sustituye a la Ley de Secretos Oficiales de 1968, y lo remite a las Cortes.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2025/220725-rueda-de-prensa-ministros.aspx"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2026-02-24",
+     "texto": "Tramitado con competencia legislativa plena en la Comisión Constitucional; en febrero de 2026 acumulaba 18 ampliaciones del plazo de enmiendas. No consta su aprobación antes de la disolución de las Cortes (5-10-2026).",
+     "url": "https://www.elespanol.com/espana/politica/20260224/sanfermines-no-gobierno-demora-ley-secretos-oficiales-exprime-golpe-tejero/1003744142610_0.html"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Norma sin gasto específico.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Al cierre seguía vigente la Ley 9/1968 de Secretos Oficiales.",
+     "url": null
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El Gobierno aprobó y remitió a las Cortes el Proyecto de Ley de Información Clasificada el 22-7-2025 (BOCG de 29-8-2025, expediente 121/000067). La tramitación en la Comisión Constitucional se prolongó con sucesivas ampliaciones del plazo de enmiendas y el proyecto decayó con la disolución de las Cortes el 5-10-2026.",
+   "evidencias": [
+    {
+     "fecha": "2025-07-22",
+     "texto": "Consejo de Ministros: proyecto de ley con plazos de desclasificación automática (45 años para alto secreto, prorrogables 15).",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2025/220725-rueda-de-prensa-ministros.aspx"
+    },
+    {
+     "fecha": "2025-08-29",
+     "texto": "BOCG publica el Proyecto de Ley de Información Clasificada (121/000067), encomendado a la Comisión Constitucional.",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-65-1.PDF"
+    },
+    {
+     "fecha": "2026-02-24",
+     "texto": "El Español cifra en 18 las prórrogas del plazo de enmiendas.",
+     "url": "https://www.elespanol.com/espana/politica/20260224/sanfermines-no-gobierno-demora-ley-secretos-oficiales-exprime-golpe-tejero/1003744142610_0.html"
+    },
+    {
+     "fecha": "2026-10-05",
+     "texto": "Disolución de las Cortes; decae el proyecto.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261005-referencia-convocatoria-elecciones.aspx"
+    }
+   ],
+   "id": "xv-022",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Aprobar una ley de amnistía para los encausados por el procés",
+   "tema": "Modelo territorial",
+   "partido": "PSOE",
+   "origen": "investidura",
+   "texto_original": "en nombre de España, en interés de España y en defensa de la concordia entre españoles, vamos a conceder una amnistía a las personas encausadas por el procés catalán.",
+   "fuente": {
+    "nombre": "Diario de Sesiones del Congreso, Pleno n.º 7 (15-11-2023), discurso de investidura de Pedro Sánchez",
+    "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-7.PDF",
+    "pagina": 18
+   },
+   "fecha_compromiso": "2023-11-15",
+   "administracion": "Estado · Cortes Generales · Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2023-11-13",
+     "texto": "El Grupo Socialista registra en el Congreso la Proposición de Ley Orgánica de amnistía y pide su tramitación por urgencia.",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-psoe-registra-en-solitario-la-proposicion-de-ley-organica-de-amnistia-y-solicita-que-se-tramite-por-la-via-de-urgencia-2023-11-14/"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2024-06-11",
+     "texto": "Ley Orgánica 1/2024, de 10 de junio, de amnistía, publicada en el BOE el 11-6-2024 y en vigor ese día.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11776"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa sin gasto.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-10-06",
+     "texto": "En vigor; el Tribunal Supremo denegó aplicarla a la malversación de dirigentes del procés y el TC anuló esa negativa en el amparo de Dolors Bassa el 6-10-2026.",
+     "url": "https://noticias.juridicas.com/actualidad/noticias/21296-el-tc-avala-amnistiar-la-malversacion-de-dirigentes-del-proces-y-ordena-al-supremo-aplicarla/"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "La amnistía se aprobó como Ley Orgánica 1/2024 (BOE de 11-6-2024). El TC la declaró constitucional en lo esencial el 26-6-2025 y el TJUE concluyó el 16-7-2026 que el Derecho de la Unión no se opone a ella. Su aplicación al delito de malversación siguió en litigio: el Supremo la denegó y el TC anuló esa negativa en un primer amparo el 6-10-2026.",
+   "evidencias": [
+    {
+     "fecha": "2023-11-13",
+     "texto": "El PSOE registra la proposición de ley orgánica de amnistía.",
+     "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/el-psoe-registra-en-solitario-la-proposicion-de-ley-organica-de-amnistia-y-solicita-que-se-tramite-por-la-via-de-urgencia-2023-11-14/"
+    },
+    {
+     "fecha": "2024-06-11",
+     "texto": "BOE publica la Ley Orgánica 1/2024, de amnistía.",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11776"
+    },
+    {
+     "fecha": "2025-06-26",
+     "texto": "El Pleno del TC desestima por seis votos a cuatro el recurso del PP, salvo en tres aspectos.",
+     "url": "https://www.economistjurist.es/actualidad-juridica/legislacion/el-pleno-del-tribunal-constitucional-valida-la-ley-de-amnistia-por-seis-votos-a-cuatro-porque-responde-a-una-situacion-excepcional/"
+    },
+    {
+     "fecha": "2026-07-16",
+     "texto": "La Gran Sala del TJUE concluye que el Derecho de la Unión no se opone a la ley de amnistía.",
+     "url": "https://www.elsaltodiario.com/independencia-de-catalunya/tjue-avala-amnistia-deja-al-tribunal-supremo-excusas"
+    },
+    {
+     "fecha": "2026-10-06",
+     "texto": "El TC, por siete votos a cinco, anula los autos del Supremo que negaban amnistiar la malversación (amparo de Dolors Bassa).",
+     "url": "https://noticias.juridicas.com/actualidad/noticias/21296-el-tc-avala-amnistiar-la-malversacion-de-dirigentes-del-proces-y-ordena-al-supremo-aplicarla/"
+    }
+   ],
+   "id": "xv-023",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Lograr la oficialidad del catalán, el euskera y el gallego en la Unión Europea",
+   "tema": "Modelo territorial",
+   "partido": "SUMAR",
+   "origen": "programa",
+   "texto_original": "La pluralidad lingüística no se debe limitar a las comunidades autónomas con lengua propia, sino que su promoción y uso debe extenderse al conjunto de España y sus instituciones, así como al marco de la UE.",
+   "fuente": {
+    "nombre": "Sumar, «Un programa para ti» (elecciones generales 2023)",
+    "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+    "pagina": 121
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+   "competencia": "estatal",
+   "presupuesto_previsto": "Estimación preliminar de la Comisión Europea: 132 millones de euros al año; España ofreció asumir el coste",
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": null,
+     "texto": "El Gobierno pidió formalmente en 2023 la modificación del régimen lingüístico de la UE y en septiembre de 2023 ofreció asumir todos los costes adicionales.",
+     "url": "https://es.euronews.com/2025/05/27/espana-vuelve-a-fracasar-en-su-intento-de-lograr-la-unanimidad-para-que-el-catalan-el-gall"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2026-09-22",
+     "texto": "El Consejo de Asuntos Generales no votó; la decisión requiere unanimidad y varios Estados mantuvieron reservas.",
+     "url": "https://es.ara.cat/politica/inaceptable-estados-miembros-cargan-espana-vincular-ampliacion-ue-catalan_1_5857244.html"
+    },
+    "financiacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Compromiso de España de sufragar el coste, sin crédito asignado al no aprobarse la oficialidad.",
+     "url": "https://es.euronews.com/2025/05/27/espana-vuelve-a-fracasar-en-su-intento-de-lograr-la-unanimidad-para-que-el-catalan-el-gall"
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "Las tres lenguas no eran oficiales en la UE al cierre del mandato.",
+     "url": null
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El Gobierno llevó la petición al Consejo de Asuntos Generales desde 2023. La votación prevista el 27-5-2025 se aplazó por falta de unanimidad y en el Consejo del 22-9-2026 España volvió a plantearla, vinculándola a futuras ampliaciones, sin votación ni decisión vinculante.",
+   "evidencias": [
+    {
+     "fecha": "2025-05-27",
+     "texto": "España no logra la unanimidad; Finlandia, Suecia y Austria expresan reservas y se concede más tiempo.",
+     "url": "https://es.euronews.com/2025/05/27/espana-vuelve-a-fracasar-en-su-intento-de-lograr-la-unanimidad-para-que-el-catalan-el-gall"
+    },
+    {
+     "fecha": "2026-09-22",
+     "texto": "España vincula el reconocimiento de las tres lenguas a la adhesión de nuevos Estados; Alemania, Suecia y Lituania lo rechazan; no hay votación.",
+     "url": "https://es.ara.cat/politica/inaceptable-estados-miembros-cargan-espana-vincular-ampliacion-ue-catalan_1_5857244.html"
+    }
+   ],
+   "id": "xv-024",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Ayuda directa para gafas y lentillas a menores",
+   "tema": "Sanidad",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Propondremos un programa específico de ayuda directa para la compra de gafas y lentillas a menores de 18 años para familias con menos recursos.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://clientes.franciscomorales.es/wp-content/uploads/ACUERDO_GOBIERNO_COALICION_2023-DEF.pdf",
+    "pagina": 25
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Sanidad",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-05-26",
+     "texto": "Sánchez anuncia una ayuda de 100 euros para gafas o lentillas a menores de 16 años, sin requisito de renta, con 48 millones de euros.",
+     "url": "https://www.lamoncloa.gob.es/presidente/actividades/paginas/2025/260525-sanchez-politicas-publicas-salud.aspx"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2025-10-09",
+     "texto": "Real Decreto 902/2025, de 7 de octubre, publicado en el BOE el 9-10-2025.",
+     "url": "https://www.boe.es/eli/es/rd/2025/10/07/902"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2026-06-12",
+     "texto": "47.775.000 euros en el real decreto (2025-2026), ampliados en 23,4 millones hasta 70 millones en junio de 2026.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/Paginas/2026/120626-plan-veo-financiacion-2026.aspx"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-06-12",
+     "texto": "Plan Veo operativo desde el 17-12-2025; 325.661 menores beneficiarios hasta mayo de 2026. Cubre hasta los 16 años, no hasta los 18 prometidos.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/Paginas/2026/120626-plan-veo-financiacion-2026.aspx"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El Real Decreto 902/2025 creó una ayuda de hasta 100 euros por menor de hasta 16 años, sin requisito de renta, para compras hasta el 31-12-2026. Se solicita desde el 17-12-2025 y su dotación pasó de 47,8 a 70 millones de euros en junio de 2026. El límite de edad es inferior al del compromiso (18 años) y la ayuda es temporal.",
+   "evidencias": [
+    {
+     "fecha": "2025-05-26",
+     "texto": "Anuncio del presidente del Gobierno.",
+     "url": "https://www.lamoncloa.gob.es/presidente/actividades/paginas/2025/260525-sanchez-politicas-publicas-salud.aspx"
+    },
+    {
+     "fecha": "2025-10-09",
+     "texto": "BOE publica el Real Decreto 902/2025 (BOE-A-2025-20076).",
+     "url": "https://www.boe.es/eli/es/rd/2025/10/07/902"
+    },
+    {
+     "fecha": "2025-12-16",
+     "texto": "Sanidad anuncia que las ayudas pueden solicitarse desde el 17-12-2025 en ópticas adheridas.",
+     "url": "https://www.sanidad.gob.es/ca/gabinete/notasPrensa.do?id=6816"
+    },
+    {
+     "fecha": "2026-06-12",
+     "texto": "Balance: 325.661 beneficiarios y financiación elevada a 70 millones.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/Paginas/2026/120626-plan-veo-financiacion-2026.aspx"
+    }
+   ],
+   "id": "xv-025",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Incorporar la salud bucodental a la cartera común del SNS",
+   "tema": "Sanidad",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Incrementaremos la cartera de servicios y prestaciones de la sanidad pública (salud bucodental, salud visual, salud mental), y en concreto, garantizaremos el derecho a la salud de todos los niños, niñas y adolescentes mediante el acceso a servicios de atención a la salud bucodental y la salud mental, y audífonos.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://clientes.franciscomorales.es/wp-content/uploads/ACUERDO_GOBIERNO_COALICION_2023-DEF.pdf",
+    "pagina": 25
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Sanidad · Comunidades autónomas",
+   "competencia": "compartida",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-06-18",
+     "texto": "La Orden SND/606/2024 actualiza la cartera común e incorpora la ampliación bucodental de forma progresiva.",
+     "url": "https://boe.es/boe/dias/2024/06/18/pdfs/BOE-A-2024-12290.pdf"
+    },
+    "aprobacion": {
+     "estado": "si",
+     "fecha": "2024-06-18",
+     "texto": "Orden SND/606/2024, de 13 de junio, publicada en el BOE el 18-6-2024, priorizando población infantojuvenil, embarazadas, personas con discapacidad y pacientes oncológicos cervicofaciales.",
+     "url": "https://boe.es/boe/dias/2024/06/18/pdfs/BOE-A-2024-12290.pdf"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2026-05-26",
+     "texto": "68.058.000 euros repartidos a las CCAA para 2025 (CISNS, 18-9-2025) y 60.058.000 euros autorizados para 2026 (Consejo de Ministros, 26-5-2026).",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6917"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-05-26",
+     "texto": "Implantación progresiva gestionada por las CCAA; desde 2025 se suman los mayores de 65 años. No cubre aún a toda la población.",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6917"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "La ampliación bucodental, acordada en el CISNS en 2021, se incorporó a la cartera común con la Orden SND/606/2024 (BOE de 18-6-2024), con implantación progresiva por colectivos. El Estado transfirió 68 millones a las CCAA para 2025 y autorizó 60 millones para 2026; la cobertura se extiende por grupos (0-14 años, embarazadas, discapacidad, cáncer cervicofacial y, desde 2025, mayores de 65).",
+   "evidencias": [
+    {
+     "fecha": "2024-06-18",
+     "texto": "BOE publica la Orden SND/606/2024 (BOE-A-2024-12290).",
+     "url": "https://boe.es/boe/dias/2024/06/18/pdfs/BOE-A-2024-12290.pdf"
+    },
+    {
+     "fecha": "2025-09-18",
+     "texto": "El CISNS aprueba repartir 68.058.000 euros para la ampliación bucodental de 2025, con un 10 % para mayores de 65 años.",
+     "url": "https://www.sanidad.gob.es/eu/gabinete/notasPrensa.do?id=6748"
+    },
+    {
+     "fecha": "2026-05-26",
+     "texto": "El Consejo de Ministros autoriza la distribución de 60.058.000 euros para 2026.",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6917"
+    }
+   ],
+   "id": "xv-026",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Blindar por ley la universalidad del Sistema Nacional de Salud",
+   "tema": "Sanidad",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Blindaremos la universalidad de nuestro Sistema Nacional de Salud, culminando la aprobación en las Cortes de la Ley por la que se modifican diversas normas para consolidar la Equidad, Universalidad y Cohesión del Sistema Nacional de Salud, que ya aprobó el Consejo de Ministros.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://clientes.franciscomorales.es/wp-content/uploads/ACUERDO_GOBIERNO_COALICION_2023-DEF.pdf",
+    "pagina": 24
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de Sanidad",
+   "competencia": "compartida",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-05-14",
+     "texto": "El Consejo de Ministros aprueba el Proyecto de Ley de Universalidad del SNS (migrantes sin residencia legal, ascendientes reagrupados, españoles residentes en el extranjero).",
+     "url": "https://www.sanidad.gob.es/en/gabinete/notasPrensa.do?id=6421"
+    },
+    "aprobacion": {
+     "estado": "parcial",
+     "fecha": "2026-03-12",
+     "texto": "La ley no se aprobó (plazo de enmiendas con más de 60 prórrogas); el Real Decreto 180/2026 reguló el acceso de las personas extranjeras sin residencia legal (BOE 12-3-2026).",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5714"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa; la asistencia se financia con los presupuestos sanitarios ordinarios.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2026-03-13",
+     "texto": "El real decreto está en vigor desde el 13-3-2026; el resto del proyecto de ley no llegó a aplicarse.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5714"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El Proyecto de Ley de Universalidad (14-5-2024) quedó paralizado en el Congreso y decayó con la disolución de las Cortes el 5-10-2026. Por vía reglamentaria, el Real Decreto 180/2026 (en vigor el 13-3-2026) unificó el procedimiento de acceso a la sanidad pública de las personas extranjeras sin residencia legal y amplió la cobertura de españoles residentes en el exterior en estancias temporales.",
+   "evidencias": [
+    {
+     "fecha": "2024-05-14",
+     "texto": "El Consejo de Ministros aprueba el Proyecto de Ley de Universalidad del SNS.",
+     "url": "https://www.sanidad.gob.es/en/gabinete/notasPrensa.do?id=6421"
+    },
+    {
+     "fecha": "2024-06-18",
+     "texto": "El Consejo de Ministros aprueba por separado el Proyecto de Ley para consolidar la equidad y cohesión del SNS.",
+     "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6456"
+    },
+    {
+     "fecha": "2026-03-09",
+     "texto": "Redacción Médica: la ley de universalidad, «totalmente parada», acumula más de 60 prórrogas; Sanidad lleva un real decreto al Consejo de Ministros.",
+     "url": "https://www.redaccionmedica.com/secciones/ministerio-sanidad/sanidad-reactiva-la-universalidad-del-sns-con-la-ley-varada-en-el-congreso-1690"
+    },
+    {
+     "fecha": "2026-03-12",
+     "texto": "BOE publica el Real Decreto 180/2026, de 11 de marzo (BOE-A-2026-5714).",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5714"
+    },
+    {
+     "fecha": "2026-10-05",
+     "texto": "Disolución de las Cortes; decae el proyecto de ley.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261005-referencia-convocatoria-elecciones.aspx"
+    }
+   ],
+   "id": "xv-027",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Aprobar una ley abolicionista de la prostitución",
+   "tema": "Igualdad",
+   "partido": "PSOE",
+   "origen": "programa",
+   "texto_original": "Aboliremos la prostitución. Desarrollaremos una ley para prohibir el proxenetismo en todas sus formas, que incluya el castigo de la tercería locativa y la sanción a los proxenetas.",
+   "fuente": {
+    "nombre": "PSOE, Programa electoral elecciones generales 2023",
+    "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+    "pagina": 158
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Igualdad · Cortes Generales",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2024-05-21",
+     "texto": "El Grupo Socialista lleva al Pleno su proposición de ley contra el proxenetismo (tercería locativa y sanción a compradores).",
+     "url": "https://www.menorca.info/actualidad/nacional/2024/05/21/2168591/congreso-congreso-deja-caer-ley-contra-proxenetismo.html"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2026-07-27",
+     "texto": "Rechazada la toma en consideración en 2024; el anteproyecto anunciado por Igualdad para septiembre de 2025 no llegó al Consejo de Ministros.",
+     "url": "https://www.elespanol.com/espana/20260727/anos-despues-psoe-dice-trabajar-ley-prostitucion-feministas-no-creen-amigos-sanchez-interesa/1003744331442_0.html"
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Sin norma aprobada; no hay gasto asociado verificable.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "No hubo cambios legales en la materia.",
+     "url": null
+    }
+   },
+   "descartado": {
+    "fecha": "2024-05-21",
+    "texto": "El Pleno del Congreso rechaza la toma en consideración de la proposición del PSOE: 122 votos a favor, 184 en contra (PP, Sumar, ERC, Junts, PNV, Bildu) y 36 abstenciones.",
+    "url": "https://www.menorca.info/actualidad/nacional/2024/05/21/2168591/congreso-congreso-deja-caer-ley-contra-proxenetismo.html"
+   },
+   "verificable": true,
+   "justificacion": "La proposición de ley del PSOE fue rechazada en el Congreso el 21-5-2024 con el voto en contra de PP, Sumar y otros grupos. En junio de 2025 el Ministerio de Igualdad anunció un anteproyecto para septiembre de ese año que no se llevó al Consejo de Ministros, y en mayo de 2026 la medida no figuraba en el Plan Anual Normativo.",
+   "evidencias": [
+    {
+     "fecha": "2024-05-21",
+     "texto": "El Congreso rechaza tramitar la ley del PSOE contra el proxenetismo (122-184-36).",
+     "url": "https://www.menorca.info/actualidad/nacional/2024/05/21/2168591/congreso-congreso-deja-caer-ley-contra-proxenetismo.html"
+    },
+    {
+     "fecha": "2026-07-27",
+     "texto": "El Español: el anteproyecto anunciado en junio de 2025 no llegó al Consejo de Ministros; Bolaños indicó el 5-5-2026 que no está en el Plan Anual Normativo 2026.",
+     "url": "https://www.elespanol.com/espana/20260727/anos-despues-psoe-dice-trabajar-ley-prostitucion-feministas-no-creen-amigos-sanchez-interesa/1003744331442_0.html"
+    }
+   ],
+   "id": "xv-028",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  },
+  {
+   "titulo": "Reformar el acceso a la carrera judicial y fiscal con un sistema de becas públicas",
+   "tema": "Justicia",
+   "partido": "PSOE+SUMAR",
+   "origen": "acuerdo_coalicion",
+   "texto_original": "Propondremos un nuevo modelo de acceso, formación, especialización y promoción de jueces y fiscales, desarrollando un sistema de becas públicas, ayudas y compensaciones para preparar el acceso al empleo público en la justicia, con el objeto de garantizar la igualdad de oportunidades.",
+   "fuente": {
+    "nombre": "Acuerdo de coalición PSOE–Sumar «España avanza»",
+    "url": "https://clientes.franciscomorales.es/wp-content/uploads/ACUERDO_GOBIERNO_COALICION_2023-DEF.pdf",
+    "pagina": 44
+   },
+   "fecha_compromiso": "2023-10-24",
+   "administracion": "Estado · Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": "legislatura",
+   "fases": {
+    "anuncio": {
+     "estado": "si",
+     "fecha": "2025-05-13",
+     "texto": "El Consejo de Ministros aprueba y remite al Congreso el Proyecto de Ley Orgánica de ampliación y fortalecimiento de las carreras judicial y fiscal (examen escrito, becas SERÉ por ley, estabilización de sustitutos).",
+     "url": "https://www.mjusticia.gob.es/w/el-gobierno-remite-al-congreso-la-mayor-reforma-de-la-carrera-judicial-en-40-a%C3%B1os-"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": "2025-09-23",
+     "texto": "Superó el debate de totalidad en junio de 2025, pero quedó bloqueado en la Comisión de Justicia por falta de apoyos; decayó con la disolución de las Cortes (5-10-2026).",
+     "url": "https://www.vozpopuli.com/espana/politica/el-psoe-bloquea-la-comision-de-justicia-ante-la-incapacidad-de-bolanos-para-reunir-apoyos-para-su-proyecto-estrella.html"
+    },
+    "financiacion": {
+     "estado": "si",
+     "fecha": "2026-04-13",
+     "texto": "Becas SERÉ: 15,6 millones de euros en 2025 y 17,9 millones en 2026 (1.425 becas de 12.600 euros anuales).",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/Paginas/2026/130426-bolanos-becas-sere.aspx"
+    },
+    "ejecucion": {
+     "estado": "parcial",
+     "fecha": "2025-12-12",
+     "texto": "Las becas SERÉ funcionan (1.290 beneficiarios en la convocatoria de 2025), pero el nuevo modelo de acceso no entró en vigor.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/Paginas/2025/121225-beneficiarios-becas-sere.aspx"
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "El proyecto de ley orgánica que cambiaba el acceso a las carreras judicial y fiscal se aprobó en el Consejo de Ministros el 13-5-2025, quedó bloqueado en la Comisión de Justicia y decayó con la disolución de las Cortes el 5-10-2026. El sistema de becas SERÉ para opositores siguió ampliándose por convocatoria anual (17,9 millones en 2026), sin el rango legal previsto en el proyecto.",
+   "evidencias": [
+    {
+     "fecha": "2025-05-13",
+     "texto": "El Gobierno remite al Congreso el proyecto de ley orgánica.",
+     "url": "https://www.mjusticia.gob.es/w/el-gobierno-remite-al-congreso-la-mayor-reforma-de-la-carrera-judicial-en-40-a%C3%B1os-"
+    },
+    {
+     "fecha": "2025-09-23",
+     "texto": "Vozpópuli: el proyecto está encallado en la Comisión de Justicia por falta de apoyo de Junts.",
+     "url": "https://www.vozpopuli.com/espana/politica/el-psoe-bloquea-la-comision-de-justicia-ante-la-incapacidad-de-bolanos-para-reunir-apoyos-para-su-proyecto-estrella.html"
+    },
+    {
+     "fecha": "2025-12-12",
+     "texto": "Listado definitivo de becas SERÉ 2025: 1.290 beneficiarios y más de 15 millones; el proyecto sigue en tramitación.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/Paginas/2025/121225-beneficiarios-becas-sere.aspx"
+    },
+    {
+     "fecha": "2026-04-13",
+     "texto": "Convocatoria SERÉ 2026: 17,9 millones y 1.425 becas.",
+     "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/presidencia-justicia-relaciones-cortes/Paginas/2026/130426-bolanos-becas-sere.aspx"
+    },
+    {
+     "fecha": "2026-10-05",
+     "texto": "Disolución de las Cortes; decae el proyecto.",
+     "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261005-referencia-convocatoria-elecciones.aspx"
+    }
+   ],
+   "id": "xv-029",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "en_ejecucion",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "en_ejecucion"
+  },
+  {
+   "titulo": "Rebajar la edad de voto a los 16 años",
+   "tema": "Derechos",
+   "partido": "SUMAR",
+   "origen": "programa",
+   "texto_original": "Reconocimiento del derecho de sufragio a partir de los 16 años.",
+   "fuente": {
+    "nombre": "Sumar, «Un programa para ti» (elecciones generales 2023)",
+    "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+    "pagina": 102
+   },
+   "fecha_compromiso": "2023-07-07",
+   "administracion": "Estado · Ministerio de Juventud e Infancia · Cortes Generales",
+   "competencia": "estatal",
+   "presupuesto_previsto": null,
+   "plazo": null,
+   "fases": {
+    "anuncio": {
+     "estado": "no",
+     "fecha": "2026-08-09",
+     "texto": "La ministra Sira Rego seguía anunciando que llevaría al Consejo de Ministros, después del verano de 2026, una Ley de Juventud con el voto a los 16; no consta su aprobación.",
+     "url": "https://www.diariodeleon.es/nacional/260809/2093827/gobierno-propondra-vote-partir-16-anos.html"
+    },
+    "aprobacion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "No se modificó la LOREG.",
+     "url": null
+    },
+    "financiacion": {
+     "estado": "no_aplica",
+     "fecha": null,
+     "texto": "Medida normativa.",
+     "url": null
+    },
+    "ejecucion": {
+     "estado": "no",
+     "fecha": null,
+     "texto": "La edad mínima de voto siguió en 18 años en las elecciones del 29-11-2026.",
+     "url": null
+    }
+   },
+   "descartado": null,
+   "verificable": true,
+   "justificacion": "La Comisión de Juventud e Infancia aprobó el 27-6-2024 una iniciativa de Sumar, pactada con el PSOE, que instaba al Gobierno a estudiar en un año la reforma de la LOREG. El Ministerio de Juventud e Infancia incluyó la medida en un borrador de Ley de Juventud que no llegó a aprobarse en el Consejo de Ministros antes de la disolución de las Cortes.",
+   "evidencias": [
+    {
+     "fecha": "2024-06-27",
+     "texto": "La Comisión de Juventud e Infancia del Congreso aprueba la iniciativa de Sumar con apoyo del PSOE; PP y Vox en contra.",
+     "url": "https://valenciaplaza.com/valenciaplaza/el-congreso-pide-por-rebajar-a-16-anos-la-edad-de-voto-y-da-un-ano-al-gobierno-para-reformar-la-ley"
+    },
+    {
+     "fecha": "2025-04-15",
+     "texto": "El Ministerio de Juventud e Infancia incorpora la rebaja a la futura Ley de Juventud; la portavoz del Gobierno dice que no se ha visto en el Consejo de Ministros.",
+     "url": "https://www.eldiario.es/sociedad/ministerio-juventud-e-infancia-ultima-ley-reducir-edad-voto-16-anos_1_12224333.html"
+    },
+    {
+     "fecha": "2026-08-09",
+     "texto": "Rego prevé llevar la Ley de Juventud al Consejo de Ministros tras el verano y estrenar el voto a los 16 en las europeas de 2029.",
+     "url": "https://www.diariodeleon.es/nacional/260809/2093827/gobierno-propondra-vote-partir-16-anos.html"
+    }
+   ],
+   "id": "xv-030",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "estado": "incumplido",
+     "nota": "Alta en el observatorio"
+    }
+   ],
+   "estado": "incumplido"
+  }
+ ]
+}

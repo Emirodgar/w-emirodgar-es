@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compromisos de gobierno | Atalaya</title>
+<meta name="description" content="Observatorio de promesas electorales: qué prometió cada Gobierno de España y qué consta que ha hecho, compromiso a compromiso, distinguiendo anuncio, aprobación, financiación y ejecución.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/atalaya/compromisos/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/atalaya/assets/shell.css">
+<link rel="stylesheet" href="/atalaya/assets/fonts.css">
+<style>
+:root{--bg:#07090d;--panel:#0e1219;--panel2:#131a24;--line:#1f2937;--txt:#e5e9f0;--mut:#8b97a8;--acc:#22d3ee;--mono:'JetBrains Mono',ui-monospace,monospace;
+--cumplido:#34d399;--en_ejecucion:#fbbf24;--pendiente:#94a3b8;--incumplido:#f87171;--no_verificable:#818cf8;--sin_evaluar:#475569}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.45}
+button,select,input{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px 16px;min-height:56px;border-bottom:1px solid var(--line);background:#05070a;position:sticky;top:0;z-index:1000}
+.pt{font-size:18px;font-weight:700}.pt small{font-size:13px;font-weight:400;color:var(--mut);margin-left:8px}
+.tagline{font-family:var(--mono);font-size:12px;color:var(--mut);letter-spacing:.04em}
+.tabs{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.tabs button{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer;text-align:left;line-height:1.2}
+.tabs button small{display:block;font-size:11px;color:var(--mut)}
+.tabs button[aria-selected=true]{background:var(--acc);color:#04222a;border-color:var(--acc);font-weight:600}
+.tabs button[aria-selected=true] small{color:#0b3a44}
+.wrap{padding:12px 16px 24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:12px}
+.card>h2{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:10px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.card>h2 em{font-style:normal;text-transform:none;letter-spacing:0;font-family:Inter,system-ui,sans-serif;font-weight:400}
+.body{padding:12px 14px}
+.note{color:var(--mut);font-size:12px;margin-top:10px}
+.empty{padding:18px 14px;color:var(--mut)}
+.mh{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.mh h3{font-size:17px}
+.mh .meta{color:var(--mut);font-size:13px;margin-top:3px}
+.mh .st{margin-left:auto;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--line);border-radius:12px;padding:3px 10px;white-space:nowrap}
+.mh .st.en_curso{color:var(--cumplido);border-color:#1f5a46}.mh .st.en_formacion{color:var(--en_ejecucion);border-color:#5a4a1f}
+.fuentes{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.fuentes a{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:2px 9px;text-decoration:none;color:var(--mut)}
+.fuentes a:hover{color:var(--acc);border-color:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;border-top:3px solid var(--line)}
+.kpi b{display:block;font-family:var(--mono);font-size:24px;font-weight:600}
+.kpi span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.kpi small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.grid2{display:grid;grid-template-columns:minmax(280px,1fr) 2fr;gap:12px}
+.grid2>.card{margin-bottom:12px}
+.donut{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.donut svg{width:150px;height:150px;flex:none}
+.ley{list-style:none;flex:1;min-width:170px;display:grid;gap:2px}
+.ley button{width:100%;display:flex;gap:8px;align-items:center;background:none;border:1px solid transparent;border-radius:6px;padding:5px 7px;cursor:pointer;text-align:left}
+.ley button:hover{background:var(--panel2)}.ley button[aria-pressed=true]{border-color:var(--acc);background:var(--panel2)}
+.ley .n{margin-left:auto;font-family:var(--mono)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}
+.fun{display:grid;gap:9px}
+.fun .r{display:grid;grid-template-columns:110px 1fr 70px;gap:10px;align-items:center;font-size:13px}
+.fun .bar{display:flex;height:16px;border-radius:3px;overflow:hidden;background:var(--panel2)}
+.fun .bar i{display:block;height:100%}
+.fun .v{font-family:var(--mono);font-size:12px;text-align:right;color:var(--mut)}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-top:10px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.temas{display:grid;gap:6px}
+.temas .r{display:grid;grid-template-columns:140px 1fr 30px;gap:10px;align-items:center;font-size:13px;cursor:pointer;border-radius:4px;padding:1px 0}
+.temas .r:hover{background:var(--panel2)}
+.temas .stk{display:flex;height:12px;border-radius:3px;overflow:hidden;background:var(--panel2)}
+.temas .stk i{display:block;height:100%}
+.temas .v{font-family:var(--mono);font-size:12px;color:var(--mut);text-align:right}
+.bar2{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:10px}
+.bar2 label{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
+.bar2 select,.bar2 input{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:7px 10px;min-width:140px}
+.bar2 input{min-width:220px}
+.bar2 .cnt{margin-left:auto;color:var(--mut);font-size:12px;align-self:center}
+.lt{width:100%;border-collapse:collapse;font-size:13px}
+.lt th,.lt td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.lt th{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;font-weight:600;background:var(--panel)}
+.lt tbody tr{cursor:pointer}.lt tbody tr:hover{background:var(--panel2)}
+.est{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;color:#05070a;font-weight:600;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.ph{display:flex;gap:3px;align-items:center}
+.ph i{display:block;width:16px;height:6px;border-radius:2px;background:var(--panel2);border:1px solid var(--line)}
+.ph i.si{background:var(--cumplido);border-color:var(--cumplido)}.ph i.parcial{background:var(--en_ejecucion);border-color:var(--en_ejecucion)}.ph i.no_aplica{background:transparent;border-style:dashed}
+.scroll{overflow-x:auto}
+.crit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.crit table{width:100%;border-collapse:collapse;font-size:13px}
+.crit td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.crit td:first-child{white-space:nowrap;font-weight:600}
+.crit ul{margin:0 0 0 18px;font-size:13px;display:grid;gap:6px}
+.crit h3{font-size:12px;font-family:var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.cand{display:grid;gap:8px;margin-top:10px}
+.cand a{color:var(--acc)}
+/* Ficha */
+.dr{position:fixed;top:68px;bottom:16px;right:16px;width:min(460px,calc(100vw - 32px));z-index:1800;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:-8px 8px 30px rgba(0,0,0,.55);display:flex;flex-direction:column;overflow:hidden}
+.dr[hidden]{display:none}
+.dh{display:flex;gap:10px;align-items:flex-start;padding:14px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:16px}.dh .sub{color:var(--mut);font-size:12px;margin-top:4px}
+.dx{margin-left:auto;background:none;border:0;font-size:22px;line-height:1;cursor:pointer;color:var(--mut)}
+.db{padding:12px 14px;overflow-y:auto;flex:1;font-size:13px}
+.db h3{font-family:var(--mono);font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.1em;margin:16px 0 6px}
+.db blockquote{border-left:3px solid var(--acc);background:var(--panel2);padding:8px 10px;font-style:italic}
+.db blockquote footer{font-style:normal;color:var(--mut);font-size:12px;margin-top:5px}
+.db dl{display:grid;grid-template-columns:120px 1fr;gap:6px 10px}
+.db dt{color:var(--mut)}
+.db a{color:var(--acc)}
+.steps{list-style:none;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:18px 1fr;gap:8px;padding-bottom:10px;position:relative}
+.steps li:not(:last-child)::after{content:'';position:absolute;left:8px;top:16px;bottom:0;width:2px;background:var(--line)}
+.steps .b{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);background:var(--panel);z-index:1}
+.steps .b.si{background:var(--cumplido);border-color:var(--cumplido)}.steps .b.parcial{background:var(--en_ejecucion);border-color:var(--en_ejecucion)}.steps .b.no_aplica{border-style:dashed}
+.steps .t b{font-size:13px}.steps .t span{color:var(--mut);font-size:12px;margin-left:6px}
+.steps .t p{margin-top:2px}
+.ev{list-style:none;display:grid;gap:6px}
+.ev time{font-family:var(--mono);font-size:12px;color:var(--mut);margin-right:6px}
+.desc{border:1px solid #5a2a2a;background:#1a0f12;border-radius:6px;padding:8px 10px;margin-top:10px}
+@media (max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.grid2,.crit{grid-template-columns:1fr}}
+@media (max-width:700px){.kpis{grid-template-columns:repeat(2,1fr)}.dr{top:0;bottom:0;right:0;width:100vw;border-radius:0;z-index:2000}.fun .r{grid-template-columns:90px 1fr 60px}.lt .hm{display:none}}
+</style>
+</head>
+<body>
+<script src="/atalaya/assets/shell.js?v=9"></script>
+<header class="top">
+  <h1 class="pt">Compromisos <small>qué prometió cada Gobierno y qué consta que ha hecho</small></h1>
+  <span class="tagline">Inteligencia electoral</span>
+  <div class="tabs" role="tablist" aria-label="Mandato" id="tabs"></div>
+</header>
+
+<main class="wrap">
+  <section class="card"><div class="body" id="mh"></div></section>
+  <div id="conDatos">
+    <section class="kpis" id="kpis" aria-label="Resumen"></section>
+    <div class="grid2">
+      <section class="card">
+        <h2><span>Estado de cumplimiento</span></h2>
+        <div class="body"><div class="donut" id="donut"></div></div>
+      </section>
+      <section class="card">
+        <h2><span>Del anuncio a la ejecución <em>cuántos compromisos han superado cada fase</em></span></h2>
+        <div class="body"><div class="fun" id="fun"></div>
+          <div class="lg"><span><i style="background:var(--cumplido)"></i>Hecho</span><span><i style="background:var(--en_ejecucion)"></i>Parcial</span><span><i style="background:var(--panel2);border:1px solid var(--line)"></i>No / sin dato</span></div>
+          <p class="note">Anunciar no es cumplir, y aprobar una ley tampoco si no se aplica. Cada fase exige su propia prueba.</p></div>
+      </section>
+    </div>
+    <section class="card">
+      <h2><span>Por tema <em>pincha en un tema para filtrar la lista</em></span></h2>
+      <div class="body"><div class="temas" id="temas"></div></div>
+    </section>
+    <section class="card">
+      <h2><span>Todos los compromisos</span></h2>
+      <div class="body">
+        <div class="bar2" role="group" aria-label="Filtros">
+          <div><label for="fe">Estado</label><select id="fe"></select></div>
+          <div><label for="ft">Tema</label><select id="ft"></select></div>
+          <div><label for="fp">Partido</label><select id="fp"></select></div>
+          <div><label for="fo">Origen</label><select id="fo"></select></div>
+          <div><label for="fq">Buscar</label><input id="fq" type="search" placeholder="Ej.: jornada, vivienda, SMI"></div>
+          <span class="cnt" id="cnt" aria-live="polite"></span>
+        </div>
+        <div class="scroll"><table class="lt" id="lt"></table></div>
+      </div>
+    </section>
+  </div>
+  <section class="card">
+    <h2><span>Cómo evaluamos <em>la misma regla para todos los Gobiernos y partidos</em></span></h2>
+    <div class="body" id="crit"></div>
+  </section>
+</main>
+
+<aside class="dr" id="dr" hidden aria-labelledby="dName">
+  <div class="dh"><div style="min-width:0"><h2 id="dName" tabindex="-1"></h2><p class="sub" id="dSub"></p></div><button class="dx" id="dx" aria-label="Cerrar ficha">×</button></div>
+  <div class="db" id="dBody"></div>
+</aside>
+
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var url=function(u){return /^https?:\/\//.test(u||'')?u:''};
+var lnk=function(u,t){u=url(u);return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+(t||'Fuente')+'</a>':''};
+var NOM={cumplido:'Cumplido',en_ejecucion:'En ejecución',pendiente:'Pendiente',incumplido:'Incumplido',no_verificable:'No verificable',sin_evaluar:'Sin evaluar'};
+var NOMS={cumplido:'Cumplidos',en_ejecucion:'En ejecución',pendiente:'Pendientes',incumplido:'Incumplidos',no_verificable:'No verificables',sin_evaluar:'Sin evaluar'};
+var FASES=['anuncio','aprobacion','financiacion','ejecucion'],FN={anuncio:'Anuncio',aprobacion:'Aprobación',financiacion:'Financiación',ejecucion:'Ejecución'};
+var VF={si:'Hecho',parcial:'Parcial',no:'No',no_aplica:'No aplica'};
+var ORIG={acuerdo_coalicion:'Acuerdo de gobierno',investidura:'Investidura',programa:'Programa electoral',anuncio_gobierno:'Anuncio del Gobierno'};
+var COLP={PSOE:'#e11d48',SUMAR:'#ec4899','PSOE+SUMAR':'#f472b6',PP:'#2563eb',VOX:'#65a30d'};
+var col=function(e){return 'var(--'+e+')'};
+var MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+var fF=function(f){return f?+f.slice(8,10)+' '+MES[+f.slice(5,7)-1]+' '+f.slice(0,4):'—'};
+var IDX,M,EST=[],filtroEstado='';
+
+fetch('../data/compromisos.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+  IDX=d;EST=d.estados;
+  var q=new URLSearchParams(location.search).get('m'),hash=location.hash.slice(1);
+  var ini=d.mandatos.filter(function(m){return m.id===q})[0]||(hash&&d.mandatos.filter(function(m){return hash.indexOf(m.id.split('-')[0]+'-')===0})[0])||d.mandatos.filter(function(m){return m.total>0})[0]||d.mandatos[0];
+  $('tabs').innerHTML=d.mandatos.map(function(m){return '<button role="tab" data-m="'+esc(m.id)+'" aria-selected="false">'+esc(m.presidente||'Gobierno en formación')+'<small>'+esc(m.corto||m.nombre)+'</small></button>'}).join('');
+  $('tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(b)cargar(b.dataset.m,true)});
+  crit();
+  ['fe','ft','fp','fo'].forEach(function(id){$(id).addEventListener('change',function(){if(id==='fe')filtroEstado=$('fe').value;lista()})});
+  $('fq').addEventListener('input',lista);
+  $('dx').addEventListener('click',cerrar);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')cerrar()});
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-c]');if(t)ficha(t.dataset.c)});
+  document.addEventListener('keydown',function(e){var t=e.target.closest&&e.target.closest('[data-c]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();ficha(t.dataset.c)}});
+  cargar(ini.id,false,hash);
+}).catch(function(){$('mh').innerHTML='<p class="empty">No se pudieron leer los datos.</p>'});
+
+function cargar(id,push,abrir){
+  var m=IDX.mandatos.filter(function(x){return x.id===id})[0];if(!m)return;
+  document.querySelectorAll('#tabs button').forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.m===id))});
+  if(push)history.replaceState(null,'','?m='+encodeURIComponent(id));
+  cerrar();
+  fetch('../data/'+m.fichero,{cache:'no-cache'}).then(function(r){return r.json()}).then(function(full){
+    M=full;M.resumen=m;filtroEstado='';
+    cabecera();
+    var hay=(M.compromisos||[]).length>0;$('conDatos').hidden=!hay;
+    if(!hay)return;
+    filtros();kpis();donut();embudo();temas();lista();
+    if(abrir&&M.compromisos.some(function(c){return c.id===abrir}))ficha(abrir);
+  });
+}
+function cabecera(){
+  var m=M.resumen,cerrado=m.estado==='cerrado';
+  var periodo=m.inicio?fF(m.inicio)+' – '+(m.fin?fF(m.fin):'hoy'):'Pendiente de investidura';
+  var st={en_curso:'En curso',en_formacion:'En formación',cerrado:'Mandato cerrado'}[m.estado];
+  var h='<div class="mh"><div><h3>'+esc(m.nombre)+'</h3><p class="meta">'+(m.presidente?'Presidente: <b>'+esc(m.presidente)+'</b> · ':'')+(m.partidos&&m.partidos.length?'Partidos: '+m.partidos.map(function(p){return '<span class="dot" style="background:'+(COLP[p]||'#888')+';margin:0 4px 0 2px"></span>'+esc(p)}).join(' ')+' · ':'')+esc(periodo)+(m.fecha_corte?' · Evaluado a '+fF(m.fecha_corte):'')+'</p></div><span class="st '+m.estado+'">'+st+'</span></div>';
+  if(m.nota)h+='<p class="note" style="font-size:13px">'+esc(m.nota)+'</p>';
+  if(m.fuentes&&m.fuentes.length)h+='<div class="fuentes">'+m.fuentes.map(function(f){return url(f.url)?'<a href="'+esc(f.url)+'" target="_blank" rel="noopener noreferrer">'+esc(f.titulo)+(f.fecha?' · '+f.fecha.slice(0,4):'')+'</a>':''}).join('')+'</div>';
+  if(m.estado==='en_formacion'){
+    h+='<div class="cand"><p>Programas de los partidos que negocian para gobernar. Sus promesas, con cita literal y página, ya están en <a href="/atalaya/programas/">Programas</a>; pasarán aquí cuando haya Gobierno y acuerdo:</p>'+(m.candidatos||[]).map(function(c){return '<p><span class="dot" style="background:'+(COLP[c.partido]||'#888')+';margin-right:6px"></span><b>'+esc(c.partido)+'</b> · '+lnk(c.url,esc(c.titulo))+(c.fecha?' ('+fF(c.fecha)+')':'')+'</p>'}).join('')+'</div>';
+  }
+  $('mh').innerHTML=h;
+}
+function filtros(){
+  var cs=M.compromisos,u=function(k){return cs.map(function(c){return c[k]}).filter(function(x,i,a){return x&&a.indexOf(x)===i}).sort()};
+  $('fe').innerHTML='<option value="">Todos</option>'+EST.filter(function(e){return M.resumen.por_estado[e]}).map(function(e){return '<option value="'+e+'">'+nomE(e)+'</option>'}).join('');
+  $('ft').innerHTML='<option value="">Todos</option>'+u('tema').map(function(t){return '<option>'+esc(t)+'</option>'}).join('');
+  $('fp').innerHTML='<option value="">Todos</option>'+u('partido').map(function(t){return '<option>'+esc(t)+'</option>'}).join('');
+  $('fo').innerHTML='<option value="">Todos</option>'+u('origen').map(function(t){return '<option value="'+t+'">'+esc(ORIG[t]||t)+'</option>'}).join('');
+  $('fq').value='';
+}
+function nomE(e,pl){var cerr=M&&M.resumen.estado==='cerrado';if(e==='en_ejecucion'&&cerr)return pl?'Parciales':'Parcial';return (pl?NOMS:NOM)[e]}
+function pct(n,t){return t?Math.round(n*100/t):0}
+function kpis(){
+  var r=M.resumen,t=r.total,p=r.por_estado;
+  var K=[['Compromisos',t,'evaluados con la misma regla','var(--acc)'],[nomE('cumplido',1),pct(p.cumplido,t)+'%',p.cumplido+' de '+t,col('cumplido')],[nomE('en_ejecucion',1),pct(p.en_ejecucion,t)+'%',p.en_ejecucion+' de '+t,col('en_ejecucion')],
+    [nomE('incumplido',1),pct(p.incumplido,t)+'%',p.incumplido+' de '+t,col('incumplido')],['Pendientes o sin dato',pct(p.pendiente+p.no_verificable+p.sin_evaluar,t)+'%',(p.pendiente+p.no_verificable+p.sin_evaluar)+' de '+t,col('pendiente')]];
+  $('kpis').innerHTML=K.map(function(k){return '<div class="kpi" style="border-top-color:'+k[3]+'"><span>'+k[0]+'</span><b>'+k[1]+'</b><small>'+k[2]+'</small></div>'}).join('');
+}
+function donut(){
+  var r=M.resumen,t=r.total,acc=0,R=15.9155,segs='';
+  EST.forEach(function(e){var n=r.por_estado[e];if(!n)return;var p=n*100/t;segs+='<circle class="sg" data-e="'+e+'" cx="21" cy="21" r="'+R+'" fill="none" stroke="'+col(e)+'" stroke-width="6" stroke-dasharray="'+p.toFixed(3)+' '+(100-p).toFixed(3)+'" stroke-dashoffset="'+(25-acc).toFixed(3)+'"></circle>';acc+=p});
+  $('donut').innerHTML='<svg viewBox="0 0 42 42" role="img" aria-label="'+r.por_estado.cumplido+' de '+t+' compromisos cumplidos"><circle cx="21" cy="21" r="'+R+'" fill="none" stroke="#131a24" stroke-width="6"></circle>'+segs+
+    '<text x="21" y="21" text-anchor="middle" fill="#e5e9f0" font-size="8" font-weight="700" font-family="JetBrains Mono,monospace">'+pct(r.por_estado.cumplido,t)+'%</text><text x="21" y="26.5" text-anchor="middle" fill="#8b97a8" font-size="3.2">cumplidos</text></svg>'+
+    '<ul class="ley">'+EST.filter(function(e){return r.por_estado[e]}).map(function(e){return '<li><button type="button" data-fe="'+e+'" aria-pressed="false"><span class="dot" style="background:'+col(e)+'"></span>'+nomE(e,1)+'<span class="n">'+r.por_estado[e]+'</span></button></li>'}).join('')+'</ul>';
+  $('donut').querySelectorAll('[data-fe]').forEach(function(b){b.addEventListener('click',function(){filtroEstado=filtroEstado===b.dataset.fe?'':b.dataset.fe;$('fe').value=filtroEstado;lista()})});
+}
+function embudo(){
+  var r=M.resumen,t=r.total;
+  $('fun').innerHTML=FASES.map(function(f){var x=r.por_fase[f],na=x.no_aplica,base=t-na,s=x.si,p=x.parcial;
+    return '<div class="r"><span>'+FN[f]+'</span><div class="bar" title="'+s+' hecho, '+p+' parcial'+(na?', '+na+' no aplica':'')+'"><i style="width:'+(base?s*100/base:0)+'%;background:var(--cumplido)"></i><i style="width:'+(base?p*100/base:0)+'%;background:var(--en_ejecucion)"></i></div><span class="v">'+(s+p)+' / '+base+'</span></div>'}).join('')+
+    '<p class="note" style="margin-top:0">Sobre los compromisos en los que la fase aplica'+(r.por_fase.financiacion.no_aplica?' (la financiación no aplica en '+r.por_fase.financiacion.no_aplica+' medidas solo normativas)':'')+'.</p>';
+}
+function temas(){
+  var cs=M.compromisos,by={};
+  cs.forEach(function(c){(by[c.tema]=by[c.tema]||[]).push(c)});
+  var ks=Object.keys(by).sort(function(a,b){return by[b].length-by[a].length||a.localeCompare(b)}),mx=Math.max.apply(null,ks.map(function(k){return by[k].length}));
+  $('temas').innerHTML=ks.map(function(k){var L=by[k];
+    return '<div class="r" data-tema="'+esc(k)+'" role="button" tabindex="0"><span>'+esc(k)+'</span><div class="stk" style="width:'+(L.length*100/mx)+'%">'+EST.map(function(e){var n=L.filter(function(c){return c.estado===e}).length;return n?'<i title="'+nomE(e,1)+': '+n+'" style="width:'+(n*100/L.length)+'%;background:'+col(e)+'"></i>':''}).join('')+'</div><span class="v">'+L.length+'</span></div>'}).join('');
+  $('temas').querySelectorAll('[data-tema]').forEach(function(el){var go=function(){$('ft').value=$('ft').value===el.dataset.tema?'':el.dataset.tema;lista();$('lt').scrollIntoView({behavior:'smooth',block:'start'})};el.addEventListener('click',go);el.addEventListener('keydown',function(e){if(e.key==='Enter')go()})});
+}
+function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+function lista(){
+  var t=$('ft').value,p=$('fp').value,o=$('fo').value,q=norm($('fq').value.trim());
+  var L=M.compromisos.filter(function(c){return (!filtroEstado||c.estado===filtroEstado)&&(!t||c.tema===t)&&(!p||c.partido===p)&&(!o||c.origen===o)&&(!q||norm(c.titulo+' '+c.texto_original+' '+c.administracion+' '+c.justificacion).indexOf(q)>=0)});
+  var ord={};EST.forEach(function(e,i){ord[e]=i});
+  L.sort(function(a,b){return ord[a.estado]-ord[b.estado]||a.tema.localeCompare(b.tema)||a.titulo.localeCompare(b.titulo)});
+  $('fe').value=filtroEstado;
+  document.querySelectorAll('[data-fe]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.fe===filtroEstado))});
+  document.querySelectorAll('.sg').forEach(function(s){s.style.opacity=!filtroEstado||s.dataset.e===filtroEstado?'1':'.2'});
+  $('cnt').textContent=L.length===M.compromisos.length?L.length+' compromisos':'Mostrando '+L.length+' de '+M.compromisos.length;
+  $('lt').innerHTML='<thead><tr><th>Estado</th><th>Compromiso</th><th class="hm">Tema</th><th class="hm">Partido</th><th title="Anuncio · Aprobación · Financiación · Ejecución">Fases</th></tr></thead><tbody>'+
+    (L.map(function(c){return '<tr data-c="'+esc(c.id)+'" tabindex="0"><td><span class="est" style="background:'+col(c.estado)+'">'+nomE(c.estado)+'</span></td><td><b>'+esc(c.titulo)+'</b><br><span class="tag">'+esc(ORIG[c.origen]||c.origen)+'</span> <span style="color:var(--mut);font-size:12px">'+esc(c.administracion)+'</span></td><td class="hm">'+esc(c.tema)+'</td><td class="hm"><span class="dot" style="background:'+(COLP[c.partido]||'#888')+';margin-right:5px"></span>'+esc(c.partido)+'</td><td>'+fases(c)+'</td></tr>'}).join('')||'<tr><td colspan="5" class="empty">Sin resultados con estos filtros.</td></tr>')+'</tbody>';
+}
+function fases(c){var f=c.fases||{};return '<span class="ph" aria-label="'+FASES.map(function(k){return FN[k]+': '+VF[(f[k]||{}).estado||'no']}).join(', ')+'">'+FASES.map(function(k){var e=(f[k]||{}).estado||'no';return '<i class="'+e+'" title="'+FN[k]+': '+VF[e]+'"></i>'}).join('')+'</span>'}
+function ficha(id){
+  var c=M.compromisos.filter(function(x){return x.id===id})[0];if(!c)return;
+  $('dName').textContent=c.titulo;
+  $('dSub').innerHTML='<span class="est" style="background:'+col(c.estado)+'">'+nomE(c.estado)+'</span> · '+esc(c.tema)+' · <span class="dot" style="background:'+(COLP[c.partido]||'#888')+'"></span> '+esc(c.partido)+' · <span style="font-family:var(--mono)">'+esc(c.id)+'</span>';
+  var fu=c.fuente||{},f=c.fases||{};
+  var h='<blockquote>«'+esc(c.texto_original)+'»<footer>— '+(lnk(fu.url,esc(fu.nombre))||esc(fu.nombre))+(fu.pagina?', p. '+fu.pagina:'')+(c.fecha_compromiso?', '+fF(c.fecha_compromiso):'')+' · '+esc(ORIG[c.origen]||c.origen)+'</footer></blockquote>'+
+    '<dl style="margin-top:12px"><dt>Administración</dt><dd>'+esc(c.administracion)+(c.competencia&&c.competencia!=='estatal'?' · competencia '+esc(c.competencia==='compartida'?'compartida con las CCAA':'autonómica'):'')+'</dd>'+
+    '<dt>Presupuesto</dt><dd>'+esc(c.presupuesto_previsto||'No se concretó')+'</dd><dt>Plazo</dt><dd>'+esc(c.plazo||'Sin plazo concreto (el mandato)')+'</dd></dl>'+
+    '<h3>Fases</h3><ol class="steps">'+FASES.map(function(k){var x=f[k]||{},e=x.estado||'no';return '<li><span class="b '+e+'"></span><div class="t"><b>'+FN[k]+'</b><span>'+VF[e]+(x.fecha?' · '+fF(x.fecha):'')+'</span>'+(x.texto?'<p>'+esc(x.texto)+' '+lnk(x.url)+'</p>':'')+'</div></li>'}).join('')+'</ol>'+
+    (c.descartado?'<div class="desc"><b>Descartado</b>'+(c.descartado.fecha?' · '+fF(c.descartado.fecha):'')+'<br>'+esc(c.descartado.texto)+' '+lnk(c.descartado.url,'Prueba')+'</div>':'')+
+    (c.justificacion?'<h3>Por qué este estado</h3><p>'+esc(c.justificacion)+'</p>':'')+
+    (c.evidencias&&c.evidencias.length?'<h3>Evidencias</h3><ul class="ev">'+c.evidencias.map(function(e){return '<li>'+(e.fecha?'<time>'+fF(e.fecha)+'</time>':'')+esc(e.texto)+' '+lnk(e.url)+'</li>'}).join('')+'</ul>':'')+
+    (c.historial&&c.historial.length?'<h3>Historial</h3><ul class="ev">'+c.historial.map(function(x){return '<li><time>'+fF(x.fecha)+'</time><b>'+nomE(x.estado)+'</b>'+(x.nota?' · '+esc(x.nota):'')+'</li>'}).join('')+'</ul>':'')+
+    '<p class="note"><a href="?m='+encodeURIComponent(M.id)+'#'+esc(c.id)+'">Enlace a este compromiso</a></p>';
+  $('dBody').innerHTML=h;$('dBody').scrollTop=0;$('dr').hidden=false;$('dName').focus();
+  history.replaceState(null,'','?m='+encodeURIComponent(M.id)+'#'+c.id);
+}
+function cerrar(){if($('dr').hidden)return;$('dr').hidden=true;if(location.hash)history.replaceState(null,'',location.pathname+location.search)}
+function crit(){
+  var C=IDX.criterios;
+  $('crit').innerHTML='<div class="crit"><div><h3>Estados</h3><table>'+EST.map(function(e){return '<tr><td><span class="dot" style="background:'+col(e)+';margin-right:6px"></span>'+NOM[e]+'</td><td>'+esc(C.estados[e])+'</td></tr>'}).join('')+'</table>'+
+    '<h3 style="margin-top:14px">Fases</h3><table>'+FASES.map(function(k){return '<tr><td>'+FN[k]+'</td><td>'+esc(C.fases[k])+'</td></tr>'}).join('')+'</table></div>'+
+    '<div><h3>Reglas</h3><ul>'+C.reglas.map(function(r){return '<li>'+esc(r)+'</li>'}).join('')+'</ul>'+
+    '<h3 style="margin-top:14px">Cómo se calcula el estado</h3><ul><li>Si no hay información pública suficiente: no verificable.</li><li>Si la ejecución está completa: cumplido.</li><li>Si se descartó con prueba: incumplido.</li><li>Si hay aprobación, financiación o ejecución, aunque sea parcial: en ejecución (parcial en un mandato cerrado).</li><li>Si el mandato terminó sin pasar del anuncio, o venció el plazo: incumplido.</li><li>Si no: pendiente.</li></ul>'+
+    '<p class="note">'+esc(IDX.aviso)+' Datos descargables en <a href="../data/compromisos.json" style="color:var(--acc)">JSON</a>. Actualizado: '+esc(IDX.actualizado.slice(0,10))+'.</p></div></div>';
+}
+})();
+</script>
+</body>
+</html>

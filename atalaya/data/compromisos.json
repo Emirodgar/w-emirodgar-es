@@ -1,0 +1,217 @@
+{
+ "actualizado": "2026-12-15T10:24:41+00:00",
+ "aviso": "Seguimiento de los compromisos de cada Gobierno de España con la misma regla para todos. Cada compromiso lleva la cita literal, la fuente, las cuatro fases (anuncio, aprobación, financiación, ejecución) con su evidencia y el historial de cambios. Nunca se borra nada.",
+ "estados": [
+  "cumplido",
+  "en_ejecucion",
+  "pendiente",
+  "incumplido",
+  "no_verificable",
+  "sin_evaluar"
+ ],
+ "criterios": {
+  "estados": {
+   "cumplido": "La medida está en vigor y se aplica como se prometió (cifra, alcance y plazo).",
+   "en_ejecucion": "Hay pasos comprobables más allá del anuncio: norma aprobada, dinero asignado o aplicación parcial. En un mandato cerrado significa que quedó a medias.",
+   "pendiente": "Solo hay anuncio o nada, pero el plazo prometido no ha vencido y el mandato sigue.",
+   "incumplido": "Con prueba: se descartó (votación perdida, retirada, renuncia), venció el plazo sin hacerse o terminó el mandato sin pasar del anuncio.",
+   "no_verificable": "No hay información pública suficiente para saber en qué punto está.",
+   "sin_evaluar": "Compromiso registrado pero todavía no revisado."
+  },
+  "fases": {
+   "anuncio": "El Gobierno lo presenta formalmente: anteproyecto o proyecto aprobado en Consejo de Ministros, plan presentado o acuerdo firmado. Una declaración en un mitin no cuenta.",
+   "aprobacion": "La norma o decisión queda aprobada en su rango definitivo: ley o real decreto en el BOE, real decreto-ley convalidado. Parcial si solo se aprobó una parte o sigue en las Cortes.",
+   "financiacion": "Hay dinero asignado y comprobable: crédito presupuestario, dotación en un real decreto-ley, transferencia o convocatoria con importe. No aplica si la medida es solo normativa.",
+   "ejecucion": "El efecto real está en vigor y aplicándose. Parcial si se aplica por debajo de lo prometido o solo en parte."
+  },
+  "valores_fase": {
+   "si": "Hecho",
+   "parcial": "Parcial",
+   "no": "No",
+   "no_aplica": "No aplica"
+  },
+  "reglas": [
+   "La misma tabla se aplica a todos los Gobiernos y partidos. El estado no se elige a mano: se calcula con las cuatro fases y la fecha de corte.",
+   "Solo entran compromisos concretos y comprobables (una ley, una cifra, un plazo, un servicio), sacados del acuerdo de gobierno, del discurso de investidura o del programa del partido que gobierna, con cita literal y enlace.",
+   "Se distingue entre anunciar, aprobar, financiar y ejecutar: un anuncio no es un cumplimiento, y una ley aprobada sin aplicar tampoco.",
+   "Un incumplimiento exige prueba. Si no hay información suficiente, el compromiso va a «no verificable», no a «incumplido».",
+   "Cada cambio de estado queda en el historial del compromiso con su fecha. Nada se borra: cuando entra un Gobierno nuevo, el anterior se cierra y se conserva con su evaluación final.",
+   "Una proposición de ley registrada por los grupos de los partidos del Gobierno cuenta como anuncio, igual que un proyecto del Consejo de Ministros. Un proyecto que decae al disolverse las Cortes cuenta como no aprobado.",
+   "Si la norma que fija el objetivo es anterior al mandato, la aprobación no aplica y se mide solo el resultado.",
+   "Se mide si se hizo lo prometido, no si era buena idea. Que dependa de las Cortes no exime: un compromiso que el Congreso tumba queda incumplido, con la votación como prueba."
+  ]
+ },
+ "mandatos": [
+  {
+   "id": "xvi-2026",
+   "nombre": "Gobierno de la XVI legislatura",
+   "corto": "XVI legislatura (desde 2026)",
+   "presidente": null,
+   "partidos": [],
+   "legislatura": "XVI",
+   "estado": "en_formacion",
+   "inicio": null,
+   "fin": null,
+   "fecha_corte": null,
+   "actualizado": "2026-12-15",
+   "nota": "Tras las elecciones del 29 de noviembre de 2026 el Gobierno anterior sigue en funciones. PP y Vox negocian desde el 2 de diciembre. Cuando haya investidura se cargarán aquí los compromisos del acuerdo de gobierno, del discurso de investidura y del programa de los partidos que gobiernen, con la misma regla que al Gobierno anterior.",
+   "fuentes": [],
+   "candidatos": [
+    {
+     "partido": "PP",
+     "titulo": "Reconstrucción nacional. Programa electoral del Partido Popular. Elecciones generales 29N",
+     "url": "https://www.pp.es/wp-content/uploads/2026/11/LA-RECONSTRUCCION-NACIONAL.pdf",
+     "fecha": "2026-11-10"
+    },
+    {
+     "partido": "VOX",
+     "titulo": "Es sentido común. Programa electoral de Vox. Elecciones generales 29N",
+     "url": "https://www.democrata.es/uploads/s1/35/26/90/2/programa-elecct-vox.pdf",
+     "fecha": "2026-11-12"
+    }
+   ],
+   "fichero": "compromisos/xvi-2026.json",
+   "total": 0,
+   "por_estado": {
+    "cumplido": 0,
+    "en_ejecucion": 0,
+    "pendiente": 0,
+    "incumplido": 0,
+    "no_verificable": 0,
+    "sin_evaluar": 0
+   },
+   "por_tema": {},
+   "por_partido": {},
+   "por_origen": {},
+   "por_fase": {
+    "anuncio": {
+     "si": 0,
+     "parcial": 0,
+     "no": 0,
+     "no_aplica": 0
+    },
+    "aprobacion": {
+     "si": 0,
+     "parcial": 0,
+     "no": 0,
+     "no_aplica": 0
+    },
+    "financiacion": {
+     "si": 0,
+     "parcial": 0,
+     "no": 0,
+     "no_aplica": 0
+    },
+    "ejecucion": {
+     "si": 0,
+     "parcial": 0,
+     "no": 0,
+     "no_aplica": 0
+    }
+   }
+  },
+  {
+   "id": "xv-sanchez-2023",
+   "nombre": "Gobierno de coalición PSOE–Sumar (XV legislatura)",
+   "corto": "2023-2026 · PSOE–Sumar",
+   "presidente": "Pedro Sánchez",
+   "partidos": [
+    "PSOE",
+    "SUMAR"
+   ],
+   "legislatura": "XV",
+   "estado": "cerrado",
+   "inicio": "2023-11-17",
+   "fin": "2026-12-01",
+   "fecha_corte": "2026-12-01",
+   "actualizado": "2026-12-15",
+   "nota": "Evaluación al cierre del mandato: el 1 de diciembre de 2026 el BOE publicó el cese del Gobierno, que sigue en funciones hasta la toma de posesión del siguiente. Se siguen los compromisos concretos del acuerdo de coalición, del discurso de investidura y de los programas de 2023 de los dos partidos del Gobierno. Es una muestra de los compromisos más relevantes y comprobables, no el acuerdo completo; se irá ampliando con el mismo método.",
+   "fuentes": [
+    {
+     "tipo": "acuerdo_coalicion",
+     "titulo": "Acuerdo de coalición PSOE–Sumar «España avanza» (copia no oficial)",
+     "url": "https://clientes.franciscomorales.es/wp-content/uploads/ACUERDO_GOBIERNO_COALICION_2023-DEF.pdf",
+     "fecha": "2023-10-24"
+    },
+    {
+     "tipo": "investidura",
+     "titulo": "Discurso de investidura de Pedro Sánchez (Diario de Sesiones)",
+     "url": "https://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-7.PDF",
+     "fecha": "2023-11-15"
+    },
+    {
+     "tipo": "programa",
+     "titulo": "Programa electoral del PSOE (23J)",
+     "url": "https://www.psoe.es/media-content/2023/07/PROGRAMA_ELECTORAL-GENERALES-2023.pdf",
+     "fecha": "2023-07-07"
+    },
+    {
+     "tipo": "programa",
+     "titulo": "Programa de Sumar, «Un programa para ti» (23J)",
+     "url": "https://movimientosumar.es/wp-content/uploads/2023/07/Un-Programa-para-ti.pdf",
+     "fecha": "2023-07-07"
+    }
+   ],
+   "candidatos": null,
+   "fichero": "compromisos/xv-sanchez-2023.json",
+   "total": 30,
+   "por_estado": {
+    "cumplido": 2,
+    "en_ejecucion": 15,
+    "pendiente": 0,
+    "incumplido": 13,
+    "no_verificable": 0,
+    "sin_evaluar": 0
+   },
+   "por_tema": {
+    "Derechos": 6,
+    "Economía": 1,
+    "Empleo": 7,
+    "Igualdad": 2,
+    "Impuestos": 3,
+    "Infraestructuras": 2,
+    "Justicia": 1,
+    "Modelo territorial": 2,
+    "Pensiones": 1,
+    "Sanidad": 3,
+    "Vivienda": 2
+   },
+   "por_partido": {
+    "PSOE": 9,
+    "PSOE+SUMAR": 16,
+    "SUMAR": 5
+   },
+   "por_origen": {
+    "acuerdo_coalicion": 16,
+    "investidura": 3,
+    "programa": 11
+   },
+   "por_fase": {
+    "anuncio": {
+     "si": 26,
+     "parcial": 1,
+     "no": 2,
+     "no_aplica": 1
+    },
+    "aprobacion": {
+     "si": 12,
+     "parcial": 4,
+     "no": 13,
+     "no_aplica": 1
+    },
+    "financiacion": {
+     "si": 8,
+     "parcial": 1,
+     "no": 4,
+     "no_aplica": 17
+    },
+    "ejecucion": {
+     "si": 2,
+     "parcial": 15,
+     "no": 13,
+     "no_aplica": 0
+    }
+   }
+  }
+ ]
+}
