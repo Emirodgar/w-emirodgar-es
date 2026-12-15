@@ -8,6 +8,7 @@
     ['Partidos', '/atalaya/partidos/', I('<path d="M5 21V8l7-5 7 5v13M3 21h18M9 21v-6h6v6M12 10h0"/>')],
     ['Políticos', '/atalaya/politicos/', I('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.5c2 .7 3.5 2.4 3.5 5.5"/>')],
     ['Programas', '/atalaya/programas/', I('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/>')],
+    ['Compromisos', '/atalaya/compromisos/', I('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8l1.5 1.5L12 7M8 14l1.5 1.5L12 13M14 8.5h3M14 14.5h3"/>')],
     ['Debates', '/atalaya/debates/', I('<path d="M4 5h11a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H9l-4 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M19 9h1a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1h-1v3l-4-3h-4"/>')],
     ['Tendencias', '/atalaya/tendencias/', I('<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>')],
     ['Medios', '/atalaya/medios/', I('<path d="M4 5h13a1 1 0 0 1 1 1v13H6a2 2 0 0 1-2-2zM18 9h2a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2M8 9h6M8 13h6M8 16h4"/>')],
@@ -40,7 +41,7 @@
     [null, ['Panel']],
     ['Elecciones', ['Escenarios', 'Encuestas', 'CIS', 'Tendencias', 'Embudo', "Ley d'Hondt", 'Voto CERA']],
     ['Instituciones', ['Congreso', 'Senado', 'Parlamento Europeo', 'Nombramientos']],
-    ['Partidos y personas', ['Partidos', 'Políticos', 'Programas', 'Debates', 'Red']],
+    ['Partidos y personas', ['Partidos', 'Políticos', 'Programas', 'Compromisos', 'Debates', 'Red']],
     ['Opinión y medios', ['Medios', 'Mensajería', 'Preocupaciones', 'Verificaciones']]
   ];
   var byName = {}; ITEMS.forEach(function (it) { byName[it[0]] = it; });

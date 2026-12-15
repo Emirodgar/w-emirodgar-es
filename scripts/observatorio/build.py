@@ -138,11 +138,13 @@ def header(activas):
 """
 
 
-def footer():
+def footer(activas):
     tpl = (ROOT / "_includes" / "footer.html").read_text(encoding="utf-8")
     social = re.search(r'    <div class="sg-footer__social">.*?\n    </div>', tpl, re.S).group(0)
     copy = re.search(r'  <div class="sg-copyright">.*?</div>', tpl, re.S).group(0)
-    links = "\n".join(f'      <a href="{u}">{esc(t)}</a>' for t, u in FOOTER_LINKS)
+    # Primero todas las áreas activas (también las que no salen en el menú superior), luego el resto
+    areas = [(a["nombre"], f'/{a["slug"]}/') for a in activas]
+    links = "\n".join(f'      <a href="{u}">{esc(t)}</a>' for t, u in areas + FOOTER_LINKS)
     return f"""<footer class="sg-footer">
   <div class="sg-footer__inner">
     <div>
@@ -308,7 +310,7 @@ def home(activas, arts):
 def main():
     data, areas, arts = load()
     activas = [a for a in areas if a["estado"] == "activa"]
-    head, foot = header([a for a in activas if not a.get("padre") and a.get("menu", True)]), footer()
+    head, foot = header([a for a in activas if not a.get("padre") and a.get("menu", True)]), footer(activas)
     (ROOT / "_includes" / "site-header.html").write_bytes(head.encode("utf-8"))
     (ROOT / "_includes" / "footer.html").write_bytes(foot.encode("utf-8"))
     n = sync_chrome(head, foot)
