@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T01:11:57+00:00",
+ "actualizado": "2026-12-16T19:32:46+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -79,13 +79,17 @@
     {
      "f": "2026-12-14",
      "n": 5800
+    },
+    {
+     "f": "2026-12-16",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 23,
+    "dias": 25,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 860,
@@ -228,6 +232,10 @@
     {
      "f": "2026-12-14",
      "n": 18500
+    },
+    {
+     "f": "2026-12-16",
+     "n": 18500
     }
    ],
    "mensajes_archivados": 158,
@@ -235,28 +243,20 @@
    "ultimo": "2026-11-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 6,
-    "por_dia": 0.2,
-    "vistas_total": 25060,
-    "vistas_mediana": 4155,
-    "vistas_por_seguidor": 0.22,
+    "mensajes": 4,
+    "por_dia": 0.1,
+    "vistas_total": 14170,
+    "vistas_mediana": 3125,
+    "vistas_por_seguidor": 0.17,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 3,
-     "enlace": 2,
-     "texto": 1
+     "vídeo": 2,
+     "texto": 1,
+     "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 1
-     },
-     {
-      "f": "2026-11-15",
-      "n": 1
-     },
      {
       "f": "2026-11-16",
       "n": 1
@@ -395,6 +395,10 @@
     {
      "f": "2026-12-14",
      "n": 3940
+    },
+    {
+     "f": "2026-12-16",
+     "n": 3940
     }
    ],
    "mensajes_archivados": 174,
@@ -402,30 +406,22 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 67,
-    "por_dia": 2.2,
-    "vistas_total": 43184,
-    "vistas_mediana": 675,
-    "vistas_por_seguidor": 0.17,
+    "mensajes": 61,
+    "por_dia": 2.0,
+    "vistas_total": 37936,
+    "vistas_mediana": 650,
+    "vistas_por_seguidor": 0.16,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 36,
-     "enlace": 18,
-     "texto": 13
+     "imagen": 32,
+     "enlace": 17,
+     "texto": 12
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 2
-     },
-     {
-      "f": "2026-11-15",
-      "n": 4
-     },
      {
       "f": "2026-11-16",
       "n": 4
@@ -571,7 +567,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 542,
+   "seguidores": 543,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -640,42 +636,38 @@
     {
      "f": "2026-12-14",
      "n": 542
+    },
+    {
+     "f": "2026-12-16",
+     "n": 543
     }
    ],
-   "mensajes_archivados": 169,
+   "mensajes_archivados": 179,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-13",
+   "ultimo": "2026-12-16",
    "ventana": {
     "dias": 30,
-    "mensajes": 142,
+    "mensajes": 140,
     "por_dia": 4.7,
-    "vistas_total": 13522,
-    "vistas_mediana": 99,
+    "vistas_total": 13081,
+    "vistas_mediana": 97,
     "vistas_por_seguidor": 0.18,
     "temas": {
-     "economía": 8,
+     "economía": 9,
      "empleo": 7,
-     "seguridad": 3,
-     "vivienda": 2,
+     "seguridad": 4,
+     "vivienda": 3,
      "inmigración": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 13,
+    "con_tema": 15,
     "formatos": {
      "vídeo": 103,
-     "imagen": 38,
+     "imagen": 36,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 8
-     },
-     {
-      "f": "2026-11-15",
-      "n": 4
-     },
      {
       "f": "2026-11-16",
       "n": 5
@@ -771,53 +763,65 @@
      {
       "f": "2026-12-13",
       "n": 2
+     },
+     {
+      "f": "2026-12-14",
+      "n": 3
+     },
+     {
+      "f": "2026-12-15",
+      "n": 4
+     },
+     {
+      "f": "2026-12-16",
+      "n": 3
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-13T08:26:48+00:00",
-     "t": "“Nos hemos desdibujado con Sánchez pero nunca hemos renunciado a nuestra ideología”. Aitor Estebani El Correo egunkarian egindako elkarrizketa hemen irakurgai. ENTREVISTA COMPLETA",
-     "u": "https://t.me/eajpnveus/9928",
-     "v": 81,
+     "f": "2026-12-16T10:28:09+00:00",
+     "t": "Autogobernua defendatzeko lehenengo horma gure erakundeak izango dira. Aitor Esteban: “Datorrena datorrela, EAJ-PNVn argi dugu gure erakundeetatik euskal autogobernuaren defentsa argia egingo dugula”.",
+     "u": "https://t.me/eajpnveus/9942",
+     "v": 80,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-16T10:22:38+00:00",
+     "t": "Onartezina da PPk egindakoa: Kitchenekin diru publikoa erabiltzea Gürtelen ustelkeria estaltzeko. Aitor Esteban: “Feijóok zerbait gehiago esan behar du, azken finean bere alderdiak zigorra jaso duelako. Erantzukizunak ha",
+     "u": "https://t.me/eajpnveus/9941",
+     "v": 79,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-16T07:00:34+00:00",
+     "t": "Gaurko agenda: 📻 8:30 | Mikel Jauregi sailburuari elkarrizketa Radio Popularren. 📻 9:00 | Jon Insausti Donostiako alkateari elkarrizketa Radio Euskadin. 📻 9:00 | Marijo Etxegoien legebiltzarkidearekin solasaldia Onda Vas",
+     "u": "https://t.me/eajpnveus/9940",
+     "v": 83,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-15T20:10:18+00:00",
+     "t": "47 urte Leizaola Lehendakaria erbestetik bueltatu zela. Atzerrian 42 urte eman zituen, baina ez alferrik: Eusko Jaurlaritzaren legitimitatea ondo gorde egin zuen. Eskerrik asko, Jesus Mari Leizaola Lehendakaria!",
+     "u": "https://t.me/eajpnveus/9939",
+     "v": 90,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-15T14:14:37+00:00",
+     "t": "Leizaola Lehendakaria, autogobernuaren zaindari. Erbestetik itzuli zenetik 47 urte betetzen diren honetan, gure aitortza eta esker ona. La labor de Jesus Maria de Leizaola durante 42 años de largo exilio fue mantener viv",
+     "u": "https://t.me/eajpnveus/9934",
+     "v": 95,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-13T07:01:02+00:00",
-     "t": "Gaurko agenda: 📰 Aitor Esteban EBBren presidenteari elkarrizketa El Correo egunkarian.",
-     "u": "https://t.me/eajpnveus/9927",
-     "v": 84,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-12T07:33:32+00:00",
-     "t": "Gaurko agenda: 📰 Mikel Jauregi sailburuari elkarrizketa Expansión egunkarian. 📻 9:00 | Jonatan Moreno legebiltzarkidearekin eztabaida 'Parlamento en las Ondas' saioan (Radio Euskadin).",
-     "u": "https://t.me/eajpnveus/9926",
-     "v": 71,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-11T10:45:02+00:00",
-     "t": "Eneko Andueza pretende desviar la atención tras una gran derrota a nivel del Estado. Aitor Esteban: “Cuando el PSE se presenta a las elecciones con Sánchez o Zapatero tienen buenos resultados, pero cuando el candidato es",
-     "u": "https://t.me/eajpnveus/9925",
-     "v": 81,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-11T10:23:03+00:00",
-     "t": "Las próximas elecciones serán un duelo entre EAJ-PNV y EH Bildu por el modelo de Euskadi. Aitor Esteban: “Tenemos las pilas cargadas. Veo mucha unidad en el Partido y una clara determinación de enfrentar los próximos mes",
-     "u": "https://t.me/eajpnveus/9924",
-     "v": 84,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -898,18 +902,22 @@
     {
      "f": "2026-12-14",
      "n": 2840
+    },
+    {
+     "f": "2026-12-16",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 113,
+   "mensajes_archivados": 118,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-13",
+   "ultimo": "2026-12-16",
    "ventana": {
     "dias": 30,
-    "mensajes": 106,
-    "por_dia": 3.5,
-    "vistas_total": 79483,
-    "vistas_mediana": 790,
-    "vistas_por_seguidor": 0.28,
+    "mensajes": 98,
+    "por_dia": 3.3,
+    "vistas_total": 69225,
+    "vistas_mediana": 737,
+    "vistas_por_seguidor": 0.26,
     "temas": {
      "empleo": 3,
      "vivienda": 2,
@@ -919,21 +927,13 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 55,
-     "vídeo": 30,
-     "enlace": 19,
+     "imagen": 49,
+     "vídeo": 26,
+     "enlace": 21,
      "texto": 2
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 7
-     },
-     {
-      "f": "2026-11-15",
-      "n": 6
-     },
      {
       "f": "2026-11-16",
       "n": 3
@@ -1029,53 +1029,65 @@
      {
       "f": "2026-12-13",
       "n": 1
+     },
+     {
+      "f": "2026-12-14",
+      "n": 1
+     },
+     {
+      "f": "2026-12-15",
+      "n": 3
+     },
+     {
+      "f": "2026-12-16",
+      "n": 1
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-13T15:19:36+00:00",
-     "t": "GALen estatu terrorismoa: egia osoa, erantzukizunak eta Euskal Herriari aterabide demokratikoa EH Bildu eta EH Bairen agiri bateratua GALen estatu terrorismoari buruz argitaratu diren azken informazioen harira. El terror",
-     "u": "https://t.me/ehbildu/10796",
-     "v": 492,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-11T14:12:20+00:00",
-     "t": "'Agirre–Monzon. Bi bide, lotura bat' eskulturaren inaugurazio ekitaldi hunkigarrian parte hartu dugu gaur Bergaran, Jose Antonio Agirre eta Telesforo Monzonen laguntasun eta herri konpromiso sendoa gogoratzeko. Haien ezi",
-     "u": "https://t.me/ehbildu/10786",
-     "v": 490,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-10T15:05:35+00:00",
-     "t": "Jasone Agirre Garitaonandia proposatuko du EH Bilduk Eusko Legebiltzarrak aukeratutako senatari izateko Lehen aldiz historian Bizkaiko senatari eserlekua eskuratu eta ia 200.000 bizkaitarren babesa jaso ostean, senatari ",
-     "u": "https://t.me/ehbildu/10785",
-     "v": 527,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-10T13:49:20+00:00",
-     "t": "⚡️🎙 ETB 1eko 'Egun on' saioan elkarrizketatu dute gaur goizean Nerea Kortajarena, EH Bilduren Programa idazkaria eta Donostiako alkategaia. «Altzaberri proiektuaren inguruko informazio falta, titularrei begirako politika",
-     "u": "https://t.me/ehbildu/10784",
-     "v": 542,
+     "f": "2026-12-16T09:33:40+00:00",
+     "t": "Bat-batekotasuna, prompterrik gabeko mitinak eta antzerkirik gabeko politika. Benetakoak gara. Zer eramango luke Pello Otxandianoren saldak? Nola hartu zuen lehendakarigai izateko erabakia? Nola deskonektatzen du? Nola d",
+     "u": "https://t.me/ehbildu/10802",
+     "v": 502,
      "fmt": [
       "enlace"
      ]
     },
     {
-     "f": "2026-12-10T06:22:01+00:00",
-     "t": "📺 ELKARRIZKETA ETB 1eko 'Egun on' saioan elkarrizketatuko dute, 9:40etik aurrera, Nerea Kortajarena EH Bilduren Programa idazkaria eta Donostiako alkategaia. Jarraitu elkarrizketa ZUZENEAN",
-     "u": "https://t.me/ehbildu/10783",
-     "v": 649,
+     "f": "2026-12-15T20:54:24+00:00",
+     "t": "EH Bilduk gobernatutako udalerriak babesgune dira herritarrentzat, baita kultura eta adierazpen askatasunarentzat ere. Bloke erreakzionarioaren aurrean, udalgintzatik ere kontrapisu demokratikoak posible egingo ditugu.",
+     "u": "https://t.me/ehbildu/10801",
+     "v": 633,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-15T08:42:41+00:00",
+     "t": "⚡️🎙️ EH Bilduren Ekintza Politikoko idazkari Arkaitz Rodriguez elkarrizketatu dute Euskadi Irratiko ‘Faktoria’ saioan. «Euskal gizartearen mandatu demokratikoari erantzuteko eta herri gisa aritzeko unea da. Erantzukizune",
+     "u": "https://t.me/ehbildu/10800",
+     "v": 742,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-15T06:22:01+00:00",
+     "t": "🎙 ELKARRIZKETA Egun on! Euskadi Irratiko 'Faktoria' saioan elkarrizketatuko dute 8:30ean hasita Arkaitz Rodriguez, EH Bilduren Ekintza Politikoko idazkaria. Jarraitu elkarrizketa ZUZENEAN",
+     "u": "https://t.me/ehbildu/10799",
+     "v": 720,
      "fmt": [
       "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-14T12:05:08+00:00",
+     "t": "Urtarrilaren 9an Batzar Nagusia bilduko dugu Bilbon eta dozenaka herri topaketa antolatuko ditugu, jaso dugun konfiantza itzultzeko, esperantza antolatzeko eta beldurra eta kezka antolakuntza, mobilizazio eta borroka bih",
+     "u": "https://t.me/ehbildu/10798",
+     "v": 868,
+     "fmt": [
+      "enlace"
      ]
     }
    ]
@@ -1087,7 +1099,7 @@
    "url": "https://t.me/bloquenacionalistagalego",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 1420,
+   "seguidores": 1410,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1156,37 +1168,34 @@
     {
      "f": "2026-12-14",
      "n": 1420
+    },
+    {
+     "f": "2026-12-16",
+     "n": 1410
     }
    ],
-   "mensajes_archivados": 172,
+   "mensajes_archivados": 176,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-09",
+   "ultimo": "2026-12-16",
    "ventana": {
     "dias": 30,
-    "mensajes": 66,
-    "por_dia": 2.2,
-    "vistas_total": 19713,
-    "vistas_mediana": 307,
-    "vistas_por_seguidor": 0.22,
+    "mensajes": 64,
+    "por_dia": 2.1,
+    "vistas_total": 18313,
+    "vistas_mediana": 301,
+    "vistas_por_seguidor": 0.21,
     "temas": {
-     "economía": 1
+     "economía": 1,
+     "corrupción y justicia": 1
     },
-    "con_tema": 1,
+    "con_tema": 2,
     "formatos": {
-     "imagen": 43,
-     "vídeo": 20,
+     "imagen": 40,
+     "vídeo": 21,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 4
-     },
-     {
-      "f": "2026-11-15",
-      "n": 2
-     },
      {
       "f": "2026-11-16",
       "n": 5
@@ -1258,10 +1267,58 @@
      {
       "f": "2026-12-09",
       "n": 2
+     },
+     {
+      "f": "2026-12-14",
+      "n": 1
+     },
+     {
+      "f": "2026-12-15",
+      "n": 1
+     },
+     {
+      "f": "2026-12-16",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-16T13:42:12+00:00",
+     "t": "Non imos parar ata que non pagues nin un só céntimo por circular pola AP-9. COMPARTE POR WHATSAPP E NAS REDES SOCIAIS Facebook https://www.facebook.com/reel/1192431486498607 Instagram https://www.instagram.com/p/DhAtuMTu",
+     "u": "https://t.me/bloquenacionalistagalego/2920",
+     "v": 169,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-16T08:11:11+00:00",
+     "t": "Contámoscho nós, porque na TVG non o vas ver nin na Radio Galega o vas escoitar. O primeiro goberno do PP, o de Aznar, deixou tres ministros condenados a prisión (Rato, Zaplana e Matas) e será lembrado polas mentiras do ",
+     "u": "https://t.me/bloquenacionalistagalego/2919",
+     "v": 222,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-15T13:40:58+00:00",
+     "t": "De Marcial Dorado a Sito Miñanco.",
+     "u": "https://t.me/bloquenacionalistagalego/2918",
+     "v": 283,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-14T13:38:34+00:00",
+     "t": "O Parlamento Galego ven de elixir o noso compañeiro, Bieito Lobeira, como Senador en representación do noso país, que xunto con Néstor Rego e Carme da Silva, defenderá os intereses das galegas e dos galegos en Madrid.",
+     "u": "https://t.me/bloquenacionalistagalego/2917",
+     "v": 333,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-09T19:54:05+00:00",
      "t": "Cronoloxía do 𝒄𝒐𝒏𝒄𝒉𝒂𝒃𝒆𝒐 PP-PSOE. 🗣️ Cóntacho Olalla Rodil. COMPÁRTEO POR REDES SOCIAIS Facebook https://www.facebook.com/reel/1802067177543177 X https://x.com/obloque/status/2130752099109466263 Instagram https://www.inst",
@@ -1269,42 +1326,6 @@
      "v": 158,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-09T19:28:34+00:00",
-     "t": "📽️ O documental 1846 - Revolución Galega realizado pola Fundación Galiza Sempre é candidato aos premios Mestre Mateo na categoría a Mellor Longametraxe Documental.🏆 Por este motivo, o venres 11 de decembro ás 19:40 proxe",
-     "u": "https://t.me/bloquenacionalistagalego/2915",
-     "v": 173,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T15:37:22+00:00",
-     "t": "BNG reivindica un status de nación para Galiza para gañar poder político e económico e mellorar a vida da xente 👉🏻https://t.co/OtvuX93UUs",
-     "u": "https://t.me/bloquenacionalistagalego/2914",
-     "v": 107,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T07:38:10+00:00",
-     "t": "Galiza, dereitos e vida digna, sempre. Unha Galiza de seu nun mundo mellor.",
-     "u": "https://t.me/bloquenacionalistagalego/2913",
-     "v": 202,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-02T12:23:53+00:00",
-     "t": "Chamamos á cidadanía galega a mobilizarse contra un novo asasinato machista no noso país. Participa nas mobilizacións previstas para este xoves 3 de decembro, convocadas polo feminismo galego. #NinUnhaMáis",
-     "u": "https://t.me/bloquenacionalistagalego/2912",
-     "v": 235,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1385,6 +1406,10 @@
     {
      "f": "2026-12-14",
      "n": 83
+    },
+    {
+     "f": "2026-12-16",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
@@ -1392,28 +1417,24 @@
    "ultimo": "2026-12-03",
    "ventana": {
     "dias": 30,
-    "mensajes": 14,
-    "por_dia": 0.5,
-    "vistas_total": 245,
-    "vistas_mediana": 16,
-    "vistas_por_seguidor": 0.2,
+    "mensajes": 10,
+    "por_dia": 0.3,
+    "vistas_total": 132,
+    "vistas_mediana": 9,
+    "vistas_por_seguidor": 0.11,
     "temas": {
      "corrupción y justicia": 2,
      "empleo": 1
     },
     "con_tema": 3,
     "formatos": {
-     "imagen": 5,
-     "vídeo": 5,
+     "imagen": 4,
      "enlace": 2,
-     "texto": 2
+     "texto": 2,
+     "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-15",
-      "n": 4
-     },
      {
       "f": "2026-11-17",
       "n": 2
@@ -1503,7 +1524,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5060,
+   "seguidores": 5050,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1572,43 +1593,39 @@
     {
      "f": "2026-12-14",
      "n": 5060
+    },
+    {
+     "f": "2026-12-16",
+     "n": 5050
     }
    ],
-   "mensajes_archivados": 177,
+   "mensajes_archivados": 178,
    "primero": "2026-09-28",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-14",
    "ventana": {
     "dias": 30,
-    "mensajes": 57,
-    "por_dia": 1.9,
-    "vistas_total": 46079,
-    "vistas_mediana": 859,
+    "mensajes": 55,
+    "por_dia": 1.8,
+    "vistas_total": 43690,
+    "vistas_mediana": 839,
     "vistas_por_seguidor": 0.17,
     "temas": {
      "vivienda": 4,
-     "empleo": 2,
      "inmigración": 1,
+     "empleo": 1,
      "corrupción y justicia": 1,
      "economía": 1,
      "educación": 1
     },
-    "con_tema": 9,
+    "con_tema": 8,
     "formatos": {
      "texto": 24,
-     "enlace": 21,
+     "enlace": 19,
      "imagen": 10,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 1
-     },
-     {
-      "f": "2026-11-15",
-      "n": 2
-     },
      {
       "f": "2026-11-16",
       "n": 7
@@ -1680,10 +1697,23 @@
      {
       "f": "2026-12-11",
       "n": 1
+     },
+     {
+      "f": "2026-12-14",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-14T18:02:18+00:00",
+     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Martes, 15 de diciembre ⏰ 09:30. Las ministras y ministros de Sumar participan en la reunión del Consejo de Ministros. 🌳 Complejo de la Moncloa.",
+     "u": "https://t.me/Sumar_Oficial/4995",
+     "v": 748,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-11T18:03:05+00:00",
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda del fin de semana: 📣 📆 Sábado, 12 de diciembre. ⏰ 12:30. La ministra de Juventud e Infancia, Sira Rego, interviene en una charla junto a la secretaria general de la Confederació",
@@ -1718,15 +1748,6 @@
      "v": 648,
      "fmt": [
       "texto"
-     ]
-    },
-    {
-     "f": "2026-12-02T07:02:24+00:00",
-     "t": "‼️ ACTUALIZACIÓN DE AGENDA 🕘 La cocoordinadora general de Movimiento Sumar Verónica Barbero es entrevistada en ‘La Mirada Crítica’ de Telecinco, a partir de las 8.15 horas. 📺 Podéis seguirlo aquí: https://sumar.ink/4ekuw",
-     "u": "https://t.me/Sumar_Oficial/4990",
-     "v": 30,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -1807,20 +1828,24 @@
     {
      "f": "2026-12-14",
      "n": 6860
+    },
+    {
+     "f": "2026-12-16",
+     "n": 6860
     }
    ],
-   "mensajes_archivados": 161,
+   "mensajes_archivados": 162,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-15",
    "ventana": {
     "dias": 30,
-    "mensajes": 48,
-    "por_dia": 1.6,
-    "vistas_total": 47331,
-    "vistas_mediana": 1090,
-    "vistas_por_seguidor": 0.16,
+    "mensajes": 46,
+    "por_dia": 1.5,
+    "vistas_total": 43571,
+    "vistas_mediana": 1050,
+    "vistas_por_seguidor": 0.15,
     "temas": {
-     "educación": 6,
+     "educación": 5,
      "economía": 4,
      "empleo": 2,
      "vivienda": 2,
@@ -1831,16 +1856,12 @@
     },
     "con_tema": 9,
     "formatos": {
-     "vídeo": 28,
-     "imagen": 19,
+     "vídeo": 27,
+     "imagen": 18,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-15",
-      "n": 3
-     },
      {
       "f": "2026-11-16",
       "n": 2
@@ -1904,10 +1925,23 @@
      {
       "f": "2026-12-11",
       "n": 1
+     },
+     {
+      "f": "2026-12-15",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-15T11:47:46+00:00",
+     "t": "📈 En 2027, subimos las pensiones y las prestaciones públicas un 3,5% #AhoraMásPSOEQueNunca",
+     "u": "https://t.me/canalPSOE/11505",
+     "v": 720,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-11T15:23:34+00:00",
      "t": "📢 ¡Ya está aquí ‘El Socialista’! 🌹 🌹 Ahora más que nunca: PSOE. 🗣️ Intervención de la presidenta de la Gestora, Francina Armengol, ante el Comité Federal. Número completo aquí ⬇️ https://bit.ly/ElSocialista342",
@@ -1940,15 +1974,6 @@
      "t": "Tenemos que estar orgullosos y orgullosas de haber dejado una España mejor que la que nos encontramos. Hemos sido conscientes de lo que es España: un país plural que defiende y necesita los servicios públicos. Y todo lo ",
      "u": "https://t.me/canalPSOE/11501",
      "v": 411,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-05T12:25:12+00:00",
-     "t": "Este partido tiene la esperanza más viva que nunca. Y nuestra ciudadanía también tiene esperanza en este gran partido. Porque somos el instrumento útil en nuestra sociedad y porque servimos a la gente. Y hoy, por supuest",
-     "u": "https://t.me/canalPSOE/11500",
-     "v": 471,
      "fmt": [
       "vídeo"
      ]
@@ -2031,6 +2056,10 @@
     {
      "f": "2026-12-14",
      "n": 3220
+    },
+    {
+     "f": "2026-12-16",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -2038,31 +2067,23 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 69,
-    "por_dia": 2.3,
-    "vistas_total": 38370,
-    "vistas_mediana": 584,
+    "mensajes": 63,
+    "por_dia": 2.1,
+    "vistas_total": 34042,
+    "vistas_mediana": 571,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "sanidad": 3
     },
     "con_tema": 3,
     "formatos": {
-     "vídeo": 37,
-     "imagen": 27,
-     "enlace": 3,
-     "texto": 2
+     "vídeo": 35,
+     "imagen": 25,
+     "enlace": 2,
+     "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 1
-     },
-     {
-      "f": "2026-11-15",
-      "n": 5
-     },
      {
       "f": "2026-11-16",
       "n": 2
@@ -2261,6 +2282,10 @@
     {
      "f": "2026-12-14",
      "n": 1000
+    },
+    {
+     "f": "2026-12-16",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2298,7 +2323,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 586000,
+   "seguidores": 591000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2359,45 +2384,41 @@
     {
      "f": "2026-12-14",
      "n": 586000
+    },
+    {
+     "f": "2026-12-16",
+     "n": 591000
     }
    ],
-   "mensajes_archivados": 190,
+   "mensajes_archivados": 205,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-13",
+   "ultimo": "2026-12-16",
    "ventana": {
     "dias": 30,
-    "mensajes": 127,
-    "por_dia": 4.2,
-    "vistas_total": 10036480,
-    "vistas_mediana": 84700,
+    "mensajes": 130,
+    "por_dia": 4.3,
+    "vistas_total": 9776180,
+    "vistas_mediana": 80050,
     "vistas_por_seguidor": 0.14,
     "temas": {
-     "corrupción y justicia": 7,
-     "seguridad": 5,
-     "empleo": 5,
+     "corrupción y justicia": 10,
+     "seguridad": 6,
+     "empleo": 6,
      "educación": 4,
-     "inmigración": 3,
+     "inmigración": 2,
      "vivienda": 1,
      "economía": 1
     },
-    "con_tema": 20,
+    "con_tema": 23,
     "formatos": {
-     "imagen": 55,
-     "vídeo": 50,
+     "imagen": 57,
+     "vídeo": 53,
      "texto": 11,
-     "enlace": 10,
-     "documento": 2
+     "enlace": 9,
+     "documento": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 5
-     },
-     {
-      "f": "2026-11-15",
-      "n": 7
-     },
      {
       "f": "2026-11-16",
       "n": 5
@@ -2501,53 +2522,65 @@
      {
       "f": "2026-12-13",
       "n": 4
+     },
+     {
+      "f": "2026-12-14",
+      "n": 5
+     },
+     {
+      "f": "2026-12-15",
+      "n": 6
+     },
+     {
+      "f": "2026-12-16",
+      "n": 4
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-13T20:34:26+00:00",
-     "t": "🔴 ÚLTIMA HORA: La senadora del PP Carmen Pérez rompe su silencio y se suma a la lista de víctimas de Landaluce. Feijóo y Juanma Moreno intentaron tapar el caso.",
-     "u": "https://t.me/Alviseperez/15262",
-     "v": 36400,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-13T11:46:58+00:00",
-     "t": "Feijóo y Juanma Moreno intentando tapar el escándalo sexual que destapó Alvise Pérez",
-     "u": "https://t.me/Alviseperez/15261",
-     "v": 61100,
+     "f": "2026-12-16T14:34:40+00:00",
+     "t": "Pleno vacío en el mayor debate contra la pobreza infantil tras dilapidar decenas de miles de euros. Son basura. #SeAcabóLaFiesta",
+     "u": "https://t.me/Alviseperez/15278",
+     "v": 35800,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-13T11:45:00+00:00",
-     "t": "https://elfarodemelilla.es/salf-lleva-a-bruselas-la-ausencia-de-doble-nacionalidad-entre-espana-y-marruecos-y-sus-implicaciones-en-melilla/",
-     "u": "https://t.me/Alviseperez/15260",
-     "v": 59300,
+     "f": "2026-12-16T10:05:13+00:00",
+     "t": "🔴 ÚLTIMA HORA | La Fiscalía Europea contra el Fraude pide suspender la inmunidad de Jorge Buxadé para investigar unos contratos en Vox Europa Jorge Buxadé querelló a Alvise Pérez a inicios de 2026 por relacionarle con el",
+     "u": "https://t.me/Alviseperez/15277",
+     "v": 52200,
      "fmt": [
-      "enlace"
+      "texto"
      ]
     },
     {
-     "f": "2026-12-13T09:46:51+00:00",
-     "t": "Dos noticias que se entienden mejor juntas: La persecución del PSOE a Alvise Pérez no era por interés general",
-     "u": "https://t.me/Alviseperez/15259",
-     "v": 62400,
+     "f": "2026-12-16T08:07:08+00:00",
+     "t": "¿Buenos días a quién? Jaja",
+     "u": "https://t.me/Alviseperez/15276",
+     "v": 56800,
      "fmt": [
-      "imagen"
+      "vídeo"
      ]
     },
     {
-     "f": "2026-12-12T16:46:15+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15258",
-     "v": 43600,
+     "f": "2026-12-16T06:59:11+00:00",
+     "t": "José Bono culpa a Alvise Pérez de su imputación e investigación penal tras décadas de impunidad.",
+     "u": "https://t.me/Alviseperez/15275",
+     "v": 58200,
      "fmt": [
-      "imagen"
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-15T21:14:30+00:00",
+     "t": "Irene Montero dimite y se despide del Parlamento Europeo respondiendo a Alvise y solicitando 70.000€ de indemnización por dimitir.",
+     "u": "https://t.me/Alviseperez/15274",
+     "v": 68000,
+     "fmt": [
+      "vídeo"
      ]
     }
    ]
@@ -2559,7 +2592,7 @@
    "url": "https://t.me/adacolau",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 2440,
+   "seguidores": 2430,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2620,6 +2653,10 @@
     {
      "f": "2026-12-14",
      "n": 2440
+    },
+    {
+     "f": "2026-12-16",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 143,
@@ -2627,36 +2664,28 @@
    "ultimo": "2026-12-10",
    "ventana": {
     "dias": 30,
-    "mensajes": 50,
-    "por_dia": 1.7,
-    "vistas_total": 45131,
-    "vistas_mediana": 923,
-    "vistas_por_seguidor": 0.38,
+    "mensajes": 45,
+    "por_dia": 1.5,
+    "vistas_total": 39537,
+    "vistas_mediana": 895,
+    "vistas_por_seguidor": 0.37,
     "temas": {
      "vivienda": 10,
-     "economía": 6,
-     "empleo": 5,
-     "sanidad": 3,
+     "economía": 5,
+     "empleo": 4,
+     "sanidad": 2,
      "educación": 2,
      "seguridad": 1,
      "inmigración": 1
     },
-    "con_tema": 15,
+    "con_tema": 13,
     "formatos": {
-     "vídeo": 30,
-     "imagen": 19,
+     "vídeo": 27,
+     "imagen": 17,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-14",
-      "n": 2
-     },
-     {
-      "f": "2026-11-15",
-      "n": 3
-     },
      {
       "f": "2026-11-16",
       "n": 3
