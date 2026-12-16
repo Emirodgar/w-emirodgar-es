@@ -55,11 +55,15 @@ def parlamento(c):
         return None if not n else xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2
     grupo_corto = lambda a: a.get("g") or ""
     VOTO = {"S": "Sí", "N": "No", "A": "Abstención"}
+    ROMANO = {14: "XIV", 15: "XV", 16: "XVI", 17: "XVII"}
     for ac in ACS:
         adip = ac["diputados"]; gs = {grupo_corto(a) for a in adip.values()}
         ac["_mp"] = {g: mediana(a["participacion"] for a in adip.values() if grupo_corto(a) == g and a["votaciones"] >= 50) for g in gs}
         ac["_md"] = {g: mediana(a["con_grupo"] for a in adip.values() if grupo_corto(a) == g and a["votaciones"] >= 50) for g in gs}
         ac["_mt"] = mediana(a["participacion"] for a in adip.values() if a["votaciones"] >= 50)
+        larga = lambda a: a["votaciones"] >= 50 and not (a.get("intervenciones") or {}).get("gobierno")   # mandatos completos, sin ministros
+        ac["_mi"] = {g: mediana((a.get("intervenciones") or {}).get("n") for a in adip.values() if grupo_corto(a) == g and larga(a)) for g in gs}
+        ac["_mn"] = {g: mediana((a.get("iniciativas") or {}).get("total") for a in adip.values() if grupo_corto(a) == g and larga(a)) for g in gs}
 
     def actividad(p):
         return "".join(actividad_leg(p, ac) for ac in ACS)
@@ -89,6 +93,37 @@ def parlamento(c):
                       "votos de diputados que cambiaron de grupo y votaciones en que el grupo se dividió.</p></details>")
         else:
             h += "<p>No figura en ninguna votación nominal del Pleno de esta legislatura.</p>"
+        iv, ini = a.get("intervenciones"), a.get("iniciativas")
+        if iv or ini:
+            h += f"<h2>Intervenciones e iniciativas ({E(leg_n)})</h2>"
+        if iv:
+            mi = ac["_mi"].get(g)
+            if iv["n"]:
+                h += (f"<p><b>Intervino {num(iv['n'])} veces como diputado/a</b>: {num(iv['pleno'])} en el Pleno y {num(iv['comision'])} en comisiones, "
+                      f"en {num(iv['organos'])} órganos distintos, unos {num(iv['minutos'])} minutos en total. {num(iv['preguntas'])} fueron preguntas al Gobierno. "
+                      f"Mediana de su grupo: {num(mi) if mi is not None else '–'} intervenciones.</p>")
+            else:
+                h += "<p>No consta ninguna intervención suya como diputado/a en el registro del Congreso.</p>"
+            if iv["gobierno"]:
+                h += (f"<p>Además intervino {num(iv['gobierno'])} veces como miembro del Gobierno (unos {num(iv['minutos_gobierno'])} minutos), "
+                      "que no se suman a las anteriores.</p>")
+        if ini and ini.get("total"):
+            mn = ac["_mn"].get(g)
+            filas = "".join(f"<tr><td>{E(n_)}</td><td>{num(ini[k])}</td></tr>" for k, n_ in (
+                ("preguntas_escritas", "Preguntas escritas"), ("preguntas_orales", "Preguntas orales"), ("sol_informes", "Solicitudes de informe"),
+                ("sol_comparecencia", "Solicitudes de comparecencia"), ("sol_comisiones", "Solicitudes de creación de comisiones")) if ini.get(k))
+            h += (f"<p><b>Firmó {num(ini['total'])} iniciativa{'' if ini['total'] == 1 else 's'}</b> (mediana de su grupo: {num(mn) if mn is not None else '–'}), sin contar las declaraciones de bienes e intereses, que son obligatorias.</p>"
+                  f"<table><thead><tr><th>Tipo</th><th>Firmadas</th></tr></thead><tbody>{filas}</tbody></table>")
+            if ini.get("firmantes_mediana") and ini.get("muestra_n", 0) >= 5:
+                h += (f"<p class='src'>Firmar no es lo mismo que redactar: los grupos presentan muchas preguntas en bloque con varios firmantes. "
+                      f"En sus {ini['muestra_n']} iniciativas más recientes, la mediana es de {num(ini['firmantes_mediana'])} firmante(s) por iniciativa "
+                      f"y firmó en solitario el {num(ini['solo_pct'])} %.</p>")
+            if ini.get("recientes"):
+                url_ini = lambda i: ("https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view"
+                                     f"&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura={ROMANO.get(ac['legislatura'], '')}&_iniciativas_id={i}")
+                h += ("<details><summary>Sus iniciativas más recientes</summary><ul>" + "".join(
+                    f"<li>{E(r['tipo']) + ': ' if r.get('tipo') else ''}<a href='{E(url_ini(r['id']))}' rel='nofollow'>{E(r['titulo'][:220])}</a>"
+                    f" <span class='meta'>({E(r.get('presentada') or '')}; {num(r['firmantes'])} firmante(s))</span></li>" for r in ini["recientes"]) + "</ul></details>")
         if a["cargos"]:
             filas = "".join(f"<tr><td>{E(c['cargo'])}</td><td>{E(c['organo'])}</td><td>{fecha_es(c['desde']) if c.get('desde') else '–'}</td>"
                             f"<td>{fecha_es(c['hasta']) if c.get('hasta') else 'actualidad'}</td></tr>"
@@ -108,7 +143,7 @@ def parlamento(c):
             h += f"<h2>Declaraciones de bienes e intereses ({E(leg_n)})</h2><ul>" + "".join(
                 f"<li><a href='{E(d['url'])}' rel='nofollow'>Declaración de {'bienes y rentas' if d['tipo'] == 'bienes' else 'intereses económicos'}</a>"
                 f"{' (' + fecha_es(d['fecha']) + ')' if d.get('fecha') else ''}</li>" for d in a["declaraciones"]) + "</ul>"
-        h += ("<p class='warn'>Estas cifras miden lo que se puede contar, no la calidad del trabajo. Votar mucho no equivale a trabajar mejor: los miembros del Gobierno, "
+        h += ("<p class='warn'>Estas cifras miden lo que se puede contar, no la calidad del trabajo. Votar, intervenir o firmar mucho no equivale a trabajar mejor: un portavoz habla por su cargo y una pregunta firmada en bloque no dice quién la escribió. Los miembros del Gobierno, "
               "las bajas por enfermedad o maternidad y las suspensiones reducen la participación, y la disciplina de voto alta es la norma en el Congreso. "
               f"<a href='/atalaya/actividad-parlamentaria/'>Compara la actividad por grupo y provincia</a>.</p>"
               f"<p class='src'>Fuente: votaciones y fichas de <a href='https://www.congreso.es/es/opendata/votaciones'>datos abiertos del Congreso</a>"

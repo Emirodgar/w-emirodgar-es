@@ -197,6 +197,91 @@ def guardar_cargos(leg, refrescar):
     return db
 
 
+# ───────── intervenciones ─────────
+def minutos(a, b):
+    try:
+        h1, m1 = map(int, a.split(":")); h2, m2 = map(int, b.split(":"))
+        d = (h2 * 60 + m2) - (h1 * 60 + m1)
+        return d if 0 <= d <= 600 else None
+    except (AttributeError, ValueError): return None
+
+
+def guardar_intervenciones(leg, cerrada):
+    """IntervencionesCronologicamente (un JSON de ~60 MB con toda la legislatura en curso) en formato compacto:
+    tablas de textos repetidos (org, fase, obj, cargo, orador) y una fila por intervención
+    [fecha, org, fase, obj, orador, cargo, inicio, fin, id_video]. Solo añade: la clave es (fecha, órgano, orador, inicio, objeto)."""
+    p = D / f"congreso_intervenciones_{leg}.json"
+    db = leer(p, {"fuente": BASE + "/es/opendata/intervenciones", "legislatura": leg, "tablas": {"org": [], "fase": [], "obj": [], "cargo": [], "orador": []}, "filas": []})
+    if cerrada and db["filas"]: log(f"Intervenciones {ROM[leg]}: legislatura cerrada y ya descargada"); return db
+    pag = texto(curl(BASE + "/es/opendata/intervenciones"))
+    m = re.findall(r'href="(/webpublica/opendata/intervenciones/IntervencionesCronologicamente__\d+\.json)"', pag)
+    if not m: log("AVISO: no encuentro el JSON de intervenciones"); return db
+    datos = json.loads(texto(curl(BASE + m[0])))
+    if not datos or datos[0].get("LEGISLATURA") != f"Leg.{leg}":
+        log(f"Intervenciones: el fichero publicado es de {datos[0].get('LEGISLATURA') if datos else '¿?'}, no de la {ROM[leg]}"); return db
+    T = db["tablas"]; idx = {k: {v: i for i, v in enumerate(T[k])} for k in T}
+    def ix(k, v):
+        v = re.sub(r"\s+", " ", (v or "")).strip()
+        if v not in idx[k]: idx[k][v] = len(T[k]); T[k].append(v)
+        return idx[k][v]
+    vistos = {(f[0], f[1], f[4], f[6], f[3]) for f in db["filas"]}; n0 = len(db["filas"])
+    for x in datos:
+        if x.get("TIPOINTERVENCION") != "Intervención" or not x.get("ORADOR"): continue
+        fe = re.match(r"(\d\d)/(\d\d)/(\d{4})", x.get("SESION") or "")
+        if not fe: continue
+        fila = [f"{fe[3]}-{fe[2]}-{fe[1]}", ix("org", x.get("ORGANO")), ix("fase", x.get("FASE")), ix("obj", x.get("OBJETOINICIATIVA")),
+                ix("orador", x["ORADOR"]), ix("cargo", x.get("CARGOORADOR")), x.get("INICIOINTERVENCION") or "", x.get("FININTERVENCION") or "",
+                (x.get("ENLACEDIFERIDO") or "").rsplit("/", 1)[-1]]
+        k = (fila[0], fila[1], fila[4], fila[6], fila[3])
+        if k in vistos: continue
+        vistos.add(k); db["filas"].append(fila)
+    db["filas"].sort(key=lambda f: (f[0], f[6]))
+    db["capturado"] = HOY; escribir(p, db)
+    log(f"Intervenciones {ROM[leg]}: {len(db['filas'])} ({len(db['filas']) - n0} nuevas)")
+    return db
+
+
+# ───────── iniciativas ─────────
+TIPOS_INI = {"preguntas_escritas": "Preguntas escritas", "preguntas_orales": "Preguntas orales", "sol_informes": "Solicitudes de informe",
+             "sol_comparecencia": "Solicitudes de comparecencia", "sol_comisiones": "Solicitudes de creación de comisiones", "declaraciones": "Declaraciones"}
+
+
+def guardar_iniciativas(leg, refrescar):
+    """Por diputado: el «cuadro estadístico» oficial (iniciativas firmadas, por tipo) y una muestra de sus 25 iniciativas más recientes
+    con el número de firmantes de cada una (el listado completo exigiría decenas de miles de peticiones)."""
+    p = D / f"congreso_iniciativas_{leg}.json"
+    db = leer(p, {"fuente": BASE + "/es/iniciativas-diputado", "legislatura": leg, "diputados": {}})
+    car = leer(D / f"congreso_cargos_{leg}.json", {"diputados": {}})["diputados"]
+    hechos = 0
+    for k, c in car.items():
+        if not c.get("cod") or (db["diputados"].get(k, {}).get("leido") and not refrescar): continue
+        u = (f"{BASE}/es/iniciativas-diputado?p_p_id=iniciativas&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id={{}}"
+             f"&p_p_cacheability=cacheLevelPage&_iniciativas_codigo_diputado={c['cod']}&_iniciativas_legislatura={ROM[leg]}")
+        try:
+            cu = json.loads(texto(curl(u.format("datosCuadroEstadistico"), "_iniciativas_legislatura=&_iniciativas_codigo=&_iniciativas_numeroAcin=3&_iniciativas_tipoLlamada=D&_iniciativas_total=")))
+        except (RuntimeError, json.JSONDecodeError) as e: log("  cuadro", k, e); continue
+        li = {}
+        if int(cu.get("total") or 0):   # sin iniciativas, el listado no devuelve JSON
+            try:
+                li = json.loads(texto(curl(u.format("filtrarListado"), "_iniciativas_legislatura=&_iniciativas_codigo=&_iniciativas_codigoOrgano=&_iniciativas_supertipo="
+                                                                          "&_iniciativas_numeroAcin=3&_iniciativas_tipoLlamada=D&_iniciativas_paginaActual=1")))
+            except (RuntimeError, json.JSONDecodeError) as e: log("  listado", k, e)
+        muestra = []
+        for x in (li.get("lista_iniciativas") or {}).values():
+            autores = [a.strip() for a in re.split(r"<br\s*/?>", x.get("autor") or "") if a.strip()]
+            muestra.append({"id": x.get("id_iniciativa"), "tipo": (x.get("tipo") or "").strip().rstrip("."), "titulo": (x.get("titulo") or "").strip(),
+                            "presentada": x.get("fecha_presentado"), "resultado": x.get("resultado_tram"), "firmantes": len(autores)})
+        tot = {t: int(cu.get(t) or 0) for t in TIPOS_INI}; tot["total"] = int(cu.get("total") or 0)
+        prev = db["diputados"].get(k, {})
+        db["diputados"][k] = {"cod": c["cod"], "totales": tot, "muestra": muestra or prev.get("muestra", []), "leido": HOY,
+                              "historial": prev.get("historial", []) + ([{"fecha": prev["leido"], "totales": prev["totales"]}] if prev.get("totales") and prev["totales"] != tot else [])}
+        hechos += 1
+        if hechos % 25 == 0: log(f"  {hechos} diputados con iniciativas leídas"); escribir(p, db)
+    db["capturado"] = HOY; escribir(p, db)
+    log(f"Iniciativas {ROM[leg]}: {len(db['diputados'])} diputados ({hechos} leídos ahora)")
+    return db
+
+
 # ───────── métricas ─────────
 CAMARA = [  # (patrón de cargo, patrón de órgano, clave de complemento) — el primero que encaja
     (r"^president", r"^mesa del congreso", "presidente"), (r"^vicepresident", r"^mesa del congreso", "vicepresidente_mesa"),
@@ -287,6 +372,31 @@ def calcular(leg):
     mand = {m["p"]: m for m in cg.get("mandatos", []) if m["l"] == leg}
     ultimo_dia = max(x["f"] for x in vot["votaciones"])
     tabla = ret["anios"][max(ret["anios"])] if ret else None
+    # intervenciones: como diputado (Pleno / comisiones) y, aparte, como miembro del Gobierno
+    itv = leer(D / f"congreso_intervenciones_{leg}.json", None); iv = defaultdict(Counter); iv_org = defaultdict(set)
+    if itv:
+        T = itv["tablas"]; eq_o = casar({clave(o) for o in T["orador"]}, set(mand))
+        for f in itv["filas"]:
+            cargo = T["cargo"][f[5]]; p_ = clave(T["orador"][f[4]]); p_ = eq_o.get(p_, p_)
+            if p_ not in mand: continue
+            mins = minutos(f[6], f[7]) or 0
+            if cargo.startswith("Diputad"):
+                c_ = iv[p_]; c_["n"] += 1; c_["min"] += mins; iv_org[p_].add(f[1])
+                c_["pleno" if T["org"][f[1]] == "Pleno" else "comision"] += 1
+                if T["fase"][f[2]] == "Pregunta-contestación": c_["preguntas"] += 1
+            elif re.search(r"Ministr|del Gobierno", cargo): iv[p_]["gobierno"] += 1; iv[p_]["min_gobierno"] += mins
+    ini = leer(D / f"congreso_iniciativas_{leg}.json", {"diputados": {}})["diputados"]
+    iso_es = lambda d: "-".join(reversed(d.split("/"))) if d and d.count("/") == 2 else ""
+    def iniciativas(p_):
+        """Las declaraciones de bienes, actividades e intereses son obligatorias: no cuentan como iniciativas."""
+        x = ini.get(p_)
+        if not x: return None
+        mu = sorted((m_ for m_ in x.get("muestra", []) if not (m_.get("tipo") or "").startswith("Declaración")),
+                    key=lambda m_: iso_es(m_.get("presentada")), reverse=True)
+        fs = [m_["firmantes"] for m_ in mu if m_.get("firmantes")]
+        tot = dict(x["totales"]); tot["total"] = tot["total"] - tot.pop("declaraciones", 0)
+        return {**tot, "muestra_n": len(fs), "firmantes_mediana": sorted(fs)[len(fs) // 2] if fs else None,
+                "solo_pct": round(100 * sum(1 for f_ in fs if f_ == 1) / len(fs)) if fs else None, "recientes": mu[:10]}
     dips = {}
     for p in sorted(set(st) | set(car["diputados"])):
         s = st.get(p, Counter()); m = mand.get(p, {}); c = car["diputados"].get(p, {})
@@ -309,12 +419,17 @@ def calcular(leg):
                               "voto": r_["voto"], "grupo": r_["grupo"]} for r_ in rupt.get(p, [])],
             "cargos": cargos, "declaraciones": c.get("declaraciones", []), "url_congreso": c.get("url"),
             "retribucion": r, "retribucion_dia": dia_ref,
+            "intervenciones": ({"n": iv[p]["n"], "minutos": iv[p]["min"], "pleno": iv[p]["pleno"], "comision": iv[p]["comision"], "preguntas": iv[p]["preguntas"],
+                                "organos": len(iv_org[p]), "gobierno": iv[p]["gobierno"], "minutos_gobierno": iv[p]["min_gobierno"]} if itv else None),
+            "iniciativas": iniciativas(p),
         }
     nombres_g = {g: GRUPOS.get(g, g) for g in grp}
     gs = sorted({a for a, _ in acuerdo})
     out = {
         "legislatura": leg, "capturado": vot.get("capturado"), "calculado": HOY,
-        "fuentes": {"votaciones": vot["fuente"], "cargos": car.get("fuente"), "retribuciones": ret.get("fuente") if ret else None},
+        "fuentes": {"votaciones": vot["fuente"], "cargos": car.get("fuente"), "retribuciones": ret.get("fuente") if ret else None,
+                    "intervenciones": itv["fuente"] if itv else None, "iniciativas": BASE + "/es/busqueda-de-iniciativas" if ini else None},
+        "intervenciones_periodo": {"desde": itv["filas"][0][0], "hasta": itv["filas"][-1][0]} if itv and itv["filas"] else None,
         "periodo": {"desde": min(x["f"] for x in vot["votaciones"]), "hasta": ultimo_dia},
         "n_votaciones": len(vot["votaciones"]), "n_nominales": len(nom), "n_asentimiento": sum(1 for x in vot["votaciones"] if x["asent"]),
         "dias": len(vot["dias"]),
@@ -330,12 +445,16 @@ def calcular(leg):
         vig = [c for c in cargos if vigente(c, dia) and c["organo"] != "Congreso de los Diputados"]
         vig.sort(key=lambda c: (orden.index(c["organo"]) if c["organo"] in orden else 2, 0 if not norm(c["cargo"]).startswith(("vocal", "adscrit", "miembro")) else 1))
         return f"{vig[0]['cargo']} · {vig[0]['organo']}" if vig else None
-    panel = {k: out[k] for k in ("legislatura", "capturado", "calculado", "fuentes", "periodo", "n_votaciones", "n_nominales", "n_asentimiento", "dias", "grupos", "acuerdo_grupos")}
+    panel = {k: out[k] for k in ("legislatura", "capturado", "calculado", "fuentes", "periodo", "intervenciones_periodo", "n_votaciones", "n_nominales", "n_asentimiento", "dias", "grupos", "acuerdo_grupos")}
     panel["diputados"] = [{"p": p, "n": d["n"], "g": d["g"], "pt": d["pt"], "c": d["c"], "cn": d["cn"], "vig": d["vig"], "alta": d["alta"], "baja": d["baja"],
                            "vt": d["votaciones"], "vo": d["vota"], "part": d["participacion"], "disc": d["con_grupo"], "rup": d["rupturas"],
                            "si": d["si"], "no": d["no"], "ab": d["abst"],
                            "nc": sum(1 for c in d["cargos"] if c["organo"].startswith(("Comisión", "Subcomisión"))),
-                           "cargo": principal(d["cargos"], d["retribucion_dia"]), "ret": d["retribucion"]["total"] if d["retribucion"] else None}
+                           "cargo": principal(d["cargos"], d["retribucion_dia"]), "ret": d["retribucion"]["total"] if d["retribucion"] else None,
+                           "iv": (d["intervenciones"] or {}).get("n"), "ivm": (d["intervenciones"] or {}).get("minutos"),
+                           "ivp": (d["intervenciones"] or {}).get("pleno"), "ivg": (d["intervenciones"] or {}).get("gobierno"),
+                           "in": (d["iniciativas"] or {}).get("total"), "pe": (d["iniciativas"] or {}).get("preguntas_escritas"),
+                           "po": (d["iniciativas"] or {}).get("preguntas_orales"), "fm": (d["iniciativas"] or {}).get("firmantes_mediana")}
                           for p, d in dips.items()]
     escribir(D / f"actividad_congreso_panel_{leg}.json", panel)
     legs = sorted(int(re.search(r"_(\d+)\.json$", f.name)[1]) for f in D.glob("actividad_congreso_panel_*.json"))
@@ -355,7 +474,10 @@ def main():
         cg = leer(RAIZ / "atalaya/data/parlamento/congreso.json", {})
         abierta = cg.get("legislatura_actual") == leg and not cg.get("disolucion")
         # los cargos cambian poco: con la legislatura abierta se releen los lunes (SEMANAL=1); cerrada, solo los que falten
-        guardar_cargos(leg, a.refrescar_cargos or (abierta and os.environ.get("SEMANAL") == "1"))
+        semanal = abierta and os.environ.get("SEMANAL") == "1"
+        guardar_cargos(leg, a.refrescar_cargos or semanal)
+        guardar_intervenciones(leg, not abierta)
+        guardar_iniciativas(leg, semanal)
     calcular(leg)
 
 

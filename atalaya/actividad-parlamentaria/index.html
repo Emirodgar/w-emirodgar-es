@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Actividad parlamentaria | Atalaya</title>
-<meta name="description" content="Participación en votaciones, disciplina de grupo, responsabilidades y retribuciones de los diputados del Congreso, comparadas por grupo, provincia y legislatura con datos oficiales.">
+<meta name="description" content="Participación en votaciones, disciplina de grupo, intervenciones, iniciativas, responsabilidades y retribuciones de los diputados del Congreso, comparadas por grupo, provincia y legislatura con datos oficiales.">
 <link rel="canonical" href="https://emirodgar.es/atalaya/actividad-parlamentaria/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/atalaya/assets/shell.css">
@@ -85,6 +85,9 @@ a{color:inherit}
     <section class="card"><h2>Participación en votaciones por grupo <em id="grc"></em></h2>
       <div class="body scroll"><table class="gt" id="gt"></table>
       <p class="note">Cada punto es un diputado; la raya blanca marca la mediana del grupo. La escala va del 80 al 100 % para que se distingan los puntos; quien queda por debajo (sobre todo miembros del Gobierno) aparece pegado al borde izquierdo. Las medianas excluyen a quienes figuraron en menos de 50 votaciones (sustitutos de última hora).</p></div></section>
+    <section class="card"><h2>Intervenciones e iniciativas por grupo <em>mediana por diputado</em></h2>
+      <div class="body scroll"><table class="gt" id="gi"></table>
+      <p class="note">Sin miembros del Gobierno ni mandatos cortos (menos de 50 votaciones). Las iniciativas son las que el diputado firmó, solo o con otros: algunos grupos registran preguntas escritas en bloque con muchos firmantes, y eso multiplica sus cifras sin que cada firmante haya escrito una pregunta. La columna de firmantes ayuda a leerlo: cuanto más alta, más iniciativas compartidas. Y los grupos pequeños intervienen más por diputado porque reparten entre pocas personas los mismos turnos y comisiones que los grandes.</p></div></section>
   </div>
   <div id="tPv" hidden>
     <section class="card"><h2>Por provincia <em>circunscripción por la que fue elegido cada diputado</em></h2>
@@ -159,6 +162,10 @@ function grupos(S){
     return '<tr><td><span class="dot" style="background:'+gi.c+'"></span>'+esc(g)+'</td><td class="n">'+ds.length+'</td><td>'+strip(ds)+'</td><td class="n">'+nf(med(o.map(function(d){return d.part})),1)+' %</td>'+
     '<td class="n">'+nf(q(o.map(function(d){return d.part}),.25),1)+'–'+nf(q(o.map(function(d){return d.part}),.75),1)+'</td><td class="n">'+nf(med(o.map(function(d){return d.disc})),1)+' %</td>'+
     '<td class="n">'+nf(ds.reduce(function(a,d){return a+d.rup},0))+'</td><td class="n">'+nf(sv?100*ab/sv:null,1)+' %</td></tr>'}).join('')+'</tbody>';
+  var base=function(d){return ok(d)&&!d.ivg};
+  $('gi').innerHTML='<thead><tr><th>Grupo</th><th class="n">Intervenciones</th><th class="n">En el Pleno</th><th class="n">Minutos</th><th class="n">Iniciativas firmadas</th><th class="n">Preguntas escritas</th><th class="n">Preguntas orales</th><th class="n">Firmantes por iniciativa</th></tr></thead><tbody>'+
+  ks.map(function(g){var o=by[g].filter(base),m=function(k){return nf(med(o.map(function(d){return d[k]})))};
+    return '<tr><td><span class="dot" style="background:'+gInfo(g).c+'"></span>'+esc(g)+'</td><td class="n">'+m('iv')+'</td><td class="n">'+m('ivp')+'</td><td class="n">'+m('ivm')+'</td><td class="n">'+m('in')+'</td><td class="n">'+m('pe')+'</td><td class="n">'+m('po')+'</td><td class="n">'+m('fm')+'</td></tr>'}).join('')+'</tbody>';
 }
 function provincias(S){
   var by={};S.forEach(function(d){(by[d.cn||'—']=by[d.cn||'—']||[]).push(d)});
@@ -169,14 +176,14 @@ function provincias(S){
     '<td>'+ds.map(function(d){return nombre(d)}).join(', ')+'</td></tr>'}).join('')+'</tbody>';
 }
 function nombre(d){var r=R[d.p];return r?'<a href="'+esc(r)+'">'+esc(d.n)+'</a>':esc(d.n)}
-var COLS=[['n','Nombre'],['g','Grupo'],['cn','Provincia'],['vt','Votaciones',1],['part','Participación',1],['disc','Con su grupo',1],['rup','Votos distintos',1],['nc','Comisiones',1],['cargo','Cargo principal'],['ret','Retribución estimada',1]];
+var COLS=[['n','Nombre'],['g','Grupo'],['cn','Provincia'],['vt','Votaciones',1],['part','Participación',1],['disc','Con su grupo',1],['rup','Votos distintos',1],['nc','Comisiones',1],['iv','Intervenciones',1],['in','Iniciativas firmadas',1],['cargo','Cargo principal'],['ret','Retribución estimada',1]];
 function diputados(S){
   var k=sort.k,dd=sort.d;
   S=S.slice().sort(function(a,b){var x=a[k],y=b[k];if(x==null)return 1;if(y==null)return -1;return (typeof x==='string'?x.localeCompare(y,'es'):x-y)*dd});
   $('dpc').textContent=nf(S.length)+' diputados';
   $('dt').innerHTML='<thead><tr>'+COLS.map(function(c){return '<th class="s'+(c[2]?' n':'')+'" data-k="'+c[0]+'"'+(c[0]===k?' aria-sort="'+(dd>0?'ascending':'descending')+'"':'')+' tabindex="0">'+c[1]+'</th>'}).join('')+'</tr></thead><tbody>'+
   S.map(function(d){var gi=gInfo(d.g);return '<tr><td>'+nombre(d)+(d.vig?'':' <span class="mut">(baja '+esc((d.baja||'').slice(0,7))+')</span>')+'</td><td><span class="dot" style="background:'+gi.c+'"></span>'+esc(gi.s)+'</td><td>'+esc(d.cn)+'</td>'+
-    '<td class="n">'+nf(d.vt)+'</td><td class="n">'+(d.vt?nf(d.part,1)+' %':'–')+'</td><td class="n">'+(d.disc!=null?nf(d.disc,1)+' %':'–')+'</td><td class="n">'+nf(d.rup)+'</td><td class="n">'+nf(d.nc)+'</td>'+
+    '<td class="n">'+nf(d.vt)+'</td><td class="n">'+(d.vt?nf(d.part,1)+' %':'–')+'</td><td class="n">'+(d.disc!=null?nf(d.disc,1)+' %':'–')+'</td><td class="n">'+nf(d.rup)+'</td><td class="n">'+nf(d.nc)+'</td><td class="n">'+nf(d.iv)+'</td><td class="n">'+nf(d.in)+'</td>'+
     '<td class="mut">'+esc(d.cargo||'')+'</td><td class="n">'+(d.ret?nf(d.ret,0)+' €':'–')+'</td></tr>'}).join('')+'</tbody>';
   [].forEach.call($('dt').querySelectorAll('th.s'),function(th){var go=function(){var kk=th.dataset.k;sort={k:kk,d:sort.k===kk?-sort.d:(['n','g','cn','cargo'].indexOf(kk)>=0?1:-1)};diputados(sel())};
     th.onclick=go;th.onkeydown=function(e){if(e.key==='Enter')go()}});
@@ -194,12 +201,17 @@ function metodo(){
   '<li><b>Participación en votaciones.</b> De las votaciones nominales del Pleno celebradas mientras el diputado tenía escaño, en cuántas votó sí, no o abstención, en el hemiciclo o por vía telemática. El Congreso no publica la asistencia como tal; esto es lo más parecido que hay en datos abiertos. Las '+nf(D.n_asentimiento)+' votaciones por asentimiento no tienen voto nominal y no cuentan.</li>'+
   '<li><b>Voto con su grupo.</b> Porcentaje de sus votos que coinciden con lo que votó la mayoría de su grupo en esa misma votación. Los votos distintos incluyen errores que luego se corrigieron en el acta, votaciones en que el grupo se dividió y diputados que cambiaron de grupo.</li>'+
   '<li><b>Responsabilidades.</b> Cargos en la Mesa, la Junta de Portavoces y las comisiones, con sus fechas, según el «histórico de cargos» de la ficha oficial de cada diputado.</li>'+
+  '<li><b>Intervenciones.</b> Cada vez que tomó la palabra como diputado en el Pleno o en una comisión, según el registro de intervenciones del Congreso'+(D.intervenciones_periodo?' ('+new Date(D.intervenciones_periodo.desde).toLocaleDateString('es-ES')+' a '+new Date(D.intervenciones_periodo.hasta).toLocaleDateString('es-ES')+')':'')+', con su duración en minutos. Las que hizo como miembro del Gobierno se cuentan aparte. Las intervenciones de quien preside la sesión no constan en el registro.</li>'+
+  '<li><b>Iniciativas firmadas.</b> Preguntas escritas y orales, solicitudes de informe y de comparecencia y otras iniciativas que llevan su firma, según el cuadro estadístico de su ficha en el Congreso. Las proposiciones de ley y no de ley se presentan a nombre del grupo y no aparecen aquí.</li>'+
   '<li><b>Retribución estimada.</b> Asignación constitucional, indemnización (distinta para los elegidos por Madrid) y los complementos que publica el Congreso para cada cargo; los de Cámara y los de Comisión no se acumulan entre sí, así que se toma el mayor de cada tipo. Es un cálculo, no una nómina, y no incluye transporte ni dietas. Los diputados que son miembros del Gobierno cobran según otro régimen.</li></ul>'+
   '<h3>Qué no se mide</h3><ul><li>La calidad de una intervención, una enmienda o una negociación no cabe en un número. Un portavoz interviene mucho por su cargo; un diputado de base puede hacer un trabajo decisivo en ponencias que no dejan rastro en estas cifras.</li>'+
-  '<li>Las iniciativas, preguntas e intervenciones de cada diputado llegarán en la siguiente fase, junto con el Senado. Muchas iniciativas las firma el grupo y no la persona: se separará quién firma de quién es autor.</li>'+
+  '<li>Quién redacta cada iniciativa. El Congreso solo publica los firmantes, y muchas preguntas se firman en bloque. Se muestra la mediana de firmantes de las 25 iniciativas más recientes de cada diputado para que se vea cuánto se comparten.</li>'+
+  '<li>El Senado llegará en la siguiente fase.</li>'+
   '<li>De momento solo está cargada la '+ROM[D.legislatura]+' Legislatura. Al añadir otras, el selector permitirá compararlas.</li></ul>'+
   '<h3>Fuentes</h3><ul><li><a href="'+esc(D.fuentes.votaciones)+'" rel="noopener">Votaciones, datos abiertos del Congreso de los Diputados</a></li>'+
-  '<li><a href="'+esc(D.fuentes.cargos)+'" rel="noopener">Fichas de diputados del Congreso</a></li>'+(D.fuentes.retribuciones?'<li><a href="'+esc(D.fuentes.retribuciones)+'" rel="noopener">Régimen económico de los diputados</a></li>':'')+'</ul>';
+  '<li><a href="'+esc(D.fuentes.cargos)+'" rel="noopener">Fichas de diputados del Congreso</a></li>'+(D.fuentes.retribuciones?'<li><a href="'+esc(D.fuentes.retribuciones)+'" rel="noopener">Régimen económico de los diputados</a></li>':'')+
+  (D.fuentes.intervenciones?'<li><a href="'+esc(D.fuentes.intervenciones)+'" rel="noopener">Intervenciones, datos abiertos del Congreso</a></li>':'')+
+  (D.fuentes.iniciativas?'<li><a href="'+esc(D.fuentes.iniciativas)+'" rel="noopener">Iniciativas de cada diputado</a></li>':'')+'</ul>';
 }
 function pintar(){
   var S=sel();kpis(S);
