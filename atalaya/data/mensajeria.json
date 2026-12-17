@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T19:32:46+00:00",
+ "actualizado": "2026-12-17T15:56:26+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -83,13 +83,17 @@
     {
      "f": "2026-12-16",
      "n": 5800
+    },
+    {
+     "f": "2026-12-17",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 25,
+    "dias": 26,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 860,
@@ -236,31 +240,31 @@
     {
      "f": "2026-12-16",
      "n": 18500
+    },
+    {
+     "f": "2026-12-17",
+     "n": 18500
     }
    ],
    "mensajes_archivados": 158,
    "primero": "2026-05-11",
    "ultimo": "2026-11-27",
    "ventana": {
-    "dias": 30,
-    "mensajes": 4,
+    "dias": 28,
+    "mensajes": 3,
     "por_dia": 0.1,
-    "vistas_total": 14170,
-    "vistas_mediana": 3125,
+    "vistas_total": 8560,
+    "vistas_mediana": 3070,
     "vistas_por_seguidor": 0.17,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 2,
      "texto": 1,
-     "enlace": 1
+     "enlace": 1,
+     "vídeo": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 1
-     },
      {
       "f": "2026-11-20",
       "n": 2
@@ -326,7 +330,7 @@
    "url": "https://t.me/juntsxcat",
    "nombre": "Junts per Catalunya🎗",
    "origen": "enlazado_web",
-   "seguidores": 3940,
+   "seguidores": 3930,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -399,6 +403,10 @@
     {
      "f": "2026-12-16",
      "n": 3940
+    },
+    {
+     "f": "2026-12-17",
+     "n": 3930
     }
    ],
    "mensajes_archivados": 174,
@@ -406,26 +414,22 @@
    "ultimo": "2026-12-11",
    "ventana": {
     "dias": 30,
-    "mensajes": 61,
-    "por_dia": 2.0,
-    "vistas_total": 37936,
-    "vistas_mediana": 650,
+    "mensajes": 57,
+    "por_dia": 1.9,
+    "vistas_total": 34465,
+    "vistas_mediana": 613,
     "vistas_por_seguidor": 0.16,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 32,
-     "enlace": 17,
+     "imagen": 30,
+     "enlace": 15,
      "texto": 12
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 4
-     },
      {
       "f": "2026-11-17",
       "n": 3
@@ -640,38 +644,37 @@
     {
      "f": "2026-12-16",
      "n": 543
+    },
+    {
+     "f": "2026-12-17",
+     "n": 543
     }
    ],
-   "mensajes_archivados": 179,
+   "mensajes_archivados": 182,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 140,
-    "por_dia": 4.7,
-    "vistas_total": 13081,
-    "vistas_mediana": 97,
+    "mensajes": 138,
+    "por_dia": 4.6,
+    "vistas_total": 12663,
+    "vistas_mediana": 96,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "economía": 9,
      "empleo": 7,
      "seguridad": 4,
      "vivienda": 3,
-     "inmigración": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 15,
+    "con_tema": 14,
     "formatos": {
-     "vídeo": 103,
-     "imagen": 36,
+     "vídeo": 100,
+     "imagen": 37,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 5
-     },
      {
       "f": "2026-11-17",
       "n": 5
@@ -775,10 +778,41 @@
      {
       "f": "2026-12-16",
       "n": 3
+     },
+     {
+      "f": "2026-12-17",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-17T12:17:45+00:00",
+     "t": "Administrazioa Sinplifikatzeko Legea onarturta, proiektu estrategikoak Euskadin abian jartzea bizkortzeko autobide arautzaile berria izango dena. Aprobada la Ley de Simplificación Administrativa, una nueva autopista regu",
+     "u": "https://t.me/eajpnveus/9945",
+     "v": 52,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-17T10:04:49+00:00",
+     "t": "Errusia, Ukraina eta Europar Batasunari buruzko jardunaldia. Jornada sobre Rusia, Ucrania y la Unión Europea. Aitor Esteban, Arantxa Tapia, Oihane Agirregoitia, Asier Santillán, Kamil Galeev Sabino Arana Fundazioa, Bilbo",
+     "u": "https://t.me/eajpnveus/9944",
+     "v": 83,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-17T07:00:45+00:00",
+     "t": "Gaurko elkarrizketak: 📻 8:30 | Begoña Pedrosa sailburuari Radio Popularren. 📻 8:35 | Jon Insausti Donostiako alkateari RNEn.",
+     "u": "https://t.me/eajpnveus/9943",
+     "v": 91,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-16T10:28:09+00:00",
      "t": "Autogobernua defendatzeko lehenengo horma gure erakundeak izango dira. Aitor Esteban: “Datorrena datorrela, EAJ-PNVn argi dugu gure erakundeetatik euskal autogobernuaren defentsa argia egingo dugula”.",
@@ -795,33 +829,6 @@
      "v": 79,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-16T07:00:34+00:00",
-     "t": "Gaurko agenda: 📻 8:30 | Mikel Jauregi sailburuari elkarrizketa Radio Popularren. 📻 9:00 | Jon Insausti Donostiako alkateari elkarrizketa Radio Euskadin. 📻 9:00 | Marijo Etxegoien legebiltzarkidearekin solasaldia Onda Vas",
-     "u": "https://t.me/eajpnveus/9940",
-     "v": 83,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-15T20:10:18+00:00",
-     "t": "47 urte Leizaola Lehendakaria erbestetik bueltatu zela. Atzerrian 42 urte eman zituen, baina ez alferrik: Eusko Jaurlaritzaren legitimitatea ondo gorde egin zuen. Eskerrik asko, Jesus Mari Leizaola Lehendakaria!",
-     "u": "https://t.me/eajpnveus/9939",
-     "v": 90,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-15T14:14:37+00:00",
-     "t": "Leizaola Lehendakaria, autogobernuaren zaindari. Erbestetik itzuli zenetik 47 urte betetzen diren honetan, gure aitortza eta esker ona. La labor de Jesus Maria de Leizaola durante 42 años de largo exilio fue mantener viv",
-     "u": "https://t.me/eajpnveus/9934",
-     "v": 95,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -906,18 +913,22 @@
     {
      "f": "2026-12-16",
      "n": 2840
+    },
+    {
+     "f": "2026-12-17",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 118,
+   "mensajes_archivados": 119,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 98,
-    "por_dia": 3.3,
-    "vistas_total": 69225,
-    "vistas_mediana": 737,
-    "vistas_por_seguidor": 0.26,
+    "mensajes": 96,
+    "por_dia": 3.2,
+    "vistas_total": 66898,
+    "vistas_mediana": 720,
+    "vistas_por_seguidor": 0.25,
     "temas": {
      "empleo": 3,
      "vivienda": 2,
@@ -927,17 +938,13 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 49,
+     "imagen": 48,
      "vídeo": 26,
-     "enlace": 21,
+     "enlace": 20,
      "texto": 2
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 3
-     },
      {
       "f": "2026-11-17",
       "n": 4
@@ -1041,10 +1048,23 @@
      {
       "f": "2026-12-16",
       "n": 1
+     },
+     {
+      "f": "2026-12-17",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-17T10:33:15+00:00",
+     "t": "Jasone Agirre Garitaonandia EH Bilduren senatari izendatu du Eusko Legebiltzarrak, Idurre Bidegurenen lekukoa hartuz «Mandatu argi batekin noa Madrilera: bloke erreakzionarioari aurre egitea eta gure amaren etxea defenda",
+     "u": "https://t.me/ehbildu/10803",
+     "v": 448,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-16T09:33:40+00:00",
      "t": "Bat-batekotasuna, prompterrik gabeko mitinak eta antzerkirik gabeko politika. Benetakoak gara. Zer eramango luke Pello Otxandianoren saldak? Nola hartu zuen lehendakarigai izateko erabakia? Nola deskonektatzen du? Nola d",
@@ -1080,15 +1100,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-12-14T12:05:08+00:00",
-     "t": "Urtarrilaren 9an Batzar Nagusia bilduko dugu Bilbon eta dozenaka herri topaketa antolatuko ditugu, jaso dugun konfiantza itzultzeko, esperantza antolatzeko eta beldurra eta kezka antolakuntza, mobilizazio eta borroka bih",
-     "u": "https://t.me/ehbildu/10798",
-     "v": 868,
-     "fmt": [
-      "enlace"
-     ]
     }
    ]
   },
@@ -1099,7 +1110,7 @@
    "url": "https://t.me/bloquenacionalistagalego",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 1410,
+   "seguidores": 1420,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1172,6 +1183,10 @@
     {
      "f": "2026-12-16",
      "n": 1410
+    },
+    {
+     "f": "2026-12-17",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 176,
@@ -1179,10 +1194,10 @@
    "ultimo": "2026-12-16",
    "ventana": {
     "dias": 30,
-    "mensajes": 64,
-    "por_dia": 2.1,
-    "vistas_total": 18313,
-    "vistas_mediana": 301,
+    "mensajes": 59,
+    "por_dia": 2.0,
+    "vistas_total": 16166,
+    "vistas_mediana": 299,
     "vistas_por_seguidor": 0.21,
     "temas": {
      "economía": 1,
@@ -1190,16 +1205,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 40,
-     "vídeo": 21,
+     "imagen": 36,
+     "vídeo": 20,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 5
-     },
      {
       "f": "2026-11-17",
       "n": 4
@@ -1410,6 +1421,10 @@
     {
      "f": "2026-12-16",
      "n": 83
+    },
+    {
+     "f": "2026-12-17",
+     "n": 83
     }
    ],
    "mensajes_archivados": 163,
@@ -1597,18 +1612,22 @@
     {
      "f": "2026-12-16",
      "n": 5050
+    },
+    {
+     "f": "2026-12-17",
+     "n": 5050
     }
    ],
-   "mensajes_archivados": 178,
+   "mensajes_archivados": 179,
    "primero": "2026-09-28",
-   "ultimo": "2026-12-14",
+   "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 55,
-    "por_dia": 1.8,
-    "vistas_total": 43690,
-    "vistas_mediana": 839,
-    "vistas_por_seguidor": 0.17,
+    "mensajes": 49,
+    "por_dia": 1.6,
+    "vistas_total": 37281,
+    "vistas_mediana": 811,
+    "vistas_por_seguidor": 0.16,
     "temas": {
      "vivienda": 4,
      "inmigración": 1,
@@ -1619,17 +1638,13 @@
     },
     "con_tema": 8,
     "formatos": {
-     "texto": 24,
-     "enlace": 19,
-     "imagen": 10,
+     "texto": 21,
+     "enlace": 18,
+     "imagen": 8,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 7
-     },
      {
       "f": "2026-11-17",
       "n": 5
@@ -1701,10 +1716,23 @@
      {
       "f": "2026-12-14",
       "n": 1
+     },
+     {
+      "f": "2026-12-17",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-17T07:20:03+00:00",
+     "t": "⏱️ En unos minutos, la cocoordinadora de Movimiento Sumar y diputada del Frente Amplio,Verónica Barbero, es entrevistada en el programa Las Mañanas de RNE. 📻 Puedes seguirlo aquí: https://sumar.ink/4iXuv7t",
+     "u": "https://t.me/Sumar_Oficial/4996",
+     "v": 541,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-14T18:02:18+00:00",
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Martes, 15 de diciembre ⏰ 09:30. Las ministras y ministros de Sumar participan en la reunión del Consejo de Ministros. 🌳 Complejo de la Moncloa.",
@@ -1737,15 +1765,6 @@
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Miércoles, 9 de diciembre ⏰ 20:00. La ministra de Juventud e Infancia, Sira Rego, participa en la mesa redonda ‘Manteniendo viva la memoria del internacionalismo’",
      "u": "https://t.me/Sumar_Oficial/4992",
      "v": 409,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-02T18:01:52+00:00",
-     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Jueves, 3 de diciembre ⏰ 12:00. El portavoz adjunto y diputado del Grupo Parlamentario Plurinacional Sumar Enrique Santiago asiste a la inauguración de los tondos",
-     "u": "https://t.me/Sumar_Oficial/4991",
-     "v": 648,
      "fmt": [
       "texto"
      ]
@@ -1832,6 +1851,10 @@
     {
      "f": "2026-12-16",
      "n": 6860
+    },
+    {
+     "f": "2026-12-17",
+     "n": 6860
     }
    ],
    "mensajes_archivados": 162,
@@ -1839,10 +1862,10 @@
    "ultimo": "2026-12-15",
    "ventana": {
     "dias": 30,
-    "mensajes": 46,
+    "mensajes": 44,
     "por_dia": 1.5,
-    "vistas_total": 43571,
-    "vistas_mediana": 1050,
+    "vistas_total": 40651,
+    "vistas_mediana": 999,
     "vistas_por_seguidor": 0.15,
     "temas": {
      "educación": 5,
@@ -1856,16 +1879,12 @@
     },
     "con_tema": 9,
     "formatos": {
-     "vídeo": 27,
-     "imagen": 18,
+     "vídeo": 26,
+     "imagen": 17,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 2
-     },
      {
       "f": "2026-11-17",
       "n": 5
@@ -2060,6 +2079,10 @@
     {
      "f": "2026-12-16",
      "n": 3220
+    },
+    {
+     "f": "2026-12-17",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -2067,10 +2090,10 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 63,
-    "por_dia": 2.1,
-    "vistas_total": 34042,
-    "vistas_mediana": 571,
+    "mensajes": 61,
+    "por_dia": 2.0,
+    "vistas_total": 32494,
+    "vistas_mediana": 564,
     "vistas_por_seguidor": 0.18,
     "temas": {
      "sanidad": 3
@@ -2078,16 +2101,12 @@
     "con_tema": 3,
     "formatos": {
      "vídeo": 35,
-     "imagen": 25,
-     "enlace": 2,
+     "imagen": 24,
+     "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 2
-     },
      {
       "f": "2026-11-17",
       "n": 3
@@ -2286,6 +2305,10 @@
     {
      "f": "2026-12-16",
      "n": 1000
+    },
+    {
+     "f": "2026-12-17",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2323,7 +2346,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 591000,
+   "seguidores": 593000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2388,30 +2411,34 @@
     {
      "f": "2026-12-16",
      "n": 591000
+    },
+    {
+     "f": "2026-12-17",
+     "n": 593000
     }
    ],
-   "mensajes_archivados": 205,
+   "mensajes_archivados": 209,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 130,
+    "mensajes": 129,
     "por_dia": 4.3,
-    "vistas_total": 9776180,
-    "vistas_mediana": 80050,
-    "vistas_por_seguidor": 0.14,
+    "vistas_total": 9407880,
+    "vistas_mediana": 78600,
+    "vistas_por_seguidor": 0.13,
     "temas": {
-     "corrupción y justicia": 10,
-     "seguridad": 6,
+     "corrupción y justicia": 11,
+     "seguridad": 7,
      "empleo": 6,
      "educación": 4,
      "inmigración": 2,
      "vivienda": 1,
      "economía": 1
     },
-    "con_tema": 23,
+    "con_tema": 25,
     "formatos": {
-     "imagen": 57,
+     "imagen": 56,
      "vídeo": 53,
      "texto": 11,
      "enlace": 9,
@@ -2419,10 +2446,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 5
-     },
      {
       "f": "2026-11-17",
       "n": 7
@@ -2534,51 +2557,55 @@
      {
       "f": "2026-12-16",
       "n": 4
+     },
+     {
+      "f": "2026-12-17",
+      "n": 4
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-16T14:34:40+00:00",
-     "t": "Pleno vacío en el mayor debate contra la pobreza infantil tras dilapidar decenas de miles de euros. Son basura. #SeAcabóLaFiesta",
-     "u": "https://t.me/Alviseperez/15278",
-     "v": 35800,
+     "f": "2026-12-17T13:12:03+00:00",
+     "t": "Último regalo del año a los votantes de estos vagos, parásitos y mantenidos de toda ideologia; ver lo poco que trabajan para la fortuna que ganan. Abramos los ojos y #SeAcabóLaFiesta",
+     "u": "https://t.me/Alviseperez/15282",
+     "v": 28000,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-16T10:05:13+00:00",
-     "t": "🔴 ÚLTIMA HORA | La Fiscalía Europea contra el Fraude pide suspender la inmunidad de Jorge Buxadé para investigar unos contratos en Vox Europa Jorge Buxadé querelló a Alvise Pérez a inicios de 2026 por relacionarle con el",
-     "u": "https://t.me/Alviseperez/15277",
-     "v": 52200,
+     "f": "2026-12-17T12:34:35+00:00",
+     "t": "La Comisión Europea quiere el mayor aparato de espionaje de la historia del Continente. Como no son ya lo suficientemente corruptos los Estados con los softwares ilegales, la Comisión quiere ahora su trozo de pastel junt",
+     "u": "https://t.me/Alviseperez/15281",
+     "v": 32200,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-17T11:51:03+00:00",
+     "t": "El Partido Popular es el PSOE azul. Alvise Pérez dice que “Demasiada experiencia contra las cloacas como para no identificar una cuando la veo. Clonar los ordenadores de todo VOX por un contrato local menor que ni Fiscal",
+     "u": "https://t.me/Alviseperez/15280",
+     "v": 35600,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-17T11:03:33+00:00",
+     "t": "“Hola Alvise. No te van a salir gratis las condenas de 12 años al Ministro y Secretario de Estado por tus audios. Van a hacer lo imposible por inventarse lo que sea para detenerte, registrar tu casa y machacarte con los ",
+     "u": "https://t.me/Alviseperez/15279",
+     "v": 40300,
      "fmt": [
       "texto"
      ]
     },
     {
-     "f": "2026-12-16T08:07:08+00:00",
-     "t": "¿Buenos días a quién? Jaja",
-     "u": "https://t.me/Alviseperez/15276",
-     "v": 56800,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-16T06:59:11+00:00",
-     "t": "José Bono culpa a Alvise Pérez de su imputación e investigación penal tras décadas de impunidad.",
-     "u": "https://t.me/Alviseperez/15275",
-     "v": 58200,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-15T21:14:30+00:00",
-     "t": "Irene Montero dimite y se despide del Parlamento Europeo respondiendo a Alvise y solicitando 70.000€ de indemnización por dimitir.",
-     "u": "https://t.me/Alviseperez/15274",
-     "v": 68000,
+     "f": "2026-12-16T14:34:40+00:00",
+     "t": "Pleno vacío en el mayor debate contra la pobreza infantil tras dilapidar decenas de miles de euros. Son basura. #SeAcabóLaFiesta",
+     "u": "https://t.me/Alviseperez/15278",
+     "v": 35800,
      "fmt": [
       "vídeo"
      ]
@@ -2657,6 +2684,10 @@
     {
      "f": "2026-12-16",
      "n": 2430
+    },
+    {
+     "f": "2026-12-17",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 143,
@@ -2664,32 +2695,28 @@
    "ultimo": "2026-12-10",
    "ventana": {
     "dias": 30,
-    "mensajes": 45,
-    "por_dia": 1.5,
-    "vistas_total": 39537,
-    "vistas_mediana": 895,
-    "vistas_por_seguidor": 0.37,
+    "mensajes": 42,
+    "por_dia": 1.4,
+    "vistas_total": 36478,
+    "vistas_mediana": 848,
+    "vistas_por_seguidor": 0.35,
     "temas": {
-     "vivienda": 10,
-     "economía": 5,
+     "vivienda": 9,
      "empleo": 4,
+     "economía": 4,
      "sanidad": 2,
      "educación": 2,
      "seguridad": 1,
      "inmigración": 1
     },
-    "con_tema": 13,
+    "con_tema": 12,
     "formatos": {
-     "vídeo": 27,
+     "vídeo": 24,
      "imagen": 17,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-16",
-      "n": 3
-     },
      {
       "f": "2026-11-17",
       "n": 2
