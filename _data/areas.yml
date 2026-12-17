@@ -165,9 +165,13 @@ areas:
     nombre: Territorio
     icono: map
     estado: activa
-    menu: false           # fuera del menú superior; mantiene su hub y su tarjeta en la home
-    descripcion: Comunidades autónomas, provincias y municipios. Castilla y León, la primera con cobertura completa.
+    # 16-12-2026: vuelve al menú con Atlas España como panel principal (antes, menu: false)
+    descripcion: Comunidades autónomas, provincias y municipios de España comparados con datos oficiales. Castilla y León, con cobertura ampliada.
     paneles:
+      - titulo: Atlas España
+        url: /atlas/
+        desc: Mapa y fichas de cada comunidad, provincia y municipio. Población, densidad, edad, renta y voto, comparados con España.
+        fuente: INE (padrón y Atlas de renta), IGN y Ministerio del Interior
       - titulo: Panel económico CyL
         url: /panel-economico-cyl/
         desc: Presupuesto, subvenciones y mercado laboral de Castilla y León, con detalle por provincia.

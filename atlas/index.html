@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas España · población, renta, edad y voto de cada comunidad, provincia y municipio</title>
+<meta name="description" content="Mapa interactivo de España con datos oficiales de los 8.131 municipios, las 52 provincias y las 19 comunidades y ciudades autónomas: densidad, población, renta, edad y voto. Compara cualquier territorio con la media de España.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://emirodgar.es/atlas/">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Emirodgar">
+<meta property="og:title" content="Atlas España · cada territorio, en cifras y comparado">
+<meta property="og:description" content="Densidad, población, renta, edad y voto de cada comunidad, provincia y municipio de España, con datos oficiales.">
+<meta property="og:url" content="https://emirodgar.es/atlas/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("theme")==="dark"){document.documentElement.setAttribute("dark","");document.documentElement.classList.add("dark-mode")}}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/chrome.css?v=38d77b2c">
+<link rel="stylesheet" href="/atlas/assets/atlas.css?v=83eb5eac">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Atlas España","description":"Población, densidad, variación de población, edad media, mayores de 65 años, renta media por persona y voto de cada municipio, provincia y comunidad autónoma de España.","url":"https://emirodgar.es/atlas/","inLanguage":"es","isAccessibleForFree":true,"spatialCoverage":"España","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Person","@id":"https://emirodgar.com/#person","name":"Emilio Rodríguez García","url":"https://emirodgar.com/emilio-rodriguez"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://emirodgar.es/atlas/data/atlas.json"}],"isBasedOn":["https://www.ine.es/dynt3/inebase/es/index.htm?padre=517","https://www.ine.es/experimental/atlas/experimental_atlas.htm","https://www.ign.es/","https://infoelectoral.interior.gob.es/"]}</script>
+<script src="/atlas/assets/atlas.js?v=8d3991e9" defer></script>
+</head>
+<body>
+
+<header class="sg-header" role="banner">
+  <div class="sg-header__inner">
+    <a class="sg-logo" href="/" aria-label="Emirodgar, inicio">Emirodgar<i aria-hidden="true"></i></a>
+    <button class="sg-hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="sg-nav"><span></span></button>
+    <nav class="sg-nav" id="sg-nav" aria-label="Áreas del observatorio">
+      <ul class="sg-nav__list">
+        <li><a class="sg-nav__link" href="/politica/">Política</a></li>
+        <li><a class="sg-nav__link" href="/economia/">Economía</a></li>
+        <li><a class="sg-nav__link" href="/gasto-publico/">Gasto público</a></li>
+        <li><a class="sg-nav__link" href="/vivienda/">Vivienda</a></li>
+        <li><a class="sg-nav__link" href="/empleo/">Empleo</a></li>
+        <li><a class="sg-nav__link" href="/territorio/">Territorio</a></li>
+        <li><a class="sg-nav__link" href="/ayudas/">Ayudas</a></li>
+      </ul>
+      <div class="sg-nav__tools">
+        <a class="sg-icon-btn sg-search" href="/buscar/" aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Buscar</span></a>
+        <button class="sg-icon-btn sg-theme" type="button" aria-label="Activar modo oscuro">
+          <span class="sg-moon" aria-hidden="true"><svg viewBox="0 0 1472 1536"><path fill="currentColor" d="M1464 1090q-94 203-283 323.5T768 1536q-157-1-299-62t-244.5-163.5T61 1066T0 768q0-205 97.5-378t267-276.5T738 2q43-2 62 38q17 42-16 72q-176 164-176 400q0 111 43 211.5t115 173t172.5 116T1151 1056q119 0 228-51q41-18 72 13t13 72"/></svg>Oscuro</span>
+          <span class="sg-sun" aria-hidden="true"><svg viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="4"><path stroke-linecap="round" d="m9.15 9.15l2.228 2.228M3 24h3.15m3 14.85l2.228-2.228M38.85 38.85l-2.228-2.228M45 24h-3.15m-3-14.85l-2.228 2.228M24 3v3.15"/><path fill="currentColor" d="M24 36c6.627 0 12-5.373 12-12s-5.373-12-12-12s-12 5.373-12 12s5.373 12 12 12Z"/><path stroke-linecap="round" d="M24 45v-3.15"/></g></svg>Claro</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="at" id="at">
+<div class="at-wrap">
+<nav class="at-crumbs" aria-label="Ruta"><a href="/">Inicio</a><span>/</span><a href="/territorio/">Territorio</a><span>/</span><span aria-current="page">Atlas España</span></nav>
+<header class="at-hero">
+<p class="at-kicker">Atlas España</p>
+<h1>¿Dónde pasa y cómo se compara?</h1>
+<p class="at-lead">Población, densidad, edad, renta y voto de cada comunidad, provincia y municipio de España, con datos oficiales y comparados con la media del país. Elige un nivel y un indicador, pasa el ratón por el mapa o pulsa un territorio para ver su ficha.</p>
+<p class="at-updated">Actualizado el <!-- atlas:fecha -->16 de diciembre de 2026<!-- /atlas:fecha --> · <a href="/atlas/comparar/">Comparar dos territorios</a></p>
+</header>
+
+<section id="at-explorer" aria-label="Explorador de mapas">
+<div class="at-controls"><div id="at-nivel"></div><div id="at-ind"></div></div>
+<div class="at-explorer">
+<div>
+<div class="at-mapbox" id="at-map"><p class="at-note">Cargando el mapa…</p></div>
+<div id="at-legend"></div>
+<p class="at-note">Canarias aparece en el recuadro de abajo a la izquierda. El voto del 29N es provisional hasta el escrutinio oficial.</p>
+</div>
+<aside class="at-side">
+<label class="at-ctl-lbl" for="at-search">Buscar</label>
+<input type="search" id="at-search" list="at-names" autocomplete="off" style="width:100%;margin:4px 0 12px">
+<datalist id="at-names"></datalist>
+<div id="at-rank"></div>
+<div class="at-info" id="at-info"></div>
+</aside>
+</div>
+<p style="margin:16px 0 0"><button type="button" class="at-chips" id="at-tabla-btn" aria-expanded="false" aria-controls="at-tabla" style="all:unset;cursor:pointer;color:var(--accent);font-size:14px">Ver los datos en una tabla</button></p>
+<div id="at-tabla" hidden style="margin-top:10px"></div>
+</section>
+
+<section class="at-sec" id="fichas">
+<h2>Fichas por comunidad y provincia</h2>
+<p class="at-note" style="margin:0 0 14px">Cada ficha reúne las cifras clave del territorio, su posición frente al resto, la evolución de su población, sus municipios, cómo vota y quién lo gobierna.</p>
+<!-- atlas:indice --><ul class="at-index"><li><a href="/atlas/andalucia/"><strong>Andalucía</strong></a><span><a href="/atlas/almeria/">Almería</a><a href="/atlas/cadiz/">Cádiz</a><a href="/atlas/cordoba/">Córdoba</a><a href="/atlas/granada/">Granada</a><a href="/atlas/huelva/">Huelva</a><a href="/atlas/jaen/">Jaén</a><a href="/atlas/malaga/">Málaga</a><a href="/atlas/sevilla/">Sevilla</a></span></li><li><a href="/atlas/aragon/"><strong>Aragón</strong></a><span><a href="/atlas/huesca/">Huesca</a><a href="/atlas/teruel/">Teruel</a><a href="/atlas/zaragoza/">Zaragoza</a></span></li><li><a href="/atlas/asturias/"><strong>Asturias</strong></a></li><li><a href="/atlas/baleares/"><strong>Baleares</strong></a></li><li><a href="/atlas/canarias/"><strong>Canarias</strong></a><span><a href="/atlas/las-palmas/">Las Palmas</a><a href="/atlas/santa-cruz-de-tenerife/">Santa Cruz de Tenerife</a></span></li><li><a href="/atlas/cantabria/"><strong>Cantabria</strong></a></li><li><a href="/atlas/castilla-y-leon/"><strong>Castilla y León</strong></a><span><a href="/atlas/burgos/">Burgos</a><a href="/atlas/leon/">León</a><a href="/atlas/palencia/">Palencia</a><a href="/atlas/salamanca/">Salamanca</a><a href="/atlas/segovia/">Segovia</a><a href="/atlas/soria/">Soria</a><a href="/atlas/valladolid/">Valladolid</a><a href="/atlas/zamora/">Zamora</a><a href="/atlas/avila/">Ávila</a></span></li><li><a href="/atlas/castilla-la-mancha/"><strong>Castilla-La Mancha</strong></a><span><a href="/atlas/albacete/">Albacete</a><a href="/atlas/ciudad-real/">Ciudad Real</a><a href="/atlas/cuenca/">Cuenca</a><a href="/atlas/guadalajara/">Guadalajara</a><a href="/atlas/toledo/">Toledo</a></span></li><li><a href="/atlas/cataluna/"><strong>Cataluña</strong></a><span><a href="/atlas/barcelona/">Barcelona</a><a href="/atlas/girona/">Girona</a><a href="/atlas/lleida/">Lleida</a><a href="/atlas/tarragona/">Tarragona</a></span></li><li><a href="/atlas/ceuta/"><strong>Ceuta</strong></a></li><li><a href="/atlas/comunitat-valenciana/"><strong>Comunitat Valenciana</strong></a><span><a href="/atlas/alicante/">Alicante</a><a href="/atlas/castellon/">Castellón</a><a href="/atlas/valencia/">Valencia</a></span></li><li><a href="/atlas/extremadura/"><strong>Extremadura</strong></a><span><a href="/atlas/badajoz/">Badajoz</a><a href="/atlas/caceres/">Cáceres</a></span></li><li><a href="/atlas/galicia/"><strong>Galicia</strong></a><span><a href="/atlas/a-coruna/">A Coruña</a><a href="/atlas/lugo/">Lugo</a><a href="/atlas/ourense/">Ourense</a><a href="/atlas/pontevedra/">Pontevedra</a></span></li><li><a href="/atlas/la-rioja/"><strong>La Rioja</strong></a></li><li><a href="/atlas/madrid/"><strong>Madrid</strong></a></li><li><a href="/atlas/melilla/"><strong>Melilla</strong></a></li><li><a href="/atlas/murcia/"><strong>Murcia</strong></a></li><li><a href="/atlas/navarra/"><strong>Navarra</strong></a></li><li><a href="/atlas/pais-vasco/"><strong>País Vasco</strong></a><span><a href="/atlas/guipuzcoa/">Guipúzcoa</a><a href="/atlas/vizcaya/">Vizcaya</a><a href="/atlas/alava/">Álava</a></span></li></ul><!-- /atlas:indice -->
+</section>
+
+<section class="at-sec at-meth" id="fuentes">
+<h2>Fuentes y método</h2>
+<ul>
+<li><strong>Población:</strong> INE, cifras oficiales del padrón municipal a 1 de enero.</li>
+<li><strong>Superficie y densidad:</strong> superficie calculada sobre los límites municipales oficiales del IGN (CC BY 4.0).</li>
+<li><strong>Edad, mayores de 65 y renta por persona:</strong> INE, Atlas de distribución de renta de los hogares, último año publicado.</li>
+<li><strong>Voto:</strong> Ministerio del Interior para 2023. Para el 29N de 2026, datos provisionales de la noche electoral por municipio, hasta que Interior publique el escrutinio oficial.</li>
+<li>Las medias de provincia, comunidad y España se ponderan por población. Si falta un dato se muestra «sin dato»: nunca se estima.</li>
+<li>Los tramos de densidad y de variación de población son fijos para poder comparar entre niveles. Los de población, edad, mayores de 65 y renta se reparten en siete grupos de tamaño parecido.</li>
+</ul>
+<p class="at-note"><a href="/atlas/data/atlas.json">Descargar todos los datos (JSON)</a></p>
+</section>
+</div>
+</main>
+
+<footer class="sg-footer">
+  <div class="sg-footer__inner">
+    <div>
+      <a class="sg-logo" href="/" aria-label="Emirodgar, inicio">Emirodgar<i aria-hidden="true"></i></a>
+      <p class="sg-footer__about">Observatorio independiente de información pública. España, explicada con datos oficiales y con la fuente de cada cifra.</p>
+    </div>
+    <nav class="sg-footer__nav" aria-label="Pie de página">
+      <a href="/politica/">Política</a>
+      <a href="/economia/">Economía</a>
+      <a href="/gasto-publico/">Gasto público</a>
+      <a href="/vivienda/">Vivienda</a>
+      <a href="/empleo/">Empleo</a>
+      <a href="/territorio/">Territorio</a>
+      <a href="/ayudas/">Ayudas</a>
+      <a href="/observatorio/">Qué es el observatorio</a>
+      <a href="/metodologia/">Metodología y fuentes</a>
+      <a href="/datos/">Todos los paneles</a>
+      <a href="/laboratorio/">Laboratorio</a>
+      <a href="/elecciones/">Elecciones</a>
+      <a href="/castilla-y-leon/">Castilla y León</a>
+      <a href="/actualidad/">Actualidad</a>
+      <a href="/mapa">Publicaciones</a>
+      <a href="/publicaciones-analisis">Análisis</a>
+      <a href="/publicaciones-inteligencia-artificial">Inteligencia artificial</a>
+      <a href="/servicios/">Servicios</a>
+      <a href="/emilio">Sobre mí</a>
+      <a href="/buscar/">Buscar</a>
+    </nav>
+    <div class="sg-footer__social">
+      <a href="https://www.linkedin.com/in/emirodgar/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+      <a href="mailto:emirodgar@gmail.com" aria-label="Correo electrónico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+  </div>
+  <div class="sg-copyright">© 2026 <a href="/">Emirodgar</a> · Web de <a href="https://emirodgar.com/emilio-rodriguez">Emilio Rodríguez García (Emirodgar)</a> · <a href="https://emirodgar.com">emirodgar.com</a></div>
+</footer>
+<script src="/assets/js/theme.js?v=20261028" defer></script>
+</body>
+</html>

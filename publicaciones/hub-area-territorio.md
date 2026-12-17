@@ -1,6 +1,6 @@
 ---
 title: "Territorio en España, paneles y análisis con datos oficiales"
-description: "Comunidades autónomas, provincias y municipios. Castilla y León, la primera con cobertura completa."
+description: "Comunidades autónomas, provincias y municipios de España comparados con datos oficiales. Castilla y León, con cobertura ampliada."
 image: https://emirodgar.es/assets/images/og-home.png
 author: Emirodgar
 lang: es_ES
@@ -12,11 +12,12 @@ area_hub: territorio
 
 # Territorio
 
-Comunidades autónomas, provincias y municipios. Castilla y León, la primera con cobertura completa.
+Comunidades autónomas, provincias y municipios de España comparados con datos oficiales. Castilla y León, con cobertura ampliada.
 
 ## Paneles
 
 <ul class="hub-grid">
+<li><a class="hub-card" href="https://emirodgar.es/atlas/"><strong>Atlas España</strong><span>Mapa y fichas de cada comunidad, provincia y municipio. Población, densidad, edad, renta y voto, comparados con España.</span></a><p class="hub-card__meta">Fuente: INE (padrón y Atlas de renta), IGN y Ministerio del Interior</p></li>
 <li><a class="hub-card" href="https://emirodgar.es/panel-economico-cyl/"><strong>Panel económico CyL</strong><span>Presupuesto, subvenciones y mercado laboral de Castilla y León, con detalle por provincia.</span></a><p class="hub-card__meta">Fuente: Junta de Castilla y León, INE y SEPE</p></li>
 <li><a class="hub-card" href="https://emirodgar.es/quien-gobierna-cyl/"><strong>¿Quién gobierna CyL?</strong><span>Composición de la Junta de Castilla y León.</span></a><p class="hub-card__meta">Fuente: BOCyL y Junta de Castilla y León</p></li>
 <li><a class="hub-card" href="https://emirodgar.es/bocyl-salamanca/"><strong>BOCyL en Salamanca</strong><span>Qué publica el Boletín de Castilla y León sobre la provincia de Salamanca.</span></a><p class="hub-card__meta">Fuente: BOCyL</p></li>

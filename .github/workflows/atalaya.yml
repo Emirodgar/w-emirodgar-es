@@ -172,6 +172,10 @@ jobs:
         if: steps.hoy.outputs.ejecutar == 'true'
         run: python3 scripts/atalaya/build_fichas.py
 
+      - name: Atlas España (fichas territoriales; solo transforma datos ya descargados)
+        if: steps.hoy.outputs.ejecutar == 'true'
+        run: python3 scripts/atlas/build_atlas.py
+
       - name: Fichas de político (Promesas vs. Hechos / Discurso vs. Votos) y de histórico macro
         if: steps.hoy.outputs.ejecutar == 'true'
         run: |
@@ -190,8 +194,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          # Solo las carpetas de datos y fichas de Atalaya (nunca add -A).
-          git add atalaya/data atalaya/fichas
+          # Solo las carpetas de datos y fichas de Atalaya y Atlas (nunca add -A).
+          git add atalaya/data atalaya/fichas atlas
           if git diff --cached --quiet; then
             echo "Sin cambios."
             exit 0
