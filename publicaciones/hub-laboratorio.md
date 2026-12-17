@@ -17,6 +17,5 @@ Proyectos experimentales que siguen publicados pero no forman parte del observat
 <li><a class="hub-card" href="https://emirodgar.es/lo-mas-leido-wikipedia/"><strong>Lo más leído en Wikipedia</strong><span>Cada semana, un resumen en español de los 25 artículos más leídos de la Wikipedia en inglés.</span></a></li>
 <li><a class="hub-card" href="https://emirodgar.es/faro-monitorizacion-salud-mental/"><strong>FARO, salud mental en redes</strong><span>Monitorización de la conversación sobre salud mental en redes sociales. No son datos oficiales.</span></a></li>
 <li><a class="hub-card" href="https://emirodgar.es/medicion-audiencias-digitales/"><strong>Medición de audiencias digitales</strong><span>Dashboard de medición de audiencias digitales.</span></a></li>
-<li><a class="hub-card" href="https://emirodgar.es/radar-porsche/"><strong>Radar Porsche</strong><span>Opinión de propietarios, precios y noticias.</span></a></li>
 <li><a class="hub-card" href="https://emirodgar.es/argos/"><strong>Argos</strong><span>Maqueta de un centro de mando de drones para fuerzas de seguridad. Todos los datos son ficticios.</span></a></li>
 </ul>

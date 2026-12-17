@@ -96,7 +96,7 @@ Siguen publicados en su URL, pero salen de la home y de las áreas:
 
 | Proyecto | Motivo |
 |---|---|
-| Radar Porsche `/radar-porsche/` | No es información pública |
+| ~~Radar Porsche `/radar-porsche/`~~ | No es información pública. **Eliminado el 17-12-2026**: la URL redirige al análisis de mejorimposible.es |
 | Lo más leído en Wikipedia `/lo-mas-leido-wikipedia/` | Wikipedia en inglés, no España |
 | Argos `/argos/` | Maqueta ficticia: llevará un aviso bien visible |
 | FARO `/faro-monitorizacion-salud-mental/` | Datos de redes sociales, no oficiales (Sanidad lo enlaza con esa salvedad) |
