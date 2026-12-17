@@ -253,7 +253,7 @@
         "titulo": "La foto de familia con los ex presidentes; Valtònyc, chófer por sorpresa con matrícula del 1-O y otros detalles de la bienvenida",
         "url": "https://www.elmundo.es/album/espana/2026/12/12/6b1d0796fdddffb74f8b458e.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-12",
@@ -364,6 +364,48 @@
         "medio": "El Mundo",
         "titulo": "Un ciberataque a Redsys roba los datos de 500.000 tarjetas de bancos españoles en pleno Black Friday",
         "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-17",
+      "edicion": "2026-12-17",
+      "titulo": "Entrada de la UDEF en la sede de Vox por investigación europea",
+      "categoria": "Política",
+      "descripcion": "La Fiscalía Europea y la UDEF realizan registros y medidas de investigación en la sede de Vox por un supuesto fraude de fondos comunitarios.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "La Udef entra en la sede de Vox en busca de correos y documentación por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+        "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-17",
+      "edicion": "2026-12-17",
+      "titulo": "Reanudación del servicio en la línea de alta velocidad Madrid-Andalucía",
+      "categoria": "Economía",
+      "descripcion": "Los trenes de alta velocidad vuelven a circular en el corredor Madrid-Andalucía tras la interrupción previa, registrando incidencias técnicas iniciales.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Una avería técnica detiene 20 minutos el tren en Adamuz en el regreso de la alta velocidad Madrid-Andalucía 51 días después de la tragedia",
+        "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-17",
+      "edicion": "2026-12-17",
+      "titulo": "Vivienda nombrada palabra del año 2026 por la FundéuRAE",
+      "categoria": "Cultura",
+      "descripcion": "La FundéuRAE otorga el título de palabra del año 2026 a \"vivienda\".",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Vivienda, palabra del año 2026 para la FundéuRAE",
+        "url": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html"
       },
       "destacado": false
     }
