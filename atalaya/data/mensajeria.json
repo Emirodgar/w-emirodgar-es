@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T15:56:26+00:00",
+ "actualizado": "2026-12-18T15:53:10+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -87,13 +87,17 @@
     {
      "f": "2026-12-17",
      "n": 5800
+    },
+    {
+     "f": "2026-12-18",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 26,
+    "dias": 27,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 860,
@@ -244,13 +248,17 @@
     {
      "f": "2026-12-17",
      "n": 18500
+    },
+    {
+     "f": "2026-12-18",
+     "n": 18500
     }
    ],
    "mensajes_archivados": 158,
    "primero": "2026-05-11",
    "ultimo": "2026-11-27",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 3,
     "por_dia": 0.1,
     "vistas_total": 8560,
@@ -330,7 +338,7 @@
    "url": "https://t.me/juntsxcat",
    "nombre": "Junts per Catalunya🎗",
    "origen": "enlazado_web",
-   "seguidores": 3930,
+   "seguidores": 3940,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -407,33 +415,33 @@
     {
      "f": "2026-12-17",
      "n": 3930
+    },
+    {
+     "f": "2026-12-18",
+     "n": 3940
     }
    ],
-   "mensajes_archivados": 174,
+   "mensajes_archivados": 175,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-11",
+   "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 57,
-    "por_dia": 1.9,
-    "vistas_total": 34465,
-    "vistas_mediana": 613,
-    "vistas_por_seguidor": 0.16,
+    "mensajes": 55,
+    "por_dia": 1.8,
+    "vistas_total": 32586,
+    "vistas_mediana": 584,
+    "vistas_por_seguidor": 0.15,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
      "imagen": 30,
-     "enlace": 15,
+     "enlace": 13,
      "texto": 12
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 3
-     },
      {
       "f": "2026-11-18",
       "n": 4
@@ -513,10 +521,23 @@
      {
       "f": "2026-12-11",
       "n": 1
+     },
+     {
+      "f": "2026-12-17",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-17T16:02:25+00:00",
+     "t": "📢 BENTORNAT PRESIDENT 🗞️ Ja pots llegir el butlletí especial de MÉS JUNTS pel retorn del president Carles Puigdemont- #MESJunts ▶️ Mira-ho aquí 👉🏻 https://juntsxcat.info/MesJunts163",
+     "u": "https://t.me/juntsxcat/6087",
+     "v": 542,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-11T11:07:36+00:00",
      "t": "Demà és el dia. Després de 9 anys d’exili, el president torna a Catalunya. Omplim el parc de la Ciutadella!💛💛💛 📍 Parc de la Ciutadella · 🕐 11h",
@@ -549,15 +570,6 @@
      "t": "",
      "u": "https://t.me/juntsxcat/6082",
      "v": 521,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-09T19:05:17+00:00",
-     "t": "",
-     "u": "https://t.me/juntsxcat/6081",
-     "v": 333,
      "fmt": [
       "imagen"
      ]
@@ -648,26 +660,30 @@
     {
      "f": "2026-12-17",
      "n": 543
+    },
+    {
+     "f": "2026-12-18",
+     "n": 543
     }
    ],
-   "mensajes_archivados": 182,
+   "mensajes_archivados": 187,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-17",
+   "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
     "mensajes": 138,
     "por_dia": 4.6,
-    "vistas_total": 12663,
-    "vistas_mediana": 96,
-    "vistas_por_seguidor": 0.18,
+    "vistas_total": 12382,
+    "vistas_mediana": 94,
+    "vistas_por_seguidor": 0.17,
     "temas": {
      "economía": 9,
      "empleo": 7,
+     "vivienda": 5,
      "seguridad": 4,
-     "vivienda": 3,
      "corrupción y justicia": 1
     },
-    "con_tema": 14,
+    "con_tema": 15,
     "formatos": {
      "vídeo": 100,
      "imagen": 37,
@@ -675,10 +691,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 5
-     },
      {
       "f": "2026-11-18",
       "n": 8
@@ -781,52 +793,56 @@
      },
      {
       "f": "2026-12-17",
-      "n": 3
+      "n": 4
+     },
+     {
+      "f": "2026-12-18",
+      "n": 4
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-17T12:17:45+00:00",
-     "t": "Administrazioa Sinplifikatzeko Legea onarturta, proiektu estrategikoak Euskadin abian jartzea bizkortzeko autobide arautzaile berria izango dena. Aprobada la Ley de Simplificación Administrativa, una nueva autopista regu",
-     "u": "https://t.me/eajpnveus/9945",
-     "v": 52,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-17T10:04:49+00:00",
-     "t": "Errusia, Ukraina eta Europar Batasunari buruzko jardunaldia. Jornada sobre Rusia, Ucrania y la Unión Europea. Aitor Esteban, Arantxa Tapia, Oihane Agirregoitia, Asier Santillán, Kamil Galeev Sabino Arana Fundazioa, Bilbo",
-     "u": "https://t.me/eajpnveus/9944",
-     "v": 83,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-17T07:00:45+00:00",
-     "t": "Gaurko elkarrizketak: 📻 8:30 | Begoña Pedrosa sailburuari Radio Popularren. 📻 8:35 | Jon Insausti Donostiako alkateari RNEn.",
-     "u": "https://t.me/eajpnveus/9943",
-     "v": 91,
+     "f": "2026-12-18T14:43:50+00:00",
+     "t": "Hoy se han acreditado nuestras tres representantes en en el Congreso de los Diputados, que comparten un objetivo claro esta legislatura: trabajar para defender Euskadi, nuestro autogobierno e instituciones. Ultraeskuinar",
+     "u": "https://t.me/eajpnveus/9954",
+     "v": 35,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-16T10:28:09+00:00",
-     "t": "Autogobernua defendatzeko lehenengo horma gure erakundeak izango dira. Aitor Esteban: “Datorrena datorrela, EAJ-PNVn argi dugu gure erakundeetatik euskal autogobernuaren defentsa argia egingo dugula”.",
-     "u": "https://t.me/eajpnveus/9942",
-     "v": 80,
+     "f": "2026-12-18T10:11:05+00:00",
+     "t": "La mejor defensa ante el totalitarismo es fortalecer Euskadi a través de sus instituciones democráticas. Imanol Pradales Lehendakaria: “Ultraeskuinari nola egingo diogu aurre? Pankarta gehiagorekin edo euskal erakundeak ",
+     "u": "https://t.me/eajpnveus/9953",
+     "v": 67,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-16T10:22:38+00:00",
-     "t": "Onartezina da PPk egindakoa: Kitchenekin diru publikoa erabiltzea Gürtelen ustelkeria estaltzeko. Aitor Esteban: “Feijóok zerbait gehiago esan behar du, azken finean bere alderdiak zigorra jaso duelako. Erantzukizunak ha",
-     "u": "https://t.me/eajpnveus/9941",
-     "v": 79,
+     "f": "2026-12-18T09:38:20+00:00",
+     "t": "Estatuko hauteskundeak gaindituta, bada ordua Euskal Agenda berriro erdigunean jartzeko. Imanol Pradales Lehendakaria: “Los eslóganes y las pancartas no hacen bajar la inflación, ni pagan hipotecas o nóminas. Recuperemos",
+     "u": "https://t.me/eajpnveus/9952",
+     "v": 63,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-18T07:26:58+00:00",
+     "t": "Gaurko agenda: 📻 9:00 | Maria Ubarretxena sailburuari elkarrizketa Radio Euskadin. 📻 9:00 | Javier Ollo burukidearekin solasaldia Onda Vascan. 📡 9:30 | Aitor Esteban EBBren presidenteak eta Oihane Agirregoitia eurolegebi",
+     "u": "https://t.me/eajpnveus/9951",
+     "v": 82,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-17T19:12:11+00:00",
+     "t": "¿Qué tipo de país queremos? Nosotras y nosotros lo tenemos claro. Una Euskadi con más vivienda, más servicios públicos, más industria, más empleo y más energía. Y para todo esto hemos aprobado hoy la nueva Ley de Simplif",
+     "u": "https://t.me/eajpnveus/9950",
+     "v": 99,
      "fmt": [
       "vídeo"
      ]
@@ -917,38 +933,38 @@
     {
      "f": "2026-12-17",
      "n": 2840
+    },
+    {
+     "f": "2026-12-18",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 119,
+   "mensajes_archivados": 122,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-17",
+   "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 96,
+    "mensajes": 95,
     "por_dia": 3.2,
-    "vistas_total": 66898,
-    "vistas_mediana": 720,
+    "vistas_total": 64061,
+    "vistas_mediana": 700,
     "vistas_por_seguidor": 0.25,
     "temas": {
      "empleo": 3,
      "vivienda": 2,
      "economía": 2,
-     "corrupción y justicia": 1,
-     "seguridad": 1
+     "seguridad": 2,
+     "corrupción y justicia": 1
     },
-    "con_tema": 5,
+    "con_tema": 6,
     "formatos": {
-     "imagen": 48,
+     "imagen": 47,
      "vídeo": 26,
      "enlace": 20,
      "texto": 2
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 4
-     },
      {
       "f": "2026-11-18",
       "n": 4
@@ -1052,10 +1068,41 @@
      {
       "f": "2026-12-17",
       "n": 1
+     },
+     {
+      "f": "2026-12-18",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-18T15:31:29+00:00",
+     "t": "Ez diogu herri honi hutsik egingo!",
+     "u": "https://t.me/ehbildu/10815",
+     "v": 94,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-18T13:46:04+00:00",
+     "t": "🏛 Euskal gizartearen mandatua bere gain hartu du EH Bilduk, PP eta Voxen aurrean indarrak biltzeko deia eginez EH Bilduko 7 diputatu eta 6 senatariek Kongresu eta Senatuko kredentzialak jaso dituzte; agertoki politiko be",
+     "u": "https://t.me/ehbildu/10805",
+     "v": 314,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-18T10:20:42+00:00",
+     "t": "🔴 ZUZENEAN | EH Bilduren Kongresu eta Senatuko hautetsien agerraldia. EN DIRECTO | Comparecencia de los y las representantes de EH Bildu en el Congreso y el Senado.",
+     "u": "https://t.me/ehbildu/10804",
+     "v": 498,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-17T10:33:15+00:00",
      "t": "Jasone Agirre Garitaonandia EH Bilduren senatari izendatu du Eusko Legebiltzarrak, Idurre Bidegurenen lekukoa hartuz «Mandatu argi batekin noa Madrilera: bloke erreakzionarioari aurre egitea eta gure amaren etxea defenda",
@@ -1072,33 +1119,6 @@
      "v": 502,
      "fmt": [
       "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-15T20:54:24+00:00",
-     "t": "EH Bilduk gobernatutako udalerriak babesgune dira herritarrentzat, baita kultura eta adierazpen askatasunarentzat ere. Bloke erreakzionarioaren aurrean, udalgintzatik ere kontrapisu demokratikoak posible egingo ditugu.",
-     "u": "https://t.me/ehbildu/10801",
-     "v": 633,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-15T08:42:41+00:00",
-     "t": "⚡️🎙️ EH Bilduren Ekintza Politikoko idazkari Arkaitz Rodriguez elkarrizketatu dute Euskadi Irratiko ‘Faktoria’ saioan. «Euskal gizartearen mandatu demokratikoari erantzuteko eta herri gisa aritzeko unea da. Erantzukizune",
-     "u": "https://t.me/ehbildu/10800",
-     "v": 742,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-15T06:22:01+00:00",
-     "t": "🎙 ELKARRIZKETA Egun on! Euskadi Irratiko 'Faktoria' saioan elkarrizketatuko dute 8:30ean hasita Arkaitz Rodriguez, EH Bilduren Ekintza Politikoko idazkaria. Jarraitu elkarrizketa ZUZENEAN",
-     "u": "https://t.me/ehbildu/10799",
-     "v": 720,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1187,34 +1207,34 @@
     {
      "f": "2026-12-17",
      "n": 1420
+    },
+    {
+     "f": "2026-12-18",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 176,
+   "mensajes_archivados": 177,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-16",
+   "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 59,
-    "por_dia": 2.0,
-    "vistas_total": 16166,
-    "vistas_mediana": 299,
-    "vistas_por_seguidor": 0.21,
+    "mensajes": 56,
+    "por_dia": 1.9,
+    "vistas_total": 14666,
+    "vistas_mediana": 288,
+    "vistas_por_seguidor": 0.2,
     "temas": {
      "economía": 1,
      "corrupción y justicia": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 36,
+     "imagen": 33,
      "vídeo": 20,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 4
-     },
      {
       "f": "2026-11-18",
       "n": 1
@@ -1290,10 +1310,23 @@
      {
       "f": "2026-12-16",
       "n": 2
+     },
+     {
+      "f": "2026-12-18",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-18T09:16:40+00:00",
+     "t": "O PP chámalle “neutralidade ideolóxica” ao que é censura pura e dura",
+     "u": "https://t.me/bloquenacionalistagalego/2921",
+     "v": 163,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-16T13:42:12+00:00",
      "t": "Non imos parar ata que non pagues nin un só céntimo por circular pola AP-9. COMPARTE POR WHATSAPP E NAS REDES SOCIAIS Facebook https://www.facebook.com/reel/1192431486498607 Instagram https://www.instagram.com/p/DhAtuMTu",
@@ -1328,15 +1361,6 @@
      "v": 333,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-09T19:54:05+00:00",
-     "t": "Cronoloxía do 𝒄𝒐𝒏𝒄𝒉𝒂𝒃𝒆𝒐 PP-PSOE. 🗣️ Cóntacho Olalla Rodil. COMPÁRTEO POR REDES SOCIAIS Facebook https://www.facebook.com/reel/1802067177543177 X https://x.com/obloque/status/2130752099109466263 Instagram https://www.inst",
-     "u": "https://t.me/bloquenacionalistagalego/2916",
-     "v": 158,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -1425,35 +1449,35 @@
     {
      "f": "2026-12-17",
      "n": 83
+    },
+    {
+     "f": "2026-12-18",
+     "n": 83
     }
    ],
-   "mensajes_archivados": 163,
+   "mensajes_archivados": 164,
    "primero": "2025-11-12",
-   "ultimo": "2026-12-03",
+   "ultimo": "2026-12-18",
    "ventana": {
-    "dias": 30,
-    "mensajes": 10,
+    "dias": 27,
+    "mensajes": 9,
     "por_dia": 0.3,
-    "vistas_total": 132,
-    "vistas_mediana": 9,
-    "vistas_por_seguidor": 0.11,
+    "vistas_total": 75,
+    "vistas_mediana": 6,
+    "vistas_por_seguidor": 0.07,
     "temas": {
-     "corrupción y justicia": 2,
+     "corrupción y justicia": 3,
      "empleo": 1
     },
-    "con_tema": 3,
+    "con_tema": 4,
     "formatos": {
      "imagen": 4,
      "enlace": 2,
-     "texto": 2,
-     "vídeo": 2
+     "vídeo": 2,
+     "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 2
-     },
      {
       "f": "2026-11-22",
       "n": 1
@@ -1481,10 +1505,23 @@
      {
       "f": "2026-12-03",
       "n": 1
+     },
+     {
+      "f": "2026-12-18",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-18T10:08:32+00:00",
+     "t": "🔴🔴🔴 Con el 'caso Sendaviva' se agranda el cerco judicial y las sospechas de corrupción sobre el entorno de Chivite. A las andanzas de Santos Cerdán se suman ahora las sospechas sobre Ramón Alzórriz, su otro gran apoyo po",
+     "u": "https://t.me/upn_org/637",
+     "v": 7,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-03T10:05:12+00:00",
      "t": "𝑨𝑯𝑶𝑹𝑨, 𝑵𝑨𝑽𝑨𝑹𝑹𝑨 #3deDiciembre ¡Feliz Día de Navarra! ⛓️❤️ ¡Feliz Día de San Francisco Javier! https://www.instagram.com/reel/Dgepz9pIQXs/?fqnt=ZWJzM2M3dGJlc3k5",
@@ -1517,15 +1554,6 @@
      "t": "Jornada de reflexión. 💪 #29N https://www.instagram.com/p/DgSJeTziB0U/?fqnt=bHVyMmUyODB4cDc3",
      "u": "https://t.me/upn_org/632",
      "v": 6,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-26T14:16:12+00:00",
-     "t": "🔴🔴🔴 El caso del túnel de Belate se llevará por delante a Chivite y al PSN-PSOE. El informe de la UCO que hemos conocido hoy apuntala la conexión entre el gobierno de María Chivite y la presunta trama corrupta de Santos C",
-     "u": "https://t.me/upn_org/631",
-     "v": 3,
      "fmt": [
       "imagen"
      ]
@@ -1616,6 +1644,10 @@
     {
      "f": "2026-12-17",
      "n": 5050
+    },
+    {
+     "f": "2026-12-18",
+     "n": 5050
     }
    ],
    "mensajes_archivados": 179,
@@ -1623,32 +1655,27 @@
    "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 49,
-    "por_dia": 1.6,
-    "vistas_total": 37281,
-    "vistas_mediana": 811,
-    "vistas_por_seguidor": 0.16,
+    "mensajes": 44,
+    "por_dia": 1.5,
+    "vistas_total": 32208,
+    "vistas_mediana": 754,
+    "vistas_por_seguidor": 0.15,
     "temas": {
-     "vivienda": 4,
-     "inmigración": 1,
+     "vivienda": 3,
      "empleo": 1,
      "corrupción y justicia": 1,
      "economía": 1,
      "educación": 1
     },
-    "con_tema": 8,
+    "con_tema": 6,
     "formatos": {
-     "texto": 21,
-     "enlace": 18,
+     "texto": 20,
+     "enlace": 14,
      "imagen": 8,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 5
-     },
      {
       "f": "2026-11-18",
       "n": 4
@@ -1855,6 +1882,10 @@
     {
      "f": "2026-12-17",
      "n": 6860
+    },
+    {
+     "f": "2026-12-18",
+     "n": 6860
     }
    ],
    "mensajes_archivados": 162,
@@ -1862,33 +1893,28 @@
    "ultimo": "2026-12-15",
    "ventana": {
     "dias": 30,
-    "mensajes": 44,
-    "por_dia": 1.5,
-    "vistas_total": 40651,
-    "vistas_mediana": 999,
-    "vistas_por_seguidor": 0.15,
+    "mensajes": 39,
+    "por_dia": 1.3,
+    "vistas_total": 34291,
+    "vistas_mediana": 973,
+    "vistas_por_seguidor": 0.14,
     "temas": {
-     "educación": 5,
-     "economía": 4,
-     "empleo": 2,
+     "educación": 4,
+     "economía": 3,
      "vivienda": 2,
-     "corrupción y justicia": 1,
+     "empleo": 1,
      "inmigración": 1,
      "sanidad": 1,
      "seguridad": 1
     },
-    "con_tema": 9,
+    "con_tema": 7,
     "formatos": {
-     "vídeo": 26,
-     "imagen": 17,
+     "vídeo": 22,
+     "imagen": 16,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 5
-     },
      {
       "f": "2026-11-18",
       "n": 3
@@ -2083,6 +2109,10 @@
     {
      "f": "2026-12-17",
      "n": 3220
+    },
+    {
+     "f": "2026-12-18",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -2090,27 +2120,23 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 61,
-    "por_dia": 2.0,
-    "vistas_total": 32494,
-    "vistas_mediana": 564,
-    "vistas_por_seguidor": 0.18,
+    "mensajes": 58,
+    "por_dia": 1.9,
+    "vistas_total": 30394,
+    "vistas_mediana": 551,
+    "vistas_por_seguidor": 0.17,
     "temas": {
      "sanidad": 3
     },
     "con_tema": 3,
     "formatos": {
-     "vídeo": 35,
-     "imagen": 24,
+     "vídeo": 34,
+     "imagen": 22,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 3
-     },
      {
       "f": "2026-11-18",
       "n": 3
@@ -2309,6 +2335,10 @@
     {
      "f": "2026-12-17",
      "n": 1000
+    },
+    {
+     "f": "2026-12-18",
+     "n": 1000
     }
    ],
    "mensajes_archivados": 1,
@@ -2346,7 +2376,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 593000,
+   "seguidores": 594000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2415,41 +2445,39 @@
     {
      "f": "2026-12-17",
      "n": 593000
+    },
+    {
+     "f": "2026-12-18",
+     "n": 594000
     }
    ],
-   "mensajes_archivados": 209,
+   "mensajes_archivados": 214,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-17",
+   "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 129,
-    "por_dia": 4.3,
-    "vistas_total": 9407880,
-    "vistas_mediana": 78600,
+    "mensajes": 127,
+    "por_dia": 4.2,
+    "vistas_total": 8913480,
+    "vistas_mediana": 75900,
     "vistas_por_seguidor": 0.13,
     "temas": {
      "corrupción y justicia": 11,
-     "seguridad": 7,
+     "seguridad": 9,
      "empleo": 6,
      "educación": 4,
-     "inmigración": 2,
-     "vivienda": 1,
-     "economía": 1
+     "inmigración": 1
     },
-    "con_tema": 25,
+    "con_tema": 26,
     "formatos": {
-     "imagen": 56,
-     "vídeo": 53,
-     "texto": 11,
+     "imagen": 55,
+     "vídeo": 51,
+     "texto": 12,
      "enlace": 9,
      "documento": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 7
-     },
      {
       "f": "2026-11-18",
       "n": 7
@@ -2561,53 +2589,57 @@
      {
       "f": "2026-12-17",
       "n": 4
+     },
+     {
+      "f": "2026-12-18",
+      "n": 5
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-17T13:12:03+00:00",
-     "t": "Último regalo del año a los votantes de estos vagos, parásitos y mantenidos de toda ideologia; ver lo poco que trabajan para la fortuna que ganan. Abramos los ojos y #SeAcabóLaFiesta",
-     "u": "https://t.me/Alviseperez/15282",
-     "v": 28000,
+     "f": "2026-12-18T14:48:34+00:00",
+     "t": "Ojo con donar 1.000€ a SALF que el íntimo de cualquier corrupto condenado gracias a nosotros en el caso Kitchen puede inventarse por motu propio un falso titular de detención.",
+     "u": "https://t.me/Alviseperez/15288",
+     "v": 17100,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-17T12:34:35+00:00",
-     "t": "La Comisión Europea quiere el mayor aparato de espionaje de la historia del Continente. Como no son ya lo suficientemente corruptos los Estados con los softwares ilegales, la Comisión quiere ahora su trozo de pastel junt",
-     "u": "https://t.me/Alviseperez/15281",
-     "v": 32200,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-17T11:51:03+00:00",
-     "t": "El Partido Popular es el PSOE azul. Alvise Pérez dice que “Demasiada experiencia contra las cloacas como para no identificar una cuando la veo. Clonar los ordenadores de todo VOX por un contrato local menor que ni Fiscal",
-     "u": "https://t.me/Alviseperez/15280",
-     "v": 35600,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-17T11:03:33+00:00",
-     "t": "“Hola Alvise. No te van a salir gratis las condenas de 12 años al Ministro y Secretario de Estado por tus audios. Van a hacer lo imposible por inventarse lo que sea para detenerte, registrar tu casa y machacarte con los ",
-     "u": "https://t.me/Alviseperez/15279",
-     "v": 40300,
+     "f": "2026-12-18T12:42:01+00:00",
+     "t": "🔴 ÚLTIMA HORA: Alvise Pérez dará una declaración pública a las 14.45 de la tarde en reacción a la investigación policial contra la extinta agrupación de electores de 2024.",
+     "u": "https://t.me/Alviseperez/15287",
+     "v": 37400,
      "fmt": [
       "texto"
      ]
     },
     {
-     "f": "2026-12-16T14:34:40+00:00",
-     "t": "Pleno vacío en el mayor debate contra la pobreza infantil tras dilapidar decenas de miles de euros. Son basura. #SeAcabóLaFiesta",
-     "u": "https://t.me/Alviseperez/15278",
-     "v": 35800,
+     "f": "2026-12-18T11:50:16+00:00",
+     "t": "OJO CON LA ACUSACIÓN DE LA CGI: «El informe acusa a Alvise Pérez de solicitar financiación a amigos empresarios que habrían donado entre 1.000 y 4.000 euros de fondos propios cada uno» Es decir: ¿Me acusan de tener amigo",
+     "u": "https://t.me/Alviseperez/15286",
+     "v": 43400,
      "fmt": [
-      "vídeo"
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-12-18T11:42:10+00:00",
+     "t": "🔴 Los medios se inventan que la Policía ha detenido a 3 empresarios por la inventada financiación ilegal de la agrupación de electores en las europeas. REALIDAD: Se les tomó declaración y, tras no tener la más mínima pru",
+     "u": "https://t.me/Alviseperez/15284",
+     "v": 42800,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-18T06:05:13+00:00",
+     "t": "¡Buenos días, madrugadores! Ya solo falta que este medio digital publique rectificación antes de Navidad o vamos a los tribunales con las testificales del ujier, de la Policía Nacional y de la Diputada del Partido Popula",
+     "u": "https://t.me/Alviseperez/15283",
+     "v": 55800,
+     "fmt": [
+      "imagen"
      ]
     }
    ]
@@ -2688,6 +2720,10 @@
     {
      "f": "2026-12-17",
      "n": 2430
+    },
+    {
+     "f": "2026-12-18",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 143,
@@ -2695,32 +2731,27 @@
    "ultimo": "2026-12-10",
    "ventana": {
     "dias": 30,
-    "mensajes": 42,
-    "por_dia": 1.4,
-    "vistas_total": 36478,
-    "vistas_mediana": 848,
-    "vistas_por_seguidor": 0.35,
+    "mensajes": 40,
+    "por_dia": 1.3,
+    "vistas_total": 34445,
+    "vistas_mediana": 837,
+    "vistas_por_seguidor": 0.34,
     "temas": {
      "vivienda": 9,
-     "empleo": 4,
      "economía": 4,
+     "empleo": 3,
      "sanidad": 2,
      "educación": 2,
-     "seguridad": 1,
      "inmigración": 1
     },
-    "con_tema": 12,
+    "con_tema": 11,
     "formatos": {
-     "vídeo": 24,
-     "imagen": 17,
+     "vídeo": 23,
+     "imagen": 16,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-17",
-      "n": 2
-     },
      {
       "f": "2026-11-18",
       "n": 1
