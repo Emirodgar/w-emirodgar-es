@@ -1,6 +1,6 @@
 ---
 title: ¿Vendrá otra burbuja inmobiliaria en España?
-description: Analizamos si España vive una nueva burbuja inmobiliaria comparando precios, endeudamiento, construcción y riesgos con las burbujas de 1986-1991 y 1997-2007, con datos de 2026.
+description: "¿Hay una nueva burbuja inmobiliaria en España? Comparamos precios, deuda y construcción de 2026 con las burbujas de 1986-1991 y 1997-2007."
 image: https://emirodgar.com/cdn/images/og/estrategia-seo.png
 author: Emirodgar
 lang: es_ES

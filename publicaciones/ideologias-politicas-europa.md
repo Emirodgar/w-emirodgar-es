@@ -1,6 +1,6 @@
 ---
 title: ¿Cómo se comparan las ideologías políticas en España con el resto de Europa?
-description: Descubre las principales ideologías políticas de Europa y su relación con las de España
+description: "Comparativa de las ideologías políticas de España y Europa: qué partidos equivalen a PSOE, PP, Vox o Sumar en Francia, Alemania, Italia y Países Bajos."
 lang: es_ES
 author: emirodgar
 sitemap: 1
