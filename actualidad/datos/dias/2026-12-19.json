@@ -1,0 +1,1233 @@
+{
+  "fecha": "2026-12-19",
+  "generado_en": "2026-12-19T10:33:53+00:00",
+  "modelo": "gemini-2.5-flash",
+  "titular": "La actualidad informativa destaca investigaciones fiscales, negociaciones políticas y asuntos de seguridad",
+  "resumen": "La jornada informativa de este diecinueve de diciembre de dos mil veintiséis viene marcada por diversos asuntos judiciales, económicos y políticos en el ámbito nacional e internacional. En el plano político e institucional, se suceden las negociaciones para la formación de las mesas del Congreso y el Senado y la conformación de los nuevos equipos de gobierno, mientras trascienden diferentes informaciones sobre el control del gasto público, subvenciones y la gestión de crisis anteriores como el asalto a Ceuta, donde el Ministerio del Interior afronta la atención de la justicia tras las declaraciones de su número dos, según recogen El Mundo y The Objective. Paralelamente, el ámbito económico y judicial registra actuaciones destacadas, como la querella de la Fiscalía contra el FC Barcelona y el hermano de Messi por delito fiscal, la investigación de la Fiscalía Europea a un cargo de Vox y diversas informaciones sobre ciberataques a grandes empresas españolas y el encarecimiento de la energía.\n\nEn el plano internacional y de seguridad, la actualidad se centra en la situación política alemana con el debate sobre la posible ilegalización de AfD, las tensiones entre Buckingham y Downing Street en el Reino Unido a raíz de la reforma de la Cámara de los Lores, y la detención de fugitivos reclamados internacionalmente por delitos sexuales en territorio español. Asimismo, los diarios informan sobre cuestiones culturales, sociales y de previsión meteorológica, como los avisos por temporal en el litoral cantábrico y diversos contenidos divulgativos y de estilo de vida.",
+  "temas": [
+    {
+      "tema": "Investigaciones judiciales y fiscales a cargos públicos y entidades",
+      "categoria": "Sucesos",
+      "descripcion": "La Fiscalía se querella contra el Barça y el hermano de Messi por presunto delito fiscal, mientras la Fiscalía Europea investiga contrataciones vinculadas a un cargo de Vox y avanzan causas relacionadas con presuntas irregularidades en rescates y formaciones políticas.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
+          "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b256f8be85ececa188b4590.html"
+        },
+        {
+          "medio": "El Mundo",
+          "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html"
+        },
+        {
+          "medio": "El Mundo",
+          "titulo": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "La Operación Bembézar cerca a Alvise por 180.000 euros de posible financiación ilegal",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-19/bembezar-alvise-financiacion-ilegal/"
+        }
+      ]
+    },
+    {
+      "tema": "Negociaciones políticas para la constitución de las Cortes",
+      "categoria": "Política",
+      "descripcion": "Los partidos políticos ultiman los acuerdos y el reparto de puestos para el control de las mesas del Congreso y el Senado tras el reciente ciclo electoral.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero... en las quinielas de las Cortes",
+          "url": "https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "El PP ultima el pacto con Vox para el Congreso y el Senado sin ceder las presidencias",
+          "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/"
+        }
+      ]
+    },
+    {
+      "tema": "Implicaciones políticas en la gestión del asalto a Ceuta",
+      "categoria": "Política",
+      "descripcion": "La secretaria de Estado de Seguridad ha implicado al ministro del Interior en funciones, Fernando Grande-Marlaska, en la gestión del asalto a Ceuta, elevando la presión judicial sobre su departamento.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "Marlaska, implicado por su número dos en el caos de Ceuta en pleno traspaso de poderes",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "El fiscal del ‘caso Ceuta’ eleva a 140.000 las personas que pudieron entrar durante el asalto",
+          "url": "https://theobjective.com/espana/tribunales/2026-12-19/fiscal-caso-ceuta-personas-asalto/"
+        }
+      ]
+    },
+    {
+      "tema": "Preocupación económica por el déficit y el gasto público",
+      "categoria": "Economía",
+      "descripcion": "El Consejo de Estado rechaza la vía del Ejecutivo para resolver el IVA de RTVE y se proyecta un posible incumplimiento de la regla de gasto que podría acarrear un expediente de Bruselas.",
+      "medios": [
+        "El Mundo"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "El Consejo de Estado rechaza la vía de Sánchez para resolver el IVA de RTVE: 1.000 millones de euros en juego",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html"
+        },
+        {
+          "medio": "El Mundo",
+          "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
+          "url": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html"
+        }
+      ]
+    },
+    {
+      "tema": "Debates institucionales e ilegalizaciones en el ámbito internacional",
+      "categoria": "Internacional",
+      "descripcion": "Los Länder alemanes solicitan estudiar la ilegalización de la formación ultraderechista AfD y se producen tensiones institucionales en el Reino Unido en torno a la reforma de la Cámara de los Lores.",
+      "medios": [
+        "El Mundo"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "La encrucijada de la democracia alemana: cómo ilegalizar a AfD sin pasar por las urnas",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b256f5ffc6c83d4628b458a.html"
+        },
+        {
+          "medio": "El Mundo",
+          "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
+          "url": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html"
+        }
+      ]
+    },
+    {
+      "tema": "Detenciones de fugitivos reclamados por delitos graves",
+      "categoria": "Sucesos",
+      "descripcion": "Las fuerzas de seguridad han detenido en territorio español a un fugitivo reclamado por el Reino Unido por múltiples delitos sexuales cometidos contra menores.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "Detenido un fugitivo reclamado por Reino Unido por 15 delitos sexuales a menores",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/19/6b26451dfc6c832c308b45c9.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "Detenido en Torrevieja un fugitivo reclamado por Reino Unido por 15 delitos sexuales",
+          "url": "https://theobjective.com/sociedad/suceso/2026-12-19/detenido-torrevieja-reino-unido-delitos-sexuales/"
+        }
+      ]
+    }
+  ],
+  "enfoques": "Ambos diarios coinciden en destacar la relevancia de las informaciones políticas nacionales relativas al periodo de transición y formación de las cámaras, así como diversas noticias de carácter judicial y de sucesos. No obstante, The Objective presta especial atención a la información de servicio, alertas meteorológicas locales, y contenidos de estilo de vida, mientras que El Mundo profundiza en análisis económicos de calado estatal, reportajes culturales de gran formato y exclusivas sobre investigaciones a exdirigentes y formaciones políticas.",
+  "por_medio": {
+    "El Mundo": 24,
+    "The Objective": 124
+  },
+  "por_categoria": {
+    "Política": 2,
+    "Sucesos": 2,
+    "Economía": 1,
+    "Internacional": 1
+  },
+  "hitos": [
+    {
+      "fecha": "2026-12-19",
+      "edicion": "2026-12-19",
+      "titulo": "Querella de la Fiscalía contra el FC Barcelona y el hermano de Messi",
+      "categoria": "Sucesos",
+      "descripcion": "El Ministerio Público presenta una querella por dejar de tributar hasta 2,7 millones de euros en dos años, acusando a la directiva de encubrir comisiones a representantes.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
+        "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b256f8be85ececa188b4590.html"
+      }
+    },
+    {
+      "fecha": "2026-12-19",
+      "edicion": "2026-12-19",
+      "titulo": "El Consejo de Estado rechaza la vía del Gobierno para el IVA de RTVE",
+      "categoria": "Economía",
+      "descripcion": "El órgano consultivo determina que la compensación de 1.000 millones de euros a la Corporación requiere una norma con rango de ley.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "El Consejo de Estado rechaza la vía de Sánchez para resolver el IVA de RTVE: 1.000 millones de euros en juego",
+        "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html"
+      }
+    },
+    {
+      "fecha": "2026-12-19",
+      "edicion": "2026-12-19",
+      "titulo": "Aviso rojo por temporal en el litoral asturiano",
+      "categoria": "Sociedad",
+      "descripcion": "El Servicio de Emergencias del Principado de Asturias emite alertas móviles de tipo ES-Alert a veintiún concejos costeros ante condiciones meteorológicas adversas.",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "Emergencias de Asturias envía un mensaje ES-Alert por aviso rojo en el litoral asturiano",
+        "url": "https://theobjective.com/sociedad/suceso/2026-12-19/emergencias-asturias-aviso-rojo-asturias/"
+      }
+    }
+  ],
+  "noticias": [
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Emergencias de Asturias envía un mensaje ES-Alert por aviso rojo en el litoral asturiano",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-19/emergencias-asturias-aviso-rojo-asturias/",
+      "fecha": "2026-12-19T10:30:29+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Desarticulan un grupo criminal presuntamente relacionado con el secuestro de un hombre",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-19/desarticulan-grupo-criminal-secuestro-hombre/",
+      "fecha": "2026-12-19T10:16:33+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "deportes",
+      "titulo": "Mourinho responde a Endrick: «Si la puerta estaba cerrada, ahora está más cerrada»",
+      "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-19/mourinho-endrick-puerta-cerrada/",
+      "fecha": "2026-12-19T09:51:35+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "madrid",
+      "titulo": "Vecinos y ecologistas protestan este domingo contra el plan para reducir la protección de la Casa de Campo: \"Se podría edificar alrededor\"",
+      "url": "https://www.elmundo.es/madrid/2026/12/19/6b252237e9cf4a511f8b45ab.html",
+      "fecha": "2026-12-19T09:24:07+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "El Consejo de Estado rechaza la vía de Sánchez para resolver el IVA de RTVE: 1.000 millones de euros en juego",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
+      "fecha": "2026-12-19T09:06:53+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Detenido en Torrevieja un fugitivo reclamado por Reino Unido por 15 delitos sexuales",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-19/detenido-torrevieja-reino-unido-delitos-sexuales/",
+      "fecha": "2026-12-19T08:54:07+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "comunidad-valenciana",
+      "titulo": "Detenido un fugitivo reclamado por Reino Unido por 15 delitos sexuales a menores",
+      "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/19/6b26451dfc6c832c308b45c9.html",
+      "fecha": "2026-12-19T08:51:09+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
+      "url": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+      "fecha": "2026-12-19T08:47:49+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Cercanías de Madrid corta el servicio entre Atocha y Villaverde Alto este fin de semana",
+      "url": "https://theobjective.com/economia/transporte/2026-12-19/cercanias-madrid-servicio-atocha-villaverde-alto/",
+      "fecha": "2026-12-19T08:11:35+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Dos muertos tras chocar un coche con un tren de alta velocidad en Alemania",
+      "url": "https://theobjective.com/internacional/2026-12-19/borrador-dos-muertos-coche-tren-alta-velocidad-alemania/",
+      "fecha": "2026-12-19T07:51:11+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Un tribunal de EEUU desestima las demandas contra Delcy por su inmunidad soberana",
+      "url": "https://theobjective.com/internacional/2026-12-19/tribunal-eeuu-demandas-delcy-inmunidad/",
+      "fecha": "2026-12-19T07:28:45+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Paula Vázquez confiesa el secreto de las Campanadas que sufren todos los presentadores: «Eso no te lo cuentan»",
+      "url": "https://theobjective.com/gente/2026-12-19/secreto-paula-vazquez-campanadas-sufren-todos-presentadores-no-cuentan/",
+      "fecha": "2026-12-19T06:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Vicente Vallés: «Canarias es uno de los grandes paraísos que tiene España; vamos a Abades cuando podemos, que es menos de lo que nos gustaría»",
+      "url": "https://theobjective.com/gente/2026-12-19/vicente-valles-islas-canarias-paraisos-espana-abades-menos-gustaria/",
+      "fecha": "2026-12-19T06:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "Ni más adornos ni más luces: los siete errores que arruinan la decoración de tu casa en Navidad",
+      "url": "https://theobjective.com/lifestyle/2026-12-19/ni-mas-adornos-ni-mas-luces-los-siete-errores-que-arruinan-la-decoracion-de-tu-casa-en-navidad/",
+      "fecha": "2026-12-19T06:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "El alcohol envejece la piel: las señales que aparecen en tu rostro y cómo evitar sus efectos",
+      "url": "https://theobjective.com/lifestyle/belleza/2026-12-19/el-alcohol-envejece-la-piel-las-senales-que-aparecen-en-tu-rostro-y-como-evitar-sus-efectos/",
+      "fecha": "2026-12-19T05:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | Ainhoa García: «Vox tiene un programa y el PP otro. Hay que buscar el interés general»",
+      "url": "https://theobjective.com/videos/espana/2026-12-19/video-ainhoa-vox-partido-pp-consenso/",
+      "fecha": "2026-12-19T04:35:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "Contrapuntos de Mauricio García",
+      "url": "https://theobjective.com/podcasts/contrapuntos-the-objective/podcast-contrapuntos-mauricio-garcia/",
+      "fecha": "2026-12-19T04:25:56+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "La cena de Navidad… en dos minutos",
+      "url": "https://theobjective.com/podcasts/en-dos-minutos/podcast-la-cena-navidad-en-dos-minutos/",
+      "fecha": "2026-12-19T04:25:30+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "Podcast | Entrevista a Ainhoa García",
+      "url": "https://theobjective.com/podcasts/entrevista-politica-podcast/podcast-entrevista-ainhoa-garcoa/",
+      "fecha": "2026-12-19T04:25:19+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Un recuerdo",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-19/un-recuerdo-articulo-felix-de-azua/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Prioridad nacional y prioridad femenina",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-19/prioridad-nacional-prioridad-femenina-articulo-jorge-vilches/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Las matemáticas y la ‘teologIA’",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-19/matematicas-y-teologia-articulo-pablo-de-lora/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Reformar en tiempos adversos",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-19/reformar-en-tiempos-adversos-articulo-carvajal/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "El problema de Cayetana",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-19/problema-cayetana-articulo-ricardo-dudda/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "loterias",
+      "titulo": "¿Cuándo es la Lotería de Navidad 2026: a qué hora y dónde ver en TV el Sorteo Extraordinario?",
+      "url": "https://theobjective.com/loterias/loteria-navidad/2026-12-19/cuando-es-la-loteria-de-navidad-2026-a-que-hora-y-donde-ver-en-tv-el-sorteo-extraordinario/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El perfil del nuevo Jemad apunta a un buen gestor de programas de armamento y material",
+      "url": "https://theobjective.com/espana/2026-12-19/perfil-jemad-programas-armamento-material/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "tecnologia",
+      "titulo": "Shenzhen, la ciudad laboratorio de China donde funcionan inventos con los que aquí soñamos",
+      "url": "https://theobjective.com/tecnologia/2026-12-19/shenzhen-ciudad-laboratorio-china-inventos-aqui-sonamos/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gastronomia",
+      "titulo": "La sidra de hielo y cinco vinos singulares para brindar de forma diferente esta Navidad",
+      "url": "https://theobjective.com/gastronomia/2026-12-19/sidra-hielo-vinos-singulares-navidad/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Segregación laboral tras la FP: sectores técnicos para ellos y asistenciales para ellas",
+      "url": "https://theobjective.com/economia/2026-12-19/segregacion-laboral-fp-tecnicos-asistenciales/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Un manual del Instituto Cervantes para obtener la nacionalidad contiene al menos 42 errores",
+      "url": "https://theobjective.com/espana/2026-12-19/manual-instituto-cervantes-nacionalidad-errores/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "Manuel Peña, médico, sobre la longevidad: «La diferencia entre vivir 70 años y 120 no está en la genética, sino en aplicar estos cinco hábitos»",
+      "url": "https://theobjective.com/lifestyle/2026-12-19/manuel-pena-medico-sobre-la-longevidad-la-diferencia-entre-vivir-70-anos-y-120-no-esta-en-la-genetica-sino-en-aplicar-estos-cinco-habitos/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Mario Conde (78 años), exbanquero, sobre el euro: «A España no le benefició. Para que funcione una moneda única, el precio tiene que ser único. Un alemán no paga lo mismo»",
+      "url": "https://theobjective.com/economia/2026-12-19/mario-conde-78-anos-exbanquero-sobre-el-euro-a-espana-no-le-beneficio-para-que-funcione-una-moneda-unica-el-precio-tiene-que-ser-unico-un-aleman-no-paga-lo-mismo/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Begoña, jubilada de 63 años: «Vivo con otras 13 personas, cobro 860 euros de pensión y solo me quedan 260 euros después de pagar el alquiler»",
+      "url": "https://theobjective.com/economia/2026-12-19/begona-jubilada-de-63-anos-vivo-con-otras-13-personas-cobro-860-euros-de-pension-y-solo-me-quedan-260-euros-despues-de-pagar-el-alquiler/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Blanca Suárez en Netflix: 5 películas de menos de dos horas que no pueden faltar si quieres un plan de pijama, peli y sofá",
+      "url": "https://theobjective.com/cultura/cine/2026-12-19/blanca-suarez-en-netflix-5-peliculas-de-menos-de-dos-horas-que-no-pueden-faltar-si-quieres-un-plan-de-pijama-peli-y-sofa/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Los pisos turísticos reclaman al nuevo Gobierno que ponga fin a la «criminalización» del sector",
+      "url": "https://theobjective.com/economia/2026-12-19/pisos-turisticos-nuevo-gobierno-criminalizacion/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Mapi Amela, economista, sobre la Lotería de Navidad: «Lo que te cambia la vida no es que Hacienda no aplique impuestos hasta los 40.000 euros, sino la gestión de ese dinero»",
+      "url": "https://theobjective.com/economia/2026-12-19/mapi-amela-economista-sobre-la-loteria-de-navidad-lo-que-te-cambia-la-vida-no-es-que-hacienda-no-aplique-impuestos-hasta-los-40-000-euros-sino-la-gestion-de-ese-dinero/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "José Martí, lotero que vendió ‘El Gordo’ de Navidad: «Con los premios que he vendido, en comisiones cobraría 7 millones en Portugal, pero en España me dan un diploma»",
+      "url": "https://theobjective.com/economia/2026-12-19/jose-marti-lotero-que-vendio-el-gordo-de-navidad-con-los-premios-que-he-vendido-en-comisiones-cobraria-7-millones-en-portugal-pero-en-espana-me-dan-un-diploma/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El PSOE contabilizó de forma «incorrecta» 4,5 millones de créditos en campañas electorales",
+      "url": "https://theobjective.com/espana/2026-12-19/psoe-millones-creditos-campanas-electorales/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "El precio de la energía en otoño de 2026 se convierte en el segundo más caro de la historia",
+      "url": "https://theobjective.com/economia/energia/2026-12-19/precio-energia-otono-2026-convierte-segundo-mas-caro-historia/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Quirón, AENA, Grifols, Seur… Oleada de ciberataques en España: ¿qué está pasando?",
+      "url": "https://theobjective.com/economia/2026-12-19/quiron-aena-grifols-seur-oleada-ciberataques-espana/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El PP ultima el pacto con Vox para el Congreso y el Senado sin ceder las presidencias",
+      "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "opinion",
+      "titulo": "Los billetes del euro y el problema de la identidad europea",
+      "url": "https://theobjective.com/opinion/2026-12-19/billetes-euro-problema-identidad-europea-contraluz/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Ainhoa García: «Vox tiene un programa y el PP otro. Se trata de buscar el interés general»",
+      "url": "https://theobjective.com/espana/politica/2026-12-19/ainhoa-garcia-vox-programa-entrevista/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El fiscal del ‘caso Ceuta’ eleva a 140.000 las personas que pudieron entrar durante el asalto",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-19/fiscal-caso-ceuta-personas-asalto/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "El PP duda entre mantener la SEPI en Hacienda o llevarla a Industria antes de vender empresas",
+      "url": "https://theobjective.com/economia/2026-12-19/pp-duda-sepi-hacienda-industria-vender-empresas/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Zarzuela excluye a dos exjefes de la Casa en su copa de Navidad tras arropar al rey Juan Carlos",
+      "url": "https://theobjective.com/espana/2026-12-19/zarzuela-navidad-juan-carlos/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "opinion",
+      "titulo": "El presente y el pretérito de España",
+      "url": "https://theobjective.com/opinion/2026-12-19/cronicas-indigenas-presente-preterito-espana/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El socio de Bono en el tabaco abandonó sus empresas tras abrirse la inspección fiscal",
+      "url": "https://theobjective.com/espana/2026-12-19/socio-bono-tabaco-empresas-inspeccion-fiscal/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El Gobierno en funciones registra una batería de subvenciones ideológicas para El Salvador",
+      "url": "https://theobjective.com/espana/politica/2026-12-19/gobierno-funciones-subvenciones-ideologicas-el-salvador/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Marlaska, al borde de la imputación: su ‘número dos’ le implica en la gestión del asalto a Ceuta",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-19/marlaska-imputacion-numero-dos-gestion-asalto-ceuta/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La Operación Bembézar cerca a Alvise por 180.000 euros de posible financiación ilegal",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-19/bembezar-alvise-financiacion-ilegal/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "opinion",
+      "titulo": "Estoy fabricando una máquina del tiempo",
+      "url": "https://theobjective.com/opinion/2026-12-19/estoy-fabricando-maquina-tiempo-articulo-rubio-donze/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "¿Puede creer en Dios una inteligencia artificial?",
+      "url": "https://theobjective.com/cultura/2026-12-19/puede-creer-dios-inteligencia-artificial/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El CNI volverá a espiar a los independentistas",
+      "url": "https://theobjective.com/espana/2026-12-19/cni-volvera-espiar-independentistas/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Tailandia despide a su Reina Madre mientras el futuro de la dinastía Chakri sigue en el aire",
+      "url": "https://theobjective.com/internacional/2026-12-19/tailandia-despide-reina-madre-futuro-dinastia-chakri-aire/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Sloterdijk y la capacidad destructiva del ser humano",
+      "url": "https://theobjective.com/cultura/2026-12-19/sloterdijk-capacidad-destructiva-ser-humano/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | ¿Por qué perdemos la cabeza en Navidad?",
+      "url": "https://theobjective.com/videos/sociedad/2026-12-19/video-navidad-familia-comida-cena-reuniones-fiestas/",
+      "fecha": "2026-12-19T04:25:00+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "deportes",
+      "titulo": "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
+      "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b256f8be85ececa188b4590.html",
+      "fecha": "2026-12-19T01:34:14+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "La encrucijada de la democracia alemana: cómo ilegalizar a AfD sin pasar por las urnas",
+      "url": "https://www.elmundo.es/internacional/2026/12/18/6b256f5ffc6c83d4628b458a.html",
+      "fecha": "2026-12-19T01:31:11+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
+      "url": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html",
+      "fecha": "2026-12-19T01:30:45+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "deportes",
+      "titulo": "Fred Pena, el agente que agita a Endrick e inquieta al Madrid: los dos \"no\" de Mourinho, la negociación de Vinicius y mensajes cruzados",
+      "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b251e20e4d4d870468b4592.html",
+      "fecha": "2026-12-19T01:30:19+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "la-lectura",
+      "titulo": "Svetlana Alexievich, la Nobel que destripó al 'Homo sovieticus': \"En Rusia muchos llevan ya a Putin dentro; cuando se vaya, la vida no será feliz de pronto\"",
+      "url": "https://www.elmundo.es/la-lectura/2026/12/18/6b1bbb19e4d4d806488b4595.html",
+      "fecha": "2026-12-19T01:29:09+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero... en las quinielas de las Cortes",
+      "url": "https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html",
+      "fecha": "2026-12-19T01:07:50+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "El Congreso y el Parlamento Europeo blindan las actividades mercantiles de José María Sánchez ante el 'caso Buxadé'",
+      "url": "https://www.elmundo.es/espana/2026/12/19/6b2580d8e85ece03788b45a2.html",
+      "fecha": "2026-12-19T01:07:42+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "Feminización de la derecha",
+      "url": "https://www.elmundo.es/espana/2026/12/19/6b2562b9e85ecebe6b8b458e.html",
+      "fecha": "2026-12-19T01:07:41+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "Mercadona se distancia de sus rivales con una subida salarial mientras las grandes superficies plantean recortes",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b257e1ae4d4d85d408b45a7.html",
+      "fecha": "2026-12-19T01:07:34+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "cataluna",
+      "titulo": "Puigdemont deja el Parlament para volcarse en rearmar el movimiento independentista",
+      "url": "https://www.elmundo.es/cataluna/2026/12/19/6b257b7421efa04b4f8b45ee.html",
+      "fecha": "2026-12-19T01:07:33+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "cultura",
+      "titulo": "'Emosido' engañados",
+      "url": "https://www.elmundo.es/cultura/2026/12/19/6b255b13e9cf4ab4098b4584.html",
+      "fecha": "2026-12-19T01:07:25+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Trump señala al Gobierno cubano: «Algo sucederá en menos de dos años»",
+      "url": "https://theobjective.com/internacional/2026-12-19/trump-gobierno-sucedera/",
+      "fecha": "2026-12-19T00:12:55+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "loterias",
+      "titulo": "Supersticiones y rituales de Lotería de Navidad más conocidos: los pies, el gato negro o números de la suerte",
+      "url": "https://theobjective.com/loterias/loteria-navidad/2026-12-19/supersticiones-y-rituales-de-loteria-de-navidad-mas-conocidas-los-pies-el-gato-negro-o-numeros-de-la-suerte/",
+      "fecha": "2026-12-18T23:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Trump aventura que podría reunirse con Kim Jong-un el año que viene",
+      "url": "https://theobjective.com/internacional/2026-12-19/trump-kim-jong-un/",
+      "fecha": "2026-12-18T23:21:08+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "la-lectura",
+      "titulo": "Agenda cultural internacional: Monet y el tiempo, el regreso de Sarah Moss y música clásica inédita en Berlín",
+      "url": "https://www.elmundo.es/la-lectura/2026/12/19/6b21066efdddff6d5f8b4574.html",
+      "fecha": "2026-12-18T23:14:15+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "metropoli",
+      "titulo": "De pristiños ecuatorianos a rabanadas brasileñas o el cozonac rumano, 10 dulces navideños imprescindibles en otros lugares que también triunfan aquí",
+      "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/19/6b210fda21efa0260e8b45ae.html",
+      "fecha": "2026-12-18T23:11:42+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "album",
+      "titulo": "Zendaya en cueros, Isabel Díaz Ayuso con boina a lo David Uclés, Charlie XCX en bragas y Olivia Wilde con la combinación invernal perfecta: estos son los mejores looks de la semana (y alguno cuestionable)",
+      "url": "https://www.elmundo.es/album/yodona/moda/2026/12/19/6b24fb3be9cf4a500d8b459c.html",
+      "fecha": "2026-12-18T23:09:00+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "yodona",
+      "titulo": "¿Y si envejecer mejor no dependiera de gastar más, sino de hacer menos cosas y hacerlas bien?",
+      "url": "https://www.elmundo.es/yodona/vida-saludable/2026/12/19/6b223ec5e9cf4a49518b4579.html",
+      "fecha": "2026-12-18T23:08:57+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "¿Con qué fuerza hablamos con China?",
+      "url": "https://www.elmundo.es/internacional/2026/12/19/6b2548b021efa0b11f8b45a5.html",
+      "fecha": "2026-12-18T23:06:53+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Trump asegura que algo «muy dramático» ocurrirá en Cuba antes de dos años",
+      "url": "https://theobjective.com/internacional/2026-12-18/trump-dramatico-cuba-dos-anos/",
+      "fecha": "2026-12-18T22:45:23+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "deportes",
+      "titulo": "El Real Madrid evita al Barça hasta una hipotética final en la Champions femenina",
+      "url": "https://theobjective.com/deportes/futbol/champions-league/2026-12-18/madrid-evita-barca-cruzara-roma-champions-femenina/",
+      "fecha": "2026-12-18T22:40:15+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Fallece un conductor de 71 años atropellado tras salirse de la vía en Grijota (Palencia)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/fallece-71-anos-atropellado-palencia/",
+      "fecha": "2026-12-18T22:16:53+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+      "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
+      "fecha": "2026-12-18T21:53:59+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+      "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+      "fecha": "2026-12-18T21:53:52+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "Marlaska, implicado por su número dos en el caos de Ceuta en pleno traspaso de poderes",
+      "url": "https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html",
+      "fecha": "2026-12-18T21:53:41+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
+      "url": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+      "fecha": "2026-12-18T21:53:14+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Luigi Mangione, condenado a 35 años de cárcel por asesinar al CEO de UnitedHealthcare",
+      "url": "https://theobjective.com/internacional/2026-12-18/luigi-mangione-condenado-carcel-asesinar-ceo-unitedhealthcare/",
+      "fecha": "2026-12-18T21:38:18+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "EEUU impone nuevas sanciones al sector financiero, industrial y energético de Cuba",
+      "url": "https://theobjective.com/internacional/2026-12-18/eeuu-sanciones-sector-financiero-industrial-energetico-cuba/",
+      "fecha": "2026-12-18T21:28:48+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "La UE pacta con Reino Unido las cuotas de pesca para 2027",
+      "url": "https://theobjective.com/economia/2026-12-18/ue-pacta-reino-unido-cuotas-pesca-2027/",
+      "fecha": "2026-12-18T20:56:27+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "El paro en Argentina alcanza su máximo en cinco años, el 8,3%",
+      "url": "https://theobjective.com/internacional/2026-12-18/paro-argentina-cinco-anos/",
+      "fecha": "2026-12-18T20:35:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Puigdemont se emociona en Gerona ante el baño de masas: «¡He vuelto a casa!»",
+      "url": "https://theobjective.com/espana/cataluna/2026-12-18/puigdemont-emociona-gerona-vuelto-a-casa/",
+      "fecha": "2026-12-18T19:49:34+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "deportes",
+      "titulo": "Marta Huerta de Aza, de LaLiga Hypermotion, nominada a Mejor Árbitra de la UEFA 2026",
+      "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-18/marta-huerta-de-aza-de-laliga-nominada-mejor-arbitra-uefa/",
+      "fecha": "2026-12-18T19:30:46+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "Podcast | Las exclusivas de TO sobre la ‘ley de nietos’ llegan a la Audiencia Nacional",
+      "url": "https://theobjective.com/podcasts/objetivo-directo-podcast/podcast-objetivo-directo-exclusivas-nieto-audiencia-nacional/",
+      "fecha": "2026-12-18T19:16:26+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "El G7 alerta de auge del terrorismo ultra y de grupos nihilistas radicalizados en internet",
+      "url": "https://theobjective.com/internacional/2026-12-18/g7-terrorismo-ultra-grupos-nihilistas-internet/",
+      "fecha": "2026-12-18T18:53:17+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Las hijas de Zapatero tratan de justificar con 127 facturas el ingreso de un millón de euros",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/hijas-zapatero-justificar-127-facturas/",
+      "fecha": "2026-12-18T18:51:48+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | Las exclusivas de TO sobre la ‘ley de nietos’ llegan a la Audiencia Nacional | OBJETIVO DIRECTO",
+      "url": "https://theobjective.com/videos/espana/2026-12-18/exclusivas-to-sobre-ley-nietos-llegan-audiencia-nacional-objetivo-directo/",
+      "fecha": "2026-12-18T18:51:02+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Renfe sufrió un ciberataque el viernes y confirma el robo de datos de usuarios",
+      "url": "https://theobjective.com/economia/transporte/2026-12-18/renfe-ciberataque-robo-datos-usuarios/",
+      "fecha": "2026-12-18T18:09:59+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Moncloa remite 28 documentos a PP y Vox por el traspaso de poderes, pero deja fuera el CNI",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/gobierno-remite-28-documentos-ppy-vox/",
+      "fecha": "2026-12-18T18:01:03+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Dos muertos y un herido en el choque de un coche con un camión en Usagre (Badajoz)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/muertos-herido-choque-coche-camion/",
+      "fecha": "2026-12-18T17:47:51+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El PSOE pide a la Audiencia Nacional que reconsidere imputar a Cospedal por ‘Kitchen’",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/psoe-audiencia-nacional-imputar-cospedal-kitchen/",
+      "fecha": "2026-12-18T17:43:42+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Prisión sin fianza para el detenido por la desaparición de su amigo en Mallorca",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/prision-detenido-desaparicion-amigo-mallorca/",
+      "fecha": "2026-12-18T17:38:19+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Eisenkot sobre Gaza: «El objetivo de desmantelar a Hamás no se ha logrado»",
+      "url": "https://theobjective.com/internacional/2026-12-18/eisenkot-gaza-objetivo-desmantelar-hamas/",
+      "fecha": "2026-12-18T17:14:19+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El PSOE entrega al juez del ‘caso Leire’ sus gastos en abogados: 3,6 millones en cinco años",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/psoe-juez-lista-abogados/",
+      "fecha": "2026-12-18T17:04:31+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Alvise Pérez, sobre su familia: «He tenido un padre extremadamente violento y una madre extremadamente bondadosa»",
+      "url": "https://theobjective.com/gente/2026-12-18/alvise-perez-familia-padre-violento-madre-bondadosa/",
+      "fecha": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "La versión de la mujer de Freire: «Temió por su vida» cuando intentó estrangularla",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/version-mujer-freire-estrangularla/",
+      "fecha": "2026-12-18T16:55:20+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Freire asegura que le retuvieron en su casa y que las víctimas se «autoinfligieron las lesiones»",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/freire-casa-victimas-autoinfligieron-lesiones/",
+      "fecha": "2026-12-18T16:48:23+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Colombia y Ucrania desarrollarán en conjunto un escudo antidrones con tecnología de Kiev",
+      "url": "https://theobjective.com/internacional/2026-12-18/colombia-ucrania-conjunto-escudo-antidrones/",
+      "fecha": "2026-12-18T16:44:59+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Las exclusivas de TO sobre la ‘ley de nietos’ llegan a la Audiencia Nacional",
+      "url": "https://theobjective.com/espana/2026-12-18/objetivo-directo-exclusivas-nieto-audiencia-nacional/",
+      "fecha": "2026-12-18T16:40:40+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Alvise ha ingresado 426.309 euros desde 2024 como consultor de comunicación",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/alvise-ingresado-euros-2024-consultor/",
+      "fecha": "2026-12-18T16:02:51+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Chicote, sobre su mujer: «Es la persona en la que más confío; cuando empecé en la tele lo pasamos mal, hubo quien se esforzó en separarnos»",
+      "url": "https://theobjective.com/gente/2026-12-18/chicote-mujer-persona-confio-tele-pasamos-mal-esforzo-separarnos/",
+      "fecha": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Anticorrupción pide 43 años de cárcel para el cuñado de Rita Barberá en el ‘caso Azud’",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/anticorrupcion-pide-43-anos-cunado-de-rita-barbera/",
+      "fecha": "2026-12-18T15:49:19+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "La Policía Nacional incauta en Barcelona el mayor alijo de heroína del año: 51 kilos",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/policia-nacional-barcelona-alijo-heroina-51-kilos/",
+      "fecha": "2026-12-18T15:39:14+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Salvador Illa recibe a Carles Puigdemont en la Generalitat en una reunión de dos horas",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/illa-puigdemont-reunen-generalitat/",
+      "fecha": "2026-12-18T15:23:10+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Un perro mata a un anciano y hiere a otro hombre en un pueblo de Lugo",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/perro-mata-anciano-hiere-hombre-lugo/",
+      "fecha": "2026-12-18T15:16:20+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Juzgan a 11 jóvenes en Francia por un asesinato por racismo «contra la raza blanca»",
+      "url": "https://theobjective.com/internacional/2026-12-18/juicio-francia-asesinato-racismo-raza-blanca/",
+      "fecha": "2026-12-18T15:15:53+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Mediaset, condenada a pagar 1,8 millones de euros a Cayetano Rivera por «la infracción de sus derechos al honor e intimidad»",
+      "url": "https://theobjective.com/gente/2026-12-18/mediaset-condenada-pagar-18-millones-euros-cayetano-rivera-derechos/",
+      "fecha": "2026-12-18T15:06:47+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El TC frena la expulsión de un violador a El Salvador por riesgo de «trato inhumano»",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/tc-expulsion-salvador-violador-trato-inhumano/",
+      "fecha": "2026-12-18T14:33:23+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Un terremoto de magnitud 7,2 sacude el norte de Japón",
+      "url": "https://theobjective.com/internacional/2026-12-18/terremoto-sacude-norte-japon/",
+      "fecha": "2026-12-18T14:06:10+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "La afición desconocida de Carlos Alcaraz: «Mi madre me regaña cuando vuelvo de cada torneo»",
+      "url": "https://theobjective.com/gente/2026-12-18/aficion-desconocida-carlos-alcaraz-madre-regana-vuelvo-casa-torneo-mas/",
+      "fecha": "2026-12-18T14:04:31+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El alcalde de Alicante se disculpa por sus palabras tras afearle un edil «tintes homófobos»",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/alcalde-alicante-disculpa-palabras-tintes-homofobos/",
+      "fecha": "2026-12-18T14:01:25+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "La bebida alcohólica que Letizia prepara en casa tiene toque azteca: se enamoró de ella cuando se mudó a México con 23 años",
+      "url": "https://theobjective.com/gente/2026-12-18/bebida-alcoholica-favorita-reina-gusto-mudo-mexico/",
+      "fecha": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Un cayuco con 84 inmigrantes a bordo llega a El Hierro",
+      "url": "https://theobjective.com/sociedad/2026-12-18/el-hierro-84-inmigrantes-cayuco/",
+      "fecha": "2026-12-18T13:56:57+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Vox pedirá la imputación de Marlaska y Albares por la entrada de inmigrantes en Ceuta",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/vox-imputacion-marlaska-albares-ceuta/",
+      "fecha": "2026-12-18T13:50:55+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "China rechaza las nuevas sanciones de la UE contra Rusia por la guerra de Ucrania",
+      "url": "https://theobjective.com/internacional/2026-12-18/rechazo-china-sanciones-ue-rusia/",
+      "fecha": "2026-12-18T13:44:43+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Un muerto y un herido grave tras el ataque de un perro en El Corgo (Lugo)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/muerto-herido-grave-ataque-perro-lugo/",
+      "fecha": "2026-12-18T13:39:04+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El ex actor porno Nacho Vidal ingresará en prisión por una presunta agresión sexual",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/nacho-vidal-prision-agresion-sexual/",
+      "fecha": "2026-12-18T13:37:51+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Moreno exige información tras el «retraso» en el sistema de seguridad del AVE a Andalucía",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/moreno-informacion-seguridad-ave-andalucia/",
+      "fecha": "2026-12-18T13:33:07+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Podemos no descarta que su diputada electa por Barcelona acabe en el Grupo Mixto",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/podemos-diputada-electa-barcelona/",
+      "fecha": "2026-12-18T13:32:04+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Más Madrid tacha de «tomadura de pelo» la plataforma de apoyo a la PAU de Ayuso",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/mas-madrid-tomadura-pelo-plataforma-pau/",
+      "fecha": "2026-12-18T13:29:55+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Detenidas 23 personas por empadronamientos ficticios en Punta Umbría (Huelva)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-18/detenidas-empadronamientos-ficticios-huelva/",
+      "fecha": "2026-12-18T13:23:22+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El lugarteniente de Cerdán en el PSOE renuncia al acta de diputado para irse al sector privado",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/lugarteniente-cerdan-psoe-diputado-politica/",
+      "fecha": "2026-12-18T13:11:07+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Óscar Freire ingresa en prisión sin fianza por la presunta agresión a su exmujer y a otro hombre",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/oscar-freire-prision-agresion-exmujer/",
+      "fecha": "2026-12-18T13:05:29+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "La desconocida juventud universitaria de María Jesús Montero: vivió en una comunidad cristiana de izquierdas y se emancipó con 20 años",
+      "url": "https://theobjective.com/gente/2026-12-18/juventud-universitaria-maria-jesus-montero-comunidad-cristiana-izquierdas/",
+      "fecha": "2026-12-18T13:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Muere Enrique Beltrán, exfiscal jefe de Valencia que investigó el caso Alcácer",
+      "url": "https://theobjective.com/sociedad/2026-12-18/muerto-enrique-beltran-valencia-alcasser/",
+      "fecha": "2026-12-18T12:51:30+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "ADIF asegura que la línea Madrid-Sevilla ha abierto con «todas las garantías de seguridad»",
+      "url": "https://theobjective.com/economia/transporte/2026-12-18/adif-linea-madrid-sevilla-seguridad/",
+      "fecha": "2026-12-18T12:32:19+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "deportes",
+      "titulo": "Rayo Majadahonda, CE Europa y Sporting se llevan los ‘Gordos’ en los octavos de la Copa",
+      "url": "https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-18/sorteo-copa-rey-octavos-final-2026/",
+      "fecha": "2026-12-18T12:31:21+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La ‘dos’ de Marlaska afirma que sus decisiones sobre Ceuta eran «compartidas» con el ministro",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/dos-marlaska-ceuta/",
+      "fecha": "2026-12-18T12:23:22+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | Puigdemont renuncia a su escaño en el Parlament: «Se ha cerrado el ciclo que me llevó al exilio»",
+      "url": "https://theobjective.com/videos/espana/2026-12-18/puigdemont-renuncia-escano-parlament/",
+      "fecha": "2026-12-18T12:20:15+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "La deuda pública bajó al 98,9% del PIB en octubre, pero supera los 1,75 billones de euros",
+      "url": "https://theobjective.com/economia/2026-12-18/deuda-publica-pib-octubre/",
+      "fecha": "2026-12-18T12:13:49+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Esta es la razón de peso por la que los Reyes no comen nunca en público",
+      "url": "https://theobjective.com/gente/2026-12-18/misterio-resuelto-razon-peso-reyes-no-comen-nunca/",
+      "fecha": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El PP exige a Chivite «responsabilidades políticas» por el ‘caso Sendaviva’",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/pp-chivite-responsabilidades-politicas-caso-sendaviva/",
+      "fecha": "2026-12-18T11:55:55+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "La Cámara Alta de Alemania aprueba estudiar la posible ilegalización de AfD",
+      "url": "https://theobjective.com/internacional/2026-12-18/camara-alta-alemania-ilegalizacion-afd/",
+      "fecha": "2026-12-18T11:51:21+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La Junta Electoral archiva la denuncia contra Ester Muñoz por exhibir su voto al PP",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/junta-electoral-ester-munoz-voto/",
+      "fecha": "2026-12-18T11:50:02+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Pérez Llorca recurre a una veterana del PP de consenso en la remodelación de su Gobierno",
+      "url": "https://theobjective.com/espana/comunidad-valenciana/2026-12-18/perez-llorca-elena-bastidas-consellera-vivienda-empleo/",
+      "fecha": "2026-12-18T11:49:49+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La Policía detiene a tres empresarios que dieron dinero para la campaña de Alvise en 2024",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/policia-empresarios-alvise/",
+      "fecha": "2026-12-18T11:44:04+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "UGT alerta de que el alquiler supera el 40% del salario para el 85% de los trabajadores",
+      "url": "https://theobjective.com/economia/2026-12-18/ugt-alquiler-salario-trabajadores/",
+      "fecha": "2026-12-18T11:42:09+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La Generalitat se abre a dar defensa a los acusados de ayudar a huir a Puigdemont",
+      "url": "https://theobjective.com/espana/politica/2026-12-18/generalitat-acusados-huir-puigdemont/",
+      "fecha": "2026-12-18T11:36:12+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "medios",
+      "titulo": "Alicia Gómez Sánchez asume la dirección de RTVE Cataluña",
+      "url": "https://theobjective.com/medios/2026-12-18/alicia-gomez-direccion-rtve-cataluna/",
+      "fecha": "2026-12-18T11:32:13+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Rusia denuncia un ataque de Ucrania contra el puente de Crimea y corta el tráfico",
+      "url": "https://theobjective.com/internacional/2026-12-18/rusia-ataque-ucrania-puente-crimea-2/",
+      "fecha": "2026-12-18T11:29:13+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La juez del ‘caso Sendaviva’ pide investigar las cuentas del ex número dos de Chivite",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-18/juez-caso-sendaviva-adentro-construimos/",
+      "fecha": "2026-12-18T11:19:46+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "El Banco de España prevé un PIB del 2,2% en 2027 y una caída de la inflación",
+      "url": "https://theobjective.com/economia/2026-12-18/banco-espana-rebaja-inflacion-2027/",
+      "fecha": "2026-12-18T11:09:05+00:00"
+    }
+  ]
+}
