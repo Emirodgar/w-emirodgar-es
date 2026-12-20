@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-19",
-  "generado_en": "2026-12-19T10:33:53+00:00",
-  "titular": "La actualidad informativa destaca investigaciones fiscales, negociaciones políticas y asuntos de seguridad",
+  "fecha": "2026-12-20",
+  "generado_en": "2026-12-20T10:40:56+00:00",
+  "titular": "Tensión política interna, investigación de casos de corrupción y conflictos internacionales",
   "por_medio": {
-    "El Mundo": 24,
-    "The Objective": 124
+    "El Mundo": 25,
+    "The Objective": 100
   },
   "temas": [
     {
-      "tema": "Investigaciones judiciales y fiscales a cargos públicos y entidades",
+      "tema": "Investigaciones judiciales y corrupción",
+      "categoria": "Política",
+      "descripcion": "La Fiscalía Europea advierte sobre la falta de medios mientras investiga posibles delitos en ADIF y en la formación política Vox, en paralelo a otras informaciones sobre tramas y casos de corrupción."
+    },
+    {
+      "tema": "Tensiones territoriales y debate sobre inmigración",
+      "categoria": "Política",
+      "descripcion": "El marco constitucional y las normativas comunitarias frenan las propuestas de 'remigración' de Vox, mientras que en Cataluña se debate sobre prioridades lingüísticas y el independentismo."
+    },
+    {
+      "tema": "Ataques y escalada en el conflicto de Ucrania",
+      "categoria": "Internacional",
+      "descripcion": "Ucrania ataca el puente de Crimea mediante el uso masivo de drones y misiles, obligando a suspender temporalmente el transporte ferroviario en la zona."
+    },
+    {
+      "tema": "Agresión armada en un establecimiento de Madrid",
       "categoria": "Sucesos",
-      "descripcion": "La Fiscalía se querella contra el Barça y el hermano de Messi por presunto delito fiscal, mientras la Fiscalía Europea investiga contrataciones vinculadas a un cargo de Vox y avanzan causas relacionadas con presuntas irregularidades en rescates y formaciones políticas."
-    },
-    {
-      "tema": "Negociaciones políticas para la constitución de las Cortes",
-      "categoria": "Política",
-      "descripcion": "Los partidos políticos ultiman los acuerdos y el reparto de puestos para el control de las mesas del Congreso y el Senado tras el reciente ciclo electoral."
-    },
-    {
-      "tema": "Implicaciones políticas en la gestión del asalto a Ceuta",
-      "categoria": "Política",
-      "descripcion": "La secretaria de Estado de Seguridad ha implicado al ministro del Interior en funciones, Fernando Grande-Marlaska, en la gestión del asalto a Ceuta, elevando la presión judicial sobre su departamento."
-    },
-    {
-      "tema": "Preocupación económica por el déficit y el gasto público",
-      "categoria": "Economía",
-      "descripcion": "El Consejo de Estado rechaza la vía del Ejecutivo para resolver el IVA de RTVE y se proyecta un posible incumplimiento de la regla de gasto que podría acarrear un expediente de Bruselas."
+      "descripcion": "Un tiroteo registrado en un bar del distrito madrileño de Latina deja cinco heridos, uno de ellos de carácter grave tras recibir un disparo en la cara."
     }
   ]
 }
