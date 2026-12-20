@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T15:05:50+00:00",
+ "actualizado": "2026-12-20T15:22:06+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -95,13 +95,17 @@
     {
      "f": "2026-12-19",
      "n": 5800
+    },
+    {
+     "f": "2026-12-20",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 154,
    "primero": "2025-01-09",
    "ultimo": "2026-11-22",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 860,
@@ -259,6 +263,10 @@
     },
     {
      "f": "2026-12-19",
+     "n": 18500
+    },
+    {
+     "f": "2026-12-20",
      "n": 18500
     }
    ],
@@ -431,6 +439,10 @@
     {
      "f": "2026-12-19",
      "n": 3940
+    },
+    {
+     "f": "2026-12-20",
+     "n": 3940
     }
    ],
    "mensajes_archivados": 175,
@@ -438,26 +450,22 @@
    "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 51,
-    "por_dia": 1.7,
-    "vistas_total": 29252,
-    "vistas_mediana": 554,
+    "mensajes": 48,
+    "por_dia": 1.6,
+    "vistas_total": 26552,
+    "vistas_mediana": 547,
     "vistas_por_seguidor": 0.14,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 28,
-     "texto": 12,
-     "enlace": 11
+     "imagen": 27,
+     "texto": 11,
+     "enlace": 10
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 3
-     },
      {
       "f": "2026-11-20",
       "n": 5
@@ -676,37 +684,37 @@
     {
      "f": "2026-12-19",
      "n": 543
+    },
+    {
+     "f": "2026-12-20",
+     "n": 543
     }
    ],
-   "mensajes_archivados": 188,
+   "mensajes_archivados": 190,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-19",
+   "ultimo": "2026-12-20",
    "ventana": {
     "dias": 30,
-    "mensajes": 131,
-    "por_dia": 4.4,
-    "vistas_total": 11487,
-    "vistas_mediana": 92,
+    "mensajes": 124,
+    "por_dia": 4.1,
+    "vistas_total": 10596,
+    "vistas_mediana": 91,
     "vistas_por_seguidor": 0.17,
     "temas": {
-     "economía": 9,
+     "economía": 8,
      "empleo": 6,
      "vivienda": 5,
      "seguridad": 4,
      "corrupción y justicia": 1
     },
-    "con_tema": 14,
+    "con_tema": 13,
     "formatos": {
-     "vídeo": 95,
-     "imagen": 35,
+     "vídeo": 89,
+     "imagen": 34,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 9
-     },
      {
       "f": "2026-11-20",
       "n": 7
@@ -810,10 +818,32 @@
      {
       "f": "2026-12-19",
       "n": 1
+     },
+     {
+      "f": "2026-12-20",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-20T08:01:54+00:00",
+     "t": "Están en juego el futuro Euskadi para las próximas décadas y el modelo de éxito de este País. Aitor Esteban EBBren presidenteari El País egunkarian egindako elkarrizketa hemen irakurgai. ENTREVISTA COMPLETA",
+     "u": "https://t.me/eajpnveus/9957",
+     "v": 58,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-20T07:04:01+00:00",
+     "t": "Gaurko elkarrizketak: 📰 Aitor Esteban EBBren presidenteari El País egunkarian. 📰 Eider Mendoza Gipuzkoako Ahaldun Nagusiari Diario Vasco egunkarian.",
+     "u": "https://t.me/eajpnveus/9956",
+     "v": 62,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-19T07:31:41+00:00",
      "t": "Gaurko agenda: 📻 9:00 | Mikel Arruabarrena legebiltzarkidearekin eztabaida 'Parlamento en las Ondas' saioan (Radio Euskadin).",
@@ -837,24 +867,6 @@
      "t": "La mejor defensa ante el totalitarismo es fortalecer Euskadi a través de sus instituciones democráticas. Imanol Pradales Lehendakaria: “Ultraeskuinari nola egingo diogu aurre? Pankarta gehiagorekin edo euskal erakundeak ",
      "u": "https://t.me/eajpnveus/9953",
      "v": 67,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-18T09:38:20+00:00",
-     "t": "Estatuko hauteskundeak gaindituta, bada ordua Euskal Agenda berriro erdigunean jartzeko. Imanol Pradales Lehendakaria: “Los eslóganes y las pancartas no hacen bajar la inflación, ni pagan hipotecas o nóminas. Recuperemos",
-     "u": "https://t.me/eajpnveus/9952",
-     "v": 63,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-18T07:26:58+00:00",
-     "t": "Gaurko agenda: 📻 9:00 | Maria Ubarretxena sailburuari elkarrizketa Radio Euskadin. 📻 9:00 | Javier Ollo burukidearekin solasaldia Onda Vascan. 📡 9:30 | Aitor Esteban EBBren presidenteak eta Oihane Agirregoitia eurolegebi",
-     "u": "https://t.me/eajpnveus/9951",
-     "v": 82,
      "fmt": [
       "vídeo"
      ]
@@ -953,17 +965,21 @@
     {
      "f": "2026-12-19",
      "n": 2840
+    },
+    {
+     "f": "2026-12-20",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 122,
+   "mensajes_archivados": 123,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-18",
+   "ultimo": "2026-12-20",
    "ventana": {
     "dias": 30,
-    "mensajes": 91,
-    "por_dia": 3.0,
-    "vistas_total": 60551,
-    "vistas_mediana": 695,
+    "mensajes": 87,
+    "por_dia": 2.9,
+    "vistas_total": 56599,
+    "vistas_mediana": 675,
     "vistas_por_seguidor": 0.24,
     "temas": {
      "vivienda": 2,
@@ -974,17 +990,13 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 44,
+     "imagen": 41,
      "vídeo": 26,
-     "enlace": 19,
+     "enlace": 18,
      "texto": 2
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 5
-     },
      {
       "f": "2026-11-20",
       "n": 7
@@ -1084,10 +1096,23 @@
      {
       "f": "2026-12-18",
       "n": 3
+     },
+     {
+      "f": "2026-12-20",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-20T10:28:00+00:00",
+     "t": "🗞 Entrevista en GARA a Arnaldo Otegi: «Hay un espejo en el que nos debemos mirar: la gente ha estado a la altura de las circunstancias. Hay que estar a la altura de la gente, no por encima de la gente. Y la gente ha ido ",
+     "u": "https://t.me/ehbildu/10816",
+     "v": 330,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-18T15:31:29+00:00",
      "t": "Ez diogu herri honi hutsik egingo!",
@@ -1122,15 +1147,6 @@
      "v": 448,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-16T09:33:40+00:00",
-     "t": "Bat-batekotasuna, prompterrik gabeko mitinak eta antzerkirik gabeko politika. Benetakoak gara. Zer eramango luke Pello Otxandianoren saldak? Nola hartu zuen lehendakarigai izateko erabakia? Nola deskonektatzen du? Nola d",
-     "u": "https://t.me/ehbildu/10802",
-     "v": 502,
-     "fmt": [
-      "enlace"
      ]
     }
    ]
@@ -1227,6 +1243,10 @@
     {
      "f": "2026-12-19",
      "n": 1420
+    },
+    {
+     "f": "2026-12-20",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 177,
@@ -1234,10 +1254,10 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 55,
-    "por_dia": 1.8,
-    "vistas_total": 14234,
-    "vistas_mediana": 288,
+    "mensajes": 52,
+    "por_dia": 1.7,
+    "vistas_total": 13160,
+    "vistas_mediana": 284,
     "vistas_por_seguidor": 0.2,
     "temas": {
      "economía": 1,
@@ -1245,16 +1265,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 33,
-     "vídeo": 19,
+     "imagen": 31,
+     "vídeo": 18,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 3
-     },
      {
       "f": "2026-11-20",
       "n": 4
@@ -1469,13 +1485,17 @@
     {
      "f": "2026-12-19",
      "n": 83
+    },
+    {
+     "f": "2026-12-20",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
    "primero": "2025-11-12",
    "ultimo": "2026-12-18",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 9,
     "por_dia": 0.3,
     "vistas_total": 75,
@@ -1583,7 +1603,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5050,
+   "seguidores": 5040,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1668,6 +1688,10 @@
     {
      "f": "2026-12-19",
      "n": 5050
+    },
+    {
+     "f": "2026-12-20",
+     "n": 5040
     }
    ],
    "mensajes_archivados": 179,
@@ -1675,31 +1699,26 @@
    "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 40,
-    "por_dia": 1.3,
-    "vistas_total": 27990,
-    "vistas_mediana": 732,
-    "vistas_por_seguidor": 0.14,
+    "mensajes": 34,
+    "por_dia": 1.1,
+    "vistas_total": 21449,
+    "vistas_mediana": 626,
+    "vistas_por_seguidor": 0.12,
     "temas": {
-     "vivienda": 3,
-     "empleo": 1,
+     "vivienda": 2,
      "corrupción y justicia": 1,
      "economía": 1,
      "educación": 1
     },
-    "con_tema": 6,
+    "con_tema": 4,
     "formatos": {
-     "texto": 19,
-     "enlace": 11,
+     "texto": 16,
+     "enlace": 8,
      "imagen": 8,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 6
-     },
      {
       "f": "2026-11-20",
       "n": 1
@@ -1906,18 +1925,22 @@
     {
      "f": "2026-12-19",
      "n": 6860
+    },
+    {
+     "f": "2026-12-20",
+     "n": 6860
     }
    ],
-   "mensajes_archivados": 163,
+   "mensajes_archivados": 166,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-18",
+   "ultimo": "2026-12-20",
    "ventana": {
     "dias": 30,
     "mensajes": 37,
     "por_dia": 1.2,
-    "vistas_total": 30950,
-    "vistas_mediana": 902,
-    "vistas_por_seguidor": 0.13,
+    "vistas_total": 28523,
+    "vistas_mediana": 789,
+    "vistas_por_seguidor": 0.12,
     "temas": {
      "educación": 4,
      "economía": 3,
@@ -1935,10 +1958,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 3
-     },
      {
       "f": "2026-11-20",
       "n": 5
@@ -1994,10 +2013,45 @@
      {
       "f": "2026-12-18",
       "n": 1
+     },
+     {
+      "f": "2026-12-19",
+      "n": 2
+     },
+     {
+      "f": "2026-12-20",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-20T13:45:13+00:00",
+     "t": "Gómez Besteiro: “Menudo calendario prenavideño que nos da el PP. Vamos a escándalo por día” ➕ información: https://www.psoe.es/actualidad/noticias-actualidad/gomez-besteiro-menudo-calendario-prenavideno-que-nos-da-el-par",
+     "u": "https://t.me/canalPSOE/11509",
+     "v": 205,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-19T20:22:37+00:00",
+     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del domingo 20 de diciembre. https://www.psoe.es/agenda/previsiones-domingo-20-de-diciembre/",
+     "u": "https://t.me/canalPSOE/11508",
+     "v": 569,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-19T15:10:45+00:00",
+     "t": "Salvador Illa: “El mismo día que la UDEF entraba en la sede de Vox, Feijóo le abría a Vox las puertas de la Moncloa” “No son los mejores augurios para la entrada, por primera vez, de la extrema derecha en el gobierno de ",
+     "u": "https://t.me/canalPSOE/11507",
+     "v": 699,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-18T20:41:54+00:00",
      "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del sábado 19 de diciembre. https://www.psoe.es/agenda/previsiones-sabado-19-de-diciembre/",
@@ -2012,33 +2066,6 @@
      "t": "📈 En 2027, subimos las pensiones y las prestaciones públicas un 3,5% #AhoraMásPSOEQueNunca",
      "u": "https://t.me/canalPSOE/11505",
      "v": 720,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-11T15:23:34+00:00",
-     "t": "📢 ¡Ya está aquí ‘El Socialista’! 🌹 🌹 Ahora más que nunca: PSOE. 🗣️ Intervención de la presidenta de la Gestora, Francina Armengol, ante el Comité Federal. Número completo aquí ⬇️ https://bit.ly/ElSocialista342",
-     "u": "https://t.me/canalPSOE/11504",
-     "v": 482,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-06T08:08:12+00:00",
-     "t": "📜 Hoy celebramos 48 años de nuestra Constitución. Desde el PSOE renovamos nuestro compromiso con los principios y valores constitucionales que sustentan nuestra democracia, nuestra convivencia y nuestros derechos y liber",
-     "u": "https://t.me/canalPSOE/11503",
-     "v": 513,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-05T13:57:51+00:00",
-     "t": "🌹 Francina Armengol: “Empezamos bien esta etapa y la terminaremos mejor, con fuerza, ilusión y ganas” Más información 👉 https://www.psoe.es/actualidad/noticias-actualidad/francina-armengol-empezamos-bien-esta-etapa-y-la-",
-     "u": "https://t.me/canalPSOE/11502",
-     "v": 351,
      "fmt": [
       "imagen"
      ]
@@ -2137,6 +2164,10 @@
     {
      "f": "2026-12-19",
      "n": 3220
+    },
+    {
+     "f": "2026-12-20",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -2144,27 +2175,23 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 55,
-    "por_dia": 1.8,
-    "vistas_total": 28358,
-    "vistas_mediana": 545,
-    "vistas_por_seguidor": 0.17,
+    "mensajes": 48,
+    "por_dia": 1.6,
+    "vistas_total": 23756,
+    "vistas_mediana": 527,
+    "vistas_por_seguidor": 0.16,
     "temas": {
      "sanidad": 3
     },
     "con_tema": 3,
     "formatos": {
-     "vídeo": 32,
-     "imagen": 21,
+     "vídeo": 27,
+     "imagen": 19,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 7
-     },
      {
       "f": "2026-11-20",
       "n": 5
@@ -2278,7 +2305,7 @@
    "url": "https://t.me/VOXTelegram",
    "nombre": "VOX España 🇪🇸",
    "origen": "enlazado_web",
-   "seguidores": 1000,
+   "seguidores": 1010,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -2363,6 +2390,10 @@
     {
      "f": "2026-12-19",
      "n": 1000
+    },
+    {
+     "f": "2026-12-20",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2400,7 +2431,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 590000,
+   "seguidores": 591000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2477,39 +2508,39 @@
     {
      "f": "2026-12-19",
      "n": 590000
+    },
+    {
+     "f": "2026-12-20",
+     "n": 591000
     }
    ],
-   "mensajes_archivados": 220,
+   "mensajes_archivados": 221,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-19",
+   "ultimo": "2026-12-20",
    "ventana": {
     "dias": 30,
-    "mensajes": 126,
-    "por_dia": 4.2,
-    "vistas_total": 8504780,
-    "vistas_mediana": 70100,
+    "mensajes": 122,
+    "por_dia": 4.1,
+    "vistas_total": 8042780,
+    "vistas_mediana": 69300,
     "vistas_por_seguidor": 0.12,
     "temas": {
      "corrupción y justicia": 12,
      "seguridad": 12,
      "empleo": 4,
      "educación": 4,
-     "inmigración": 1
+     "inmigración": 1,
+     "economía": 1
     },
-    "con_tema": 27,
+    "con_tema": 28,
     "formatos": {
-     "imagen": 54,
-     "vídeo": 51,
+     "imagen": 53,
+     "vídeo": 49,
      "texto": 13,
-     "enlace": 8,
-     "documento": 1
+     "enlace": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 5
-     },
      {
       "f": "2026-11-20",
       "n": 3
@@ -2621,10 +2652,23 @@
      {
       "f": "2026-12-19",
       "n": 2
+     },
+     {
+      "f": "2026-12-20",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-20T10:14:22+00:00",
+     "t": "El enemigo de Pedro Sánchez con el que Alvise Pérez se reunió en defensa de los intereses energéticos españoles, nuevo Mariscal y líder oficial del Gobierno de Libia. ¡Felicidades, Saddam Haftar! Alvise Pérez ha defendid",
+     "u": "https://t.me/Alviseperez/15299",
+     "v": 33700,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-19T13:45:14+00:00",
      "t": "Nuestros audios están en la reciente condena de casi 12 años de prisión al corrupto ex-DAO de la Policía y Jefe, íntimo amigo y superior del mismo Álvaro Ibáñez que ahora se inventa detenciones falsas. Estoy convencido q",
@@ -2659,15 +2703,6 @@
      "v": 56700,
      "fmt": [
       "texto"
-     ]
-    },
-    {
-     "f": "2026-12-18T20:23:53+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15291",
-     "v": 58500,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -2756,6 +2791,10 @@
     {
      "f": "2026-12-19",
      "n": 2430
+    },
+    {
+     "f": "2026-12-20",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 143,
@@ -2763,31 +2802,27 @@
    "ultimo": "2026-12-10",
    "ventana": {
     "dias": 30,
-    "mensajes": 39,
-    "por_dia": 1.3,
-    "vistas_total": 33533,
-    "vistas_mediana": 835,
+    "mensajes": 36,
+    "por_dia": 1.2,
+    "vistas_total": 30628,
+    "vistas_mediana": 824,
     "vistas_por_seguidor": 0.34,
     "temas": {
-     "vivienda": 9,
-     "economía": 4,
-     "empleo": 3,
-     "sanidad": 2,
-     "educación": 2,
+     "vivienda": 8,
+     "economía": 3,
+     "empleo": 2,
+     "sanidad": 1,
+     "educación": 1,
      "inmigración": 1
     },
-    "con_tema": 11,
+    "con_tema": 10,
     "formatos": {
-     "vídeo": 22,
-     "imagen": 16,
+     "vídeo": 20,
+     "imagen": 15,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-19",
-      "n": 3
-     },
      {
       "f": "2026-11-20",
       "n": 4
