@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T15:22:06+00:00",
+ "actualizado": "2026-12-21T19:16:51+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -10,7 +10,7 @@
    "url": "https://t.me/Partido_Popular",
    "nombre": "Partido Popular",
    "origen": "enlazado_web",
-   "seguidores": 5800,
+   "seguidores": 5790,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -99,32 +99,50 @@
     {
      "f": "2026-12-20",
      "n": 5800
+    },
+    {
+     "f": "2026-12-21",
+     "n": 5790
     }
    ],
-   "mensajes_archivados": 154,
+   "mensajes_archivados": 155,
    "primero": "2025-01-09",
-   "ultimo": "2026-11-22",
+   "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 29,
-    "mensajes": 1,
-    "por_dia": 0.0,
-    "vistas_total": 860,
-    "vistas_mediana": 860,
-    "vistas_por_seguidor": 0.15,
+    "dias": 30,
+    "mensajes": 2,
+    "por_dia": 0.1,
+    "vistas_total": 1195,
+    "vistas_mediana": 597,
+    "vistas_por_seguidor": 0.1,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 1
+     "vídeo": 1,
+     "imagen": 1
     },
     "reenviados": 0,
     "serie": [
      {
       "f": "2026-11-22",
       "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T15:10:08+00:00",
+     "t": "https://x.com/nunezfeijoo/status/2134947434165891292?s=48",
+     "u": "https://t.me/Partido_Popular/17065",
+     "v": 335,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-11-22T18:07:25+00:00",
      "t": "Yo no quiero una España ni a gritos ni a puñetazos. Y a los que amenazan con bofetadas les vamos a parar el domingo con la fuerza de los votos. https://x.com/NunezFeijoo/status/2124491410376405318?a=dVfLXJCBLKF8KOc50mY&s",
@@ -160,15 +178,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-10-02T06:33:01+00:00",
-     "t": "https://x.com/ppopular/status/2105905448582865218?s=48",
-     "u": "https://t.me/Partido_Popular/17060",
-     "v": 3520,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -179,7 +188,7 @@
    "url": "https://t.me/ahorapodemos",
    "nombre": "PODEMOS.",
    "origen": "enlazado_web",
-   "seguidores": 18500,
+   "seguidores": 18400,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -268,31 +277,29 @@
     {
      "f": "2026-12-20",
      "n": 18500
+    },
+    {
+     "f": "2026-12-21",
+     "n": 18400
     }
    ],
    "mensajes_archivados": 158,
    "primero": "2026-05-11",
    "ultimo": "2026-11-27",
    "ventana": {
-    "dias": 30,
-    "mensajes": 3,
-    "por_dia": 0.1,
-    "vistas_total": 8560,
-    "vistas_mediana": 3070,
-    "vistas_por_seguidor": 0.17,
+    "dias": 25,
+    "mensajes": 1,
+    "por_dia": 0.0,
+    "vistas_total": 2310,
+    "vistas_mediana": 2310,
+    "vistas_por_seguidor": 0.13,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "texto": 1,
-     "enlace": 1,
      "vídeo": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 2
-     },
      {
       "f": "2026-11-27",
       "n": 1
@@ -443,6 +450,10 @@
     {
      "f": "2026-12-20",
      "n": 3940
+    },
+    {
+     "f": "2026-12-21",
+     "n": 3940
     }
    ],
    "mensajes_archivados": 175,
@@ -450,26 +461,22 @@
    "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 48,
-    "por_dia": 1.6,
-    "vistas_total": 26552,
-    "vistas_mediana": 547,
-    "vistas_por_seguidor": 0.14,
+    "mensajes": 43,
+    "por_dia": 1.4,
+    "vistas_total": 22426,
+    "vistas_mediana": 527,
+    "vistas_por_seguidor": 0.13,
     "temas": {
      "empleo": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 27,
-     "texto": 11,
-     "enlace": 10
+     "imagen": 24,
+     "texto": 10,
+     "enlace": 9
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 5
-     },
      {
       "f": "2026-11-21",
       "n": 1
@@ -599,7 +606,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 543,
+   "seguidores": 544,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -688,37 +695,37 @@
     {
      "f": "2026-12-20",
      "n": 543
+    },
+    {
+     "f": "2026-12-21",
+     "n": 544
     }
    ],
-   "mensajes_archivados": 190,
+   "mensajes_archivados": 192,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 124,
-    "por_dia": 4.1,
-    "vistas_total": 10596,
-    "vistas_mediana": 91,
-    "vistas_por_seguidor": 0.17,
+    "mensajes": 119,
+    "por_dia": 4.0,
+    "vistas_total": 9924,
+    "vistas_mediana": 89,
+    "vistas_por_seguidor": 0.16,
     "temas": {
-     "economía": 8,
+     "economía": 9,
      "empleo": 6,
-     "vivienda": 5,
-     "seguridad": 4,
-     "corrupción y justicia": 1
+     "vivienda": 6,
+     "seguridad": 5,
+     "educación": 1
     },
     "con_tema": 13,
     "formatos": {
-     "vídeo": 89,
+     "vídeo": 84,
      "imagen": 34,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 7
-     },
      {
       "f": "2026-11-21",
       "n": 8
@@ -822,10 +829,32 @@
      {
       "f": "2026-12-20",
       "n": 2
+     },
+     {
+      "f": "2026-12-21",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T14:44:23+00:00",
+     "t": "Eusko Jaurlaritzako 2027rako aurrekontuak onartuta, zerbitzu publikoak sendotzen dituen eta ekonomia produktiboaren eta egonkortasunaren alde egiten duen Herri ereduaren islada. Los presupuestos para 2027 del Gobierno Va",
+     "u": "https://t.me/eajpnveus/9959",
+     "v": 47,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-21T13:30:17+00:00",
+     "t": "Euripean tradizioari eutsi diogu Santo Tomas egunean. Bertako produktuak, txistorra, taloa, sagardoa eta giro ezin hobea. Gora gure baserritarrak!",
+     "u": "https://t.me/eajpnveus/9958",
+     "v": 64,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-20T08:01:54+00:00",
      "t": "Están en juego el futuro Euskadi para las próximas décadas y el modelo de éxito de este País. Aitor Esteban EBBren presidenteari El País egunkarian egindako elkarrizketa hemen irakurgai. ENTREVISTA COMPLETA",
@@ -849,24 +878,6 @@
      "t": "Gaurko agenda: 📻 9:00 | Mikel Arruabarrena legebiltzarkidearekin eztabaida 'Parlamento en las Ondas' saioan (Radio Euskadin).",
      "u": "https://t.me/eajpnveus/9955",
      "v": 49,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-18T14:43:50+00:00",
-     "t": "Hoy se han acreditado nuestras tres representantes en en el Congreso de los Diputados, que comparten un objetivo claro esta legislatura: trabajar para defender Euskadi, nuestro autogobierno e instituciones. Ultraeskuinar",
-     "u": "https://t.me/eajpnveus/9954",
-     "v": 35,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-18T10:11:05+00:00",
-     "t": "La mejor defensa ante el totalitarismo es fortalecer Euskadi a través de sus instituciones democráticas. Imanol Pradales Lehendakaria: “Ultraeskuinari nola egingo diogu aurre? Pankarta gehiagorekin edo euskal erakundeak ",
-     "u": "https://t.me/eajpnveus/9953",
-     "v": 67,
      "fmt": [
       "vídeo"
      ]
@@ -969,38 +980,38 @@
     {
      "f": "2026-12-20",
      "n": 2840
+    },
+    {
+     "f": "2026-12-21",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 123,
+   "mensajes_archivados": 127,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 87,
-    "por_dia": 2.9,
-    "vistas_total": 56599,
-    "vistas_mediana": 675,
-    "vistas_por_seguidor": 0.24,
+    "mensajes": 84,
+    "por_dia": 2.8,
+    "vistas_total": 52818,
+    "vistas_mediana": 650,
+    "vistas_por_seguidor": 0.23,
     "temas": {
-     "vivienda": 2,
-     "empleo": 2,
-     "economía": 2,
      "seguridad": 2,
+     "vivienda": 1,
+     "empleo": 1,
+     "economía": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 5,
+    "con_tema": 4,
     "formatos": {
-     "imagen": 41,
-     "vídeo": 26,
-     "enlace": 18,
+     "imagen": 40,
+     "vídeo": 25,
+     "enlace": 17,
      "texto": 2
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 7
-     },
      {
       "f": "2026-11-21",
       "n": 4
@@ -1099,52 +1110,56 @@
      },
      {
       "f": "2026-12-20",
-      "n": 1
+      "n": 2
+     },
+     {
+      "f": "2026-12-21",
+      "n": 3
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-20T10:28:00+00:00",
-     "t": "🗞 Entrevista en GARA a Arnaldo Otegi: «Hay un espejo en el que nos debemos mirar: la gente ha estado a la altura de las circunstancias. Hay que estar a la altura de la gente, no por encima de la gente. Y la gente ha ido ",
-     "u": "https://t.me/ehbildu/10816",
-     "v": 330,
+     "f": "2026-12-21T12:25:44+00:00",
+     "t": "EH Bilduk abstentziora jo du Eusko Jaurlaritzaren aurrekontuen bozketan: garai ilunen aurrean, gobernantza eredua aldatzeko keinu bat Eskua luzatu eta, Nafarroan eta Ipar Euskal Herrian bezala, Araba, Bizkaia eta Gipuzko",
+     "u": "https://t.me/ehbildu/10830",
+     "v": 436,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-18T15:31:29+00:00",
-     "t": "Ez diogu herri honi hutsik egingo!",
-     "u": "https://t.me/ehbildu/10815",
-     "v": 94,
+     "f": "2026-12-21T11:04:01+00:00",
+     "t": "Este país, cuando entiende que hay algo importante en juego, siempre responde. La gente ha ido a votar masivamente y ahora nos toca estar a la altura del mandato popular. GARAko elkarrizketa osoa ikusgai",
+     "u": "https://t.me/ehbildu/10829",
+     "v": 499,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-18T13:46:04+00:00",
-     "t": "🏛 Euskal gizartearen mandatua bere gain hartu du EH Bilduk, PP eta Voxen aurrean indarrak biltzeko deia eginez EH Bilduko 7 diputatu eta 6 senatariek Kongresu eta Senatuko kredentzialak jaso dituzte; agertoki politiko be",
-     "u": "https://t.me/ehbildu/10805",
-     "v": 314,
+     "f": "2026-12-21T10:16:42+00:00",
+     "t": "🎯 Las elecciones se ganan sembrando principios, valores y proyectos durante décadas. Con humildad, honradez, sin dar espectáculos, priorizando el país y articulando frentes amplios con programas de mínimos.",
+     "u": "https://t.me/ehbildu/10828",
+     "v": 516,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-20T21:29:52+00:00",
+     "t": "13.000 taupada eraldatzaile Euskal Herriko hiri buruzagian euskararen eta euskal kulturaren defentsan. Zorionak Maialen Lujanbio, merezimendu osoz laugarrenez txapela janzteagatik, eta mila-mila esker final ikusgarri eta",
+     "u": "https://t.me/ehbildu/10819",
+     "v": 648,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-18T10:20:42+00:00",
-     "t": "🔴 ZUZENEAN | EH Bilduren Kongresu eta Senatuko hautetsien agerraldia. EN DIRECTO | Comparecencia de los y las representantes de EH Bildu en el Congreso y el Senado.",
-     "u": "https://t.me/ehbildu/10804",
-     "v": 498,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-17T10:33:15+00:00",
-     "t": "Jasone Agirre Garitaonandia EH Bilduren senatari izendatu du Eusko Legebiltzarrak, Idurre Bidegurenen lekukoa hartuz «Mandatu argi batekin noa Madrilera: bloke erreakzionarioari aurre egitea eta gure amaren etxea defenda",
-     "u": "https://t.me/ehbildu/10803",
-     "v": 448,
+     "f": "2026-12-20T10:28:00+00:00",
+     "t": "🗞 Entrevista en GARA a Arnaldo Otegi: «Hay un espejo en el que nos debemos mirar: la gente ha estado a la altura de las circunstancias. Hay que estar a la altura de la gente, no por encima de la gente. Y la gente ha ido ",
+     "u": "https://t.me/ehbildu/10816",
+     "v": 330,
      "fmt": [
       "imagen"
      ]
@@ -1247,34 +1262,34 @@
     {
      "f": "2026-12-20",
      "n": 1420
+    },
+    {
+     "f": "2026-12-21",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 177,
+   "mensajes_archivados": 178,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-18",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 52,
-    "por_dia": 1.7,
-    "vistas_total": 13160,
-    "vistas_mediana": 284,
-    "vistas_por_seguidor": 0.2,
+    "mensajes": 49,
+    "por_dia": 1.6,
+    "vistas_total": 11849,
+    "vistas_mediana": 263,
+    "vistas_por_seguidor": 0.19,
     "temas": {
      "economía": 1,
      "corrupción y justicia": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 31,
-     "vídeo": 18,
+     "imagen": 30,
+     "vídeo": 16,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 4
-     },
      {
       "f": "2026-11-21",
       "n": 4
@@ -1342,10 +1357,23 @@
      {
       "f": "2026-12-18",
       "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T14:35:18+00:00",
+     "t": "Que nunca falten a esperanza e a ilusión. Bo Nadal!",
+     "u": "https://t.me/bloquenacionalistagalego/2922",
+     "v": 142,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-18T09:16:40+00:00",
      "t": "O PP chámalle “neutralidade ideolóxica” ao que é censura pura e dura",
@@ -1380,15 +1408,6 @@
      "v": 283,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-14T13:38:34+00:00",
-     "t": "O Parlamento Galego ven de elixir o noso compañeiro, Bieito Lobeira, como Senador en representación do noso país, que xunto con Néstor Rego e Carme da Silva, defenderá os intereses das galegas e dos galegos en Madrid.",
-     "u": "https://t.me/bloquenacionalistagalego/2917",
-     "v": 333,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1489,13 +1508,17 @@
     {
      "f": "2026-12-20",
      "n": 83
+    },
+    {
+     "f": "2026-12-21",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
    "primero": "2025-11-12",
    "ultimo": "2026-12-18",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 9,
     "por_dia": 0.3,
     "vistas_total": 75,
@@ -1692,17 +1715,21 @@
     {
      "f": "2026-12-20",
      "n": 5040
+    },
+    {
+     "f": "2026-12-21",
+     "n": 5040
     }
    ],
-   "mensajes_archivados": 179,
+   "mensajes_archivados": 181,
    "primero": "2026-09-28",
-   "ultimo": "2026-12-17",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 34,
-    "por_dia": 1.1,
-    "vistas_total": 21449,
-    "vistas_mediana": 626,
+    "mensajes": 35,
+    "por_dia": 1.2,
+    "vistas_total": 21248,
+    "vistas_mediana": 605,
     "vistas_por_seguidor": 0.12,
     "temas": {
      "vivienda": 2,
@@ -1712,17 +1739,13 @@
     },
     "con_tema": 4,
     "formatos": {
-     "texto": 16,
+     "texto": 17,
      "enlace": 8,
      "imagen": 8,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 1
-     },
      {
       "f": "2026-11-21",
       "n": 1
@@ -1782,10 +1805,36 @@
      {
       "f": "2026-12-17",
       "n": 1
+     },
+     {
+      "f": "2026-12-20",
+      "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T18:20:20+00:00",
+     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Martes, 26 de diciembre ⏰ 10:00. Los diputados y diputadas del Grupo Parlamentario Plurinacional Sumar que forman parte de la Diputación Permanente asisten a la s",
+     "u": "https://t.me/Sumar_Oficial/4998",
+     "v": 239,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-12-20T18:07:26+00:00",
+     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Lunes, 21 de diciembre ⏰ 10:30. Verónica Barbero, diputada del Grupo Plurinacional Frente Amplio y Cocoordinadora de Sumar, entrega sus credenciales para obtener ",
+     "u": "https://t.me/Sumar_Oficial/4997",
+     "v": 700,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-17T07:20:03+00:00",
      "t": "⏱️ En unos minutos, la cocoordinadora de Movimiento Sumar y diputada del Frente Amplio,Verónica Barbero, es entrevistada en el programa Las Mañanas de RNE. 📻 Puedes seguirlo aquí: https://sumar.ink/4iXuv7t",
@@ -1809,24 +1858,6 @@
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda del fin de semana: 📣 📆 Sábado, 12 de diciembre. ⏰ 12:30. La ministra de Juventud e Infancia, Sira Rego, interviene en una charla junto a la secretaria general de la Confederació",
      "u": "https://t.me/Sumar_Oficial/4994",
      "v": 433,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-10T18:01:35+00:00",
-     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Viernes, 11 de diciembre ⏰ 10:30. La ministra de Juventud e Infancia, Sira Rego, interviene en un coloquio. 📍Parlamento Federal de Alemania. ⏰ 13:00. La ministra ",
-     "u": "https://t.me/Sumar_Oficial/4993",
-     "v": 471,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-08T18:01:26+00:00",
-     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Miércoles, 9 de diciembre ⏰ 20:00. La ministra de Juventud e Infancia, Sira Rego, participa en la mesa redonda ‘Manteniendo viva la memoria del internacionalismo’",
-     "u": "https://t.me/Sumar_Oficial/4992",
-     "v": 409,
      "fmt": [
       "texto"
      ]
@@ -1929,39 +1960,38 @@
     {
      "f": "2026-12-20",
      "n": 6860
+    },
+    {
+     "f": "2026-12-21",
+     "n": 6860
     }
    ],
-   "mensajes_archivados": 166,
+   "mensajes_archivados": 167,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 37,
-    "por_dia": 1.2,
-    "vistas_total": 28523,
-    "vistas_mediana": 789,
-    "vistas_por_seguidor": 0.12,
+    "mensajes": 33,
+    "por_dia": 1.1,
+    "vistas_total": 23309,
+    "vistas_mediana": 698,
+    "vistas_por_seguidor": 0.1,
     "temas": {
-     "educación": 4,
-     "economía": 3,
-     "vivienda": 2,
-     "empleo": 1,
+     "economía": 2,
      "inmigración": 1,
+     "vivienda": 1,
      "sanidad": 1,
+     "educación": 1,
      "seguridad": 1
     },
-    "con_tema": 7,
+    "con_tema": 4,
     "formatos": {
-     "vídeo": 22,
-     "imagen": 14,
+     "vídeo": 20,
+     "imagen": 12,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 5
-     },
      {
       "f": "2026-11-21",
       "n": 3
@@ -2021,10 +2051,23 @@
      {
       "f": "2026-12-20",
       "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T18:10:38+00:00",
+     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del martes 22 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-martes-22-de-diciembre-de-2026/",
+     "u": "https://t.me/canalPSOE/11510",
+     "v": 182,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-20T13:45:13+00:00",
      "t": "Gómez Besteiro: “Menudo calendario prenavideño que nos da el PP. Vamos a escándalo por día” ➕ información: https://www.psoe.es/actualidad/noticias-actualidad/gomez-besteiro-menudo-calendario-prenavideno-que-nos-da-el-par",
@@ -2059,15 +2102,6 @@
      "v": 489,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-15T11:47:46+00:00",
-     "t": "📈 En 2027, subimos las pensiones y las prestaciones públicas un 3,5% #AhoraMásPSOEQueNunca",
-     "u": "https://t.me/canalPSOE/11505",
-     "v": 720,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -2168,6 +2202,10 @@
     {
      "f": "2026-12-20",
      "n": 3220
+    },
+    {
+     "f": "2026-12-21",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 152,
@@ -2175,27 +2213,23 @@
    "ultimo": "2026-12-04",
    "ventana": {
     "dias": 30,
-    "mensajes": 48,
-    "por_dia": 1.6,
-    "vistas_total": 23756,
-    "vistas_mediana": 527,
+    "mensajes": 43,
+    "por_dia": 1.4,
+    "vistas_total": 20525,
+    "vistas_mediana": 509,
     "vistas_por_seguidor": 0.16,
     "temas": {
      "sanidad": 3
     },
     "con_tema": 3,
     "formatos": {
-     "vídeo": 27,
-     "imagen": 19,
+     "vídeo": 23,
+     "imagen": 18,
      "enlace": 1,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 5
-     },
      {
       "f": "2026-11-21",
       "n": 6
@@ -2394,6 +2428,10 @@
     {
      "f": "2026-12-20",
      "n": 1010
+    },
+    {
+     "f": "2026-12-21",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2512,39 +2550,39 @@
     {
      "f": "2026-12-20",
      "n": 591000
+    },
+    {
+     "f": "2026-12-21",
+     "n": 591000
     }
    ],
-   "mensajes_archivados": 221,
+   "mensajes_archivados": 223,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 122,
-    "por_dia": 4.1,
-    "vistas_total": 8042780,
-    "vistas_mediana": 69300,
+    "mensajes": 121,
+    "por_dia": 4.0,
+    "vistas_total": 7848480,
+    "vistas_mediana": 68900,
     "vistas_por_seguidor": 0.12,
     "temas": {
-     "corrupción y justicia": 12,
+     "corrupción y justicia": 13,
      "seguridad": 12,
      "empleo": 4,
      "educación": 4,
      "inmigración": 1,
      "economía": 1
     },
-    "con_tema": 28,
+    "con_tema": 29,
     "formatos": {
-     "imagen": 53,
-     "vídeo": 49,
-     "texto": 13,
+     "imagen": 54,
+     "vídeo": 48,
+     "texto": 12,
      "enlace": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 3
-     },
      {
       "f": "2026-11-21",
       "n": 6
@@ -2656,10 +2694,32 @@
      {
       "f": "2026-12-20",
       "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T11:07:27+00:00",
+     "t": "Pedro Sánchez imita lo que tantas veces criticó al PP e indulta al condenado en firme Fiscal General del Estado. Hay que acabar con la partitocracia.",
+     "u": "https://t.me/Alviseperez/15301",
+     "v": 46500,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-21T09:17:22+00:00",
+     "t": "Continuando mi idílico amoroso con los medios de comunicación.",
+     "u": "https://t.me/Alviseperez/15300",
+     "v": 51200,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-20T10:14:22+00:00",
      "t": "El enemigo de Pedro Sánchez con el que Alvise Pérez se reunió en defensa de los intereses energéticos españoles, nuevo Mariscal y líder oficial del Gobierno de Libia. ¡Felicidades, Saddam Haftar! Alvise Pérez ha defendid",
@@ -2685,24 +2745,6 @@
      "v": 21700,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-18T23:01:23+00:00",
-     "t": "Cuando acabemos con José Bono, empezaremos con el siguiente en nuestra lista: José Blanco López, alias “Pepiño”. ¡Buenas noches!",
-     "u": "https://t.me/Alviseperez/15293",
-     "v": 52400,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-18T22:46:30+00:00",
-     "t": "🔴 ÚLTIMA HORA Ataque cibernético masivo a toda Europa: Brechas graves de seguridad en RENFE, GLS, Comisión Europea, Ministerio del Interior, AENA, Agencia Tributaria, DGT, empresas del IBEX-35 y entidades financieras, o ",
-     "u": "https://t.me/Alviseperez/15292",
-     "v": 56700,
-     "fmt": [
-      "texto"
      ]
     }
    ]
@@ -2795,6 +2837,10 @@
     {
      "f": "2026-12-20",
      "n": 2430
+    },
+    {
+     "f": "2026-12-21",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 143,
@@ -2802,31 +2848,26 @@
    "ultimo": "2026-12-10",
    "ventana": {
     "dias": 30,
-    "mensajes": 36,
-    "por_dia": 1.2,
-    "vistas_total": 30628,
-    "vistas_mediana": 824,
-    "vistas_por_seguidor": 0.34,
+    "mensajes": 32,
+    "por_dia": 1.1,
+    "vistas_total": 27284,
+    "vistas_mediana": 740,
+    "vistas_por_seguidor": 0.3,
     "temas": {
      "vivienda": 8,
-     "economía": 3,
      "empleo": 2,
+     "economía": 2,
      "sanidad": 1,
      "educación": 1,
      "inmigración": 1
     },
-    "con_tema": 10,
+    "con_tema": 9,
     "formatos": {
-     "vídeo": 20,
-     "imagen": 15,
-     "texto": 1
+     "vídeo": 19,
+     "imagen": 13
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 4
-     },
      {
       "f": "2026-11-21",
       "n": 1

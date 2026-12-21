@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T15:22:06+00:00",
+ "actualizado": "2026-12-21T19:16:51+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -90,22 +90,18 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 18,
+    "mensajes": 17,
     "por_dia": 0.6,
-    "vistas_total": 40687,
-    "vistas_mediana": 1764,
+    "vistas_total": 39714,
+    "vistas_mediana": 1812,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 18
+     "vídeo": 17
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 1
-     },
      {
       "f": "2026-11-21",
       "n": 1
@@ -213,23 +209,24 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 123,
+   "mensajes_archivados": 131,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 25,
-    "mensajes": 123,
-    "por_dia": 4.9,
-    "vistas_total": 236756,
+    "dias": 26,
+    "mensajes": 131,
+    "por_dia": 5.0,
+    "vistas_total": 244087,
     "vistas_mediana": 340,
     "vistas_por_seguidor": null,
     "temas": {
      "economía": 2,
-     "empleo": 1
+     "empleo": 1,
+     "vivienda": 1
     },
-    "con_tema": 3,
+    "con_tema": 4,
     "formatos": {
-     "vídeo": 123
+     "vídeo": 131
     },
     "reenviados": 0,
     "serie": [
@@ -308,51 +305,55 @@
      {
       "f": "2026-12-20",
       "n": 5
+     },
+     {
+      "f": "2026-12-21",
+      "n": 8
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-20T13:30:14+00:00",
-     "t": "Entrevista | MIKEL ZABALETA en Navarra Televisión",
-     "u": "https://www.youtube.com/watch?v=FCjfhhGkQv8",
-     "v": 36,
+     "f": "2026-12-21T15:19:07+00:00",
+     "t": "Hay suelo disponible hoy en manos del Gobierno Vasco para promocionar 13.227 viviendas",
+     "u": "https://www.youtube.com/watch?v=ygXSrCT7IPg",
+     "v": 871,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T13:04:51+00:00",
-     "t": "La relación de fuerzas aquí es otra y tenemos plan para hacerles frente en términos democráticos",
-     "u": "https://www.youtube.com/watch?v=iLTf0K1GKdY",
-     "v": 693,
+     "f": "2026-12-21T14:47:12+00:00",
+     "t": "EAJren eta PSEren arteko liskarrek gobernu koalizio horren deskonposizio prozesua erakusten du",
+     "u": "https://www.youtube.com/watch?v=k8ERxBocwRA",
+     "v": 39,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T12:35:20+00:00",
-     "t": "PP y Vox llega con ganas de revancha y hay una operación para devolver al PSOE al régimen del 78",
-     "u": "https://www.youtube.com/watch?v=j6HNZy-R4TQ",
-     "v": 82,
+     "f": "2026-12-21T14:07:43+00:00",
+     "t": "PNV y PSE gobiernan en coalición y ahora parece que hay dos gobiernos en uno",
+     "u": "https://www.youtube.com/watch?v=KOB6C82tgxo",
+     "v": 1126,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T12:08:26+00:00",
-     "t": "Este país, cuando entiende que hay algo importante en juego, siempre responde",
-     "u": "https://www.youtube.com/watch?v=g3y52_QmIVQ",
-     "v": 1008,
+     "f": "2026-12-21T13:55:48+00:00",
+     "t": "Eskuin espainolak inboluzio autoritario bat planteatzeko eta joko arauak aldatzeko tentazioa dauka",
+     "u": "https://www.youtube.com/watch?v=Wor3bsxZLEQ",
+     "v": 41,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T11:29:57+00:00",
-     "t": "Las elecciones se ganan sembrando valores, principios y proyectos durante décadas",
-     "u": "https://www.youtube.com/watch?v=vaeXzphPtqM",
-     "v": 950,
+     "f": "2026-12-21T13:18:51+00:00",
+     "t": "Hobe da esna gaitezen makilakadaka esna gaitzaten baino. Akatsa da PP-Vox-en mehatxua erlatibizatzea",
+     "u": "https://www.youtube.com/watch?v=ruTZexT1mjY",
+     "v": 32,
      "fmt": [
       "vídeo"
      ]
@@ -368,20 +369,20 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 31,
+   "mensajes_archivados": 33,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-17",
+   "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 25,
-    "mensajes": 31,
-    "por_dia": 1.2,
-    "vistas_total": 11637,
-    "vistas_mediana": 150,
+    "dias": 26,
+    "mensajes": 33,
+    "por_dia": 1.3,
+    "vistas_total": 12161,
+    "vistas_mediana": 202,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 31
+     "vídeo": 33
     },
     "reenviados": 0,
     "serie": [
@@ -440,10 +441,32 @@
      {
       "f": "2026-12-17",
       "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T13:32:27+00:00",
+     "t": "Gora gure baserritarrak!",
+     "u": "https://www.youtube.com/watch?v=xi-xhE-507E",
+     "v": 524,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-21T10:15:03+00:00",
+     "t": "Joseba Díez Antxustegiri elkarrizketa Radio Euskadin",
+     "u": "https://www.youtube.com/watch?v=desj_OrmogI",
+     "v": 0,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-17T12:28:04+00:00",
      "t": "Maribel Vaqueroren adierazpenak Kongresuan",
@@ -470,24 +493,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-14T09:51:19+00:00",
-     "t": "VOXekin ez, inoiz ez, ezer ere ez. Guk ez dugu beraiekin inolako ekimen politikorik egingo",
-     "u": "https://www.youtube.com/watch?v=S3sbmGXV9w4",
-     "v": 86,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-11T11:01:53+00:00",
-     "t": "Eneko Andueza pretende desviar la atención tras una gran derrota a nivel del Estado",
-     "u": "https://www.youtube.com/watch?v=Ro7K6yvjEOs",
-     "v": 1961,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -500,22 +505,22 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 34,
+   "mensajes_archivados": 35,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 25,
-    "mensajes": 34,
-    "por_dia": 1.4,
-    "vistas_total": 58242,
-    "vistas_mediana": 1488,
+    "dias": 26,
+    "mensajes": 35,
+    "por_dia": 1.3,
+    "vistas_total": 58715,
+    "vistas_mediana": 1475,
     "vistas_por_seguidor": null,
     "temas": {
      "corrupción y justicia": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 34
+     "vídeo": 35
     },
     "reenviados": 0,
     "serie": [
@@ -578,10 +583,23 @@
      {
       "f": "2026-12-20",
       "n": 2
+     },
+     {
+      "f": "2026-12-21",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T12:27:44+00:00",
+     "t": "Que nunca falten a esperanza e a ilusión. Bo Nadal!",
+     "u": "https://www.youtube.com/watch?v=x1fUh6S0xzg",
+     "v": 473,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-20T12:30:28+00:00",
      "t": "AP-9: Un traballo de anos que explicamos nesta cronoloxía.",
@@ -617,15 +635,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-17T12:55:54+00:00",
-     "t": "Carme da Silva: «Anular a prórroga da AP9 ten que ser unha prioridade para o novo goberno de Feijóo»",
-     "u": "https://www.youtube.com/watch?v=C70iHtny_kk",
-     "v": 117,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -642,7 +651,7 @@
    "primero": "2025-04-06",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 27,
+    "dias": 28,
     "mensajes": 3,
     "por_dia": 0.1,
     "vistas_total": 409,
@@ -866,7 +875,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 18995,
+   "seguidores": 18998,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -947,40 +956,40 @@
     {
      "f": "2026-12-20",
      "n": 18995
+    },
+    {
+     "f": "2026-12-21",
+     "n": 18998
     }
    ],
-   "mensajes_archivados": 216,
+   "mensajes_archivados": 218,
    "primero": "2026-08-16",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 48,
-    "por_dia": 1.6,
+    "mensajes": 44,
+    "por_dia": 1.5,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "economía": 4,
-     "vivienda": 4,
-     "educación": 3,
-     "empleo": 2,
-     "corrupción y justicia": 2,
+     "vivienda": 3,
+     "corrupción y justicia": 3,
+     "economía": 3,
      "sanidad": 2,
      "inmigración": 1,
-     "seguridad": 1
+     "educación": 1,
+     "seguridad": 1,
+     "empleo": 1
     },
-    "con_tema": 13,
+    "con_tema": 11,
     "formatos": {
-     "imagen": 20,
-     "vídeo": 18,
+     "imagen": 19,
+     "vídeo": 15,
      "enlace": 10
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 6
-     },
      {
       "f": "2026-11-21",
       "n": 4
@@ -1052,10 +1061,32 @@
      {
       "f": "2026-12-20",
       "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T16:45:13.664Z",
+     "t": "El Consejo de Ministros prorroga hasta enero de 2027 las medidas frente a la crisis en Oriente Medio para seguir apoyando a la economía y a las familias que más lo necesitan. Más tiempo, más protección.",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n56yeit2ik2g",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-21T15:39:42.277Z",
+     "t": "El Gobierno indulta parcialmente al exfiscal general del Estado por \"razones de justicia y de equidad\". El #CMin prorroga hasta el 31 de enero el bono social eléctrico, la garantía de suministro y las rebajas a los carbu",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n56updknes2g",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-20T13:39:56.085Z",
      "t": "“Aquí en Galicia también conocemos cómo funciona el Partido Popular” recordando las “amistades peligrosas” de Feijóo con “aquel abrazo a Marcial Dorado y ahora el abrazo a Abascal” Gómez Besteiro ➕ información: www.psoe.",
@@ -1082,24 +1113,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-18T20:32:17.456Z",
-     "t": "El futuro gobierno de PP y Vox aún no tiene un solo día de vida y ya acumula dos sentencias y una investigación por posible corrupción. Ante este panorama, los socialistas no vamos a guardar silencio. Aunque Feijóo nos m",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n4xtnr3tws2e",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-15T11:47:02.939Z",
-     "t": "📈 En 2027, subimos las pensiones y las prestaciones públicas un 3,5% #AhoraMásPSOEQueNunca",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n4pevs4zcs24",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1110,7 +1123,7 @@
    "url": "https://bsky.app/profile/ahorapodemos.bsky.social",
    "nombre": "Podemos",
    "origen": "hallado_por_nombre",
-   "seguidores": 23844,
+   "seguidores": 23841,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1191,6 +1204,10 @@
     {
      "f": "2026-12-20",
      "n": 23844
+    },
+    {
+     "f": "2026-12-21",
+     "n": 23841
     }
    ],
    "mensajes_archivados": 195,
@@ -1198,29 +1215,25 @@
    "ultimo": "2026-11-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 32,
-    "por_dia": 1.1,
+    "mensajes": 27,
+    "por_dia": 0.9,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
      "empleo": 3,
-     "economía": 2,
      "vivienda": 1,
+     "economía": 1,
      "inmigración": 1
     },
-    "con_tema": 5,
+    "con_tema": 4,
     "formatos": {
-     "vídeo": 17,
-     "imagen": 10,
-     "enlace": 5
+     "vídeo": 15,
+     "imagen": 8,
+     "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 5
-     },
      {
       "f": "2026-11-21",
       "n": 2
@@ -1314,7 +1327,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15126,
+   "seguidores": 15124,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1395,13 +1408,17 @@
     {
      "f": "2026-12-20",
      "n": 15126
+    },
+    {
+     "f": "2026-12-21",
+     "n": 15124
     }
    ],
-   "mensajes_archivados": 95,
+   "mensajes_archivados": 96,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-18",
+   "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 30,
+    "dias": 29,
     "mensajes": 20,
     "por_dia": 0.7,
     "vistas_total": 0,
@@ -1410,7 +1427,7 @@
     "temas": {
      "empleo": 2,
      "economía": 2,
-     "inmigración": 1
+     "corrupción y justicia": 1
     },
     "con_tema": 4,
     "formatos": {
@@ -1421,10 +1438,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 1
-     },
      {
       "f": "2026-11-23",
       "n": 2
@@ -1484,10 +1497,23 @@
      {
       "f": "2026-12-18",
       "n": 1
+     },
+     {
+      "f": "2026-12-21",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-21T12:24:32.760Z",
+     "t": "Los indultos que aprobamos hoy devuelven parte de la justicia que dos personas honestas habían perdido.",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n56jseihas2x",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-18T12:13:25.735Z",
      "t": "Las derechas se distinguen entre sí en lo rápido que las pillan en los chanchullos. A las más tontas las pillan primero.",
@@ -1523,15 +1549,6 @@
      "fmt": [
       "enlace"
      ]
-    },
-    {
-     "f": "2026-12-11T08:59:35.395Z",
-     "t": "Toda nuestra solidaridad con Enrique Santiago. ¿Condenaran PP y Vox esta expulsion arbitraria de un ciudadano español o correrán a apoyar a su amigo Milei?",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n4ezoo7cms26",
-     "v": null,
-     "fmt": [
-      "texto"
-     ]
     }
    ]
   },
@@ -1542,7 +1559,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 6996,
+   "seguidores": 7016,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1623,6 +1640,10 @@
     {
      "f": "2026-12-20",
      "n": 6996
+    },
+    {
+     "f": "2026-12-21",
+     "n": 7016
     }
    ],
    "mensajes_archivados": 170,
@@ -1630,8 +1651,8 @@
    "ultimo": "2026-12-17",
    "ventana": {
     "dias": 30,
-    "mensajes": 68,
-    "por_dia": 2.3,
+    "mensajes": 66,
+    "por_dia": 2.2,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1647,16 +1668,12 @@
     "con_tema": 28,
     "formatos": {
      "vídeo": 44,
-     "imagen": 19,
+     "imagen": 17,
      "texto": 4,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 2
-     },
      {
       "f": "2026-11-21",
       "n": 7
@@ -1754,7 +1771,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6667,
+   "seguidores": 6671,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1835,38 +1852,38 @@
     {
      "f": "2026-12-20",
      "n": 6667
+    },
+    {
+     "f": "2026-12-21",
+     "n": 6671
     }
    ],
-   "mensajes_archivados": 224,
+   "mensajes_archivados": 232,
    "primero": "2026-11-17",
-   "ultimo": "2026-12-20",
+   "ultimo": "2026-12-21",
    "ventana": {
     "dias": 30,
-    "mensajes": 198,
-    "por_dia": 6.6,
+    "mensajes": 202,
+    "por_dia": 6.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
      "empleo": 12,
+     "vivienda": 8,
      "economía": 7,
-     "vivienda": 6,
-     "corrupción y justicia": 3,
+     "corrupción y justicia": 2,
      "seguridad": 2
     },
-    "con_tema": 23,
+    "con_tema": 24,
     "formatos": {
-     "vídeo": 159,
-     "imagen": 25,
-     "texto": 10,
+     "vídeo": 163,
+     "imagen": 27,
+     "texto": 8,
      "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 4
-     },
      {
       "f": "2026-11-21",
       "n": 1
@@ -1969,54 +1986,58 @@
      },
      {
       "f": "2026-12-20",
-      "n": 5
+      "n": 6
+     },
+     {
+      "f": "2026-12-21",
+      "n": 7
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-20T13:06:20.733578014Z",
-     "t": "La ciudadanía vasca le ha dado a la izquierda soberanista el liderazgo de un mandato nítido y claro. «Tenemos que preparar las condiciones para que, cuando haya otra vez posibilidades, no volvamos a la misma discusión, s",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n543o7degn26",
+     "f": "2026-12-21T15:15:02.527622936Z",
+     "t": "El Gobierno vasco tiene hoy suelo para hacer más vivienda protegida de la que ha promovido en los últimos diez años. Hagamos todas las que se puedan hacer, todas. Esa ha sido la propuesta EH Bildu que PNV y PSE han recha",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n56tdavn4u2w",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T12:35:03.557927091Z",
-     "t": "El bloque reaccionario llega con ganas de revancha y hay una operación para devolver al PSOE al régimen del 78. @aotegi.bsky.social : «La ventana de oportunidad se ha cerrado y ahora viene un ciclo autoritario. No es par",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n53zwb4ejo2s",
+     "f": "2026-12-21T14:49:49.792419378Z",
+     "t": "EAJren eta PSEren arteko etengabeko liskarrek gobernu koalizio horren deskonposizio prozesua erakusten dute. Hori da kanpotik edonork ikusten duena eta euskal gizarteak, oro har, ikusten duena. @pellootxandiano.bsky.soci",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n56rw67qoz2u",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T12:08:23.450210669Z",
-     "t": "Este país, cuando entiende que hay algo importante en juego, siempre responde. @aotegi.bsky.social en GARA: «Todo el mundo sabía que si votaba a EH Bildu, qué iba a hacer EH Bildu. Otros sectores no han sido tan claros. ",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n53ygl52u32v",
+     "f": "2026-12-21T14:08:21.397753241Z",
+     "t": "PNV y PSE gobiernan en coalición y ahora parece que hay dos gobiernos en uno. @pellootxandiano.bsky.social : «Ahora resulta que en Donostia la culpa de la vivienda es del PNV y el PSE viene a solucionar el problema gener",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n56plz3ufe24",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T11:38:54.974Z",
-     "t": "«Las elecciones no se ganan el día de las elecciones: se ganan sembrando valores, principios y proyectos durante décadas. La gente sabe que forma parte de una comunidad nacional diferenciada». @aotegi.bsky.social explica",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n53wru37zc2a",
+     "f": "2026-12-21T13:57:45.712028397Z",
+     "t": "Hau ez da fikzio bat, errealitatea baizik, eta errealitatea da garai ilunen aurrean gaudela. @pellootxandiano.bsky.social : «Eskuin espainolak inboluzio autoritario bat planteatzeko eta joko arauak aldatzeko tentazioa iz",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n56oz2tza52d",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-20T10:49:17.108Z",
-     "t": "🗞 Entrevista en GARA al secretario general @aotegi.bsky.social: «Hay que estar a la altura de la gente, no por encima de la gente. Y la gente ha ido a votar masivamente para decirnos: ese es el camino». www.naiz.eus/eu/i",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n53tz467ks2a",
+     "f": "2026-12-21T13:17:25.505147982Z",
+     "t": "Akatsa da bloke erreakzionarioak dakarren mehatxua erlatibizatzea. «Hobe da esna gaitezen makilakadaka esna gaitzaten baino. Horixe da formula. Gu eskua luzatzera gatoz, eta gaurko abstentzioa keinu bat da». @pellootxand",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n56mqwrqw42w",
      "v": null,
      "fmt": [
-      "imagen"
+      "vídeo"
      ]
     }
    ]
@@ -2028,7 +2049,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4058,
+   "seguidores": 4057,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2109,6 +2130,10 @@
     {
      "f": "2026-12-20",
      "n": 4058
+    },
+    {
+     "f": "2026-12-21",
+     "n": 4057
     }
    ],
    "mensajes_archivados": 244,
@@ -2116,8 +2141,8 @@
    "ultimo": "2026-12-20",
    "ventana": {
     "dias": 30,
-    "mensajes": 201,
-    "por_dia": 6.7,
+    "mensajes": 188,
+    "por_dia": 6.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -2131,17 +2156,13 @@
     },
     "con_tema": 15,
     "formatos": {
-     "imagen": 93,
-     "enlace": 63,
-     "vídeo": 44,
+     "imagen": 88,
+     "enlace": 57,
+     "vídeo": 42,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-20",
-      "n": 13
-     },
      {
       "f": "2026-11-21",
       "n": 18
@@ -2392,6 +2413,10 @@
     {
      "f": "2026-12-20",
      "n": 206
+    },
+    {
+     "f": "2026-12-21",
+     "n": 206
     }
    ],
    "mensajes_archivados": 10,
@@ -2546,6 +2571,10 @@
     {
      "f": "2026-12-20",
      "n": 4210
+    },
+    {
+     "f": "2026-12-21",
+     "n": 4210
     }
    ],
    "mensajes_archivados": 3,
@@ -2601,7 +2630,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47843,
+   "seguidores": 47839,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2682,6 +2711,10 @@
     {
      "f": "2026-12-20",
      "n": 47843
+    },
+    {
+     "f": "2026-12-21",
+     "n": 47839
     }
    ],
    "mensajes_archivados": 126,
@@ -2755,7 +2788,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38915,
+   "seguidores": 38911,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2836,6 +2869,10 @@
     {
      "f": "2026-12-20",
      "n": 38915
+    },
+    {
+     "f": "2026-12-21",
+     "n": 38911
     }
    ],
    "mensajes_archivados": 40,
