@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-20",
-  "generado_en": "2026-12-20T10:40:56+00:00",
-  "titular": "Tensión política interna, investigación de casos de corrupción y conflictos internacionales",
+  "fecha": "2026-12-21",
+  "generado_en": "2026-12-21T12:48:27+00:00",
+  "titular": "El Gobierno aprueba el indulto al ex fiscal general Álvaro García Ortiz en su último Consejo de Ministros",
   "por_medio": {
-    "El Mundo": 25,
-    "The Objective": 100
+    "El Mundo": 29,
+    "The Objective": 134
   },
   "temas": [
     {
-      "tema": "Investigaciones judiciales y corrupción",
+      "tema": "Indulto al ex fiscal general del Estado",
       "categoria": "Política",
-      "descripcion": "La Fiscalía Europea advierte sobre la falta de medios mientras investiga posibles delitos en ADIF y en la formación política Vox, en paralelo a otras informaciones sobre tramas y casos de corrupción."
+      "descripcion": "El Consejo de Ministros ha aprobado el indulto parcial a Álvaro García Ortiz, una decisión que ha sido duramente criticada por el Partido Popular y Vox, mientras que la expareja de Isabel Díaz Ayuso, González Amador, ha anunciado que lo recurrirá ante el Tribunal Supremo."
     },
     {
-      "tema": "Tensiones territoriales y debate sobre inmigración",
+      "tema": "Indulto al maquinista del accidente de Angrois",
+      "categoria": "Sociedad",
+      "descripcion": "El Gobierno en funciones ha concedido también un indulto parcial a Francisco José Garzón Amo, el maquinista del tren Alvia siniestrado, apreciando razones de justicia y equidad para evitar su ingreso en prisión."
+    },
+    {
+      "tema": "Actualidad judicial y procesos en marcha",
       "categoria": "Política",
-      "descripcion": "El marco constitucional y las normativas comunitarias frenan las propuestas de 'remigración' de Vox, mientras que en Cataluña se debate sobre prioridades lingüísticas y el independentismo."
+      "descripcion": "La Audiencia Provincial de Madrid ha pedido corregir deficiencias en el sumario del 'caso Begoña', mientras que el presunto testaferro de Víctor de Aldama se ha negado a declarar ante el juez por el 'caso hidrocarburos'."
     },
     {
-      "tema": "Ataques y escalada en el conflicto de Ucrania",
-      "categoria": "Internacional",
-      "descripcion": "Ucrania ataca el puente de Crimea mediante el uso masivo de drones y misiles, obligando a suspender temporalmente el transporte ferroviario en la zona."
-    },
-    {
-      "tema": "Agresión armada en un establecimiento de Madrid",
-      "categoria": "Sucesos",
-      "descripcion": "Un tiroteo registrado en un bar del distrito madrileño de Latina deja cinco heridos, uno de ellos de carácter grave tras recibir un disparo en la cara."
+      "tema": "Datos de empleo y prórroga económica",
+      "categoria": "Economía",
+      "descripcion": "La Seguridad Social ha ganado afiliados en la primera mitad de diciembre y el Ejecutivo ha decidido prorrogar un año más el escudo antiopas para proteger empresas estratégicas frente a inversores extranjeros."
     }
   ]
 }

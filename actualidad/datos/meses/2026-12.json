@@ -379,7 +379,7 @@
         "titulo": "La Udef entra en la sede de Vox en busca de correos y documentación por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
         "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-17",
@@ -518,6 +518,48 @@
         "medio": "El Mundo",
         "titulo": "Un tiroteo en un bar de Latina deja cinco heridos, uno de ellos grave con un disparo en la cara",
         "url": "https://www.elmundo.es/madrid/2026/12/20/6b276b87fdddffe1218b4571.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12-21",
+      "titulo": "Indulto del Gobierno a Álvaro García Ortiz",
+      "categoria": "Política",
+      "descripcion": "El Consejo de Ministros ha aprobado el indulto parcial al ex fiscal general del Estado en su última reunión.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "El Gobierno indulta a García Ortiz por «justicia y equidad» para reparar «su daño reputacional»",
+        "url": "https://theobjective.com/espana/politica/2026-12-21/gobierno-indulto-garcia-ortiz-justicia-equidad/"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12-21",
+      "titulo": "Indulto parcial al maquinista del Alvia",
+      "categoria": "Sociedad",
+      "descripcion": "El Ejecutivo ha concedido la medida de gracia a Francisco José Garzón Amo, maquinista del accidente de Angrois.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "El Gobierno indulta al maquinista del tren de Angrois y evita su ingreso en prisión",
+        "url": "https://theobjective.com/espana/politica/2026-12-21/gobierno-indulto-maquinista-angrois-prision/"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-21",
+      "edicion": "2026-12-21",
+      "titulo": "Acuerdo político para las mesas del Congreso y el Senado",
+      "categoria": "Política",
+      "descripcion": "El Partido Popular y Vox han alcanzado un acuerdo para que el PP presida tanto el Congreso de los Diputados como el Senado.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
+        "url": "https://theobjective.com/espana/politica/2026-12-21/pp-congreso-senado-vox/"
       },
       "destacado": false
     }
