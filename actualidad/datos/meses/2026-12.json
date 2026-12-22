@@ -533,7 +533,7 @@
         "titulo": "El Gobierno indulta a García Ortiz por «justicia y equidad» para reparar «su daño reputacional»",
         "url": "https://theobjective.com/espana/politica/2026-12-21/gobierno-indulto-garcia-ortiz-justicia-equidad/"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-21",
@@ -560,6 +560,48 @@
         "medio": "The Objective",
         "titulo": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
         "url": "https://theobjective.com/espana/politica/2026-12-21/pp-congreso-senado-vox/"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12-22",
+      "titulo": "El Supremo ratifica la condena a Luis Rubiales",
+      "categoria": "Deportes",
+      "descripcion": "El Alto Tribunal desestima el recurso del ex presidente de la RFEF confirmando la condena por el beso no consentido a Jenni Hermoso.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "El Supremo ratifica la condena a Rubiales por agresión sexual a Jenni Hermoso",
+        "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12-22",
+      "titulo": "Celebración del Sorteo de la Lotería de Navidad 2026",
+      "categoria": "Sociedad",
+      "descripcion": "El sorteo extraordinario reparte el Gordo con el número 11.076 y deja el tercer premio en la localidad zamorana de Benavente.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "El 11.076, el Gordo que ha desatado la locura en Aranda de Duero y esconde una sorprendente historia",
+        "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-22",
+      "edicion": "2026-12-22",
+      "titulo": "Condena de 24 años por el crimen de Dana Leonte",
+      "categoria": "Sucesos",
+      "descripcion": "La Audiencia condena al novio de la víctima por asesinarla y ocultar su cuerpo, además de retirarle la patria potestad de su hija.",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Condenan a 24 años de prisión al novio de Dana Leonte por asesinarla y ocultar su cuerpo",
+        "url": "https://www.elmundo.es/andalucia/2026/12/22/6b2a4c3b21efa08f528b45b3.html"
       },
       "destacado": false
     }
