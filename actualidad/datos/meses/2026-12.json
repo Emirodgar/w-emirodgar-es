@@ -646,6 +646,34 @@
         "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html"
       },
       "destacado": false
+    },
+    {
+      "fecha": "2026-12-24",
+      "edicion": "2026-12-24",
+      "titulo": "Ciberataque a Endesa",
+      "categoria": "Economía",
+      "descripcion": "Un incidente de seguridad en un proveedor tecnológico de Endesa compromete datos personales y teléfonos de clientes.",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Endesa denuncia un ciberataque a un proveedor que compromete datos personales y números de teléfonos de sus clientes",
+        "url": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2cfd2f21efa038468b45a8.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-24",
+      "edicion": "2026-12-24",
+      "titulo": "Sentencia del Supremo sobre desahucio",
+      "categoria": "Sociedad",
+      "descripcion": "El Tribunal Supremo avala que un torero recupere una vivienda cedida históricamente a su mozo de espadas.",
+      "relevancia": 2,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "El Supremo avala que un torero desahucie a los hijos de su antiguo mozo de espadas",
+        "url": "https://theobjective.com/espana/tribunales/2026-12-24/supremo-torero-desahucie-hijos-mozo-espadas/"
+      },
+      "destacado": false
     }
   ]
 }
