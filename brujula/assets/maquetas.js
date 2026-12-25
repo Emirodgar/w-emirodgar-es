@@ -331,54 +331,6 @@
     detalle(por['Comunidad de Madrid']);
   }
 
-  /* ================= Inmigración ================= */
-  window.inmigracionPage = function (i, geo) {
-    GOB = i.gobiernos || { gobiernos: [] }; var g = (i && i.gobiernos) ? i : arguments[0]; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(i.kpis); chartBase();
-    chartG('evoOrigen', { type: 'area', data: { labels: i.evolucion_origen.map(function (x) { return x.anio; }), datasets: [
-      { label: 'UE', data: i.evolucion_origen.map(function (x) { return x.ue; }), borderColor: COL.blue, backgroundColor: 'rgba(96,165,250,.2)', fill: true, tension: .25 },
-      { label: 'América Latina', data: i.evolucion_origen.map(function (x) { return x.latino; }), borderColor: COL.ok, backgroundColor: 'rgba(52,211,153,.2)', fill: true, tension: .25 },
-      { label: 'África', data: i.evolucion_origen.map(function (x) { return x.africa; }), borderColor: COL.orange, backgroundColor: 'rgba(251,146,60,.2)', fill: true, tension: .25 },
-      { label: 'Asia', data: i.evolucion_origen.map(function (x) { return x.asia; }), borderColor: COL.violet, backgroundColor: 'rgba(167,139,250,.2)', fill: true, tension: .25 },
-      { label: 'Otros', data: i.evolucion_origen.map(function (x) { return x.otros; }), borderColor: COL.cyan, backgroundColor: 'rgba(34,211,238,.1)', fill: true, tension: .25 }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'miles de personas' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    chartG('evoCotizantesMig', { type: 'bar', data: { labels: i.evolucion_cotizantes.map(function (x) { return x.anio; }), datasets: [
-      { label: 'UE', data: i.evolucion_cotizantes.map(function (x) { return x.ue; }), backgroundColor: COL.blue },
-      { label: 'América Latina', data: i.evolucion_cotizantes.map(function (x) { return x.latino; }), backgroundColor: COL.ok },
-      { label: 'África', data: i.evolucion_cotizantes.map(function (x) { return x.africa; }), backgroundColor: COL.orange },
-      { label: 'Asia', data: i.evolucion_cotizantes.map(function (x) { return x.asia; }), backgroundColor: COL.violet },
-      { label: 'Otros', data: i.evolucion_cotizantes.map(function (x) { return x.otros; }), backgroundColor: COL.cyan }] },
-      options: { scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'miles de cotizantes' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    leyendaGob('gobleg', 2004);
-    $('#paisesOrigen').innerHTML = i.paises_origen.map(function (p) { return fila([esc(p.pais), n(p.poblacion), n(p.pct, 1) + ' %', n(p.cotizantes)]); }).join('');
-    var ORÍGENES = { ue: '#60a5fa', latino: '#34d399', africa: '#fb923c', asia: '#a78bfa', otros: '#8e9ab3' };
-    var map = mapaBase('mapaMigrantes', geo);
-    if (geo && i.distribucion_ccaa) {
-      var ccaaMap = {}, maxDens = 0;
-      i.distribucion_ccaa.forEach(function (d) { ccaaMap[d.ccaa] = d; if (d.densidad_pct > maxDens) maxDens = d.densidad_pct; });
-      L.geoJSON(geo, {
-        style: function (f) {
-          var d = ccaaMap[f.properties.ccaa];
-          if (!d) return { fillColor: '#1a2640', fillOpacity: 1, color: '#33456b', weight: .6 };
-          var base = ORÍGENES[d.origen_dominante] || ORÍGENES.otros;
-          var sat = Math.pow((d.densidad_pct / maxDens), .6);
-          var c = hex(base); var b = [45, 61, 94];
-          var r = Math.round(b[0] + (c[0] - b[0]) * sat);
-          var g = Math.round(b[1] + (c[1] - b[1]) * sat);
-          var bl = Math.round(b[2] + (c[2] - b[2]) * sat);
-          return { fillColor: 'rgb(' + r + ',' + g + ',' + bl + ')', fillOpacity: 1, color: '#33456b', weight: .6 };
-        },
-        onEachFeature: function (f, l) {
-          var d = ccaaMap[f.properties.ccaa];
-          if (d) l.bindTooltip('<b>' + esc(d.ccaa) + '</b><br><span style="color:' + ORÍGENES[d.origen_dominante] + '">Origen: ' + esc(d.origen_etiqueta) + '</span><br>' + n(d.densidad_pct, 1) + ' % población migrante', { sticky: true, className: 'tip' });
-        }
-      }).addTo(map);
-      L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
-      L.marker([geo.canarias_caja[0][0] - .35, geo.canarias_caja[0][1] + .1], { interactive: false, icon: L.divIcon({ className: '', html: '<span style="color:#5d6a86;font:10px Inter,sans-serif">Canarias</span>' }) }).addTo(map);
-    }
-    $('#aportacionFiscal').innerHTML = i.aportacion_fiscal.map(function (a) { return fila([esc(a.concepto), n(a.meur_año) + ' M€', n(a.pct_pib, 2) + ' %']); }).join('');
-    $('#ayudasRecibidas').innerHTML = i.ayudas_sociales.map(function (a) { return fila([esc(a.tipo), n(a.meur_año) + ' M€', n(a.beneficiarios_miles) + ' mil']); }).join('');
-  };
-
   /* ================= Economía Sumergida ================= */
   window.economiaSumergidaPage = function (es) {
     GOB = es.gobiernos || { gobiernos: [] }; var g = (es && es.gobiernos) ? es : arguments[1] || { gobiernos: [] }; GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(es.kpis);
@@ -453,11 +405,11 @@
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], inmigracion: ['muestra', 'espana'], 'economia-sumergida': ['muestra'], energia: ['muestra'], vivienda: ['muestra', 'espana'] }[page] || [];
+  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], 'economia-sumergida': ['muestra'], energia: ['muestra'], vivienda: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
     if (page === 'pensiones') pensiones(d[0]); else if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
     else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
-    else if (page === 'inmigracion') window.inmigracionPage(d[0], d[1]); else if (page === 'economia-sumergida') window.economiaSumergidaPage(d[0]); else if (page === 'energia') window.energiaPage(d[0]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
+    else if (page === 'economia-sumergida') window.economiaSumergidaPage(d[0]); else if (page === 'energia') window.energiaPage(d[0]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();

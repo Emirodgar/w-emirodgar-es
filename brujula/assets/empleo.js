@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/ y /brujula/trabajadores/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/ e /brujula/inmigracion/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -48,7 +48,7 @@
     r.anios.forEach(function (y) {
       var i = lb.indexOf(String(y)); if (i < 1) return;
       var px = (x.getPixelForValue(i) + x.getPixelForValue(i - 1)) / 2;
-      ctx.beginPath(); ctx.moveTo(px, a.top); ctx.lineTo(px, a.bottom); ctx.stroke(); ctx.fillText('cambio de método', px + 3, a.top + 10);
+      ctx.beginPath(); ctx.moveTo(px, a.top); ctx.lineTo(px, a.bottom); ctx.stroke(); ctx.fillText(r.texto || 'cambio de método', px + 3, a.top + 10);
     });
     ctx.restore();
   } };
@@ -221,10 +221,71 @@
     $('#paro').innerHTML = fp([['Hombres', p[2]], ['Mujeres', p[3]]]) + fp(T.paro.edad, ' años') + fp(T.paro.sectores);
   }
 
+  /* ================= Inmigración ================= */
+  function inmigracion(I, geo) {
+    GOB = I.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var sg = function (v, d) { return (v > 0 ? '+' : '') + n(v, d); };
+    var MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+    var mesT = function (m) { return MES[+m.slice(5) - 1] + ' de ' + m.slice(0, 4); }, trim = function (t) { return t.slice(5) + '.º trimestre de ' + t.slice(0, 4); };
+    var P = I.poblacion, S = P.serie, O = P.origen, A = I.afiliacion, F = A.serie, E = I.epa.serie, u = S[S.length - 1], u1 = S[S.length - 2], f = F[F.length - 1], f1 = F[F.length - 13], e = E[E.length - 1];
+    var v = function (a, b) { return (a / b - 1) * 100; }, pc = function (a, b) { return n(a / b * 100, 1) + ' %'; };
+    var celda = function (x) { return '<td class="' + cls(x) + '">' + sg(x, 1) + ' %</td>'; };
+    $('#fecha').textContent = 'Población: 1 de enero de ' + u[0] + ' · afiliación: ' + mesT(f[0]) + ' · EPA: ' + trim(e[0]);
+    kpis([['Nacionalidad extranjera', n(u[2] / 1e6, 2) + ' M', pc(u[2], u[1]) + ' de la población · ' + sg(u[2] - u1[2]) + ' en un año'],
+          ['Nacidos en el extranjero', n(u[3] / 1e6, 2) + ' M', pc(u[3], u[1]) + ' de la población'],
+          ['Nacidos fuera, con nacionalidad española', n(u[4] / 1e6, 2) + ' M', pc(u[4], u[3]) + ' de los nacidos en el extranjero'],
+          ['Afiliados extranjeros', n(f[1] / 1e6, 2) + ' M', pc(f[1], A.total) + ' de los afiliados · ' + sg(f[1] - f1[1]) + ' en un año'],
+          ['Tasa de paro de extranjeros', n(e[2], 1) + ' %', 'Españoles: ' + n(e[1], 1) + ' % · ' + trim(e[0])]]);
+
+    var CO = [COL.blue, COL.mut, '#fb923c', COL.ok, COL.acc, '#a78bfa'], an = S.map(function (x) { return x[0]; });
+    tabs('modo', [['n', 'Personas'], ['pob', '% de la población'], ['ext', '% de los extranjeros']], function (m) {
+      chartG('evo', { type: 'line', data: { labels: an, datasets: P.origenes.map(function (o, i) {
+        return { label: o, data: O.map(function (x, j) { return m === 'n' ? x[i + 1] / 1e6 : x[i + 1] / S[j][m === 'pob' ? 1 : 2] * 100; }), borderColor: CO[i], backgroundColor: CO[i] + '99', fill: true, borderWidth: 1.5, pointRadius: 0, pointHoverRadius: 4, tension: .2 };
+      }) }, options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, rupt: { anios: [P.ruptura_ue], texto: 'Brexit' }, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + (m === 'n' ? n(O[c.dataIndex][c.datasetIndex + 1]) : n(c.parsed.y, 1) + ' %'); } } } },
+        scales: { x: { grid: { display: false } }, y: { stacked: true, min: 0, max: m === 'ext' ? 100 : undefined, ticks: { callback: function (x) { return m === 'n' ? n(x) + ' M' : n(x) + ' %'; } } } } } });
+    });
+    leyendaGob('gob-evo', an[0], an[an.length - 1], 'las migraciones dependen también de la economía y de la situación en los países de origen.');
+    $('#ruptura').textContent = 'Desde ' + P.ruptura_ue + ' el Reino Unido deja de contar en la Unión Europea y pasa a «Resto de Europa»: el salto de ese año entre los dos grupos se debe a eso.';
+    chart('nacidos', { type: 'line', data: { labels: an, datasets: [[3, 'Nacidos en el extranjero', COL.acc], [2, 'Nacionalidad extranjera', COL.blue], [4, 'Nacidos fuera, con nacionalidad española', COL.ok]].map(function (r) { return { label: r[1], data: S.map(function (x) { return x[r[0]] / 1e6; }), borderColor: r[2], backgroundColor: r[2], borderWidth: 2, pointRadius: 0, pointHoverRadius: 4, idx: r[0] }; }) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(S[c.dataIndex][c.dataset.idx]); } } } }, scales: { x: { grid: { display: false } }, y: { min: 0, ticks: { callback: function (x) { return n(x) + ' M'; } } } } } });
+    chart('afi', { type: 'bar', data: { labels: F.map(function (x) { return x[0]; }), datasets: [[3, 'Resto del mundo', COL.acc], [2, 'Unión Europea', COL.blue]].map(function (r) { return { label: r[1], data: F.map(function (x) { return x[r[0]] / 1e6; }), backgroundColor: r[2], idx: r[0] }; }) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return mesT(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(F[c.dataIndex][c.dataset.idx]); }, footer: function (t) { return 'Total: ' + n(F[t[0].dataIndex][1]); } } } },
+        scales: { x: { stacked: true, grid: { display: false }, ticks: { maxRotation: 0, autoSkip: false, callback: function (x) { var l = this.getLabelForValue(x); return l.slice(5) === '01' ? l.slice(0, 4) : null; } } }, y: { stacked: true, ticks: { callback: function (x) { return n(x, 1) + ' M'; } } } } } });
+    var R = I.regularizacion;
+    $('#afin').innerHTML = 'Parte de la subida de 2026 viene del proceso extraordinario de regularización: el ' + fecha(R.fecha) + ' había ' + n(R.afiliados) + ' afiliados relacionados con él, según el <a href="' + esc(R.url) + '" style="color:var(--acc)">Ministerio de Inclusión</a>.';
+
+    $('#paises').innerHTML = I.paises.map(function (p) { return '<tr><td>' + esc(p.n) + '</td><td>' + n(p.pob) + '</td><td>' + pc(p.pob, u[2]) + '</td>' + celda(v(p.pob, p.pob_hace1)) + '<td>' + n(p.afi) + '</td>' + (p.afi ? celda(v(p.afi, p.afi_hace1)) : '<td>–</td>') + '</tr>'; }).join('');
+    $('#ccaa').innerHTML = I.ccaa.map(function (c) { return '<tr><td>' + esc(c.n) + '</td><td>' + n(c.ext) + '</td><td>' + pc(c.ext, c.pob) + '</td><td>' + pc(c.nacidos, c.pob) + '</td><td>' + esc(c.origen) + '</td><td>' + n(c.afi) + '</td><td>' + pc(c.afi, c.afi_total) + '</td></tr>'; }).join('');
+    $('#regimenes').innerHTML = A.regimenes.map(function (r) { return '<tr><td>' + esc(r[0]) + '</td><td>' + n(r[2]) + '</td><td>' + pc(r[2], r[1]) + '</td></tr>'; }).join('') + '<tr><td><b>Total</b></td><td><b>' + n(f[1]) + '</b></td><td>' + pc(f[1], A.total) + '</td></tr>';
+
+    var X = A.sectores.slice().sort(function (a, b) { return b[2] - a[2]; }), med = f[1] / A.total * 100;
+    chart('sector', { type: 'bar', data: { labels: X.map(function (x) { return x[0]; }), datasets: [{ data: X.map(function (x) { return x[2]; }), backgroundColor: X.map(function (x) { return x[2] >= med ? COL.acc : '#33456b'; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return n(c.parsed.x, 1) + ' % de los afiliados del sector (' + n(X[c.dataIndex][1]) + ')'; } } } }, scales: { x: { ticks: { callback: function (x) { return x + ' %'; } } }, y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 11 } } } } } });
+    chart('paro', { type: 'line', data: { labels: E.map(function (x) { return x[0]; }), datasets: [[1, 'Españoles', COL.acc], [3, 'Extranjeros de la UE', COL.blue], [4, 'Extranjeros de fuera de la UE', COL.bad]].map(function (r) { return { label: r[1], data: E.map(function (x) { return x[r[0]]; }), borderColor: r[2], backgroundColor: r[2], borderWidth: 2, pointRadius: 0, pointHoverRadius: 4 }; }) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return trim(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' %'; } } } },
+        scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 12, maxRotation: 0, callback: function (x) { return this.getLabelForValue(x).slice(0, 4); } } }, y: { min: 0, ticks: { callback: function (x) { return x + ' %'; } } } } } });
+
+    /* Mapa: el color va del azul oscuro al ámbar según el porcentaje */
+    var por = {}; I.ccaa.forEach(function (c) { por[c.n] = c; }); por['Illes Balears'] = por.Baleares; por['Principado de Asturias'] = por.Asturias;
+    var map = L.map('mapa', { attributionControl: false, zoomSnap: .25, minZoom: 4.5, scrollWheelZoom: false }), capa = null;
+    var MET = { ext: ['% de población extranjera', function (c) { return c.ext / c.pob * 100; }], nac: ['% de nacidos fuera', function (c) { return c.nacidos / c.pob * 100; }], afi: ['% de los afiliados', function (c) { return c.afi / c.afi_total * 100; }] };
+    L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
+    tabs('metrica', Object.keys(MET).map(function (k) { return [k, MET[k][0]]; }), function (k) {
+      var g = MET[k][1], vals = I.ccaa.map(g), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+      if (capa) capa.remove();
+      capa = L.geoJSON(geo, { style: function (x) { var t = (g(por[x.properties.ccaa]) - lo) / (hi - lo), z = function (a, b) { return Math.round(a + (b - a) * t); }; return { fillColor: 'rgb(' + z(30, 245) + ',' + z(44, 185) + ',' + z(76, 66) + ')', fillOpacity: 1, color: '#0d1322', weight: .6 }; },
+        onEachFeature: function (x, l) { var c = por[x.properties.ccaa]; l.bindTooltip('<b>' + esc(c.n) + '</b><br>' + MET[k][0] + ': ' + n(g(c), 1) + ' %<br>Origen principal: ' + esc(c.origen), { sticky: true, className: 'tip' }); } }).addTo(map);
+    });
+    var ajusta = function () { map.invalidateSize(); map.fitBounds(capa.getBounds(), { padding: [10, 10] }); };
+    ajusta(); setTimeout(ajusta, 200); window.addEventListener('resize', ajusta);
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
   if (page === 'trabajadores') Promise.all([get('/brujula/data/trabajadores.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { trabajadores(r[0]); })  // con la fuente cargada, Chart.js no corta las etiquetas
    .catch(err);
+  if (page === 'inmigracion') Promise.all([get('/brujula/data/inmigracion.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { inmigracion(r[0], r[1]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

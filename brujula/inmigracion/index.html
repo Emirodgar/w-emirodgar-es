@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Inmigración | Brújula</title>
-<meta name="description" content="Inmigración en España: evolución de personas por origen, cotizaciones, aportaciones y distribución regional. Datos de muestra para definir el diseño.">
+<meta name="description" content="Inmigración en España con datos oficiales: población extranjera por origen desde 2002, nacidos en el extranjero, trabajadores extranjeros por sector y régimen, tasa de paro y mapa por comunidades.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://emirodgar.es/brujula/inmigracion/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -16,25 +16,31 @@
 <link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
 </head>
 <body data-page="inmigracion">
-<script src="/brujula/assets/shell.js?v=6"></script>
-<header class="top"><h1><em>Inmigración</em> · Población y aportaciones en España</h1><span class="meta" id="fecha"></span></header>
-<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<script src="/brujula/assets/shell.js?v=14"></script>
+<header class="top"><h1><em>Inmigración</em> · Cuántas personas, de dónde vienen y en qué trabajan</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid"><section class="card"><h2><span>Población <em>migrante</em> por origen</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="evoOrigen" role="img" aria-label="Evolución de población migrante por origen geográfico"></canvas></div></div></section><section class="card"><h2><span>Cotizantes <em>migrantes</em></span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="evoCotizantesMig" role="img" aria-label="Evolución de cotizantes migrantes por origen"></canvas></div></div></section></div>
-<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
-<div class="grid one"><section class="card"><h2><span>Países de <em>origen</em> (top 15)</span></h2><div class="body"><table class="t"><thead><tr><th>País / región</th><th>Población</th><th>% del total migrante</th><th>Cotizantes</th></tr></thead><tbody id="paisesOrigen"></tbody></table></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Aportación por <em>comunidad autónoma</em></span></h2><div class="mapwrap"><div id="mapaMigrantes" class="mapa" style="height:600px"></div></div></section></div>
-<div class="grid"><section class="card"><h2><span><em>Aportación</em> fiscal</span></h2><div class="body"><table class="t"><thead><tr><th>Concepto</th><th>M€ / año</th><th>% PIB aprox.</th></tr></thead><tbody id="aportacionFiscal"></tbody></table></div></section><section class="card"><h2><span>Ayudas <em>sociales</em> recibidas</span></h2><div class="body"><table class="t"><thead><tr><th>Tipo de ayuda</th><th>M€ / año</th><th>Beneficiarios</th></tr></thead><tbody id="ayudasRecibidas"></tbody></table></div></section></div>
-<p class="note" style="margin-top:12px">Fuentes: INE, Tesorería General de la Seguridad Social, Ministerio de Inclusión. Datos de muestra para visualizar el diseño.</p>
-<script src="/brujula/assets/maquetas.js?v=9"></script>
-<script>
-if (document.body.dataset.page === 'inmigracion') {
-  fetch('/brujula/data/maquetas/muestra.json')
-    .then(r => r.json())
-    .then(d => window.inmigracionPage && window.inmigracionPage(d.inmigracion || {}))
-    .catch(e => document.getElementById('err').textContent = e.message);
-}
-</script>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Población extranjera <em>por origen</em> (1 de enero)</span><div class="tabs" id="modo" role="group" aria-label="Medida"></div></h2>
+<div class="body"><div class="chart" style="height:400px"><canvas id="evo" role="img" aria-label="Población extranjera por origen desde 2002"></canvas></div></div>
+<div class="gobleg" id="gob-evo"></div>
+<p class="note" style="padding-bottom:12px" id="ruptura"></p></section></div>
+
+<div class="grid"><section class="card"><h2><span>Nacionalidad extranjera <em>y nacidos fuera</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="nacidos" role="img" aria-label="Personas con nacionalidad extranjera, nacidas en el extranjero y nacidas fuera con nacionalidad española"></canvas></div></div></section>
+<section class="card"><h2><span>Afiliados extranjeros <em>mes a mes</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="afi" role="img" aria-label="Afiliados extranjeros a la Seguridad Social por mes desde 2022"></canvas></div><p id="afin" style="color:var(--mut);font-size:12px;margin-top:8px"></p></div></section></div>
+
+<div class="grid one"><section class="card"><h2><span>Las 20 nacionalidades <em>más numerosas</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Nacionalidad</th><th>Población</th><th>% de extranjeros</th><th>En 1 año</th><th>Afiliados</th><th>En 1 año</th></tr></thead><tbody id="paises"></tbody></table></div></section></div>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Por <em>comunidad autónoma</em></span><div class="tabs" id="metrica" role="group" aria-label="Medida del mapa"></div></h2><div class="mapwrap" style="isolation:isolate"><div id="mapa" class="mapa" style="height:520px"></div></div></section></div>
+<div class="grid one"><section class="card"><div class="scroll"><table class="t"><thead><tr><th>Comunidad</th><th>Extranjeros</th><th>% de la población</th><th>% nacidos fuera</th><th>Origen principal</th><th>Afiliados extranjeros</th><th>% de los afiliados</th></tr></thead><tbody id="ccaa"></tbody></table></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Peso en <em>cada sector</em></span></h2><div class="body"><div class="chart" style="height:520px"><canvas id="sector" role="img" aria-label="Porcentaje de afiliados extranjeros en cada sector"></canvas></div></div></section>
+<section class="card"><h2><span>Peso en <em>cada régimen</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Régimen</th><th>Extranjeros</th><th>% del régimen</th></tr></thead><tbody id="regimenes"></tbody></table></div></section></div>
+
+<div class="grid one"><section class="card"><h2><span>Tasa de paro <em>por nacionalidad</em> (EPA)</span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="paro" role="img" aria-label="Tasa de paro de españoles y extranjeros desde 2002"></canvas></div></div></section></div>
+
+<p class="note">Fuentes: población, <a href="https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&amp;cid=1254736177095&amp;menu=ultiDatos&amp;idp=1254735572981">INE, Estadística Continua de Población</a>; afiliados, <a href="https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST290/EST292">Tesorería General de la Seguridad Social</a> (afiliados medios de cada mes, sin ajuste estacional); tasa de paro, <a href="https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&amp;cid=1254736176918&amp;menu=ultiDatos&amp;idp=1254735976595">INE, Encuesta de Población Activa</a>.
+Notas: nacionalidad y país de nacimiento no son lo mismo. Quien obtiene la nacionalidad española deja de contar como extranjero, pero sigue contando como nacido fuera; y hay extranjeros nacidos en España. La población (enero) y los afiliados (último mes) son de fechas distintas, así que no deben dividirse entre sí. Los sectores cubren el Régimen General y los autónomos, sin los sistemas especiales del campo y del hogar, que están en la tabla de regímenes. Este panel no incluye cuánto aporta la inmigración en impuestos ni cuánto recibe en ayudas: no hay una estadística oficial que lo mida en conjunto. Datos en <a href="/brujula/data/inmigracion.json">JSON</a>.</p>
+<script src="/brujula/assets/empleo.js?v=5"></script>
 </body>
 </html>
