@@ -45,6 +45,11 @@
     var ix = ibex.indice;
     kp += '<a class="kpi" href="/brujula/ibex/"><span>IBEX 35</span><b>' + n(ix.precio, 0) + '</b><small class="' + cls(ix.d1) + '">' + sg(ix.d1) + ' % hoy · ' + sg(ix.ytd, 1) + ' % en el año</small></a>';
     $('#kpis').innerHTML = kp;
+    // El oro va aparte: si falla su archivo, el resto del panel se pinta igual
+    get('/brujula/data/oro.json').then(function (o) {
+      $('#kpis').insertAdjacentHTML('beforeend', '<a class="kpi" href="/brujula/oro/"><span>Oro</span><b>' + n(o.eur.gramo) + ' €/g</b><small class="' + cls(o.eur.d1) + '">' + sg(o.eur.d1) + ' % en la sesión · ' + sg(o.eur.ytd, 1) + ' % en el año</small></a>');
+      $('#fecha').textContent += ' · Oro: ' + o.fecha;
+    }).catch(function () {});
     $('#resumen').textContent = macro.resumen;
     $('#fecha').textContent = 'Macro: ' + macro.actualizado + ' · IBEX: ' + ibex.fechaDatos;
 

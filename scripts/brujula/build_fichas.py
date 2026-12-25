@@ -7,9 +7,11 @@ Solo usa datos del repositorio (brujula/data/*.json, generados por build_datos.p
 
 Salida: brujula/fichas/index.html, metodologia/, indicador/<slug>/, empresa/<slug>/, sitemap.xml
 Uso (raíz del repo): python3 scripts/brujula/build_fichas.py
+     python3 scripts/brujula/build_fichas.py --solo oro   (solo la ficha del oro, el índice y sus fechas en el sitemap)
 """
 import json
 import re
+import sys
 import unicodedata
 from datetime import datetime, timezone
 from html import escape as E
@@ -180,6 +182,55 @@ def ficha_indicador(i):
                "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/brujula/data/macro.json"}}
     ld = [articulo(url, h1, desc, "Economía de España"), bcl, faq_ld(pares), dataset]
     pagina(ruta, f"{h1} Dato actual y evolución | Brújula", desc, h1, cuerpo, ld, bc)
+
+
+# ------------------------------------------------------------------ Oro (datos de build_oro.py)
+ORO = J(D / "oro.json") if (D / "oro.json").exists() else None
+ONZA = 31.1034768
+
+
+def ficha_oro():
+    ruta = "indicador/oro/"
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    h1 = "¿A cuánto está el oro hoy en euros?"
+    e, u = ORO["eur"], ORO["usd"]
+    fd = fecha_es(ORO["fecha"])
+    resp = (f"El gramo de oro puro (24 quilates) vale <b>{nf(e['gramo'])} €</b> y la onza troy {nf(e['onza'])} € ({nf(u['onza'])} $), según el cierre del {fd}. "
+            f"En euros, el oro acumula {sg(e['ytd'], 1)} % en el año y {sg(e['a1'], 1)} % en 12 meses. "
+            f"Fuente: futuro de COMEX (Yahoo Finance) y tipo de cambio del BCE.")
+    filas = [("Gramo de oro de 24 quilates", f"{nf(e['gramo'])} €"), ("Gramo de oro de 18 quilates (75 % de oro)", f"{nf(e['gramo18'])} €"),
+             ("Onza troy en euros", f"{nf(e['onza'])} €"), ("Onza troy en dólares", f"{nf(u['onza'])} $"),
+             ("Cambio aplicado", f"1 € = {nf(ORO['cambio'], 4)} $ (BCE, {fecha_es(ORO['fecha_cambio'])})"),
+             ("Máximo de 12 meses", f"{nf(e['max52']['valor'])} €/onza ({fecha_es(e['max52']['fecha'])})"),
+             ("Mínimo de 12 meses", f"{nf(e['min52']['valor'])} €/onza ({fecha_es(e['min52']['fecha'])})"),
+             ("Máximo de la serie (desde 2000)", f"{nf(e['maximo']['valor'])} €/onza ({fecha_es(e['maximo']['fecha'])})"),
+             ("Distancia al máximo de la serie", f"{nf(e['desde_maximo'], 1)} %")]
+    tabla = "<table><tbody>" + "".join(f"<tr><td>{E(a)}</td><td style='text-align:left'>{E(b)}</td></tr>" for a, b in filas) + "</tbody></table>"
+    per = [("d1", "1 día"), ("m1", "1 mes"), ("m6", "6 meses"), ("ytd", "En el año"), ("a1", "12 meses"), ("a5", "5 años"), ("a10", "10 años")]
+    tv = ("<table><thead><tr><th>Periodo</th><th>En euros</th><th>En dólares</th></tr></thead><tbody>"
+          + "".join(f"<tr><td>{t}</td><td>{sg(e[k], 1)} %</td><td>{sg(u[k], 1)} %</td></tr>" for k, t in per) + "</tbody></table>")
+    fm = lambda m: f"{MESES[int(m[5:]) - 1].capitalize()} {m[:4]}"
+    th = ("<table><thead><tr><th>Mes</th><th>€/gramo</th><th>€/onza</th><th>$/onza</th></tr></thead><tbody>"
+          + "".join(f"<tr><td>{fm(x[0])}</td><td>{nf(x[2] / ONZA)}</td><td>{nf(x[2])}</td><td>{nf(x[1])}</td></tr>" for x in reversed(ORO["mensual"][-13:])) + "</tbody></table>")
+    pares = [("¿A cuánto está el gramo de oro hoy?", resp),
+             ("¿Cuánto vale el gramo de oro de 18 quilates?", f"El oro de 18 quilates contiene un 75 % de oro puro, así que el metal de un gramo vale {nf(e['gramo18'])} € al cierre del {fd}. Es un valor teórico: quien compra o vende aplica su propio margen."),
+             ("¿Cuál ha sido el precio máximo del oro en euros?", f"El cierre más alto de la serie, que empieza en agosto de 2000, fue de {nf(e['maximo']['valor'])} € por onza ({nf(e['maximo']['valor'] / ONZA)} € por gramo) el {fecha_es(e['maximo']['fecha'])}. En dólares fue de {nf(u['maximo']['valor'])} $ el {fecha_es(u['maximo']['fecha'])}."),
+             ("¿Por qué el oro no sube lo mismo en euros que en dólares?", f"Porque cotiza en dólares y el cambio también se mueve. En los últimos 12 meses varió {sg(u['a1'], 1)} % en dólares y {sg(e['a1'], 1)} % en euros."),
+             ("¿Es este el precio al que me comprarán el oro?", "No. Es una referencia del mercado mayorista. Las joyerías, las tiendas de compraventa y los vendedores de lingotes y monedas aplican márgenes, costes de fabricación e impuestos.")]
+    cuerpo = (f'<p class="meta">Cierre del {fd} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p>'
+              f'<h2>Datos clave</h2>{tabla}<h2>Cuánto ha variado</h2>{tv}<h2>Evolución mensual</h2><p>Último cierre de cada mes. Gráficos desde 2000 y comparación con el IBEX 35 y los precios en el <a href="/brujula/oro/">panel del oro</a>.</p>{th}'
+              '<h2>Fuente y método</h2><p>El precio es el cierre del futuro del oro en COMEX (GC=F) que publica Yahoo Finance, en dólares por onza troy (31,1035 gramos). '
+              'No es el precio al contado ni la referencia de Londres (LBMA), aunque suele moverse muy cerca. Brújula lo pasa a euros con el tipo de cambio de referencia del Banco Central Europeo. '
+              'Se actualiza tras cada sesión, de lunes a viernes; no es una cotización en tiempo real.</p>'
+              f'{faq_html(pares)}{cita(h1, ruta, fd)}'
+              '<h2>Datos abiertos</h2><p>Serie completa en formato JSON: <a href="/brujula/data/oro.json">/brujula/data/oro.json</a>. Cita con atribución a Brújula y a la fuente original.</p>')
+    bc, bcl = migas(("Mercados", "/brujula/fichas/#mercados"), ("Oro", None))
+    desc = f"Gramo de oro a {nf(e['gramo'])} € y onza a {nf(e['onza'])} € ({nf(u['onza'])} $) al cierre del {fd}. Evolución, máximos, oro de 18 quilates y fuente."
+    dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": "Precio del oro en euros y dólares", "description": desc, "inLanguage": "es",
+               "creator": AUTOR, "dateModified": FECHA, "url": url, "temporalCoverage": f"{ORO['inicio']}/{ORO['fecha']}",
+               "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/brujula/data/oro.json"}}
+    art = {**articulo(url, h1, desc, "Precio del oro"), "datePublished": "2026-12-25"}  # fija: la ficha se regenera a diario
+    pagina(ruta, "Precio del oro hoy en euros: gramo y onza | Brújula", desc, h1, cuerpo, [art, bcl, faq_ld(pares), dataset], bc)
 
 
 # ------------------------------------------------------------------ Empresas del IBEX
@@ -362,6 +413,8 @@ def metodologia():
 <p>Precios de cierre diario de Yahoo Finance. Brújula calcula las variaciones a 1 día, 1 mes, 6 meses, en el año y a 12 meses; la distancia al máximo de 52 semanas; el RSI de 14 sesiones y las medias móviles de 50 y 200 sesiones. El workflow se ejecuta cada día hábil tras el cierre y no vuelve a escribir una sesión ya procesada.</p>
 <p>El <b>cribado técnico</b> marca como «vigilancia» las empresas con una caída de al menos el 25 % desde su máximo de 52 semanas, mantenida durante meses y bajo su media de 200 sesiones; y como «giro» las que además muestran señales de rebote (mínimo reciente, RSI recuperado desde sobreventa, precio sobre su media de 20 sesiones). Es una herramienta de análisis técnico, no una recomendación.</p>
 <p>La composición del IBEX 35 se revisa cuando el comité de BME la modifica (junio y diciembre).</p>
+<h2>Oro</h2>
+<p>Precio de cierre del futuro del oro en COMEX (GC=F), de Yahoo Finance, en dólares por onza troy. No es el precio al contado ni la referencia de Londres (LBMA). Se convierte a euros con el tipo de cambio de referencia diario del BCE y a gramos dividiendo entre 31,1035; el de 18 quilates es el 75 % del oro puro. La serie une contratos de futuros sucesivos, por lo que puede tener pequeños saltos al cambiar de vencimiento. La comparación con el IBEX 35 (sin dividendos) y con los precios de consumo (IPCA de Eurostat) usa el último cierre de cada mes. Se actualiza de forma automática tras cada sesión, de lunes a viernes, y no usa sesiones sin terminar.</p>
 <h2>Grandes empresas por facturación</h2>
 <p>El ranking de grandes empresas es propio y <b>no es exhaustivo</b>: se parte de una lista de empresas candidatas y solo entran las que tienen la facturación respaldada por un documento oficial, por lo que puede haber grandes empresas todavía sin incorporar y su puesto es relativo al conjunto publicado. Se ordena por la facturación consolidada del último ejercicio cerrado, tomada del informe anual, las cuentas anuales o la nota de resultados de cada empresa, con la URL del documento en su ficha (y se indica si la cifra procede de una nota de resultados y no de las cuentas auditadas). Una cifra que solo aparece en medios de comunicación, o que es provisional, no se publica. No se copian rankings de terceros. La cifra es la línea de ventas totales del grupo (cifra de negocios o ingresos); en bancos se usa el margen bruto y en aseguradoras las primas, por lo que no son estrictamente comparables y la ficha indica siempre el tipo de cifra. En filiales de multinacionales se usa el perímetro España publicado. Si una cifra no se puede verificar en un documento, no se publica: la empresa queda fuera del ranking y consta como excluida en los datos abiertos. Los ejercicios no coinciden siempre con el año natural (por ejemplo, Inditex y El Corte Inglés cierran en enero y febrero), y cada ficha indica el ejercicio y su fecha de cierre.</p>
 <h2>Patrimonio bursátil de personas y familias</h2>
@@ -371,7 +424,7 @@ def metodologia():
 <li>Un dato macro «preliminar» o «avance» puede revisarse; la ficha lo indica cuando es así.</li>
 <li>{NOAS}</li></ul>
 <h2>Datos abiertos y cómo citar</h2>
-<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a> e <a href="/brujula/data/ibex.json">ibex.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
+<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a>, <a href="/brujula/data/ibex.json">ibex.json</a> y <a href="/brujula/data/oro.json">oro.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
 <h2>Autor</h2><p><a href="{BASE}/sobre-mi">Emilio Rodríguez García</a>.</p>"""
     bc, bcl = migas(("Metodología", None))
     desc = "De dónde sale cada dato de Brújula, cómo se calculan los indicadores del IBEX 35 y qué límites tiene."
@@ -383,7 +436,9 @@ def indice():
     ind = "".join(f'<li><a href="/brujula/fichas/indicador/{i["slug"]}/">{E(PREGUNTA[i["id"]][0])}</a> — {E(i["title"])}: {valor(i)}</li>' for i in macro["indicadores"])
     emp = "".join(f'<li><a href="/brujula/fichas/empresa/{e["slug"]}/">{E(e["nombre"])}</a> ({E(e["ticker"])}) — {E(e["sector"])}</li>' for e in sorted(ibex["empresas"], key=lambda x: x["nombre"]))
     cuerpo = (f'<p class="ans">Fichas de Brújula con la cifra, su fecha y su fuente: {len(macro["indicadores"])} indicadores macroeconómicos de España y las {len(ibex["empresas"])} empresas del IBEX 35.</p>'
-              f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul><h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
+              f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul>'
+              + (f'<h2 id="mercados">Mercados</h2><ul><li><a href="/brujula/fichas/indicador/oro/">¿A cuánto está el oro hoy en euros?</a> — {nf(ORO["eur"]["gramo"])} €/gramo ({fecha_es(ORO["fecha"])})</li></ul>' if ORO else "")
+              + f'<h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
               + (('<h2 id="empresas">Grandes empresas por facturación</h2><ul>' + "".join(
                   f'<li>{e["rank"]}. <a href="/brujula/fichas/gran-empresa/{e["slug"]}/">{E(e["nombre"])}</a> — {nf(e["facturacion_meur"], 0)} M€ ({E(e.get("ejercicio", ""))})</li>' for e in GE["empresas"]) + "</ul>") if GE else "")
               + (('<h2 id="patrimonios">Patrimonio bursátil de personas y familias</h2><ul>' + "".join(
@@ -405,7 +460,28 @@ def sitemap():
     (OUT / "sitemap.xml").write_text(xml, encoding="utf8")
 
 
+def sitemap_parcial():
+    """Pone la fecha de hoy solo a las páginas recién generadas y conserva las demás."""
+    f = OUT / "sitemap.xml"
+    xml = f.read_text(encoding="utf8")
+    for r in PAGINAS:
+        loc = f"<loc>{BASE}/brujula/fichas/{r}</loc>"
+        linea = f"<url>{loc}<lastmod>{FECHA}</lastmod></url>\n"
+        xml, hay = re.subn(rf"<url>{re.escape(loc)}<lastmod>[^<]*</lastmod></url>\n", linea, xml)
+        if not hay:
+            xml = xml.replace("</urlset>", linea + "</urlset>")
+    f.write_text(xml, encoding="utf8")
+
+
 def main():
+    if sys.argv[1:2] == ["--solo"]:
+        if sys.argv[2:] != ["oro"]:
+            raise SystemExit("Uso: build_fichas.py [--solo oro]")
+        ficha_oro()
+        indice()
+        sitemap_parcial()
+        print(f"{len(PAGINAS)} fichas actualizadas")
+        return
     OUT.mkdir(parents=True, exist_ok=True)
     orden = sorted(ibex["empresas"], key=lambda e: -e["ytd"])
     ranking = {e["ticker"]: i + 1 for i, e in enumerate(orden)}
@@ -415,6 +491,8 @@ def main():
         medias[s] = {"ytd": sum(l) / len(l), "n": len(l)}
     for i in macro["indicadores"]:
         ficha_indicador(i)
+    if ORO:
+        ficha_oro()
     for e in ibex["empresas"]:
         ficha_empresa(e, ranking, medias)
     if GE:

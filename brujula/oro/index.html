@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Precio del oro | Brújula</title>
+<meta name="description" content="Precio del oro en euros por gramo y por onza, evolución desde 2000, efecto del cambio euro/dólar y comparación con el IBEX 35 y los precios en España.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/oro/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="oro">
+<script src="/brujula/assets/shell.js?v=11"></script>
+<header class="top"><h1><em>Oro</em> · Precio en euros y evolución</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Evolución <em>del precio</em></span><div class="tabs" id="unidad" role="group" aria-label="Unidad"></div><div class="tabs" id="rango" role="group" aria-label="Periodo"></div></h2>
+<div class="body"><div class="chart" style="height:380px"><canvas id="evo" role="img" aria-label="Evolución del precio del oro en la unidad y el periodo elegidos"></canvas></div></div></section></div>
+
+<div class="grid"><section class="card"><h2 style="flex-wrap:wrap"><span>Oro, IBEX 35 y <em>precios en España</em></span><div class="tabs" id="base" role="group" aria-label="Inicio de la comparación"></div></h2>
+<div class="body"><div class="chart" style="height:340px"><canvas id="cmp" role="img" aria-label="Oro en euros, IBEX 35 y precios de consumo en España con base 100 al inicio del periodo"></canvas></div>
+<p id="cmpnota" style="color:var(--mut);font-size:12px;margin-top:8px"></p></div></section>
+<section class="card"><h2><span>¿Oro o <em>tipo de cambio?</em></span><a class="pill" href="/brujula/fichas/indicador/oro/">Ficha</a></h2>
+<div class="scroll"><table class="t"><thead><tr><th>Periodo</th><th>En euros</th><th>En dólares</th><th>Efecto del cambio</th></tr></thead><tbody id="var"></tbody></table></div>
+<p class="resumen" style="color:var(--mut);font-size:12px">El oro cotiza en dólares. Si el euro se abarata, el oro sube más (o baja menos) para quien paga en euros. El efecto del cambio es la parte de la variación en euros que se debe al euro/dólar.</p></section></div>
+
+<p class="note">Oro: futuro de COMEX (GC=F), cierre diario de Yahoo Finance en dólares por onza troy (31,1035 g); no es el precio al contado ni la referencia de Londres (LBMA). Se pasa a euros con el <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html">tipo de referencia del BCE</a>. Los precios por gramo son el valor teórico del metal, sin márgenes, fabricación ni impuestos: una joyería o una tienda de compraventa aplicará otro precio. IBEX 35 sin dividendos (Yahoo Finance) y precios de consumo según el IPCA de <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table">Eurostat</a>. Se actualiza tras cada sesión, de lunes a viernes. Datos en <a href="/brujula/data/oro.json">JSON</a>; más en la <a href="/brujula/fichas/metodologia/">metodología</a>. Información divulgativa: no constituye asesoramiento financiero ni recomendación de inversión.</p>
+<script src="/brujula/assets/oro.js?v=1"></script>
+</body>
+</html>
