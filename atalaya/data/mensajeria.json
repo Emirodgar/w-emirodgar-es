@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T17:01:23+00:00",
+ "actualizado": "2026-12-25T19:32:48+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -107,30 +107,29 @@
     {
      "f": "2026-12-22",
      "n": 5800
+    },
+    {
+     "f": "2026-12-25",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 30,
-    "mensajes": 2,
-    "por_dia": 0.1,
-    "vistas_total": 1195,
-    "vistas_mediana": 597,
-    "vistas_por_seguidor": 0.1,
+    "dias": 5,
+    "mensajes": 1,
+    "por_dia": 0.2,
+    "vistas_total": 335,
+    "vistas_mediana": 335,
+    "vistas_por_seguidor": 0.06,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 1,
      "imagen": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 1
-     },
      {
       "f": "2026-12-21",
       "n": 1
@@ -289,32 +288,50 @@
     {
      "f": "2026-12-22",
      "n": 18400
+    },
+    {
+     "f": "2026-12-25",
+     "n": 18400
     }
    ],
-   "mensajes_archivados": 158,
+   "mensajes_archivados": 159,
    "primero": "2026-05-11",
-   "ultimo": "2026-11-27",
+   "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 26,
-    "mensajes": 1,
-    "por_dia": 0.0,
-    "vistas_total": 2310,
-    "vistas_mediana": 2310,
-    "vistas_por_seguidor": 0.13,
+    "dias": 29,
+    "mensajes": 2,
+    "por_dia": 0.1,
+    "vistas_total": 5080,
+    "vistas_mediana": 2540,
+    "vistas_por_seguidor": 0.14,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 1
+     "vídeo": 1,
+     "imagen": 1
     },
     "reenviados": 0,
     "serie": [
      {
       "f": "2026-11-27",
       "n": 1
+     },
+     {
+      "f": "2026-12-23",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-23T11:46:52+00:00",
+     "t": "Hoy arranca la XVI legislatura en el Congreso y la voz de Podemos estará representada por nuestras dos diputadas: María Teresa Pérez y Alejandra Sandoval 💜💜 Dos mujeres valientes que van a hacer frente a unas derechas qu",
+     "u": "https://t.me/ahorapodemos/2876",
+     "v": 2770,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-11-27T21:22:58+00:00",
      "t": "Irene Montero tiene un mensaje para ti, que te hemos decepcionado. Son 2 minutos, te pido por favor que los escuches. PÁSALO 📲 https://www.tiktok.com/@irenemontero_/video/7712916171686825238?lang=es",
@@ -350,15 +367,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-11-15T09:19:01+00:00",
-     "t": "Irene Montero: \"Si los votos de izquierdas sirven para que no cambie nada, el PP y Vox han ganado igual\" #PazCasaTrabajo29N https://www.eldiario.es/politica/irene-montero-si-votos-izquierdas-sirven-no-cambie-pp-vox-han-g",
-     "u": "https://t.me/ahorapodemos/2870",
-     "v": 5760,
-     "fmt": [
-      "enlace"
-     ]
     }
    ]
   },
@@ -369,7 +377,7 @@
    "url": "https://t.me/juntsxcat",
    "nombre": "Junts per Catalunya🎗",
    "origen": "enlazado_web",
-   "seguidores": 3940,
+   "seguidores": 3930,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -466,41 +474,34 @@
     {
      "f": "2026-12-22",
      "n": 3940
+    },
+    {
+     "f": "2026-12-25",
+     "n": 3930
     }
    ],
-   "mensajes_archivados": 176,
+   "mensajes_archivados": 181,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-24",
    "ventana": {
     "dias": 30,
-    "mensajes": 43,
-    "por_dia": 1.4,
-    "vistas_total": 21717,
-    "vistas_mediana": 518,
-    "vistas_por_seguidor": 0.13,
+    "mensajes": 36,
+    "por_dia": 1.2,
+    "vistas_total": 16272,
+    "vistas_mediana": 482,
+    "vistas_por_seguidor": 0.12,
     "temas": {
-     "empleo": 1
+     "empleo": 1,
+     "economía": 1
     },
-    "con_tema": 1,
+    "con_tema": 2,
     "formatos": {
-     "imagen": 25,
-     "enlace": 9,
-     "texto": 9
+     "imagen": 22,
+     "texto": 7,
+     "enlace": 7
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 4
-     },
-     {
-      "f": "2026-11-23",
-      "n": 5
-     },
-     {
-      "f": "2026-11-24",
-      "n": 3
-     },
      {
       "f": "2026-11-25",
       "n": 2
@@ -559,54 +560,62 @@
      },
      {
       "f": "2026-12-22",
-      "n": 1
+      "n": 2
+     },
+     {
+      "f": "2026-12-23",
+      "n": 2
+     },
+     {
+      "f": "2026-12-24",
+      "n": 2
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-22T15:49:01+00:00",
-     "t": "INTERVENCIÓ JOSEP MARIA CRUSET DIPUTACIÓ PERMANENT 🤝 Nosaltres seguirem al costat dels autònoms i de la classe mitjana i treballadora catalana. 🚨 El trilerisme del PSOE els ha portat a perdre el govern espanyol. Els ho v",
-     "u": "https://t.me/juntsxcat/6088",
-     "v": 166,
+     "f": "2026-12-24T15:04:07+00:00",
+     "t": "📣 Convocatòria a l'acte d'homenatge al president Macià “Catalans, sapigueu fer-vos dignes de Catalunya!\" 📅 Divendres 25 de desembre de 2026, a les 8.25h 📌 Pla de la Fe, Cementiri de Montjuïc 📲 https://x.com/juntsxcat/sta",
+     "u": "https://t.me/juntsxcat/6093",
+     "v": 482,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-17T16:02:25+00:00",
-     "t": "📢 BENTORNAT PRESIDENT 🗞️ Ja pots llegir el butlletí especial de MÉS JUNTS pel retorn del president Carles Puigdemont- #MESJunts ▶️ Mira-ho aquí 👉🏻 https://juntsxcat.info/MesJunts163",
-     "u": "https://t.me/juntsxcat/6087",
-     "v": 542,
+     "f": "2026-12-24T07:04:21+00:00",
+     "t": "",
+     "u": "https://t.me/juntsxcat/6092",
+     "v": 564,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-11T11:07:36+00:00",
-     "t": "Demà és el dia. Després de 9 anys d’exili, el president torna a Catalunya. Omplim el parc de la Ciutadella!💛💛💛 📍 Parc de la Ciutadella · 🕐 11h",
-     "u": "https://t.me/juntsxcat/6085",
-     "v": 467,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-10T09:48:33+00:00",
-     "t": "Secretari general Jordi Turull al Cafè d'Idees de la 2cat👇 🗣️“Que el PSC no rebi el president Puigdemont al Parlament forma part de la seva lògica i coherència. Van estar al costat dels qui van dissoldre el Parlament i e",
-     "u": "https://t.me/juntsxcat/6084",
-     "v": 470,
+     "f": "2026-12-23T14:43:04+00:00",
+     "t": "Ni a la dreta ni a l’esquerra d’Espanya. Sempre al costat de Catalunya. https://www.instagram.com/reel/DhSzBh-AauX/?avpt=aTVoNzQ5c2g0MDA0",
+     "u": "https://t.me/juntsxcat/6091",
+     "v": 647,
      "fmt": [
       "texto"
      ]
     },
     {
-     "f": "2026-12-10T09:48:33+00:00",
-     "t": "",
-     "u": "https://t.me/juntsxcat/6083",
-     "v": 464,
+     "f": "2026-12-23T14:43:04+00:00",
+     "t": "📄NOTA DE PREMSA Junts al Congrés: “Ni a la dreta ni a l’esquerra d’Espanya. Sempre al costat de Catalunya” https://junts.cat/actualitat/junts-al-congres-ni-a-la-dreta-ni-a-lesquerra-despanya-sempre-al-costat-de-catalunya",
+     "u": "https://t.me/juntsxcat/6090",
+     "v": 640,
      "fmt": [
-      "imagen"
+      "enlace"
+     ]
+    },
+    {
+     "f": "2026-12-22T17:24:24+00:00",
+     "t": "📄NOTA DE PREMSA https://junts.cat/actualitat/junts-vota-a-favor-de-les-mesures-de-suport-als-autonoms-i-de-la-prorroga-de-limpost-a-la-banca-per-coherencia-amb-les-posicions-que-sempr",
+     "u": "https://t.me/juntsxcat/6089",
+     "v": 697,
+     "fmt": [
+      "enlace"
      ]
     }
    ]
@@ -618,7 +627,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 545,
+   "seguidores": 544,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -715,45 +724,38 @@
     {
      "f": "2026-12-22",
      "n": 545
+    },
+    {
+     "f": "2026-12-25",
+     "n": 544
     }
    ],
-   "mensajes_archivados": 196,
+   "mensajes_archivados": 200,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 115,
-    "por_dia": 3.8,
-    "vistas_total": 9476,
-    "vistas_mediana": 84,
+    "mensajes": 90,
+    "por_dia": 3.0,
+    "vistas_total": 7053,
+    "vistas_mediana": 81,
     "vistas_por_seguidor": 0.15,
     "temas": {
-     "economía": 10,
-     "empleo": 6,
-     "vivienda": 6,
-     "seguridad": 5,
-     "educación": 1
+     "seguridad": 4,
+     "economía": 4,
+     "vivienda": 4,
+     "empleo": 1,
+     "educación": 1,
+     "inmigración": 1
     },
-    "con_tema": 14,
+    "con_tema": 9,
     "formatos": {
-     "vídeo": 80,
-     "imagen": 34,
+     "vídeo": 57,
+     "imagen": 32,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 7
-     },
-     {
-      "f": "2026-11-23",
-      "n": 11
-     },
-     {
-      "f": "2026-11-24",
-      "n": 11
-     },
      {
       "f": "2026-11-25",
       "n": 7
@@ -848,52 +850,60 @@
      },
      {
       "f": "2026-12-22",
-      "n": 3
+      "n": 4
+     },
+     {
+      "f": "2026-12-23",
+      "n": 2
+     },
+     {
+      "f": "2026-12-25",
+      "n": 1
      }
     ]
    },
    "ultimos": [
     {
+     "f": "2026-12-25T09:50:29+00:00",
+     "t": "Maribel Vaquero, portavoz en el Congreso, sobre el discurso de Felipe VI: \"Se llena la boca con la unidad y la convivencia del 78 mientras se le olvida la necesidad de esclarecer lo ocurrido durante la Transición y recon",
+     "u": "https://t.me/eajpnveus/9975",
+     "v": 65,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-23T08:12:06+00:00",
+     "t": "Si resides en Araba, Bizkaia, Gipuzkoa o Nafarroa y tienes nacionalidad extranjera, recuerda que debes inscribirte en el censo electoral para poder votar en las próximas Elecciones Municipales del 23 de mayo de 2027: 🇪🇺 ",
+     "u": "https://t.me/eajpnveus/9970",
+     "v": 109,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-23T07:00:42+00:00",
+     "t": "Gaurko agenda: 📻 8:30 | Javier Ollo burukidearekin solasaldia Euskalerria Irratian. 🏛️ 9:00 | Maribel Vaquero bozeramailearen agerraldia Kongresuan. Zuzenean: https://youtube.com/live/WfThqeeigWE 📻 9:00 | Mikel Jauregi s",
+     "u": "https://t.me/eajpnveus/9969",
+     "v": 109,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-22T17:37:58+00:00",
+     "t": "Eusko Jaurlaritzak bi milioi euroko dirulaguntza emango dio Seaska - Iparraldeko Ikastolen Elkarteari, Donapaleuko lizeoa sortzeko helburu. Mugaren bi aldetan, euskara bultza eta indar dezagun! GEHIAGO IRAKURRI",
+     "u": "https://t.me/eajpnveus/9968",
+     "v": 116,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
      "f": "2026-12-22T12:24:26+00:00",
      "t": "EAJ-PNV y Coalición Canaria hemos acordado constituirnos en grupo parlamentario en el Congreso de los Diputados bajo la denominación de “Grupo Parlamentario Vasco-Canario”. “Euskal-Kanariar Talde Parlamentario” berbera o",
      "u": "https://t.me/eajpnveus/9967",
      "v": 71,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-22T10:15:07+00:00",
-     "t": "Eguberri on! 🎄✨ Bakea, osasuna eta maitasuna opa nahi dizkizuegu eta 2027 urte berria zoriontsua izan dadila!",
-     "u": "https://t.me/eajpnveus/9966",
-     "v": 80,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-22T07:02:33+00:00",
-     "t": "Gaurko agenda: 📻 8:30 | Joseba Díez Antxustegi burukidea eta Legebiltzarrean bozeramaileari elkarrizketa Radio Euskadin. Zuzenean: https://www.youtube.com/live/desj_OrmogI 📻 9:00 | Aritz Abaroa legebiltzarkidearekin sola",
-     "u": "https://t.me/eajpnveus/9965",
-     "v": 87,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-21T19:31:39+00:00",
-     "t": "Alderdi baten proiektu politikoa ezagutzeko tresna nagusia aurrekontua da. Los presupuestos para 2027 que hemos aprobado hoy dan estabilidad a Euskadi y apuestan por los servicios públicos.",
-     "u": "https://t.me/eajpnveus/9964",
-     "v": 93,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-21T14:44:23+00:00",
-     "t": "Eusko Jaurlaritzako 2027rako aurrekontuak onartuta, zerbitzu publikoak sendotzen dituen eta ekonomia produktiboaren eta egonkortasunaren alde egiten duen Herri ereduaren islada. Los presupuestos para 2027 del Gobierno Va",
-     "u": "https://t.me/eajpnveus/9959",
-     "v": 47,
      "fmt": [
       "imagen"
      ]
@@ -1004,46 +1014,38 @@
     {
      "f": "2026-12-22",
      "n": 2840
+    },
+    {
+     "f": "2026-12-25",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 129,
+   "mensajes_archivados": 135,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-24",
    "ventana": {
     "dias": 30,
-    "mensajes": 82,
-    "por_dia": 2.7,
-    "vistas_total": 50430,
-    "vistas_mediana": 646,
-    "vistas_por_seguidor": 0.23,
+    "mensajes": 74,
+    "por_dia": 2.5,
+    "vistas_total": 42528,
+    "vistas_mediana": 578,
+    "vistas_por_seguidor": 0.2,
     "temas": {
+     "empleo": 3,
      "seguridad": 2,
      "vivienda": 1,
-     "empleo": 1,
      "economía": 1,
      "corrupción y justicia": 1
     },
-    "con_tema": 4,
+    "con_tema": 6,
     "formatos": {
-     "imagen": 40,
-     "vídeo": 24,
-     "enlace": 16,
-     "texto": 2
+     "imagen": 37,
+     "vídeo": 22,
+     "enlace": 12,
+     "texto": 3
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 3
-     },
-     {
-      "f": "2026-11-23",
-      "n": 6
-     },
-     {
-      "f": "2026-11-24",
-      "n": 5
-     },
      {
       "f": "2026-11-25",
       "n": 3
@@ -1135,53 +1137,61 @@
      {
       "f": "2026-12-22",
       "n": 2
+     },
+     {
+      "f": "2026-12-23",
+      "n": 2
+     },
+     {
+      "f": "2026-12-24",
+      "n": 4
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-22T09:35:54+00:00",
-     "t": "⚡️🎙️ Euskalerria Irratian elkarrizketatu dute Eneka Maiz, EH Bilduren Nafarroako diputatua Kongresuan. IKUSI ELKARRIZKETA OSOA «Esnatzen ari gara. Makila hor daukagu, gertu eta aktibatu beharra dago. Eta horretan ari gar",
-     "u": "https://t.me/ehbildu/10835",
-     "v": 428,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-22T08:41:46+00:00",
-     "t": "🗳 ADI | 2027KO MAIATZAREN 23KO HAUTESKUNDEAK Europar Batasuneko herrialderen bateko herritarra bazara eta Hego Euskal Herrian inoiz bozkatu ez baduzu, ezinbestekoa da hautesle-erroldan izena ematea eta udal hauteskundeet",
-     "u": "https://t.me/ehbildu/10834",
-     "v": 533,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-21T12:25:44+00:00",
-     "t": "EH Bilduk abstentziora jo du Eusko Jaurlaritzaren aurrekontuen bozketan: garai ilunen aurrean, gobernantza eredua aldatzeko keinu bat Eskua luzatu eta, Nafarroan eta Ipar Euskal Herrian bezala, Araba, Bizkaia eta Gipuzko",
-     "u": "https://t.me/ehbildu/10830",
-     "v": 436,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-21T11:04:01+00:00",
-     "t": "Este país, cuando entiende que hay algo importante en juego, siempre responde. La gente ha ido a votar masivamente y ahora nos toca estar a la altura del mandato popular. GARAko elkarrizketa osoa ikusgai",
-     "u": "https://t.me/ehbildu/10829",
-     "v": 499,
+     "f": "2026-12-24T11:20:03+00:00",
+     "t": "Hay que construir refugios democráticos y poner las instituciones al servicio de nuestro pueblo frente a la agenda de involución que nos quieren imponer. Nos quieren separados, pero les responderemos unidos. ENTREVISTA E",
+     "u": "https://t.me/ehbildu/10852",
+     "v": 535,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-21T10:16:42+00:00",
-     "t": "🎯 Las elecciones se ganan sembrando principios, valores y proyectos durante décadas. Con humildad, honradez, sin dar espectáculos, priorizando el país y articulando frentes amplios con programas de mínimos.",
-     "u": "https://t.me/ehbildu/10828",
-     "v": 516,
+     "f": "2026-12-24T10:18:40+00:00",
+     "t": "Los vascos y las vascas no tenemos Rey. Ni acudiremos a la ronda de consultas ni valoraremos su discurso. Gurea aske eta berdinen Euskal Errepublika! ✊",
+     "u": "https://t.me/ehbildu/10851",
+     "v": 549,
      "fmt": [
       "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-24T08:59:22+00:00",
+     "t": "⚡️🎙 Entrevista en Radio Euskadi a Oskar Matute, portavoz de EH Bildu en el Congreso. «Sabemos lo que viene: una agenda de involución, recortes y negación de derechos. Ya han empezado limitando el uso de lenguas oficiales",
+     "u": "https://t.me/ehbildu/10850",
+     "v": 614,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-12-24T06:22:02+00:00",
+     "t": "🎙 ENTREVISTA Egun on! A partir de las 9:00, entrevistarán al portavoz de EH Bildu en el Congreso, Oskar Matute, en 'Boulevard' de Radio Euskadi. Sigue la entrevista EN DIRECTO",
+     "u": "https://t.me/ehbildu/10849",
+     "v": 577,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-23T19:51:39+00:00",
+     "t": "Madrilen aginduko dutenak gutxiengo dira Euskal Herrian. Eta gero eta gutxiago izango dira herri gisa eta herritar gisa dagozkigun eskubideak ukatzen tematzen badira. Hitzematen dugu: herri honi zor gatzaizkio eta ez dio",
+     "u": "https://t.me/ehbildu/10839",
+     "v": 617,
+     "fmt": [
+      "imagen"
      ]
     }
    ]
@@ -1290,42 +1300,34 @@
     {
      "f": "2026-12-22",
      "n": 1420
+    },
+    {
+     "f": "2026-12-25",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 178,
+   "mensajes_archivados": 179,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-21",
+   "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 45,
-    "por_dia": 1.5,
-    "vistas_total": 10573,
-    "vistas_mediana": 243,
-    "vistas_por_seguidor": 0.17,
+    "mensajes": 31,
+    "por_dia": 1.0,
+    "vistas_total": 6334,
+    "vistas_mediana": 191,
+    "vistas_por_seguidor": 0.13,
     "temas": {
      "economía": 1,
      "corrupción y justicia": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 26,
-     "vídeo": 16,
+     "imagen": 16,
+     "vídeo": 12,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 4
-     },
-     {
-      "f": "2026-11-23",
-      "n": 7
-     },
-     {
-      "f": "2026-11-24",
-      "n": 4
-     },
      {
       "f": "2026-11-25",
       "n": 4
@@ -1381,10 +1383,23 @@
      {
       "f": "2026-12-21",
       "n": 1
+     },
+     {
+      "f": "2026-12-23",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-23T11:16:59+00:00",
+     "t": "Co \"Sempre en Galiza\" na man, Bieito Lobeira promete o cargo de senador, unha voz para defender todo o pobo galego e as maiorías sociais.",
+     "u": "https://t.me/bloquenacionalistagalego/2923",
+     "v": 256,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-21T14:35:18+00:00",
      "t": "Que nunca falten a esperanza e a ilusión. Bo Nadal!",
@@ -1419,15 +1434,6 @@
      "v": 222,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-15T13:40:58+00:00",
-     "t": "De Marcial Dorado a Sito Miñanco.",
-     "u": "https://t.me/bloquenacionalistagalego/2918",
-     "v": 283,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -1536,6 +1542,10 @@
     {
      "f": "2026-12-22",
      "n": 83
+    },
+    {
+     "f": "2026-12-25",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
@@ -1543,9 +1553,9 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 9,
-    "por_dia": 0.3,
-    "vistas_total": 75,
+    "mensajes": 7,
+    "por_dia": 0.2,
+    "vistas_total": 42,
     "vistas_mediana": 6,
     "vistas_por_seguidor": 0.07,
     "temas": {
@@ -1555,20 +1565,11 @@
     "con_tema": 4,
     "formatos": {
      "imagen": 4,
-     "enlace": 2,
      "vídeo": 2,
-     "texto": 1
+     "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 1
-     },
-     {
-      "f": "2026-11-24",
-      "n": 1
-     },
      {
       "f": "2026-11-26",
       "n": 2
@@ -1650,7 +1651,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5030,
+   "seguidores": 5020,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1747,45 +1748,37 @@
     {
      "f": "2026-12-22",
      "n": 5030
+    },
+    {
+     "f": "2026-12-25",
+     "n": 5020
     }
    ],
-   "mensajes_archivados": 182,
+   "mensajes_archivados": 184,
    "primero": "2026-09-28",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 35,
-    "por_dia": 1.2,
-    "vistas_total": 20779,
-    "vistas_mediana": 599,
-    "vistas_por_seguidor": 0.12,
+    "mensajes": 28,
+    "por_dia": 0.9,
+    "vistas_total": 14628,
+    "vistas_mediana": 574,
+    "vistas_por_seguidor": 0.11,
     "temas": {
-     "vivienda": 2,
+     "vivienda": 1,
      "corrupción y justicia": 1,
      "economía": 1,
      "educación": 1
     },
-    "con_tema": 4,
+    "con_tema": 3,
     "formatos": {
-     "texto": 18,
-     "imagen": 8,
+     "texto": 14,
      "enlace": 7,
+     "imagen": 5,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 3
-     },
-     {
-      "f": "2026-11-23",
-      "n": 4
-     },
-     {
-      "f": "2026-11-24",
-      "n": 2
-     },
      {
       "f": "2026-11-25",
       "n": 3
@@ -1840,11 +1833,33 @@
      },
      {
       "f": "2026-12-22",
+      "n": 2
+     },
+     {
+      "f": "2026-12-23",
       "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-23T17:20:09+00:00",
+     "t": "‼️ ACTUALIZACIÓN DE #AGENDA ⏰ 18:35 La diputada del Frente Amplio y Cocoordinadora de Sumar, Verónica Barbero, es entrevistado en ‘Malas Lenguas’ de La2. 📺 Podéis seguirla en directo en este enlace: https://sumar.ink/3Yg",
+     "u": "https://t.me/Sumar_Oficial/5001",
+     "v": 629,
+     "fmt": [
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-12-22T17:49:09+00:00",
+     "t": "👋 ¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Miércoles, 23 de diciembre. ⏰ 08:20. La diputada del Frente Amplio y Cocoordinadora de Sumar, Verónica Barbero, es entrevistada en ‘La Mirada Crítica’ de Telecin",
+     "u": "https://t.me/Sumar_Oficial/5000",
+     "v": 811,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-22T10:54:25+00:00",
      "t": "‼ ACTUALIZACIÓN DE AGENDA DE HOY MARTES 22 DE DICIEMBRE ⏰ 12.45 h. 📺 Aina Vidal, portavoz de los Comuns y portavoz adjunta primera del Grupo Parlamentario Plurinacional Sumar, interviene en el programa Al Rojo Vivo de La",
@@ -1868,24 +1883,6 @@
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Lunes, 21 de diciembre ⏰ 10:30. Verónica Barbero, diputada del Grupo Plurinacional Frente Amplio y Cocoordinadora de Sumar, entrega sus credenciales para obtener ",
      "u": "https://t.me/Sumar_Oficial/4997",
      "v": 700,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-17T07:20:03+00:00",
-     "t": "⏱️ En unos minutos, la cocoordinadora de Movimiento Sumar y diputada del Frente Amplio,Verónica Barbero, es entrevistada en el programa Las Mañanas de RNE. 📻 Puedes seguirlo aquí: https://sumar.ink/4iXuv7t",
-     "u": "https://t.me/Sumar_Oficial/4996",
-     "v": 541,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-14T18:02:18+00:00",
-     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Martes, 15 de diciembre ⏰ 09:30. Las ministras y ministros de Sumar participan en la reunión del Consejo de Ministros. 🌳 Complejo de la Moncloa.",
-     "u": "https://t.me/Sumar_Oficial/4995",
-     "v": 748,
      "fmt": [
       "texto"
      ]
@@ -1996,45 +1993,33 @@
     {
      "f": "2026-12-22",
      "n": 6860
+    },
+    {
+     "f": "2026-12-25",
+     "n": 6860
     }
    ],
-   "mensajes_archivados": 167,
+   "mensajes_archivados": 169,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-21",
+   "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 30,
-    "por_dia": 1.0,
-    "vistas_total": 19849,
-    "vistas_mediana": 672,
-    "vistas_por_seguidor": 0.1,
+    "mensajes": 22,
+    "por_dia": 0.7,
+    "vistas_total": 11508,
+    "vistas_mediana": 569,
+    "vistas_por_seguidor": 0.08,
     "temas": {
-     "economía": 2,
-     "vivienda": 1,
-     "sanidad": 1,
-     "educación": 1,
-     "seguridad": 1
+     "economía": 1
     },
-    "con_tema": 3,
+    "con_tema": 1,
     "formatos": {
-     "vídeo": 17,
-     "imagen": 12,
+     "vídeo": 11,
+     "imagen": 10,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 3
-     },
-     {
-      "f": "2026-11-23",
-      "n": 3
-     },
-     {
-      "f": "2026-11-24",
-      "n": 4
-     },
      {
       "f": "2026-11-25",
       "n": 1
@@ -2082,10 +2067,32 @@
      {
       "f": "2026-12-21",
       "n": 1
+     },
+     {
+      "f": "2026-12-23",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-23T17:26:34+00:00",
+     "t": "🗓️ ¡Buenas tardes! Os compartimos la agenda de la Ejecutiva del PSOE del jueves 24 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-24-de-diciembre/",
+     "u": "https://t.me/canalPSOE/11512",
+     "v": 672,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-23T15:37:40+00:00",
+     "t": "A los socialistas nos preocupan las políticas de PP y Vox. Exigimos transparencia a Feijóo y Abascal. Los españoles y las españolas tienen derecho a saber qué están negociando y qué acuerdos pretenden alcanzar.",
+     "u": "https://t.me/canalPSOE/11511",
+     "v": 742,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-21T18:10:38+00:00",
      "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del martes 22 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-martes-22-de-diciembre-de-2026/",
@@ -2109,24 +2116,6 @@
      "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del domingo 20 de diciembre. https://www.psoe.es/agenda/previsiones-domingo-20-de-diciembre/",
      "u": "https://t.me/canalPSOE/11508",
      "v": 569,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-19T15:10:45+00:00",
-     "t": "Salvador Illa: “El mismo día que la UDEF entraba en la sede de Vox, Feijóo le abría a Vox las puertas de la Moncloa” “No son los mejores augurios para la entrada, por primera vez, de la extrema derecha en el gobierno de ",
-     "u": "https://t.me/canalPSOE/11507",
-     "v": 699,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-18T20:41:54+00:00",
-     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del sábado 19 de diciembre. https://www.psoe.es/agenda/previsiones-sabado-19-de-diciembre/",
-     "u": "https://t.me/canalPSOE/11506",
-     "v": 489,
      "fmt": [
       "vídeo"
      ]
@@ -2237,41 +2226,32 @@
     {
      "f": "2026-12-22",
      "n": 3220
+    },
+    {
+     "f": "2026-12-25",
+     "n": 3220
     }
    ],
-   "mensajes_archivados": 152,
+   "mensajes_archivados": 155,
    "primero": "2026-03-12",
-   "ultimo": "2026-12-04",
+   "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 37,
-    "por_dia": 1.2,
-    "vistas_total": 17037,
-    "vistas_mediana": 493,
-    "vistas_por_seguidor": 0.15,
+    "mensajes": 23,
+    "por_dia": 0.8,
+    "vistas_total": 8647,
+    "vistas_mediana": 356,
+    "vistas_por_seguidor": 0.11,
     "temas": {
-     "sanidad": 3
+     "sanidad": 2
     },
-    "con_tema": 3,
+    "con_tema": 2,
     "formatos": {
-     "vídeo": 19,
-     "imagen": 17,
-     "texto": 1
+     "imagen": 15,
+     "vídeo": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 6
-     },
-     {
-      "f": "2026-11-23",
-      "n": 6
-     },
-     {
-      "f": "2026-11-24",
-      "n": 5
-     },
      {
       "f": "2026-11-25",
       "n": 5
@@ -2307,10 +2287,45 @@
      {
       "f": "2026-12-04",
       "n": 1
+     },
+     {
+      "f": "2026-12-24",
+      "n": 1
+     },
+     {
+      "f": "2026-12-25",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-25T07:39:34+00:00",
+     "t": "",
+     "u": "https://t.me/esquerrarepublicana/3318",
+     "v": 313,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-25T07:02:24+00:00",
+     "t": "",
+     "u": "https://t.me/esquerrarepublicana/3317",
+     "v": 343,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-24T13:24:09+00:00",
+     "t": "",
+     "u": "https://t.me/esquerrarepublicana/3316",
+     "v": 438,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-04T12:21:32+00:00",
      "t": "",
@@ -2325,33 +2340,6 @@
      "t": "Els joves són fatxes, deien.",
      "u": "https://t.me/esquerrarepublicana/3312",
      "v": 413,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-02T11:37:31+00:00",
-     "t": "Catalunya pot comptar amb Esquerra Republicana. Defensarem el país. Us defensarem ✊🏻",
-     "u": "https://t.me/esquerrarepublicana/3308",
-     "v": 414,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-01T18:50:36+00:00",
-     "t": "Gràcies per haver contribuït a defensar el país i la seva gent! La feina continua, i et necessitarem: 📱 Segueix-nos també a Instagram, TikTok i X. ❤️ I si vols fer un pas més, fes-te militant: https://capturedata.gladtol",
-     "u": "https://t.me/esquerrarepublicana/3307",
-     "v": 293,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-11-30T12:45:36+00:00",
-     "t": "Esquerra Republicana es consolida com l'esquerra nacional del país, mentre a l'estat espanyol guanya l'enemic declarat del poble català. Seran anys difícils, però defensarem el país i us defensarem amb tota la força que ",
-     "u": "https://t.me/esquerrarepublicana/3306",
-     "v": 380,
      "fmt": [
       "imagen"
      ]
@@ -2462,6 +2450,10 @@
     {
      "f": "2026-12-22",
      "n": 1010
+    },
+    {
+     "f": "2026-12-25",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2499,7 +2491,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 591000,
+   "seguidores": 592000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2588,48 +2580,40 @@
     {
      "f": "2026-12-22",
      "n": 591000
+    },
+    {
+     "f": "2026-12-25",
+     "n": 592000
     }
    ],
-   "mensajes_archivados": 229,
+   "mensajes_archivados": 232,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-22",
+   "ultimo": "2026-12-24",
    "ventana": {
     "dias": 30,
-    "mensajes": 121,
-    "por_dia": 4.0,
-    "vistas_total": 7534780,
-    "vistas_mediana": 66900,
-    "vistas_por_seguidor": 0.11,
+    "mensajes": 106,
+    "por_dia": 3.5,
+    "vistas_total": 6130680,
+    "vistas_mediana": 59400,
+    "vistas_por_seguidor": 0.1,
     "temas": {
-     "corrupción y justicia": 13,
+     "corrupción y justicia": 12,
      "seguridad": 11,
-     "empleo": 4,
      "educación": 4,
+     "empleo": 2,
      "inmigración": 1,
      "economía": 1,
      "sanidad": 1
     },
-    "con_tema": 29,
+    "con_tema": 26,
     "formatos": {
-     "imagen": 53,
-     "vídeo": 45,
-     "texto": 16,
-     "enlace": 8
+     "imagen": 48,
+     "vídeo": 36,
+     "texto": 17,
+     "enlace": 6
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 3
-     },
-     {
-      "f": "2026-11-23",
-      "n": 7
-     },
-     {
-      "f": "2026-11-24",
-      "n": 8
-     },
      {
       "f": "2026-11-25",
       "n": 5
@@ -2732,11 +2716,42 @@
      },
      {
       "f": "2026-12-22",
-      "n": 6
+      "n": 7
+     },
+     {
+      "f": "2026-12-24",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-24T18:33:30+00:00",
+     "t": "Feliz Navidad a todos, familia. Que Dios os bendiga. 💫 🇪🇸",
+     "u": "https://t.me/Alviseperez/15310",
+     "v": 51800,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-24T17:05:39+00:00",
+     "t": "",
+     "u": "https://t.me/Alviseperez/15309",
+     "v": 55100,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-22T17:15:22+00:00",
+     "t": "ALVISE PÉREZ. «¡Buenos días a todos! Esta semana se empieza a cerrar por fin la instrucción del bulo de Cryptospain que el Parlamento Europeo ya archivó y del que la Audiencia Nacional me exculpó en su totalidad. Pero ti",
+     "u": "https://t.me/Alviseperez/15308",
+     "v": 79300,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-22T15:14:58+00:00",
      "t": "🔴 Una jueza de Madrid abre diligencias contra José Bono por presuntos delitos de tráfico de influencias, falsedad documental y blanqueo de capitales. La penúltima promesa prometida por Alvise Pérez vuelve a cumplirse.",
@@ -2751,33 +2766,6 @@
      "t": "Ha costado mucho esfuerzo. Nadie agradecerá nada. Ningún periódico dará nombres. Pero puedo deciros en exclusiva que se ha logrado la libertad de un español secuestrado desde hace tiempo, solo con diplomacia, contactos y",
      "u": "https://t.me/Alviseperez/15306",
      "v": 27100,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-22T12:00:24+00:00",
-     "t": "ÚLTIMA HORA: Cayetana Álvarez de Toledo Presidente del Congreso de los Diputados.",
-     "u": "https://t.me/Alviseperez/15305",
-     "v": 43900,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-22T11:11:00+00:00",
-     "t": "https://x.com/alviseperez/status/2135331979818049620?s=46",
-     "u": "https://t.me/Alviseperez/15304",
-     "v": 45800,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-22T07:04:51+00:00",
-     "t": "Cosas normalizadas en España que son un ATRACO inmoral que debería ser ILEGAL: 1. Los gorrillas amenazándote por aparcar el coche. 2. Que tengas que pagar por la mera matriculación de tu vehículo. 3. Pagar por trabajar p",
-     "u": "https://t.me/Alviseperez/15303",
-     "v": 56500,
      "fmt": [
       "texto"
      ]
@@ -2880,45 +2868,35 @@
     {
      "f": "2026-12-22",
      "n": 2430
+    },
+    {
+     "f": "2026-12-25",
+     "n": 2430
     }
    ],
-   "mensajes_archivados": 143,
+   "mensajes_archivados": 144,
    "primero": "2024-05-03",
-   "ultimo": "2026-12-10",
+   "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 31,
-    "por_dia": 1.0,
-    "vistas_total": 26436,
-    "vistas_mediana": 733,
-    "vistas_por_seguidor": 0.3,
+    "mensajes": 24,
+    "por_dia": 0.8,
+    "vistas_total": 19471,
+    "vistas_mediana": 696,
+    "vistas_por_seguidor": 0.29,
     "temas": {
-     "vivienda": 8,
-     "empleo": 2,
-     "economía": 2,
-     "sanidad": 1,
-     "educación": 1,
+     "vivienda": 4,
+     "economía": 1,
+     "empleo": 1,
      "inmigración": 1
     },
-    "con_tema": 9,
+    "con_tema": 5,
     "formatos": {
-     "vídeo": 18,
-     "imagen": 13
+     "vídeo": 14,
+     "imagen": 10
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-22",
-      "n": 3
-     },
-     {
-      "f": "2026-11-23",
-      "n": 3
-     },
-     {
-      "f": "2026-11-24",
-      "n": 2
-     },
      {
       "f": "2026-11-25",
       "n": 4
@@ -2950,10 +2928,23 @@
      {
       "f": "2026-12-10",
       "n": 2
+     },
+     {
+      "f": "2026-12-23",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-23T10:50:27+00:00",
+     "t": "La primera decisión de Feijóo ha sido nombrar presidenta del Congreso a Cayetana Álvarez de Toledo, toda una declaración de intenciones: una aristócrata, clasista y racista que defiende los privilegios de unos pocos, y q",
+     "u": "https://t.me/adacolau/2449",
+     "v": 945,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-10T16:20:53+00:00",
      "t": "A partir de enero, personalmente me comprometo a ir a todos los territorios de este país, porque creo que es necesario ir a escuchar en primer lugar, pero sobre todo para trabajar desde ya en la alternativa que va a nece",
@@ -2986,15 +2977,6 @@
      "t": "Vienen tiempos duros donde la ultraderecha ya está señalando a las mujeres feministas, a los migrantes y a las personas LGTBI, entre muchos otros colectivos. 🏳️‍🌈🏳️‍⚧️ Precisamente por eso, las personas que tenemos ciert",
      "u": "https://t.me/adacolau/2445",
      "v": 465,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-04T10:04:04+00:00",
-     "t": "Mi compromiso es con la gente, que sepan que nadie se quedará solo y que el Frente Amplio será el muro que se encuentren las políticas del PP y Vox. Y también estaremos para trabajar una alternativa de futuro, de izquier",
-     "u": "https://t.me/adacolau/2444",
-     "v": 994,
      "fmt": [
       "vídeo"
      ]
