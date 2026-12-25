@@ -6,10 +6,11 @@
 
 Salida: brujula/data/macro.json, brujula/data/ibex.json y brujula/data/manifest.json.
 Cada archivo lleva su fuente y su fecha de dato para que cualquier cifra sea trazable.
-Uso (raíz del repo): python3 scripts/brujula/build_datos.py
+Uso (raíz del repo): python3 scripts/brujula/build_datos.py [--solo ibex]   (--solo ibex no toca los datos macro)
 """
 import json
 import re
+import sys
 import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
@@ -50,7 +51,9 @@ macro = {
     "riesgoRecesion": m["sources"].get("riesgoRecesion"),
     "origen": "macrodata-espana/data.json",
 }
-guardar("macro.json", macro)
+SOLO_IBEX = sys.argv[1:] == ["--solo", "ibex"]
+if not SOLO_IBEX:
+    guardar("macro.json", macro)
 
 # ---- IBEX 35 ----
 b = J("ibex35/data.json")
@@ -70,8 +73,9 @@ ibex = {
 }
 guardar("ibex.json", ibex)
 
+previo = J("brujula/data/manifest.json") if SOLO_IBEX else {}
 guardar("manifest.json", {
-    "macro": {"fecha_dato": m["lastUpdated"], "generado": ahora},
+    "macro": previo.get("macro") or {"fecha_dato": m["lastUpdated"], "generado": ahora},
     "ibex": {"fecha_dato": b["fechaDatos"], "generado": ahora},
 })
 print(f"macro: {len(macro['indicadores'])} indicadores · ibex: {len(empresas)} empresas · fecha IBEX {b['fechaDatos']}")

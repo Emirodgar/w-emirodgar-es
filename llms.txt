@@ -27,6 +27,9 @@
 
 - [Fichas de Brújula](https://emirodgar.es/brujula/fichas/): indicadores macro de España (IPC, PIB, paro, prima de riesgo, tipos del BCE y la Fed, Euríbor) y las 35 empresas del IBEX, con cifra, fecha, fuente y bloque para citar.
 - [Precio del oro hoy en euros](https://emirodgar.es/brujula/fichas/indicador/oro/): gramo (24 y 18 quilates) y onza en euros y dólares, actualizado tras cada sesión, con evolución y fuente (COMEX vía Yahoo Finance y tipo de cambio del BCE). Datos en JSON: https://emirodgar.es/brujula/data/oro.json
+- [Población de España](https://emirodgar.es/brujula/fichas/indicador/poblacion/): habitantes, sexo, edad, nacionalidades, nacimientos y defunciones (INE). Datos en JSON: https://emirodgar.es/brujula/data/poblacion.json
+- [Causas de muerte en España](https://emirodgar.es/brujula/fichas/indicador/causas-de-muerte/): muertes por causa y sexo, con evolución (INE). Datos en JSON: https://emirodgar.es/brujula/data/mortalidad.json
+- [Muertes por gripe, COVID-19 y otros virus en España](https://emirodgar.es/brujula/fichas/indicador/muertes-por-virus/): gripe, COVID-19, VIH/sida, hepatitis víricas y hantavirus, con sus límites (INE y Ministerio de Sanidad).
 - [Grandes empresas de España por facturación](https://emirodgar.es/brujula/fichas/#empresas): ranking propio, no exhaustivo, de grandes empresas con facturación, resultado, plantilla y enlace al documento oficial de cada cifra.
 - [Patrimonio bursátil de personas y familias en cotizadas españolas](https://emirodgar.es/brujula/fichas/#patrimonios): mínimo verificable (participación documentada × acciones × precio de cierre), con el documento de cada participación; no es la fortuna total.
 - [Metodología y fuentes de Brújula](https://emirodgar.es/brujula/fichas/metodologia/): de dónde sale cada dato, cómo se calculan los indicadores bursátiles y qué límites tienen.

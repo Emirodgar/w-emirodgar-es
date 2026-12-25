@@ -7,7 +7,7 @@ Solo usa datos del repositorio (brujula/data/*.json, generados por build_datos.p
 
 Salida: brujula/fichas/index.html, metodologia/, indicador/<slug>/, empresa/<slug>/, sitemap.xml
 Uso (raíz del repo): python3 scripts/brujula/build_fichas.py
-     python3 scripts/brujula/build_fichas.py --solo oro   (solo la ficha del oro, el índice y sus fechas en el sitemap)
+     python3 scripts/brujula/build_fichas.py --solo oro|ibex|poblacion   (solo esas fichas, el índice y sus fechas en el sitemap)
 """
 import json
 import re
@@ -60,6 +60,10 @@ PAGINAS = []  # (ruta, fecha) para el sitemap
 
 def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article"):
     url = f"{BASE}/brujula/fichas/{ruta}"
+    d = OUT / ruta.rstrip("/")
+    previa = re.search(r'"datePublished": "([^"]+)"', (d / "index.html").read_text(encoding="utf8")) if (d / "index.html").exists() else None
+    if previa:  # regenerar una ficha no cambia su fecha de publicación
+        jsonld = [{**x, "datePublished": previa[1]} if "datePublished" in x else x for x in jsonld]
     pie = (f'Elaborado por <a href="{BASE}/sobre-mi">Emilio Rodríguez García</a> con el panel <a href="/brujula/">Brújula</a>. '
            f'Última actualización: {fecha_es(FECHA)}. {NOAS} <a href="/brujula/fichas/metodologia/">Metodología y fuentes</a>.')
     html = f"""<!DOCTYPE html>
@@ -87,7 +91,6 @@ def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article"):
 </body>
 </html>
 """
-    d = OUT / ruta.rstrip("/")
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(html, encoding="utf8")
     PAGINAS.append(ruta)
@@ -229,8 +232,102 @@ def ficha_oro():
     dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": "Precio del oro en euros y dólares", "description": desc, "inLanguage": "es",
                "creator": AUTOR, "dateModified": FECHA, "url": url, "temporalCoverage": f"{ORO['inicio']}/{ORO['fecha']}",
                "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/brujula/data/oro.json"}}
-    art = {**articulo(url, h1, desc, "Precio del oro"), "datePublished": "2026-12-25"}  # fija: la ficha se regenera a diario
-    pagina(ruta, "Precio del oro hoy en euros: gramo y onza | Brújula", desc, h1, cuerpo, [art, bcl, faq_ld(pares), dataset], bc)
+    pagina(ruta, "Precio del oro hoy en euros: gramo y onza | Brújula", desc, h1, cuerpo,
+           [articulo(url, h1, desc, "Precio del oro"), bcl, faq_ld(pares), dataset], bc)
+
+
+# ------------------------------------------------------------------ Población, causas de muerte y virus (datos de build_poblacion.py)
+POB = J(D / "poblacion.json") if (D / "poblacion.json").exists() else None
+MOR = J(D / "mortalidad.json") if (D / "mortalidad.json").exists() else None
+FICHAS_POB = [("poblacion", "¿Cuántos habitantes tiene España?"), ("causas-de-muerte", "¿De qué se muere en España?"), ("muertes-por-virus", "¿Cuántas personas mueren por gripe y otros virus en España?")]
+
+
+def tabla_html(cab, filas):
+    return ("<table><thead><tr>" + "".join(f"<th>{E(c)}</th>" for c in cab) + "</tr></thead><tbody>"
+            + "".join("<tr>" + "".join(f"<td>{E(str(c))}</td>" for c in f) + "</tr>" for f in filas) + "</tbody></table>")
+
+
+def ficha_demografica(slug, titulo, desc, meta, resp, secciones, pares, fuente, panel, datos, fecha_dato, tema):
+    ruta = f"indicador/{slug}/"
+    url = f"{BASE}/brujula/fichas/{ruta}"
+    h1 = dict(FICHAS_POB)[slug]
+    pares = [(h1, resp)] + pares
+    cuerpo = (f'<p class="meta">{E(meta)} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p>'
+              + "".join(f"<h2>{E(t)}</h2>{c}" for t, c in secciones)
+              + f'<p>Gráficos y más detalle en el <a href="{panel}">panel de Brújula</a>.</p><h2>Fuente y método</h2><p>{fuente}</p>{faq_html(pares)}{cita(h1, ruta, fecha_dato)}'
+              f'<h2>Datos abiertos</h2><p>Series completas en formato JSON: <a href="/brujula/data/{datos}">/brujula/data/{datos}</a>. Cita con atribución a Brújula y a la fuente original.</p>')
+    bc, bcl = migas(("Población", "/brujula/fichas/#poblacion"), (tema, None))
+    dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": f"{tema} en España", "description": desc, "inLanguage": "es", "creator": AUTOR, "dateModified": FECHA,
+               "url": url, "spatialCoverage": "España", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/brujula/data/{datos}"}}
+    pagina(ruta, titulo, desc, h1, cuerpo, [articulo(url, h1, desc, f"{tema} en España"), bcl, faq_ld(pares), dataset], bc)
+
+
+def fichas_poblacion():
+    vp = lambda a, b: f"{sg((a / b - 1) * 100, 1)} %" if b else "–"
+    pc = lambda a, b, d=1: f"{nf(a / b * 100, d)} %"
+    n0 = lambda x: nf(x, 0)
+    # --- población
+    por = {x[0]: x for x in POB["serie"]}
+    u = por[POB["fecha"]]; an = int(POB["fecha"][:4])
+    hace1, hace10 = por[f"{an - 1}-01-01"], por[f"{an - 10}-01-01"]
+    N = POB["nacionalidad"]; ex = N["serie"][-1]; mv = POB["movimiento"][-1]; ev = POB["esperanza"][-1]; es = POB["estructura"][-1]
+    p3 = N["paises"][:3]
+    fd = fecha_es(POB["fecha"])
+    resp = (f"España tenía <b>{n0(u[1])} habitantes</b> el {fd}: {n0(u[3])} mujeres ({pc(u[3], u[1])}) y {n0(u[2])} hombres. Son {n0(u[1] - hace1[1])} más que un año antes. "
+            f"El {nf(ex[2], 1)} % tiene nacionalidad extranjera ({n0(ex[1])} personas). Fuente: INE, Estadística Continua de Población.")
+    ficha_demografica("poblacion", "Población de España: habitantes, sexo, edad y nacionalidades | Brújula",
+        f"España tiene {n0(u[1])} habitantes a {fd}. Evolución desde 1971, mujeres y hombres, edad, nacionalidades, nacimientos y muertes.",
+        f"Datos a {fd}", resp,
+        [("Datos clave", tabla_html(["Dato", "Valor"], [("Habitantes", n0(u[1])), ("Mujeres", f"{n0(u[3])} ({pc(u[3], u[1])})"), ("Hombres", f"{n0(u[2])} ({pc(u[2], u[1])})"),
+            ("Variación en 1 año", vp(u[1], hace1[1])), ("Variación en 10 años", vp(u[1], hace10[1])), ("65 años o más", f"{nf(es[2], 1)} %"), ("Menores de 15 años", f"{nf(es[1], 1)} %"),
+            (f"Nacimientos ({mv[0]})", n0(mv[1])), (f"Defunciones ({mv[0]})", n0(mv[2])), (f"Esperanza de vida ({ev[0]})", f"{nf(ev[1], 1)} años (mujeres {nf(ev[3], 1)}; hombres {nf(ev[2], 1)})")])),
+         ("Evolución desde 1971", tabla_html(["1 de enero", "Habitantes", "Mujeres", "Hombres"], [(a, n0(por[f"{a}-01-01"][1]), n0(por[f"{a}-01-01"][3]), n0(por[f"{a}-01-01"][2]))
+            for a in [1971, 1981, 1991, 2001, 2011, *range(an - 5, an + 1)]])),
+         ("Nacionalidades extranjeras más numerosas", tabla_html(["Nacionalidad", "Personas", "% de extranjeros", "En 10 años"], [(x["n"], n0(x["t"]), pc(x["t"], ex[1]), vp(x["t"], x["hace10"])) for x in N["paises"][:15]]))],
+        [("¿Cuántos extranjeros viven en España?", f"El {fd} vivían en España {n0(ex[1])} personas de nacionalidad extranjera, el {nf(ex[2], 1)} % de la población. Las nacionalidades más numerosas son {p3[0]['n']} ({n0(p3[0]['t'])}), {p3[1]['n']} ({n0(p3[1]['t'])}) y {p3[2]['n']} ({n0(p3[2]['t'])})."),
+         ("¿Nacen o mueren más personas en España?", f"En {mv[0]} hubo {n0(mv[1])} nacimientos y {n0(mv[2])} defunciones: una diferencia de {n0(mv[1] - mv[2])} personas. La población {'crece por la inmigración' if mv[1] < mv[2] and u[1] > hace1[1] else 'varía además por las migraciones'}."),
+         ("¿Hay más hombres o mujeres en España?", f"Hay más mujeres: {n0(u[3])} frente a {n0(u[2])} hombres, es decir, {n0(u[3] - u[2])} más.")],
+        "Población residente según la Estadística Continua de Población del INE (tablas 56934 y 56936). Nacimientos y defunciones: INE, Movimiento Natural de la Población. Esperanza de vida: Eurostat. "
+        "La nacionalidad no es lo mismo que el país de nacimiento: quien obtiene la nacionalidad española deja de contar como extranjero.",
+        "/brujula/poblacion/", "poblacion.json", fd, "Población")
+    # --- causas de muerte
+    a = MOR["anio"]; T = MOR["total"]; t = T["t"][-1]; C = MOR["capitulos"]
+    resp = (f"En {a} murieron en España <b>{n0(t)} personas</b>. La primera causa fueron los tumores" if C[0]["n"] == "Tumores" else f"En {a} murieron en España <b>{n0(t)} personas</b>. La primera causa fue: {C[0]['n'].lower()}")
+    resp += (f" ({n0(C[0]['t'])} muertes, el {pc(C[0]['t'], t)}), seguida de las enfermedades del {C[1]['n'].lower()} ({n0(C[1]['t'])}, el {pc(C[1]['t'], t)}) y del {C[2]['n'].lower()} ({n0(C[2]['t'])}, el {pc(C[2]['t'], t)}). "
+             "Fuente: INE, Estadística de Defunciones según la Causa de Muerte.")
+    top = lambda s: max(C, key=lambda x: x[s])
+    ficha_demografica("causas-de-muerte", f"Causas de muerte en España en {a}: tumores, corazón y más | Brújula",
+        f"En {a} murieron {n0(t)} personas en España. Principales causas de muerte por sexo y evolución, con datos del INE.",
+        f"Año {a}, datos {MOR['estado']}", resp,
+        [("Grandes grupos de causas", tabla_html(["Causa", "Muertes", "% del total", "Hombres", "Mujeres"], [(x["n"], n0(x["t"]), pc(x["t"], t), n0(x["h"]), n0(x["m"])) for x in C])),
+         ("Causas concretas más frecuentes", tabla_html(["Causa", "Muertes", "En 1 año", "En 10 años"], [(x["n"], n0(x["t"]), vp(x["t"], x["hace1"]), vp(x["t"], x["hace10"])) for x in MOR["especificas"]])),
+         ("Muertes por año", tabla_html(["Año", "Muertes", "Por 100.000 habitantes"], [(MOR["anios"][i], n0(T["t"][i]), nf(T["tasa"][i], 0)) for i in range(len(MOR["anios"]) - 11, len(MOR["anios"]))]))],
+        [("¿Mueren de lo mismo los hombres y las mujeres?", f"No del todo. El grupo de causas más frecuente en los hombres fue {top('h')['n'].lower()} ({n0(top('h')['h'])} muertes) y en las mujeres, {top('m')['n'].lower()} ({n0(top('m')['m'])})."),
+         ("¿A qué edad se producen más muertes?", f"El {pc(MOR['edad_total'][-1], t)} de las muertes de {a} fueron de personas de 85 años o más.")],
+        "Estadística de Defunciones según la Causa de Muerte del INE, lista reducida (tabla 7947). Cada muerte se asigna a una sola causa, la que inició el proceso. La tabla de causas concretas no incluye categorías residuales («otros…», «resto de…»). "
+        "En 1999 la clasificación pasó de CIE-9 a CIE-10, por lo que algunas causas no son del todo comparables con años anteriores.",
+        "/brujula/mortalidad/", "mortalidad.json", f"año {a}", "Causas de muerte")
+    # --- virus
+    V = MOR["virus"]; A = MOR["anios"]; NV = {"gripe": "Gripe", "covid": "COVID-19", "hepatitis": "Hepatitis víricas", "vih": "VIH/sida", "neumonia": "Neumonía (cualquier origen)"}
+    c = {k: V[k]["serie"][-1] for k in V}; h = MOR["hantavirus"]
+    mx = lambda k: A[V[k]["serie"].index(max(V[k]["serie"]))]
+    record = ", la cifra más alta desde 1980" if mx("gripe") == a else ""
+    cuatro = c["gripe"] + c["covid"] + c["hepatitis"] + c["vih"]
+    resp = (f"En {a} murieron en España <b>{n0(c['gripe'])} personas por gripe</b>{record}, y {n0(c['covid'])} por COVID-19. El VIH/sida causó {n0(c['vih'])} muertes y las hepatitis víricas, {n0(c['hepatitis'])}. "
+            f"Los cuatro suman el {pc(cuatro, t)} de todas las muertes. Son muertes certificadas: el impacto real de la gripe es mayor. Fuente: INE.")
+    ficha_demografica("muertes-por-virus", f"Muertes por gripe, COVID-19 y otros virus en España ({a}) | Brújula",
+        f"Muertes por virus en España en {a}: {n0(c['gripe'])} por gripe y {n0(c['covid'])} por COVID-19. Evolución, edad y datos de VIH, hepatitis y hantavirus.",
+        f"Año {a}, datos {MOR['estado']}", resp,
+        [("Comparación entre virus", tabla_html(["Virus", "Muertes", "% del total", "Hombres", "Mujeres", "Año con más muertes"], [(NV[k], n0(c[k]), pc(c[k], t, 2), n0(V[k]["h"]), n0(V[k]["m"]), f"{mx(k)} ({n0(max(V[k]['serie']))})") for k in NV])),
+         ("Evolución anual", tabla_html(["Año", "Gripe", "COVID-19", "Hepatitis víricas", "VIH/sida"], [(A[i], *(n0(V[k]["serie"][i]) for k in ("gripe", "covid", "hepatitis", "vih"))) for i in range(len(A) - 11, len(A))])),
+         ("Hantavirus", f'<p>El INE no publica el hantavirus por separado. En el brote de 2026 en un crucero hubo {h["casos"]} casos y {h["fallecidos"]} muertes en todo el mundo. En España se confirmaron {h["casos_espana"]} casos, ambos dados de alta, y ninguna muerte, '
+                        f'según el <a href="{E(h["url"])}" rel="nofollow noopener">informe final del Ministerio de Sanidad</a> ({fecha_es(h["fecha"])}).</p>')],
+        [("¿Mata más la gripe o la COVID-19?", f"En {a}, la {'gripe' if c['gripe'] > c['covid'] else 'COVID-19'}: {n0(c['gripe'])} muertes por gripe y {n0(c['covid'])} por COVID-19. En {mx('covid')}, la COVID-19 causó {n0(max(V['covid']['serie']))}."),
+         ("¿A qué edad mueren más personas por gripe?", f"El {pc(V['gripe']['edad'][-1], c['gripe'])} de las muertes por gripe de {a} fueron de personas de 85 años o más."),
+         ("¿Cuántas personas han muerto por hantavirus en España?", f"En el brote de 2026 no murió nadie en España: hubo {h['casos_espana']} casos confirmados y ambos recibieron el alta. El INE no publica una serie propia de muertes por hantavirus.")],
+        "Estadística de Defunciones según la Causa de Muerte del INE (tabla 7947). Solo cuentan las muertes cuya causa básica fue ese virus. Cuando la gripe agrava otra enfermedad, la muerte suele asignarse a esa otra causa, de modo que estas cifras son un mínimo. "
+        "COVID-19 suma virus identificado, virus sospechoso y síndrome inflamatorio asociado; VIH suma sida y VIH+. La neumonía puede ser vírica o bacteriana y se muestra solo como contexto. La lista reducida del INE no separa el virus respiratorio sincitial, el del Nilo Occidental ni el sarampión.",
+        "/brujula/virus/", "mortalidad.json", f"año {a}", "Muertes por virus")
 
 
 # ------------------------------------------------------------------ Empresas del IBEX
@@ -415,6 +512,8 @@ def metodologia():
 <p>La composición del IBEX 35 se revisa cuando el comité de BME la modifica (junio y diciembre).</p>
 <h2>Oro</h2>
 <p>Precio de cierre del futuro del oro en COMEX (GC=F), de Yahoo Finance, en dólares por onza troy. No es el precio al contado ni la referencia de Londres (LBMA). Se convierte a euros con el tipo de cambio de referencia diario del BCE y a gramos dividiendo entre 31,1035; el de 18 quilates es el 75 % del oro puro. La serie une contratos de futuros sucesivos, por lo que puede tener pequeños saltos al cambiar de vencimiento. La comparación con el IBEX 35 (sin dividendos) y con los precios de consumo (IPCA de Eurostat) usa el último cierre de cada mes. Se actualiza de forma automática tras cada sesión, de lunes a viernes, y no usa sesiones sin terminar.</p>
+<h2>Población, causas de muerte y virus</h2>
+<p>La población, el sexo, la edad y la nacionalidad proceden de la Estadística Continua de Población del INE; los nacimientos y las defunciones, del Movimiento Natural de la Población; y la esperanza de vida, de Eurostat. Las causas de muerte son las de la Estadística de Defunciones según la Causa de Muerte del INE (lista reducida), que asigna a cada muerte una sola causa. Por eso las muertes por gripe u otros virus son un <b>mínimo</b>: cuando el virus agrava otra enfermedad, la muerte suele contarse en esa otra causa. Las tasas dividen las muertes entre la población a 1 de julio, sin ajustar por edad, así que parte de su aumento se debe al envejecimiento. Antes de publicar se comprueba que las sumas por causa, edad y nacionalidad cuadran con los totales oficiales. Los datos del hantavirus son los del informe final del Ministerio de Sanidad.</p>
 <h2>Grandes empresas por facturación</h2>
 <p>El ranking de grandes empresas es propio y <b>no es exhaustivo</b>: se parte de una lista de empresas candidatas y solo entran las que tienen la facturación respaldada por un documento oficial, por lo que puede haber grandes empresas todavía sin incorporar y su puesto es relativo al conjunto publicado. Se ordena por la facturación consolidada del último ejercicio cerrado, tomada del informe anual, las cuentas anuales o la nota de resultados de cada empresa, con la URL del documento en su ficha (y se indica si la cifra procede de una nota de resultados y no de las cuentas auditadas). Una cifra que solo aparece en medios de comunicación, o que es provisional, no se publica. No se copian rankings de terceros. La cifra es la línea de ventas totales del grupo (cifra de negocios o ingresos); en bancos se usa el margen bruto y en aseguradoras las primas, por lo que no son estrictamente comparables y la ficha indica siempre el tipo de cifra. En filiales de multinacionales se usa el perímetro España publicado. Si una cifra no se puede verificar en un documento, no se publica: la empresa queda fuera del ranking y consta como excluida en los datos abiertos. Los ejercicios no coinciden siempre con el año natural (por ejemplo, Inditex y El Corte Inglés cierran en enero y febrero), y cada ficha indica el ejercicio y su fecha de cierre.</p>
 <h2>Patrimonio bursátil de personas y familias</h2>
@@ -424,7 +523,7 @@ def metodologia():
 <li>Un dato macro «preliminar» o «avance» puede revisarse; la ficha lo indica cuando es así.</li>
 <li>{NOAS}</li></ul>
 <h2>Datos abiertos y cómo citar</h2>
-<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a>, <a href="/brujula/data/ibex.json">ibex.json</a> y <a href="/brujula/data/oro.json">oro.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
+<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a>, <a href="/brujula/data/ibex.json">ibex.json</a>, <a href="/brujula/data/oro.json">oro.json</a>, <a href="/brujula/data/poblacion.json">poblacion.json</a> y <a href="/brujula/data/mortalidad.json">mortalidad.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
 <h2>Autor</h2><p><a href="{BASE}/sobre-mi">Emilio Rodríguez García</a>.</p>"""
     bc, bcl = migas(("Metodología", None))
     desc = "De dónde sale cada dato de Brújula, cómo se calculan los indicadores del IBEX 35 y qué límites tiene."
@@ -438,6 +537,7 @@ def indice():
     cuerpo = (f'<p class="ans">Fichas de Brújula con la cifra, su fecha y su fuente: {len(macro["indicadores"])} indicadores macroeconómicos de España y las {len(ibex["empresas"])} empresas del IBEX 35.</p>'
               f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul>'
               + (f'<h2 id="mercados">Mercados</h2><ul><li><a href="/brujula/fichas/indicador/oro/">¿A cuánto está el oro hoy en euros?</a> — {nf(ORO["eur"]["gramo"])} €/gramo ({fecha_es(ORO["fecha"])})</li></ul>' if ORO else "")
+              + ('<h2 id="poblacion">Población</h2><ul>' + "".join(f'<li><a href="/brujula/fichas/indicador/{s}/">{E(q)}</a></li>' for s, q in FICHAS_POB) + "</ul>" if POB and MOR else "")
               + f'<h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
               + (('<h2 id="empresas">Grandes empresas por facturación</h2><ul>' + "".join(
                   f'<li>{e["rank"]}. <a href="/brujula/fichas/gran-empresa/{e["slug"]}/">{E(e["nombre"])}</a> — {nf(e["facturacion_meur"], 0)} M€ ({E(e.get("ejercicio", ""))})</li>' for e in GE["empresas"]) + "</ul>") if GE else "")
@@ -473,28 +573,35 @@ def sitemap_parcial():
     f.write_text(xml, encoding="utf8")
 
 
-def main():
-    if sys.argv[1:2] == ["--solo"]:
-        if sys.argv[2:] != ["oro"]:
-            raise SystemExit("Uso: build_fichas.py [--solo oro]")
-        ficha_oro()
-        indice()
-        sitemap_parcial()
-        print(f"{len(PAGINAS)} fichas actualizadas")
-        return
-    OUT.mkdir(parents=True, exist_ok=True)
+def fichas_ibex():
     orden = sorted(ibex["empresas"], key=lambda e: -e["ytd"])
     ranking = {e["ticker"]: i + 1 for i, e in enumerate(orden)}
     medias = {}
     for s in {e["sector"] for e in ibex["empresas"]}:
         l = [e["ytd"] for e in ibex["empresas"] if e["sector"] == s]
         medias[s] = {"ytd": sum(l) / len(l), "n": len(l)}
+    for e in ibex["empresas"]:
+        ficha_empresa(e, ranking, medias)
+
+
+def main():
+    if sys.argv[1:2] == ["--solo"]:
+        solo = {"oro": ficha_oro, "ibex": fichas_ibex, "poblacion": fichas_poblacion}.get(" ".join(sys.argv[2:]))
+        if not solo:
+            raise SystemExit("Uso: build_fichas.py [--solo oro|ibex|poblacion]")
+        solo()
+        indice()
+        sitemap_parcial()
+        print(f"{len(PAGINAS)} fichas actualizadas")
+        return
+    OUT.mkdir(parents=True, exist_ok=True)
     for i in macro["indicadores"]:
         ficha_indicador(i)
     if ORO:
         ficha_oro()
-    for e in ibex["empresas"]:
-        ficha_empresa(e, ranking, medias)
+    if POB and MOR:
+        fichas_poblacion()
+    fichas_ibex()
     if GE:
         for e in GE["empresas"]:
             ficha_gran_empresa(e)

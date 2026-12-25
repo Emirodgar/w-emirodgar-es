@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muertes por virus en España | Brújula</title>
+<meta name="description" content="Cuántas personas mueren en España por gripe, COVID-19, hepatitis víricas y VIH/sida: evolución desde 1980, edad y peso en el total de muertes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/virus/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/brujula/assets/shell.css">
+<link rel="stylesheet" href="/brujula/assets/fonts.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+</head>
+<body data-page="virus">
+<script src="/brujula/assets/shell.js?v=12"></script>
+<header class="top"><h1><em>Virus</em> · Su peso en las causas de muerte</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+<div class="grid"><section class="card"><h2 style="flex-wrap:wrap"><span>Muertes <em>por virus y año</em></span><div class="tabs" id="virus" role="group" aria-label="Virus"></div><div class="tabs" id="medida" role="group" aria-label="Medida"></div></h2><div class="body"><div class="chart" style="height:360px"><canvas id="evo" role="img" aria-label="Muertes por el virus elegido y año"></canvas></div><p id="evon" style="color:var(--mut);font-size:12px;margin-top:8px"></p></div></section>
+<section class="card"><h2 style="flex-wrap:wrap"><span>¿A qué edad <em>causan muertes?</em></span></h2><div class="body"><div class="chart" style="height:360px"><canvas id="edad" role="img" aria-label="Reparto por edad de las muertes de cada virus"></canvas></div></div></section></div>
+<div class="grid one"><section class="card"><h2><span>Comparación <em>entre virus</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Virus</th><th>Muertes</th><th>% del total</th><th>Por 100.000 hab.</th><th>Hombres</th><th>Mujeres</th><th>Un año antes</th><th>Año con más muertes</th></tr></thead><tbody id="tab"></tbody></table></div></section></div>
+<div class="grid"><section class="card"><h2 style="flex-wrap:wrap"><span>Muertes <em>por cualquier causa, mes a mes</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="mes" role="img" aria-label="Defunciones mensuales por todas las causas"></canvas></div><p id="mesn" style="color:var(--mut);font-size:12px;margin-top:8px"></p></div></section>
+<section class="card"><h2><span>Cómo leer <em>estas cifras</em></span></h2><div class="resumen" style="font-size:13px"><p><b>Son muertes certificadas, no todo el impacto del virus.</b> El INE cuenta aquí las muertes cuya causa básica fue ese virus. Cuando la gripe agrava una enfermedad del corazón o del pulmón, la muerte suele contarse en esa otra causa, así que el impacto real de la gripe es mayor.</p><p style="margin-top:10px"><b>La neumonía va aparte.</b> Puede deberse a virus o a bacterias, y el certificado no siempre lo aclara.</p><p style="margin-top:10px" id="hanta"></p><p style="margin-top:10px"><b>Otros virus.</b> La lista reducida del INE no separa el virus respiratorio sincitial (VRS), el del Nilo Occidental ni el sarampión, por lo que aquí no hay cifras de ellos.</p></div></section></div>
+<p class="note">Fuentes: INE, Estadística de Defunciones según la Causa de Muerte y Estimación de defunciones (serie mensual; los meses más recientes son estimaciones). COVID-19 suma virus identificado, virus sospechoso y síndrome inflamatorio asociado; VIH suma sida y VIH+. En 1999 cambió la clasificación internacional (de CIE-9 a CIE-10). Datos en <a href="/brujula/data/mortalidad.json">JSON</a>. Información divulgativa, no es consejo médico. Más en la <a href="/brujula/fichas/metodologia/">metodología</a>.</p>
+<script src="/brujula/assets/poblacion.js?v=1"></script>
+</body>
+</html>

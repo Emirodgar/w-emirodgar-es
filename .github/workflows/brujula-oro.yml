@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: brujula-oro
+  group: brujula-fichas   # compartido con ibex35.yml: ambos escriben el índice y el sitemap de fichas
   cancel-in-progress: false
 
 jobs:
@@ -22,6 +22,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # La punta de la rama, no el commit del disparo: el otro workflow del grupo puede haber empujado mientras este esperaba.
+          ref: ${{ github.ref_name }}
 
       - name: Configurar Python
         uses: actions/setup-python@v5
