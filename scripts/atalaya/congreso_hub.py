@@ -28,7 +28,7 @@ def main():
     act = cg["legislatura_actual"]; leg = cg["legislaturas"][str(act)]
     disol = cg.get("disolucion"); cap = cg["capturado"]
     vig = [m for m in cg["mandatos"] if m["l"] == act and m.get("vig")]
-    grupos = Counter((m.get("g") or "Sin grupo").replace("Grupo Parlamentario ", "").replace(" en el Congreso", "") for m in vig)
+    grupos = Counter((m.get("g") or "Grupo todavía sin publicar").replace("Grupo Parlamentario ", "").replace(" en el Congreso", "") for m in vig)
     # diputados publicados: nombre, provincia, partido y ruta, leídos de las fichas
     por_prov = defaultdict(list)
     for f in sorted(FICHAS.glob("*/index.html")):
@@ -40,8 +40,8 @@ def main():
     url = f"{BASE}/atalaya/congreso/"
     faqs = [
         ("¿Cuántos diputados tiene el Congreso de los Diputados?", "El Congreso tiene 350 diputados, elegidos por circunscripciones provinciales; Ceuta y Melilla eligen uno cada una. La mayoría absoluta está en 176 escaños."),
-        (f"¿Quién ocupa los escaños ahora?", f"Mientras las nuevas Cortes no se constituyan, este panel muestra a quienes ocupaban el escaño al disolverse la {leg['nombre']}"
-         + (f" ({fecha_es(disol)})" if disol else "") + ". Los resultados de las elecciones del 29 de noviembre de 2026 dan una nueva composición cuando se constituya la siguiente legislatura."),
+        (f"¿Quién ocupa los escaños ahora?", f"Los {len(vig)} diputados de la {leg['nombre']}, que empezó el {fecha_es(leg['inicio'])} tras las elecciones del 29 de noviembre de 2026." if not disol else f"Mientras las nuevas Cortes no se constituyan, este panel muestra a quienes ocupaban el escaño al disolverse la {leg['nombre']}"
+         f" ({fecha_es(disol)}). Los resultados de las elecciones del 29 de noviembre de 2026 dan una nueva composición cuando se constituya la siguiente legislatura."),
         ("¿De dónde salen los datos?", "De los datos abiertos del Congreso de los Diputados (listado de diputados, altas y bajas) y de los resultados provinciales de cada elección. Nada se borra: cada legislatura queda archivada."),
     ]
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Congreso de los Diputados: quién ocupa los 350 escaños", "url": url, "inLanguage": "es", "dateModified": cap,
@@ -61,8 +61,8 @@ def main():
 <section class="card" aria-labelledby="hubT">
   <h2 id="hubT"><span>Quién ocupa los 350 escaños del Congreso de los Diputados</span></h2>
   <div class="body">
-    <p>El Congreso de los Diputados tiene 350 escaños y su mayoría absoluta está en 176. Este panel recoge a los {len(vig)} diputados de la {E(leg['nombre'])}, que empezó el {fecha_es(leg['inicio'])}{(' y se disolvió el ' + fecha_es(disol)) if disol else ''}: dónde se les eligió, a qué grupo pertenecen y quién entró o salió respecto a cada legislatura anterior desde 1977. Los resultados de las elecciones generales del 29 de noviembre de 2026 darán la composición de la siguiente cuando se constituyan las nuevas Cortes.</p>
-    <p>Cada nombre de la lista enlaza a su ficha. También puedes ver la <a href="/atalaya/fichas/legislatura/xv/">composición y renovación de la XV Legislatura</a>, el <a href="/atalaya/fichas/legislatura/">listado de las 16 legislaturas</a> y las <a href="/atalaya/fichas/">fichas por provincia</a>. Cómo vota cada diputado, cuánto participa, qué cargos tiene y cuánto cobra está en <a href="/atalaya/actividad-parlamentaria/">actividad parlamentaria</a>. Fuente: <a href="https://www.congreso.es/es/opendata/diputados">datos abiertos del Congreso de los Diputados</a>. Actualizado el {fecha_es(cap)}.</p>
+    <p>El Congreso de los Diputados tiene 350 escaños y su mayoría absoluta está en 176. Este panel recoge a los {len(vig)} diputados de la {E(leg['nombre'])}, que empezó el {fecha_es(leg['inicio'])}{(' y se disolvió el ' + fecha_es(disol)) if disol else ''}: dónde se les eligió, a qué grupo pertenecen y quién entró o salió respecto a cada legislatura anterior desde 1977.{' Los resultados de las elecciones generales del 29 de noviembre de 2026 darán la composición de la siguiente cuando se constituyan las nuevas Cortes.' if disol else ''}</p>
+    <p>Cada nombre de la lista enlaza a su ficha. También puedes ver la <a href="/atalaya/fichas/legislatura/{leg['nombre'].split()[0].lower()}/">composición y renovación de la {E(leg['nombre'])}</a>, el <a href="/atalaya/fichas/legislatura/">listado de las {len(cg['legislaturas'])} legislaturas</a> y las <a href="/atalaya/fichas/">fichas por provincia</a>. Cómo vota cada diputado, cuánto participa, qué cargos tiene y cuánto cobra está en <a href="/atalaya/actividad-parlamentaria/">actividad parlamentaria</a>. Fuente: <a href="https://www.congreso.es/es/opendata/diputados">datos abiertos del Congreso de los Diputados</a>. Actualizado el {fecha_es(cap)}.</p>
     <h3>Diputados por grupo parlamentario</h3>
     <table><thead><tr><th>Grupo</th><th>Diputados</th></tr></thead><tbody>{filas}</tbody></table>
     <h3>Diputados por provincia</h3>

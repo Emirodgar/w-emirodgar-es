@@ -27,7 +27,9 @@ def construir(c, nac):
     tab_c = "".join(f"<tr><td>{E(x['nombre'])}</td><td>{PN[x['partidoId']]}</td></tr>" for x in principales)
     tab_pm = "".join(f"<tr><td>{E(n)}</td><td>{p}</td><td>{a}</td></tr>" for n, p, a in PM)
     pm, n, pv, so = nac["pm"], nac["n"], nac["n_pv"], nac["n_so"]
-    disol = fe(parl["disolucion"])
+    disol = fe(hit["Publicación en el BOE"]["fecha"])   # de la convocatoria: congreso.json la pierde al empezar otra legislatura
+    leg = parl["legislaturas"][str(parl["legislatura_actual"])]
+    constituidas = parl["legislatura_actual"] > 15
 
     resp = (f"The Prime Minister of Spain is Pedro Sánchez, of the Socialist Party (PSOE), in office since June 2, 2018. Spain does not have a president in the usual sense: "
             f"the head of government is formally called the \"President of the Government\" (Presidente del Gobierno) and is commonly translated as Prime Minister, "
@@ -57,7 +59,7 @@ def construir(c, nac):
         f"<p>Under <a href='{CE}'>Article 98</a>, the Government directs domestic and foreign policy, the civil and military administration and the defence of the State. The Prime Minister leads and coordinates the Government, "
         f"proposes the appointment and dismissal of ministers to the King, and can propose the dissolution of Parliament (Article 115), as happened in October 2026. Official residence and workplace: <a href='{MOY}'>La Moncloa</a>.</p>"
         "<h2>4. What happens now: the general election of November 29, 2026</h2>"
-        f"<p>The election was announced on {fe(hit['Anuncio de la convocatoria']['fecha'])} and Parliament was dissolved on {disol}. The Government remains in office; after the election it becomes a caretaker government until the new one takes office (<a href='{CE}'>Article 101</a>).</p>"
+        f"<p>The election was announced on {fe(hit['Anuncio de la convocatoria']['fecha'])} and Parliament was dissolved on {disol}. " + (f"The new Parliament was constituted on {fe(leg['inicio'])}. The Government left office after the election and stays on as a caretaker government until the new one takes office" if constituidas else "The Government remains in office; after the election it becomes a caretaker government until the new one takes office") + f" (<a href='{CE}'>Article 101</a>).</p>"
         "<table><thead><tr><th>Date</th><th>Milestone</th></tr></thead><tbody>"
         f"<tr><td>{fe('2026-11-13')} – {fe('2026-11-27')}</td><td>Election campaign</td></tr>"
         f"<tr><td>{fe(hit['Jornada de votación']['fecha'])}</td><td>Election day, polling stations open 9:00 to 20:00</td></tr>"

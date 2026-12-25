@@ -29,8 +29,9 @@ def construir(c, nac):
     cands = J(RAIZ / "elecciones-espana/data/2026-11-29/candidatos.json")["candidatos"]
     parl = J(D / "parlamento/congreso.json")
     leg = parl["legislaturas"][str(parl["legislatura_actual"])]
-    disol = fecha_es(parl["disolucion"])
     hitos = {h["titulo"]: h for h in conv["hitos"]}
+    disol = fecha_es(hitos["Publicación en el BOE"]["fecha"])   # de la convocatoria: congreso.json la pierde al empezar otra legislatura
+    constituidas = parl["legislatura_actual"] > 15
     principales = [x for x in cands if x["partidoId"] in ("PSOE", "PP", "VOX", "SUMAR", "PODEMOS") and x["nombre"]]
     f1 = lambda x: f"{x:.1f}".replace(".", ",")
 
@@ -93,7 +94,9 @@ def construir(c, nac):
         f"Puede perderla con una moción de censura, que debe ser constructiva: exige mayoría absoluta y proponer a un candidato alternativo (<a href='{CE}'>art. 113</a>). "
         f"La legislatura actual, la {leg['nombre']}, empezó el {fecha_es(leg['inicio'])}.</p>"
         + ("<h2>4. El Gobierno en funciones</h2>" if r29 else "<h2>4. Qué pasa ahora, con las Cortes disueltas</h2>") +
-        f"<p>Con las Cortes disueltas desde el {disol}, el Gobierno sigue en el cargo. Tras las elecciones cesa y continúa <b>en funciones</b> hasta que tome posesión el nuevo (<a href='{CE}'>art. 101</a>), con las facultades limitadas que fija la Ley del Gobierno. Calendario relevante:</p>"
+        (f"<p>Las Cortes se disolvieron el {disol} y las nuevas se constituyeron el {fecha_es(leg['inicio'])}. El Gobierno cesó tras las elecciones y continúa" if constituidas else
+           f"<p>Con las Cortes disueltas desde el {disol}, el Gobierno sigue en el cargo. Tras las elecciones cesa y continúa") +
+        f" <b>en funciones</b> hasta que tome posesión el nuevo (<a href='{CE}'>art. 101</a>), con las facultades limitadas que fija la Ley del Gobierno. Calendario relevante:</p>"
         f"<table><thead><tr><th>Fecha</th><th>Hito</th><th>Detalle</th></tr></thead><tbody>{hr}</tbody></table>"
         "<h2>5. Los candidatos del 29N</h2>"
         "<p>Estos son los candidatos de los principales partidos que figuran como anunciados en nuestros datos (en las generales se vota por listas de partido, no por la persona):</p>"

@@ -82,7 +82,8 @@ def fusionar(viejo, nuevo, clave_mand):
         if k in mn: out.append({**m, **{a: b for a, b in mn[k].items() if b is not None}}); out[-1].pop("ausente", None)
         else: out.append({**m, "ausente": m.get("ausente") or HOY})
     out += [m for k, m in mn.items() if k not in mv]
-    legs = {**viejo["legislaturas"], **nuevo["legislaturas"]}
+    legs = {k: {**viejo["legislaturas"].get(k, {}), **nuevo["legislaturas"].get(k, {})} for k in {**viejo["legislaturas"], **nuevo["legislaturas"]}}
+    if viejo.get("disolucion"): legs[str(viejo["legislatura_actual"])]["disolucion"] = viejo["disolucion"]   # al empezar otra legislatura, la fecha pasa a la que se cierra
     return {**nuevo, "legislaturas": legs, "personas": pers, "mandatos": out}
 
 # ───────── Congreso ─────────

@@ -170,7 +170,9 @@ jobs:
 
       - name: Fichas indexables
         if: steps.hoy.outputs.ejecutar == 'true'
-        run: python3 scripts/atalaya/build_fichas.py
+        run: |
+          python3 scripts/atalaya/build_fichas.py
+          python3 scripts/atalaya/congreso_hub.py
 
       - name: Atlas España (fichas territoriales; solo transforma datos ya descargados)
         if: steps.hoy.outputs.ejecutar == 'true'
@@ -195,7 +197,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # Solo las carpetas de datos y fichas de Atalaya y Atlas (nunca add -A).
-          git add atalaya/data atalaya/fichas atlas
+          git add atalaya/data atalaya/fichas atalaya/congreso/index.html atlas
           if git diff --cached --quiet; then
             echo "Sin cambios."
             exit 0

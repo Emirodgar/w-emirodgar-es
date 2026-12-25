@@ -1,8 +1,9 @@
 """Atalaya: fichas del Congreso (estáticas, indexables). Las invoca build_fichas.py antes de generar las provincias.
 
   /atalaya/fichas/diputado/<nombre>/     una por cada diputado vigente de la legislatura actual (350)
-  /atalaya/fichas/legislatura/xv/        composición, grupos y renovación de la legislatura actual
-  /atalaya/fichas/legislatura/           las 16 legislaturas desde 1977: duración y renovación
+  /atalaya/fichas/diputado/<nombre>/     y por cada uno de la legislatura anterior que no repite («fue diputado/a»)
+  /atalaya/fichas/legislatura/<num>/     composición, grupos y renovación de la legislatura actual y de la anterior
+  /atalaya/fichas/legislatura/           todas las legislaturas desde 1977: duración y renovación
 
 El Senado queda fuera mientras su histórico esté incompleto (ver senado.json: historico_completo).
 No se usa el campo «bio» de congreso.json: puede incluir datos personales (familia, etc.).
@@ -29,8 +30,14 @@ def parlamento(c):
     sigla = lambda pt: "pp" if pt == "PP" else "psoe" if "PSOE" in pt else "vox" if pt == "VOX" else "sumar" if pt == "SUMAR" else None
     grupo_de = lambda m: (m.get("g") or "").replace("Grupo Parlamentario ", "")
     bajas = [m for m in cg["mandatos"] if str(m["l"]) == act and not m.get("vig")]   # dejaron el escaño antes de la disolución
+    ant = str(int(act) - 1); en_act = {m["p"] for m in vig + bajas}
+    disol_ant = legs[ant].get("disolucion") or legs[ant]["fin"]
+    vig_ant = [m for m in cg["mandatos"] if str(m["l"]) == ant and m.get("vig") and m.get("alta")]   # solo si se guardó el detalle de esa legislatura
+    bajas_ant = [m for m in cg["mandatos"] if str(m["l"]) == ant and m.get("vig") is False and m.get("alta")]
+    salen = [m for m in vig_ant + bajas_ant if m["p"] not in en_act]   # no siguen en la actual: su ficha se conserva en pasado
+    por_grupo = lambda m: f", Grupo Parlamentario {grupo_de(m)}" if grupo_de(m) else ""   # al empezar la legislatura aún no hay grupos
     usados, rutas = set(), {}
-    for m in sorted(vig, key=lambda m: m["p"]) + sorted(bajas, key=lambda m: m["p"]):   # vigentes primero: sus rutas no cambian
+    for m in sorted(vig, key=lambda m: m["p"]) + sorted(bajas, key=lambda m: m["p"]) + sorted(salen, key=lambda m: m["p"]):   # vigentes primero: sus rutas no cambian
         s = slug(nombres[m["p"]]); k = s; i = 2
         while k in usados: k = f"{s}-{i}"; i += 1
         usados.add(k); rutas[m["p"]] = f"diputado/{k}/"
@@ -152,10 +159,11 @@ def parlamento(c):
 
     bc = lambda t: f"<a href='/atalaya/'>Atalaya</a> › <a href='/atalaya/fichas/'>Fichas</a> › {E(t)}"
     f_disol = fecha_es(disol) if disol else None
+    con_ficha = {act, ant} if vig_ant else {act}
 
     # ---- diputados ----
-    for m in vig + bajas:
-        es_baja = not m.get("vig")
+    for m in vig + bajas + salen:
+        es_baja = not m.get("vig"); l_m = str(m["l"]); sale = l_m != act
         nom = nombres[m["p"]]; ruta = rutas[m["p"]]; pv = prov_slug.get(m["c"])
         carrera = sorted({x["l"] for x in por_persona[m["p"]]}); n = len(carrera)
         sg = sigla(m["pt"] or "")
@@ -164,77 +172,88 @@ def parlamento(c):
         terr = f"<a href='/atalaya/fichas/{pv[1]}'>{E(pv[0])}</a>" if pv else E(lugar)
         grupo = grupo_de(m)
         if es_baja:
-            resp = (f"{nom} fue diputado/a del Congreso por {lugar} ({m['pt']}, Grupo Parlamentario {grupo}) en la {nombre_leg(act)}, "
+            resp = (f"{nom} fue diputado/a del Congreso por {lugar} ({m['pt']}{por_grupo(m)}) en la {nombre_leg(l_m)}, "
                     f"del {fecha_es(m['alta'])} al {fecha_es(m['baja'])}, cuando dejó el escaño antes del final de la legislatura. "
                     f"Fue su {'primera' if n == 1 else f'{n}.ª'} legislatura en el Congreso.")
+        elif sale:
+            resp = (f"{nom} fue diputado/a del Congreso por {lugar} ({m['pt']}{por_grupo(m)}) en la {nombre_leg(l_m)}, "
+                    f"hasta la disolución de las Cortes el {fecha_es(disol_ant)}. No ocupa escaño en la {nombre_leg(act)}. "
+                    f"Fue su {'primera' if n == 1 else f'{n}.ª'} legislatura en el Congreso.")
         else:
-            resp = (f"{nom} es diputado/a del Congreso por {lugar} ({m['pt']}, Grupo Parlamentario {grupo}) en la {nombre_leg(act)}. "
+            resp = (f"{nom} es diputado/a del Congreso por {lugar} ({m['pt']}{por_grupo(m)}) en la {nombre_leg(act)}. "
                     f"Es su {'primera' if n == 1 else f'{n}.ª'} legislatura en el Congreso.")
         filas = ""
         for l in carrera:
-            nl = f"<a href='/atalaya/fichas/{rleg(l)}'>{E(nombre_leg(l))}</a>" if str(l) == act else E(nombre_leg(l))
+            nl = f"<a href='/atalaya/fichas/{rleg(l)}'>{E(nombre_leg(l))}</a>" if str(l) in con_ficha else E(nombre_leg(l))
             filas += f"<tr><td>{nl}</td><td>{anios(l)}</td></tr>"
         cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)}</p><p class='ans'>{E(resp)}</p>"
-                  f"<h2>Datos del mandato</h2><ul><li>Partido: {ppt}</li><li>Grupo parlamentario: {E(grupo)}</li><li>Circunscripción: {terr}</li>"
-                  f"<li>Alta en la {E(nombre_leg(act))}: {fecha_es(m['alta'])}</li>"
+                  f"<h2>Datos del mandato</h2><ul><li>Partido: {ppt}</li><li>Grupo parlamentario: {E(grupo or 'todavía sin publicar')}</li><li>Circunscripción: {terr}</li>"
+                  f"<li>Alta en la {E(nombre_leg(l_m))}: {fecha_es(m['alta'])}</li>"
                   + (f"<li>Baja: {fecha_es(m['baja'])}. El Congreso no publica el motivo en sus datos abiertos (renuncia, nombramiento incompatible, fallecimiento...); "
                      "su escaño pasó al siguiente de la lista.</li>" if es_baja else "")
-                  + (f"<li>Las Cortes se disolvieron el {f_disol}.</li>" if f_disol and not es_baja else "") + "</ul>"
+                  + (f"<li>Las Cortes se disolvieron el {fecha_es(disol_ant) if sale else f_disol}.</li>" if (sale or f_disol) and not es_baja else "") + "</ul>"
                   + actividad(m["p"]) +
                   f"<h2>Legislaturas en el Congreso</h2><table><thead><tr><th>Legislatura</th><th>Años</th></tr></thead><tbody>{filas}</tbody></table>"
                   f"<p>Fuente: {fuente}. Solo se publican cargo, grupo y circunscripción: datos públicos del mandato, sin información personal.</p>"
-                  f"<h2>Más fichas</h2><ul><li><a href='/atalaya/fichas/{rleg(act)}'>Todos los diputados de la {E(nombre_leg(act))}</a></li><li><a href='/atalaya/actividad-parlamentaria/'>Actividad parlamentaria por grupo y provincia</a></li>"
+                  f"<h2>Más fichas</h2><ul><li><a href='/atalaya/fichas/{rleg(l_m)}'>Todos los diputados de la {E(nombre_leg(l_m))}</a></li><li><a href='/atalaya/actividad-parlamentaria/'>Actividad parlamentaria por grupo y provincia</a></li>"
                   + (f"<li><a href='/atalaya/fichas/{pv[1]}'>Elecciones en {E(pv[0])}</a></li>" if pv else "") + "</ul>")
         # título distinto para las bajas: congreso_hub.py solo lista «…, diputado/a por …» (los 350 vigentes)
-        cargo_t = "exdiputado/a" if es_baja else "diputado/a"
+        cargo_t = "exdiputado/a" if es_baja or sale else "diputado/a"
         pagina(ruta, f"{nom}, {cargo_t} por {lugar} ({m['pt']}) | Atalaya", resp[:155], f"{nom}: {cargo_t} del Congreso", cuerpo, ld(nom, resp, ruta, nom), bc(nom))
         urls.append(f"{BASE}/atalaya/fichas/{ruta}")
-        if not es_baja: por_prov.setdefault(m["c"], []).append((nom, ruta, m["pt"]))
+        if not es_baja and not sale: por_prov.setdefault(m["c"], []).append((nom, ruta, m["pt"]))
 
-    # ---- legislatura actual ----
-    ruta = rleg(act); gr = Counter(grupo_de(m) for m in vig)
-    veter = Counter(len({x["l"] for x in por_persona[m["p"]]}) for m in vig)
-    nuevos = veter[1]; med = sum(k * v for k, v in veter.items()) / len(vig)
-    med_s = f"{med:.1f}".replace(".", ",")
-    resp = (f"La {nombre_leg(act)} del Congreso comenzó el {fecha_es(legs[act]['inicio'])}" + (f" y las Cortes se disolvieron el {f_disol}" if f_disol else "")
-            + f". Tiene {len(vig)} diputados vigentes; {nuevos} ({round(100 * nuevos / len(vig))} %) están en su primera legislatura y la media es de {med_s} legislaturas por diputado.")
-    por_g = {}
-    for m in sorted(vig, key=lambda m: nombres[m["p"]]): por_g.setdefault(grupo_de(m), []).append(m)
-    det = "".join(
-        f"<details><summary>{E(g)} ({len(ms)})</summary><ul>"
-        + "".join(f"<li><a href='/atalaya/fichas/{rutas[x['p']]}'>{E(nombres[x['p']])}</a> <span class='meta'>({E(x['pt'])}, {E((prov_slug.get(x['c']) or (x.get('cn'), ''))[0])})</span></li>" for x in ms)
-        + "</ul></details>" for g, ms in sorted(por_g.items(), key=lambda kv: -len(kv[1])))
-    tg = "".join(f"<tr><td>{E(g)}</td><td>{n}</td></tr>" for g, n in gr.most_common())
-    cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)}</p><p class='ans'>{E(resp)}</p>"
-              f"<h2>Diputados por grupo parlamentario</h2><table><thead><tr><th>Grupo</th><th>Diputados</th></tr></thead><tbody>{tg}</tbody></table>"
-              f"<h2>Todos los diputados</h2>{det}"
-              + (f"<h2>Dejaron el escaño durante la legislatura ({len(bajas)})</h2><p>Renuncias, nombramientos incompatibles con el escaño y otras bajas; "
-                 "a cada uno le sustituyó el siguiente de su lista.</p><ul>"
-                 + "".join(f"<li><a href='/atalaya/fichas/{rutas[x['p']]}'>{E(nombres[x['p']])}</a> <span class='meta'>({E(x['pt'])}, "
-                           f"{E((prov_slug.get(x['c']) or (x.get('cn'), ''))[0])}; baja el {fecha_es(x['baja'])})</span></li>"
-                           for x in sorted(bajas, key=lambda x: (x.get("baja") or "", nombres[x["p"]])))
-                 + "</ul>" if bajas else "")
-              + f"<p>Fuente: {fuente}. <a href='/atalaya/fichas/legislatura/'>Ver todas las legislaturas</a>.</p>")
-    pagina(ruta, f"{nombre_leg(act)} del Congreso: diputados y grupos | Atalaya", resp[:155], f"{nombre_leg(act)}: diputados y grupos", cuerpo,
-           ld(nombre_leg(act), resp, ruta, nombre_leg(act)), bc(nombre_leg(act)))
-    urls.append(f"{BASE}/atalaya/fichas/{ruta}")
+    # ---- legislatura actual y anterior ----
+    SIN = "Grupo todavía sin publicar"
+
+    def ficha_legislatura(act, vig, bajas, disol):
+        cerrada = bool(legs[act]["fin"]); f_disol = fecha_es(disol) if disol else None
+        ruta = rleg(act); gr = Counter(grupo_de(m) or SIN for m in vig)
+        veter = Counter(len({x["l"] for x in por_persona[m["p"]] if x["l"] <= int(act)}) for m in vig)
+        nuevos = veter[1]; med = sum(k * v for k, v in veter.items()) / len(vig)
+        med_s = f"{med:.1f}".replace(".", ",")
+        resp = (f"La {nombre_leg(act)} del Congreso comenzó el {fecha_es(legs[act]['inicio'])}" + (f" y las Cortes se disolvieron el {f_disol}" if f_disol else "")
+                + f". {'Terminó con' if cerrada else 'Tiene'} {len(vig)} diputados{'' if cerrada else ' vigentes'}; {nuevos} ({round(100 * nuevos / len(vig))} %) {'estaban' if cerrada else 'están'} en su primera legislatura y la media {'era' if cerrada else 'es'} de {med_s} legislaturas por diputado.")
+        por_g = {}
+        for m in sorted(vig, key=lambda m: nombres[m["p"]]): por_g.setdefault(grupo_de(m) or SIN, []).append(m)
+        det = "".join(
+            f"<details><summary>{E(g)} ({len(ms)})</summary><ul>"
+            + "".join(f"<li><a href='/atalaya/fichas/{rutas[x['p']]}'>{E(nombres[x['p']])}</a> <span class='meta'>({E(x['pt'])}, {E((prov_slug.get(x['c']) or (x.get('cn'), ''))[0])})</span></li>" for x in ms)
+            + "</ul></details>" for g, ms in sorted(por_g.items(), key=lambda kv: -len(kv[1])))
+        tg = "".join(f"<tr><td>{E(g)}</td><td>{n}</td></tr>" for g, n in gr.most_common())
+        cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)}</p><p class='ans'>{E(resp)}</p>"
+                  f"<h2>Diputados por grupo parlamentario</h2><table><thead><tr><th>Grupo</th><th>Diputados</th></tr></thead><tbody>{tg}</tbody></table>"
+                  f"<h2>Todos los diputados</h2>{det}"
+                  + (f"<h2>Dejaron el escaño durante la legislatura ({len(bajas)})</h2><p>Renuncias, nombramientos incompatibles con el escaño y otras bajas; "
+                     "a cada uno le sustituyó el siguiente de su lista.</p><ul>"
+                     + "".join(f"<li><a href='/atalaya/fichas/{rutas[x['p']]}'>{E(nombres[x['p']])}</a> <span class='meta'>({E(x['pt'])}, "
+                               f"{E((prov_slug.get(x['c']) or (x.get('cn'), ''))[0])}; baja el {fecha_es(x['baja'])})</span></li>"
+                               for x in sorted(bajas, key=lambda x: (x.get("baja") or "", nombres[x["p"]])))
+                     + "</ul>" if bajas else "")
+                  + f"<p>Fuente: {fuente}. <a href='/atalaya/fichas/legislatura/'>Ver todas las legislaturas</a>.</p>")
+        pagina(ruta, f"{nombre_leg(act)} del Congreso: diputados y grupos | Atalaya", resp[:155], f"{nombre_leg(act)}: diputados y grupos", cuerpo,
+               ld(nombre_leg(act), resp, ruta, nombre_leg(act)), bc(nombre_leg(act)))
+        urls.append(f"{BASE}/atalaya/fichas/{ruta}")
+
+    ficha_legislatura(act, vig, bajas, disol)
+    if vig_ant: ficha_legislatura(ant, vig_ant, bajas_ant, disol_ant)
 
     # ---- índice de legislaturas ----
     prev, filas = set(), ""
     for l in sorted(legs, key=int):
         ps = {m["p"] for m in cg["mandatos"] if str(m["l"]) == l}
         rep = f"{round(100 * len(ps & prev) / len(ps))} %" if prev and ps else "–"
-        nom = f"<a href='/atalaya/fichas/{rleg(l)}'>{E(nombre_leg(l))}</a>" if l == act else E(nombre_leg(l))
-        fin = legs[l]["fin"] or disol
+        nom = f"<a href='/atalaya/fichas/{rleg(l)}'>{E(nombre_leg(l))}</a>" if l in con_ficha else E(nombre_leg(l))
+        fin = legs[l].get("disolucion") or legs[l]["fin"] or disol
         dur = f"{(datetime.fromisoformat(fin) - datetime.fromisoformat(legs[l]['inicio'])).days / 365.25:.1f}".replace(".", ",") if fin else "–"
         filas += f"<tr><td>{nom}</td><td>{anios(l)}</td><td>{dur}</td><td>{len(ps)}</td><td>{rep}</td></tr>"
         prev = ps
-    resp = ("Desde 1977 ha habido 16 legislaturas del Congreso de los Diputados (la Constituyente y 15 más). La tabla muestra la duración de cada una, "
+    resp = (f"Desde 1977 ha habido {len(legs)} legislaturas del Congreso de los Diputados (la Constituyente y {len(legs) - 1} más). La tabla muestra la duración de cada una, "
             "cuántas personas ocuparon escaño y qué parte ya había estado en la anterior.")
     cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(FECHA)}</p><p class='ans'>{E(resp)}</p>"
               f"<table><thead><tr><th>Legislatura</th><th>Años</th><th>Duración (años)</th><th>Personas con escaño</th><th>Ya estaban en la anterior</th></tr></thead><tbody>{filas}</tbody></table>"
               "<p class='warn'>«Personas con escaño» incluye a quienes entraron por sustitución durante la legislatura, por eso supera los 350 escaños. "
-              "La última legislatura se mide hasta la disolución de las Cortes.</p>"
+              "La XV Legislatura y las posteriores se miden hasta la disolución de las Cortes; la que está en curso no tiene duración.</p>"
               f"<p>Fuente: {fuente}.</p>")
     pagina("legislatura/", "Legislaturas del Congreso desde 1977: duración y renovación | Atalaya", resp[:155], "Legislaturas del Congreso de los Diputados desde 1977", cuerpo,
            ld("Legislaturas del Congreso", resp, "legislatura/", "Legislaturas"), bc("Legislaturas"))
