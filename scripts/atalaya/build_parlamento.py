@@ -3,7 +3,8 @@
 
 Fuentes oficiales:
   Congreso: https://www.congreso.es/es/opendata/diputados  (DiputadosActivos, DiputadosDeBaja, Diput = histórico por legislatura)
-  Senado:   listado «senadores desde 1977» + ficha XML de cada senador de la XV legislatura (ficopendataservlet)
+  Senado:   listado «senadores desde 1977» + ficha XML de cada senador (ficopendataservlet).
+            Si senado.es rechaza al robot (403), se lee el listado guardado a mano en data-private/senado/*.html
 
 Salida: atalaya/data/parlamento/congreso.json y senado.json
 Principio del proyecto: NUNCA se borra nada. Cada ejecución se fusiona con lo ya guardado: lo que deja de aparecer
@@ -15,7 +16,7 @@ Estructura de cada fichero:
   mandatos [{p: id persona, l: legislatura, c: código provincia INE | null, cn: territorio, g: grupo, pt: partido, e: estado, alta, baja, ...}]
 Uso (raíz del repo): python3 scripts/atalaya/build_parlamento.py
 """
-import json, re, subprocess, unicodedata, sys
+import json, os, re, subprocess, sys, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from html import unescape
@@ -125,15 +126,34 @@ def congreso():
 
 # ───────── Senado ─────────
 LISTA = "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/senadoresdesde1977/consultaorden/index.html"
-RX = re.compile(r'fichasenador/index\.html[^"]*?\?legis=(\d+)&(?:amp;)?id1=(\d+)">([^<]+)</a></span><span class="col-5"><abbr title="([^"]*)">([^<]*)</abbr>.*?<span class="col-3">([^<]*)</span>', re.S)
+RX = re.compile(r'fichasenador/index\.html[^"]*?\?legis=(\d+)&(?:amp;)?id1=(\d+)">([^<]+)</a></span><span class="col-5"><abbr title="([^"]*)"[^>]*>([^<]*)</abbr>.*?<span class="col-3">([^<]*)</span>', re.S)
 def cdata(x, tag):
     m = re.search(rf"<{tag}>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{tag}>", x, re.S); return unescape(re.sub(r"<[^>]+>", "", m[1])).strip() if m else ""
+
+MANUAL = RAIZ / "data-private/senado"   # listado guardado a mano (página LISTA, «solo HTML»): no se publica
+def bloqueado():
+    """senado.es rechaza a los robots con un 403. No se esquiva: se comprueba una vez y se deja de pedir."""
+    r = subprocess.run(["curl", "-sk", "-m", "60", "-A", UA, "-o", os.devnull, "-w", "%{http_code}", LISTA], capture_output=True)
+    return r.stdout.decode().strip() == "403"
+def listado():
+    """(html, fecha, se puede pedir fichas). Usa el fichero manual más reciente si la web no deja descargar."""
+    if not bloqueado():
+        for _ in range(4):
+            h = curl(LISTA).decode("utf8", "replace")
+            if len(RX.findall(h)) > 2000: return h, HOY, True
+            time.sleep(5)
+    fich = sorted((p for p in MANUAL.glob("*") if p.suffix.lower() in (".html", ".htm")), key=lambda p: p.stat().st_mtime) if MANUAL.exists() else []
+    if fich:
+        h = fich[-1].read_bytes().decode("utf8", "replace"); n = len(RX.findall(h))
+        if n > 2000: return h, date.fromtimestamp(fich[-1].stat().st_mtime).isoformat(), False
+        print(f"   {fich[-1].name}: solo se reconocen {n} senadores; guarda la página completa como «solo HTML»", file=sys.stderr)
+    print(f"::warning::El Senado no permite la descarga automática. Guarda a mano {LISTA} en {MANUAL.relative_to(RAIZ).as_posix()}/ y ejecuta build_parlamento.py")
+    return None, None, False
 
 BLOQUEO = {"n": 0}   # peticiones seguidas sin respuesta: si el Senado nos limita (403), se para y se reanuda en la siguiente ejecución
 
 def ficha(arg):
     """Ficha XML de un senador: datos personales y TODAS sus legislaturas (la lista oficial solo trae la última)."""
-    import time
     id_, leg = arg
     if BLOQUEO["n"] >= 8: return id_, None
     for i in range(3):
@@ -152,25 +172,22 @@ def ficha(arg):
     return id_, {"bio": cdata(x, "biografia"), "nac": iso(cdata(x, "fechaNacimiento")), "sexo": cdata(x, "sexo"), "legs": legs}
 
 def senado():
-    for _ in range(4):
-        h = curl(LISTA).decode("utf8", "replace")
-        if len(RX.findall(h)) > 2000: break
-        import time; time.sleep(5)
-    else: return {"mandatos": []}
+    h, fecha, web = listado()
+    if h is None: return {"mandatos": []}
+    actual = max(int(r[0]) for r in RX.findall(h))
     previo = cargar("senado.json") or {"personas": {}}
     legs, pers, mand, ultima = {}, {}, [], {}
     for leg, id_, nom, gname, gcod, proc in RX.findall(h):
         leg = int(leg); ultima[id_] = leg
-        legs[str(leg)] = {"nombre": NOMBRE_LEG.get(leg) or f"{INV.get(leg, leg)} Legislatura", "inicio": None, "fin": None, "actual": leg == 15}
+        legs[str(leg)] = {"nombre": NOMBRE_LEG.get(leg) or f"{INV.get(leg, leg)} Legislatura", "inicio": None, "fin": None, "actual": leg == actual}
         proc = unescape(re.sub(r"\s+", " ", proc)).strip(); tipo = proc.split(":")[0]
         pers.setdefault(id_, {"n": titulo(unescape(nom))})
-        mand.append({"p": id_, "l": leg, "g": gcod, "gn": unescape(gname).title(), "t": {"Electo": "E", "Electa": "E"}.get(tipo, "R" if "real" in tipo else "D"),
-                     "cn": proc.split(":", 1)[-1].strip(), "c": prov_de(proc), "e": None if leg == 15 else "pasado"})   # None = no se toca el estado anterior
+        mand.append({"p": id_, "l": leg, "g": gcod or None, "gn": re.sub(r"\s*\([^)]*$", "", unescape(gname)).title() or None, "t": {"Electo": "E", "Electa": "E"}.get(tipo, "R" if "real" in tipo else "D"),
+                     "cn": proc.split(":", 1)[-1].strip(), "c": prov_de(proc), "e": None})   # None = no se toca el estado anterior; cerrar_senado() cierra las legislaturas pasadas sin perder las bajas
     # fichas pendientes: quien no tiene su historial completo y todos los de la legislatura actual (su estado cambia)
-    import os
-    pend = [(i, l) for i, l in ultima.items() if not previo["personas"].get(i, {}).get("completo") or (l == 15 and os.environ.get("SEMANAL") == "1")]
-    pend.sort(key=lambda t: t[1] != 15)   # primero la legislatura actual
-    total = len(pend); pend = pend[:int(os.environ.get("MAX_FICHAS", "300"))]   # tope por ejecución: se completa en varias pasadas
+    pend = [(i, l) for i, l in ultima.items() if not previo["personas"].get(i, {}).get("completo") or (l == actual and os.environ.get("SEMANAL") == "1")]
+    pend.sort(key=lambda t: t[1] != actual)   # primero la legislatura actual
+    total = len(pend); pend = pend[:int(os.environ.get("MAX_FICHAS", "300")) if web else 0]   # tope por ejecución: se completa en varias pasadas
     print(f"   fichas del Senado pendientes: {total}; se leen {len(pend)} en esta pasada")
     with ThreadPoolExecutor(2) as ex: fichas = dict(ex.map(ficha, pend))
     ok = 0
@@ -179,17 +196,26 @@ def senado():
         ok += 1; pers[id_].update({k: v for k, v in (("nac", f["nac"]), ("sexo", f["sexo"]), ("completo", True)) if v})
         for g in f["legs"]:
             if g["l"] < 0: continue
-            legs.setdefault(str(g["l"]), {"nombre": NOMBRE_LEG.get(g["l"]) or f"{INV.get(g['l'], g['l'])} Legislatura", "inicio": None, "fin": None, "actual": g["l"] == 15})
+            legs.setdefault(str(g["l"]), {"nombre": NOMBRE_LEG.get(g["l"]) or f"{INV.get(g['l'], g['l'])} Legislatura", "inicio": None, "fin": None, "actual": g["l"] == actual})
             m = next((x for x in mand if x["p"] == id_ and x["l"] == g["l"]), None)
             if m is None: m = {"p": id_, "l": g["l"]}; mand.append(m)
             m.update({"t": g["t"], "cn": g["cn"] or m.get("cn"), "c": prov_de(g["cn"]) or m.get("c"), "pt": g["pt"], "alta": g["alta"], "baja_txt": g["baja_txt"], "sust": g["sust"], "pos": g["pos"]})
             m["e"] = "pasado"
-            if g["l"] == 15:
+            if g["l"] == actual:
                 m["e"] = "baja" if g["baja_txt"] else "activo"; m["vig"] = not g["baja_txt"]; m["bio"] = f["bio"]
     print(f"   fichas leídas: {ok}/{len(pend)}" + ("  (el Senado limitó el acceso: vuelve a ejecutar más tarde para completar)" if ok < len(pend) else ""))
-    return {"fuente": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/senadoresdesde1977/", "capturado": HOY, "legislatura_actual": 15,
+    return {"fuente": "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/senadoresdesde1977/", "capturado": fecha, "legislatura_actual": actual,
             "historico_completo": all(pers[i].get("completo") or previo["personas"].get(i, {}).get("completo") for i in ultima),
             "legislaturas": legs, "personas": pers, "mandatos": mand}
+
+def cerrar_senado(d):
+    """Tras fusionar: nadie sigue activo en una legislatura cerrada, y quien repite no está «ausente» (la lista solo trae su última legislatura)."""
+    presentes = {m["p"] for m in d["mandatos"] if not m.get("ausente")}
+    for m in d["mandatos"]:
+        if m["p"] in presentes: m.pop("ausente", None)
+        if m["l"] < d["legislatura_actual"] and m.get("e") != "baja": m["e"] = "pasado"; m.pop("vig", None)
+    for k, l in d["legislaturas"].items(): l["actual"] = int(k) == d["legislatura_actual"]
+    return d
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
@@ -197,6 +223,7 @@ def main():
         d = fn()
         if not d["mandatos"]: print(nombre, "SIN DATOS: no se sobrescribe", file=sys.stderr); continue
         d = fusionar(cargar(nombre), d, lambda m: (m["p"], m["l"]))
+        if nombre == "senado.json": d = cerrar_senado(d)
         (OUT / nombre).write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
         act = [m for m in d["mandatos"] if m["l"] == d["legislatura_actual"]]
         sin = [m for m in act if m.get("c") is None]
