@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Trabajadores | Brújula</title>
-<meta name="description" content="Evolución de personas cotizantes en España por régimen: asalariados, autónomos, empleadas de hogar y agrarios. Datos de muestra para definir el diseño.">
+<meta name="description" content="Trabajadores afiliados a la Seguridad Social en España desde 2001: asalariados, autónomos, empleadas de hogar y agrarios, por edad, sexo, sector y comunidad, con el paro registrado y la EPA.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://emirodgar.es/brujula/trabajadores/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -14,24 +14,28 @@
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="trabajadores">
-<script src="/brujula/assets/shell.js?v=6"></script>
-<header class="top"><h1><em>Trabajadores</em> · Cotizantes por régimen</h1><span class="meta" id="fecha"></span></header>
-<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<script src="/brujula/assets/shell.js?v=13"></script>
+<header class="top"><h1><em>Trabajadores</em> · Cuántos son, en qué trabajan y cuántos buscan empleo</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid one"><section class="card"><h2><span>Evolución de <em>cotizantes</em> por régimen (miles)</span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evoCotizantes" role="img" aria-label="Cotizantes por régimen a lo largo del tiempo"></canvas></div></div></section></div>
-<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
-<div class="grid"><section class="card"><h2><span>Desglose por <em>régimen</em> (último año)</span></h2><div class="body"><table class="t"><thead><tr><th>Régimen</th><th>Cotizantes (miles)</th><th>% del total</th><th>Cambio YoY</th></tr></thead><tbody id="regimenes"></tbody></table></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Cotizantes por <em>sector</em></span></h2><div class="body"><div class="chart" style="height:350px"><canvas id="porSector" role="img" aria-label="Distribución de cotizantes por sector económico"></canvas></div></div></section></div>
-<p class="note" style="margin-top:12px">Fuente: Tesorería General de la Seguridad Social. Datos de muestra para visualizar el diseño.</p>
-<script src="/brujula/assets/maquetas.js?v=9"></script>
-<script>
-if (document.body.dataset.page === 'trabajadores') {
-  fetch('/brujula/data/maquetas/muestra.json')
-    .then(r => r.json())
-    .then(d => window.trabajadoresPage && window.trabajadoresPage(d.trabajadores || {}))
-    .catch(e => document.getElementById('err').textContent = e.message);
-}
-</script>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Afiliados <em>por régimen</em> <span id="hevo"></span></span><div class="tabs" id="modo" role="group" aria-label="Medida"></div></h2>
+<div class="body"><div class="chart" style="height:400px"><canvas id="evo" role="img" aria-label="Afiliados a la Seguridad Social por régimen desde 2001"></canvas></div></div>
+<div class="gobleg" id="gob-evo"></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Cada régimen: <em>último dato</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Régimen</th><th>Afiliados</th><th>% del total</th><th>En 1 año</th><th>En 1 año (%)</th><th>En 10 años (%)</th></tr></thead><tbody id="regimenes"></tbody></table></div></section>
+<section class="card"><h2><span>Afiliados <em>por edad y sexo</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="edad" role="img" aria-label="Afiliados por tramo de edad y sexo"></canvas></div></div></section></div>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Mes a mes <em>desde 2001</em></span><div class="tabs" id="serie" role="group" aria-label="Serie"></div></h2><div class="body"><div class="chart" style="height:320px"><canvas id="mes" role="img" aria-label="Afiliados y paro registrado mes a mes"></canvas></div><p id="mesn" style="color:var(--mut);font-size:12px;margin-top:8px"></p></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Asalariados y autónomos <em>por sector</em></span></h2><div class="body"><div class="chart" style="height:560px"><canvas id="sector" role="img" aria-label="Afiliados del Régimen General y autónomos por sector de actividad"></canvas></div></div></section>
+<section class="card"><h2><span>Por <em>comunidad</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Comunidad</th><th>Afiliados</th><th>En 1 año</th><th>% autónomos</th></tr></thead><tbody id="ccaa"></tbody></table></div></section></div>
+
+<div class="grid"><section class="card"><h2 style="flex-wrap:wrap"><span>Empleo, paro y temporalidad <em>según la EPA</em></span></h2><div class="body"><div class="chart" style="height:340px"><canvas id="epa" role="img" aria-label="Tasa de empleo, tasa de paro y tasa de temporalidad de la EPA desde 2002"></canvas></div></div></section>
+<section class="card"><h2><span>Paro registrado <em>por edad y sector</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Grupo</th><th>Personas</th><th>% del total</th></tr></thead><tbody id="paro"></tbody></table></div></section></div>
+
+<p class="note">Fuentes: afiliación, <a href="https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/EST8/EST10/EST290/EST291">Tesorería General de la Seguridad Social</a> (afiliados medios de cada mes, sin ajuste estacional); paro registrado, <a href="https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html">SEPE</a>; ocupación, tasas y temporalidad, <a href="https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&amp;cid=1254736176918&amp;menu=ultiDatos&amp;idp=1254735976595">INE, Encuesta de Población Activa</a>.
+Notas: una persona con dos empleos en regímenes o empresas distintas puede contar más de una vez como afiliada. Los autónomos incluyen siempre a los del campo; los asalariados del campo y las empleadas de hogar se muestran aparte, aunque desde 2012 pertenecen al Régimen General. Los sectores solo cubren el Régimen General y los autónomos, y no se comparan con años anteriores porque en 2026 cambió la clasificación (CNAE-2025). El paro registrado cuenta a quienes se apuntan en las oficinas de empleo y la EPA es una encuesta: por eso no coinciden. Los datos de paro anteriores a mayo de 2005 están reconstruidos por el SEPE. Datos en <a href="/brujula/data/trabajadores.json">JSON</a>. Fichas: <a href="/brujula/fichas/indicador/trabajadores/">trabajadores</a>, <a href="/brujula/fichas/indicador/autonomos/">autónomos</a> y <a href="/brujula/fichas/indicador/paro-registrado/">paro registrado</a>.</p>
+<script src="/brujula/assets/empleo.js?v=4"></script>
 </body>
 </html>

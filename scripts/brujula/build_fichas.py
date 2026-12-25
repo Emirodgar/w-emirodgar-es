@@ -7,7 +7,7 @@ Solo usa datos del repositorio (brujula/data/*.json, generados por build_datos.p
 
 Salida: brujula/fichas/index.html, metodologia/, indicador/<slug>/, empresa/<slug>/, sitemap.xml
 Uso (raíz del repo): python3 scripts/brujula/build_fichas.py
-     python3 scripts/brujula/build_fichas.py --solo oro|ibex|poblacion   (solo esas fichas, el índice y sus fechas en el sitemap)
+     python3 scripts/brujula/build_fichas.py --solo oro|ibex|poblacion|trabajadores   (solo esas fichas, el índice y sus fechas en el sitemap)
 """
 import json
 import re
@@ -251,22 +251,25 @@ POB = J(D / "poblacion.json") if (D / "poblacion.json").exists() else None
 MOR = J(D / "mortalidad.json") if (D / "mortalidad.json").exists() else None
 FICHAS_POB = [("poblacion", "¿Cuántos habitantes tiene España?"), ("causas-de-muerte", "¿De qué se muere en España?"), ("muertes-por-virus", "¿Cuántas personas mueren por gripe y otros virus en España?")]
 
+TRA = J(D / "trabajadores.json") if (D / "trabajadores.json").exists() else None
+FICHAS_TRA = [("trabajadores", "¿Cuántos trabajadores hay en España?"), ("autonomos", "¿Cuántos autónomos hay en España?"), ("paro-registrado", "¿Cuántos parados hay en España?")]
+
 
 def tabla_html(cab, filas):
     return ("<table><thead><tr>" + "".join(f"<th>{E(c)}</th>" for c in cab) + "</tr></thead><tbody>"
             + "".join("<tr>" + "".join(f"<td>{E(str(c))}</td>" for c in f) + "</tr>" for f in filas) + "</tbody></table>")
 
 
-def ficha_demografica(slug, titulo, desc, meta, resp, secciones, pares, fuente, panel, datos, fecha_dato, tema):
+def ficha_demografica(slug, titulo, desc, meta, resp, secciones, pares, fuente, panel, datos, fecha_dato, tema, grupo=("Población", "poblacion")):
     ruta = f"indicador/{slug}/"
     url = f"{BASE}/brujula/fichas/{ruta}"
-    h1 = dict(FICHAS_POB)[slug]
+    h1 = dict(FICHAS_POB + FICHAS_TRA)[slug]
     pares = [(h1, resp)] + pares
     cuerpo = (f'<p class="meta">{E(meta)} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p>'
               + "".join(f"<h2>{E(t)}</h2>{c}" for t, c in secciones)
               + f'<p>Gráficos y más detalle en el <a href="{panel}">panel de Brújula</a>.</p><h2>Fuente y método</h2><p>{fuente}</p>{faq_html(pares)}{cita(h1, ruta, fecha_dato)}'
               f'<h2>Datos abiertos</h2><p>Series completas en formato JSON: <a href="/brujula/data/{datos}">/brujula/data/{datos}</a>. Cita con atribución a Brújula y a la fuente original.</p>')
-    bc, bcl = migas(("Población", "/brujula/fichas/#poblacion"), (tema, None))
+    bc, bcl = migas((grupo[0], f"/brujula/fichas/#{grupo[1]}"), (tema, None))
     dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": f"{tema} en España", "description": desc, "inLanguage": "es", "creator": AUTOR, "dateModified": FECHA,
                "url": url, "spatialCoverage": "España", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/brujula/data/{datos}"}}
     pagina(ruta, titulo, desc, h1, cuerpo, [articulo(url, h1, desc, f"{tema} en España"), bcl, faq_ld(pares), dataset], bc, conservar=True)
@@ -344,6 +347,82 @@ def fichas_poblacion():
 EST = {"oportunidad": "en caída profunda con señales de giro (cribado técnico de Brújula)",
        "vigilancia": "en caída profunda, sin señales de giro suficientes (cribado técnico de Brújula)",
        "normal": "sin señal en el cribado técnico de Brújula"}
+
+
+# ------------------------------------------------------------------ Trabajadores, autónomos y paro (datos de build_trabajadores.py)
+def fichas_trabajadores():
+    n0 = lambda x: nf(x, 0)
+    s0 = lambda x: ("+" if x > 0 else "") + n0(x)
+    pc = lambda a, b, d=1: f"{nf(a / b * 100, d)} %"
+    vp = lambda a, b: f"{sg((a / b - 1) * 100, 1)} %"
+    mes = lambda m: f"{MESES[int(m[5:]) - 1]} de {m[:4]}"
+    mas = lambda a, b: f"{n0(abs(a - b))} {'más' if a > b else 'menos'}"
+    A, P, EP = TRA["afiliacion"], TRA["paro"], TRA["epa"]["serie"]
+    s, q = {x[0]: x for x in A["serie"]}, {x[0]: x for x in P["serie"]}
+    antes = lambda d, m, k: d[f"{int(m[:4]) - k}{m[4:]}"]
+    u, p, e = A["serie"][-1], P["serie"][-1], EP[-1]
+    a1, a10, p1, p10 = antes(s, u[0], 1), antes(s, u[0], 10), antes(q, p[0], 1), antes(q, p[0], 10)
+    fm, fp, mm = mes(u[0]), mes(p[0]), u[0][5:]
+    trim = f"{e[0][5:]}.º trimestre de {e[0][:4]}"
+    sx, ax, grupo = A["sexo"], A["autonomos_sexo"], ("Empleo", "empleo")
+    anual = lambda d, m: [x for k, x in sorted(d.items(), reverse=True) if k[5:] == m[5:]]
+    mx, pmx = max(A["serie"], key=lambda x: x[1]), max(P["serie"], key=lambda x: x[1])
+    nota_doble = "Una persona con dos empleos en regímenes o empresas distintas puede contar más de una vez. "
+    # --- trabajadores
+    resp = (f"España tenía <b>{n0(u[1])} trabajadores afiliados</b> a la Seguridad Social de media en {fm}, {mas(u[1], a1[1])} que un año antes ({vp(u[1], a1[1])}). "
+            f"De ellos, {n0(u[3])} son autónomos ({pc(u[3], u[1])}). Fuente: Tesorería General de la Seguridad Social.")
+    nom = ["Régimen General", "Autónomos", "Asalariados del campo", "Empleadas de hogar", "Mar y carbón"]
+    ficha_demografica("trabajadores", "Trabajadores en España: afiliados a la Seguridad Social por régimen, sector y comunidad | Brújula",
+        f"España tiene {n0(u[1])} trabajadores afiliados en {fm}. Evolución desde 2001, autónomos, edad, sexo, sectores y comunidades.",
+        f"Datos de {fm}", resp,
+        [("Afiliados por régimen", tabla_html(["Régimen", "Afiliados", "% del total", "En 1 año", "En 10 años"], [(t, n0(u[i]), pc(u[i], u[1]), vp(u[i], a1[i]), vp(u[i], a10[i])) for i, t in enumerate(nom, 2)] + [("Total", n0(u[1]), "100 %", vp(u[1], a1[1]), vp(u[1], a10[1]))])),
+         ("Hombres, mujeres y edad", tabla_html(["Edad", "Total", "Hombres", "Mujeres"], [(f"{x[0]} años" if "más" not in x[0] else "65 años o más", n0(x[1] + x[2]), n0(x[1]), n0(x[2])) for x in A["edad"]])),
+         ("Sectores con más trabajadores", tabla_html(["Sector", "Afiliados", "De ellos, autónomos"], [(x[0], n0(x[1]), n0(x[2])) for x in A["sectores"][:12]]) + "<p>Solo Régimen General y autónomos; no incluye los sistemas especiales agrario y de empleados de hogar.</p>"),
+         ("Por comunidad autónoma", tabla_html(["Comunidad", "Afiliados", "En 1 año"], [(c["n"], n0(c["t"]), vp(c["t"], c["hace1"])) for c in A["ccaa"]])),
+         (f"Evolución ({MESES[int(mm) - 1]} de cada año)", tabla_html(["Año", "Afiliados", "Régimen General", "Autónomos"], [(x[0][:4], n0(x[1]), n0(x[2]), n0(x[3])) for x in anual(s, u[0])]))],
+        [("¿Cuál es el máximo de afiliados a la Seguridad Social?", f"El mes con más afiliados de la serie, que empieza en 2001, es {mes(mx[0])}, con {n0(mx[1])} de media."),
+         ("¿Trabajan más hombres o mujeres en España?", f"En {fm} había {n0(sx['h'])} hombres afiliados y {n0(sx['m'])} mujeres: ellas son el {pc(sx['m'], sx['h'] + sx['m'])} del total."),
+         ("¿Cuántas personas trabajan según la EPA?", f"La Encuesta de Población Activa del INE estima {n0(e[1])} ocupados en el {trim}, con una tasa de empleo del {nf(e[2])} %. No coincide con la afiliación porque es una encuesta y cuenta a cada persona una sola vez."),
+         ("¿Cuántos trabajadores tienen contrato temporal?", f"El {nf(e[4], 1)} % de los asalariados tenía contrato temporal en el {trim}, según la EPA.")],
+        "Afiliados medios en alta de la Tesorería General de la Seguridad Social, sin ajuste estacional. " + nota_doble + "Los autónomos incluyen a los del campo. Los asalariados del campo y las empleadas de hogar pertenecen al Régimen General desde 2012, pero se muestran aparte.",
+        "/brujula/trabajadores/", "trabajadores.json", fm, "Trabajadores", grupo)
+    # --- autónomos
+    ca = sorted(A["ccaa"], key=lambda c: -c["aut"])
+    sa = sorted(A["sectores"], key=lambda x: -x[2])
+    resp = (f"En España había <b>{n0(u[3])} autónomos</b> afiliados a la Seguridad Social de media en {fm}, {mas(u[3], a1[3])} que un año antes ({vp(u[3], a1[3])}). "
+            f"Son el {pc(u[3], u[1])} de todos los afiliados. Fuente: Tesorería General de la Seguridad Social.")
+    mxa = max(A["serie"], key=lambda x: x[3])
+    ficha_demografica("autonomos", "Autónomos en España: cuántos hay, sectores y comunidades | Brújula",
+        f"España tiene {n0(u[3])} autónomos en {fm}. Evolución desde 2001, hombres y mujeres, sectores y comunidades autónomas.",
+        f"Datos de {fm}", resp,
+        [("Datos clave", tabla_html(["Dato", "Valor"], [("Autónomos", n0(u[3])), ("% de los afiliados", pc(u[3], u[1])), ("Variación en 1 año", f"{s0(u[3] - a1[3])} ({vp(u[3], a1[3])})"), ("Variación en 10 años", f"{s0(u[3] - a10[3])} ({vp(u[3], a10[3])})"),
+            ("Hombres", f"{n0(ax['h'])} ({pc(ax['h'], ax['h'] + ax['m'])})"), ("Mujeres", f"{n0(ax['m'])} ({pc(ax['m'], ax['h'] + ax['m'])})"), ("Máximo de la serie", f"{n0(mxa[3])} ({mes(mxa[0])})")])),
+         ("Sectores con más autónomos", tabla_html(["Sector", "Autónomos", "% de los autónomos", "% del sector"], [(x[0], n0(x[2]), pc(x[2], u[3]), pc(x[2], x[1])) for x in sa[:12]])),
+         ("Autónomos por comunidad", tabla_html(["Comunidad", "Autónomos", "% de sus afiliados", "En 1 año"], [(c["n"], n0(c["aut"]), pc(c["aut"], c["t"]), vp(c["aut"], c["aut_hace1"])) for c in ca])),
+         (f"Evolución ({MESES[int(mm) - 1]} de cada año)", tabla_html(["Año", "Autónomos", "% de los afiliados"], [(x[0][:4], n0(x[3]), pc(x[3], x[1])) for x in anual(s, u[0])]))],
+        [("¿Qué comunidad tiene más autónomos?", f"{ca[0]['n']}, con {n0(ca[0]['aut'])}, seguida de {ca[1]['n']} ({n0(ca[1]['aut'])}) y {ca[2]['n']} ({n0(ca[2]['aut'])})."),
+         ("¿En qué sector hay más autónomos?", f"El sector con más autónomos es {sa[0][0].lower()}, con {n0(sa[0][2])}, seguido de {sa[1][0].lower()} ({n0(sa[1][2])}) y {sa[2][0].lower()} ({n0(sa[2][2])})."),
+         ("¿Cuántas mujeres son autónomas?", f"{n0(ax['m'])}, el {pc(ax['m'], ax['h'] + ax['m'])} de los autónomos.")],
+        "Afiliados medios en alta de la Tesorería General de la Seguridad Social, sin ajuste estacional. Incluye el Régimen Especial de Trabajadores Autónomos (RETA) y su sistema especial agrario (SETA); hasta 2007 se suman los autónomos del antiguo Régimen Agrario para que la serie sea continua. No incluye a los trabajadores del mar por cuenta propia. "
+        "En sectores, el porcentaje compara con la suma de Régimen General y autónomos, sin el sistema especial agrario.",
+        "/brujula/trabajadores/", "trabajadores.json", fm, "Autónomos", grupo)
+    # --- paro registrado
+    ed, se = P["edad"], P["sectores"]
+    resp = (f"En España había <b>{n0(p[1])} parados registrados</b> en las oficinas de empleo en {fp}, {mas(p[1], p1[1])} que un año antes ({vp(p[1], p1[1])}). "
+            f"El {pc(p[3], p[1])} son mujeres. Según la EPA, la tasa de paro es del {nf(e[3])} % ({trim}). Fuentes: SEPE e INE.")
+    ficha_demografica("paro-registrado", "Paro registrado en España: cuántos parados hay, edad y sectores | Brújula",
+        f"España tiene {n0(p[1])} parados registrados en {fp}. Evolución desde 2001, hombres y mujeres, edad y sectores, con datos del SEPE.",
+        f"Datos de {fp}", resp,
+        [("Datos clave", tabla_html(["Dato", "Valor"], [("Paro registrado", n0(p[1])), ("Variación en 1 año", f"{s0(p[1] - p1[1])} ({vp(p[1], p1[1])})"), ("Variación en 10 años", f"{s0(p[1] - p10[1])} ({vp(p[1], p10[1])})"),
+            ("Hombres", f"{n0(p[2])} ({pc(p[2], p[1])})"), ("Mujeres", f"{n0(p[3])} ({pc(p[3], p[1])})"), ("Menores de 25 años", f"{n0(p[4])} ({pc(p[4], p[1])})"), ("Máximo de la serie", f"{n0(pmx[1])} ({mes(pmx[0])})")])),
+         ("Parados por edad", tabla_html(["Edad", "Personas", "% del total"], [(f"{x[0]} años".replace(" o más años", " años o más"), n0(x[1]), pc(x[1], p[1])) for x in ed])),
+         ("Parados por sector", tabla_html(["Sector del último empleo", "Personas", "% del total"], [(x[0], n0(x[1]), pc(x[1], p[1])) for x in se])),
+         (f"Evolución ({MESES[int(p[0][5:]) - 1]} de cada año)", tabla_html(["Año", "Total", "Hombres", "Mujeres"], [(x[0][:4], n0(x[1]), n0(x[2]), n0(x[3])) for x in anual(q, p[0])]))],
+        [("¿Cuándo hubo más paro en España?", f"El máximo de la serie, que empieza en 2001, es de {mes(pmx[0])}, con {n0(pmx[1])} parados registrados."),
+         ("¿Por qué el paro registrado y el de la EPA son distintos?", 'El paro registrado cuenta a quienes están inscritos como demandantes en las oficinas de empleo y cumplen unos criterios legales. La EPA es una encuesta del INE que cuenta a quien no trabaja, busca empleo y puede empezar. Más en la <a href="/brujula/fichas/indicador/paro-epa/">ficha de la tasa de paro</a>.'),
+         ("¿Hay más paro entre hombres o mujeres?", f"En {fp} había {n0(p[3])} mujeres y {n0(p[2])} hombres en paro registrado: ellas son el {pc(p[3], p[1])}.")],
+        "Paro registrado del Servicio Público de Empleo Estatal (SEPE) el último día de cada mes, sin ajuste estacional. Los datos anteriores a mayo de 2005 están reconstruidos por el SEPE. No incluye a los fijos discontinuos en periodo de inactividad ni a otros demandantes que la norma excluye. Tasa de paro: INE, Encuesta de Población Activa.",
+        "/brujula/trabajadores/", "trabajadores.json", fp, "Paro registrado", grupo)
 
 
 def ficha_empresa(e, ranking, medias):
@@ -524,6 +603,8 @@ def metodologia():
 <p>Precio de cierre del futuro del oro en COMEX (GC=F), de Yahoo Finance, en dólares por onza troy. No es el precio al contado ni la referencia de Londres (LBMA). Se convierte a euros con el tipo de cambio de referencia diario del BCE y a gramos dividiendo entre 31,1035; el de 18 quilates es el 75 % del oro puro. La serie une contratos de futuros sucesivos, por lo que puede tener pequeños saltos al cambiar de vencimiento. La comparación con el IBEX 35 (sin dividendos) y con los precios de consumo (IPCA de Eurostat) usa el último cierre de cada mes. Se actualiza de forma automática tras cada sesión, de lunes a viernes, y no usa sesiones sin terminar.</p>
 <h2>Población, causas de muerte y virus</h2>
 <p>La población, el sexo, la edad y la nacionalidad proceden de la Estadística Continua de Población del INE; los nacimientos y las defunciones, del Movimiento Natural de la Población; y la esperanza de vida, de Eurostat. Las causas de muerte son las de la Estadística de Defunciones según la Causa de Muerte del INE (lista reducida), que asigna a cada muerte una sola causa. Por eso las muertes por gripe u otros virus son un <b>mínimo</b>: cuando el virus agrava otra enfermedad, la muerte suele contarse en esa otra causa. Las tasas dividen las muertes entre la población a 1 de julio, sin ajustar por edad, así que parte de su aumento se debe al envejecimiento. Antes de publicar se comprueba que las sumas por causa, edad y nacionalidad cuadran con los totales oficiales. Los datos del hantavirus son los del informe final del Ministerio de Sanidad. Cada día laborable se comprueba si el INE o Eurostat han actualizado sus tablas y, si hay datos nuevos, se publican de forma automática.</p>
+<h2>Trabajadores, autónomos y paro</h2>
+<p>Los trabajadores son los afiliados medios de cada mes que publica la Tesorería General de la Seguridad Social, sin ajuste estacional; por eso se comparan con el mismo mes de otros años. Una persona con dos empleos en regímenes o empresas distintas puede contar más de una vez. Para que la serie sea continua desde 2001, los autónomos del campo se cuentan siempre como autónomos, y los asalariados del campo y las empleadas de hogar se muestran aparte aunque desde 2012 estén en el Régimen General. El paro registrado es el del SEPE. Los ocupados, las tasas de empleo y paro y la temporalidad son de la Encuesta de Población Activa del INE. Antes de publicar se comprueba que regímenes, edades, sectores y comunidades suman los totales oficiales.</p>
 <h2>Grandes empresas por facturación</h2>
 <p>El ranking de grandes empresas es propio y <b>no es exhaustivo</b>: se parte de una lista de empresas candidatas y solo entran las que tienen la facturación respaldada por un documento oficial, por lo que puede haber grandes empresas todavía sin incorporar y su puesto es relativo al conjunto publicado. Se ordena por la facturación consolidada del último ejercicio cerrado, tomada del informe anual, las cuentas anuales o la nota de resultados de cada empresa, con la URL del documento en su ficha (y se indica si la cifra procede de una nota de resultados y no de las cuentas auditadas). Una cifra que solo aparece en medios de comunicación, o que es provisional, no se publica. No se copian rankings de terceros. La cifra es la línea de ventas totales del grupo (cifra de negocios o ingresos); en bancos se usa el margen bruto y en aseguradoras las primas, por lo que no son estrictamente comparables y la ficha indica siempre el tipo de cifra. En filiales de multinacionales se usa el perímetro España publicado. Si una cifra no se puede verificar en un documento, no se publica: la empresa queda fuera del ranking y consta como excluida en los datos abiertos. Los ejercicios no coinciden siempre con el año natural (por ejemplo, Inditex y El Corte Inglés cierran en enero y febrero), y cada ficha indica el ejercicio y su fecha de cierre.</p>
 <h2>Patrimonio bursátil de personas y familias</h2>
@@ -533,7 +614,7 @@ def metodologia():
 <li>Un dato macro «preliminar» o «avance» puede revisarse; la ficha lo indica cuando es así.</li>
 <li>{NOAS}</li></ul>
 <h2>Datos abiertos y cómo citar</h2>
-<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a>, <a href="/brujula/data/ibex.json">ibex.json</a>, <a href="/brujula/data/oro.json">oro.json</a>, <a href="/brujula/data/poblacion.json">poblacion.json</a> y <a href="/brujula/data/mortalidad.json">mortalidad.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
+<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a>, <a href="/brujula/data/ibex.json">ibex.json</a>, <a href="/brujula/data/oro.json">oro.json</a>, <a href="/brujula/data/poblacion.json">poblacion.json</a>, <a href="/brujula/data/mortalidad.json">mortalidad.json</a> y <a href="/brujula/data/trabajadores.json">trabajadores.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
 <h2>Autor</h2><p><a href="{BASE}/sobre-mi">Emilio Rodríguez García</a>.</p>"""
     bc, bcl = migas(("Metodología", None))
     desc = "De dónde sale cada dato de Brújula, cómo se calculan los indicadores del IBEX 35 y qué límites tiene."
@@ -548,6 +629,7 @@ def indice():
               f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul>'
               + (f'<h2 id="mercados">Mercados</h2><ul><li><a href="/brujula/fichas/indicador/oro/">¿A cuánto está el oro hoy en euros?</a> — {nf(ORO["eur"]["gramo"])} €/gramo ({fecha_es(ORO["fecha"])})</li></ul>' if ORO else "")
               + ('<h2 id="poblacion">Población</h2><ul>' + "".join(f'<li><a href="/brujula/fichas/indicador/{s}/">{E(q)}</a></li>' for s, q in FICHAS_POB) + "</ul>" if POB and MOR else "")
+              + ('<h2 id="empleo">Empleo</h2><ul>' + "".join(f'<li><a href="/brujula/fichas/indicador/{s}/">{E(q)}</a></li>' for s, q in FICHAS_TRA) + "</ul>" if TRA else "")
               + f'<h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
               + (('<h2 id="empresas">Grandes empresas por facturación</h2><ul>' + "".join(
                   f'<li>{e["rank"]}. <a href="/brujula/fichas/gran-empresa/{e["slug"]}/">{E(e["nombre"])}</a> — {nf(e["facturacion_meur"], 0)} M€ ({E(e.get("ejercicio", ""))})</li>' for e in GE["empresas"]) + "</ul>") if GE else "")
@@ -596,9 +678,9 @@ def fichas_ibex():
 
 def main():
     if sys.argv[1:2] == ["--solo"]:
-        solo = {"oro": ficha_oro, "ibex": fichas_ibex, "poblacion": fichas_poblacion}.get(" ".join(sys.argv[2:]))
+        solo = {"oro": ficha_oro, "ibex": fichas_ibex, "poblacion": fichas_poblacion, "trabajadores": fichas_trabajadores}.get(" ".join(sys.argv[2:]))
         if not solo:
-            raise SystemExit("Uso: build_fichas.py [--solo oro|ibex|poblacion]")
+            raise SystemExit("Uso: build_fichas.py [--solo oro|ibex|poblacion|trabajadores]")
         solo()
         if not PAGINAS:
             print("Fichas sin cambios")
@@ -614,6 +696,8 @@ def main():
         ficha_oro()
     if POB and MOR:
         fichas_poblacion()
+    if TRA:
+        fichas_trabajadores()
     fichas_ibex()
     if GE:
         for e in GE["empresas"]:

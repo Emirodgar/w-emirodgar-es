@@ -1,0 +1,56 @@
+name: Brújula, trabajadores y paro
+
+on:
+  schedule:
+    # La Seguridad Social y el SEPE publican los primeros días laborables de cada mes y la EPA
+    # sale a finales de enero, abril, julio y octubre. Se revisa cada día laborable: si los datos
+    # no han cambiado, no se escribe nada.
+    - cron: '50 12 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brujula-fichas   # compartido con los demás workflows de Brújula: escriben el índice y el sitemap de fichas
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # la punta de la rama, no el commit del disparo
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install openpyxl xlrd
+
+      - name: Actualizar datos y fichas
+        run: |
+          python3 scripts/brujula/build_trabajadores.py
+          if [ -z "$(git status --porcelain brujula/data/trabajadores.json)" ]; then
+            echo "Sin datos nuevos."
+            exit 0
+          fi
+          python3 scripts/brujula/build_fichas.py --solo trabajadores
+
+      - name: Commit y push de lo que haya cambiado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add brujula/data/trabajadores.json brujula/fichas/indicador/trabajadores brujula/fichas/indicador/autonomos brujula/fichas/indicador/paro-registrado brujula/fichas/index.html brujula/fichas/sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "Actualiza trabajadores y paro ($(date +%F))"
+          git pull --rebase
+          git push

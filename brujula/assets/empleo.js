@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/ y /brujula/smi/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/ y /brujula/trabajadores/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -162,8 +162,69 @@
     }).join('');
   }
 
+  /* ================= Trabajadores ================= */
+  function trabajadores(T) {
+    GOB = T.gobiernos; base();
+    var n = function (v, d) { return Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var sg = function (v, d) { return (v > 0 ? '+' : '') + n(v, d); };
+    var MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+    var mesT = function (m) { return MES[+m.slice(5) - 1] + ' de ' + m.slice(0, 4); }, trim = function (t) { return t.slice(5) + '.º trimestre de ' + t.slice(0, 4); };
+    var A = T.afiliacion, S = A.serie, P = T.paro.serie, E = T.epa.serie, u = S[S.length - 1], p = P[P.length - 1], e = E[E.length - 1], e1 = E[E.length - 5];
+    var hace = function (s, k) { var m = (+s[s.length - 1][0].slice(0, 4) - k) + s[s.length - 1][0].slice(4); return s.filter(function (x) { return x[0] === m; })[0]; };
+    var a1 = hace(S, 1), a10 = hace(S, 10), p1 = hace(P, 1), mx = S.reduce(function (a, b) { return b[1] > a[1] ? b : a; });
+    var v = function (a, b) { return (a / b - 1) * 100; };
+    $('#fecha').textContent = 'Afiliación: ' + mesT(u[0]) + ' · paro: ' + mesT(p[0]) + ' · EPA: ' + trim(e[0]);
+    kpis([['Afiliados a la Seguridad Social', n(u[1] / 1e6, 2) + ' M', sg(u[1] - a1[1]) + ' en un año (' + sg(v(u[1], a1[1]), 1) + ' %)'],
+          ['Autónomos', n(u[3] / 1e6, 2) + ' M', n(u[3] / u[1] * 100, 1) + ' % de los afiliados · ' + sg(u[3] - a1[3]) + ' en un año'],
+          ['Máximo de afiliados', n(mx[1] / 1e6, 2) + ' M', mesT(mx[0])],
+          ['Paro registrado', n(p[1] / 1e6, 2) + ' M', sg(p[1] - p1[1]) + ' en un año (' + sg(v(p[1], p1[1]), 1) + ' %)'],
+          ['Tasa de paro (EPA)', n(e[3], 2) + ' %', sg(e[3] - e1[3], 2) + ' puntos en un año · ' + trim(e[0])],
+          ['Temporalidad (EPA)', n(e[4], 1) + ' %', 'de los asalariados tiene contrato temporal']]);
+
+    var REG = [[2, 'Régimen General', COL.blue], [3, 'Autónomos', COL.acc], [4, 'Asalariados del campo', COL.ok], [5, 'Empleadas de hogar', '#f472b6'], [6, 'Mar y carbón', COL.mut]];
+    var mm = u[0].slice(5), Y = S.filter(function (x) { return x[0].slice(5) === mm; }), an = Y.map(function (x) { return x[0].slice(0, 4); });
+    $('#hevo').textContent = '(' + MES[+mm - 1] + ' de cada año)';
+    tabs('modo', [['n', 'Afiliados'], ['pct', '% del total'], ['idx', 'Variación desde ' + an[0]]], function (m) {
+      var linea = m === 'idx';
+      chartG('evo', { type: linea ? 'line' : 'bar', data: { labels: an, datasets: REG.map(function (r) {
+        return { label: r[1], data: Y.map(function (x) { return m === 'n' ? x[r[0]] / 1e6 : m === 'pct' ? x[r[0]] / x[1] * 100 : v(x[r[0]], Y[0][r[0]]); }), backgroundColor: r[2], borderColor: r[2], borderWidth: linea ? 2 : 0, pointRadius: linea ? 2 : 0, tension: .25 };
+      }) }, options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + (m === 'n' ? n(Y[c.dataIndex][REG[c.datasetIndex][0]]) : linea ? sg(c.parsed.y, 1) + ' %' : n(c.parsed.y, 1) + ' %'); } } } },
+        scales: { x: { stacked: !linea }, y: { stacked: !linea, max: m === 'pct' ? 100 : undefined, ticks: { callback: function (x) { return m === 'n' ? n(x) + ' M' : n(x) + ' %'; } } } } } });
+    });
+    leyendaGob('gob-evo', +an[0], +an[an.length - 1], 'el empleo depende sobre todo del ciclo económico.');
+    var celda = function (x, t) { return '<td class="' + cls(x) + '">' + t + '</td>'; };
+    $('#regimenes').innerHTML = REG.concat([[1, 'Total']]).map(function (r) {
+      var k = r[0], b = k === 1 ? ['<b>', '</b>'] : ['', ''];
+      return '<tr><td>' + b[0] + r[1] + b[1] + '</td><td>' + b[0] + n(u[k]) + b[1] + '</td><td>' + n(u[k] / u[1] * 100, 1) + ' %</td>' + celda(u[k] - a1[k], sg(u[k] - a1[k])) + celda(u[k] - a1[k], sg(v(u[k], a1[k]), 1) + ' %') + celda(u[k] - a10[k], sg(v(u[k], a10[k]), 1) + ' %') + '</tr>';
+    }).join('');
+    chart('edad', { type: 'bar', data: { labels: A.edad.map(function (x) { return x[0]; }), datasets: [{ label: 'Hombres', data: A.edad.map(function (x) { return x[1]; }), backgroundColor: COL.blue }, { label: 'Mujeres', data: A.edad.map(function (x) { return x[2]; }), backgroundColor: COL.acc }] },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y); } } } }, scales: { x: { grid: { display: false } }, y: { ticks: { callback: function (x) { return n(x / 1e6, 1) + ' M'; } } } } } });
+
+    tabs('serie', [['a', 'Afiliados'], ['t', 'Autónomos'], ['p', 'Paro registrado']], function (k) {
+      var s = k === 'p' ? P : S, i = k === 't' ? 3 : 1, c = k === 'p' ? COL.bad : k === 't' ? COL.acc : COL.blue, q = s.reduce(function (a, b) { return b[i] > a[i] ? b : a; }), z = s.reduce(function (a, b) { return b[i] < a[i] ? b : a; });
+      chart('mes', { type: 'line', data: { labels: s.map(function (x) { return x[0]; }), datasets: [{ data: s.map(function (x) { return x[i] / 1e6; }), borderColor: c, backgroundColor: c, borderWidth: 2, pointRadius: 0, pointHoverRadius: 4 }] },
+        options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false }, tooltip: { callbacks: { title: function (t) { return mesT(t[0].label); }, label: function (t) { return n(s[t.dataIndex][i]) + ' personas'; } } } },
+          scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 10, maxRotation: 0, callback: function (x) { return this.getLabelForValue(x).slice(0, 4); } } }, y: { ticks: { callback: function (x) { return n(x, 1) + ' M'; } } } } } });
+      $('#mesn').textContent = 'Máximo: ' + n(q[i]) + ' en ' + mesT(q[0]) + '. Mínimo: ' + n(z[i]) + ' en ' + mesT(z[0]) + '. Datos sin ajuste estacional: la afiliación suele bajar y el paro suele subir cada enero.';
+    });
+
+    var X = A.sectores.filter(function (x) { return x[1] >= 1e4; });
+    chart('sector', { type: 'bar', data: { labels: X.map(function (x) { return x[0]; }), datasets: [{ label: 'Régimen General', data: X.map(function (x) { return x[1] - x[2]; }), backgroundColor: COL.blue }, { label: 'Autónomos', data: X.map(function (x) { return x[2]; }), backgroundColor: COL.acc }] },
+      options: { indexAxis: 'y', interaction: { mode: 'index', axis: 'y', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.x); }, footer: function (t) { return 'Total: ' + n(X[t[0].dataIndex][1]); } } } },
+        scales: { x: { stacked: true, ticks: { callback: function (x) { return n(x / 1e6, 1) + ' M'; } } }, y: { stacked: true, grid: { display: false }, ticks: { autoSkip: false, font: { size: 11 } } } } } });
+    $('#ccaa').innerHTML = A.ccaa.map(function (c) { var d = v(c.t, c.hace1); return '<tr><td>' + esc(c.n) + '</td><td>' + n(c.t) + '</td>' + celda(d, sg(d, 1) + ' %') + '<td>' + n(c.aut / c.t * 100, 1) + ' %</td></tr>'; }).join('');
+
+    chart('epa', { type: 'line', data: { labels: E.map(function (x) { return x[0]; }), datasets: [[2, 'Tasa de empleo (16 años o más)', COL.ok], [4, 'Temporalidad (% de asalariados)', COL.acc], [3, 'Tasa de paro', COL.bad]].map(function (r) { return { label: r[1], data: E.map(function (x) { return x[r[0]]; }), borderColor: r[2], backgroundColor: r[2], borderWidth: 2, pointRadius: 0, pointHoverRadius: 4 }; }) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return trim(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 2) + ' %'; } } } },
+        scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 9, maxRotation: 0, callback: function (x) { return this.getLabelForValue(x).slice(0, 4); } } }, y: { min: 0, ticks: { callback: function (x) { return x + ' %'; } } } } } });
+    var fp = function (l, suf) { return l.map(function (x) { return '<tr><td>' + esc((x[0] + (suf || '')).replace(' o más años', ' años o más')) + '</td><td>' + n(x[1]) + '</td><td>' + n(x[1] / p[1] * 100, 1) + ' %</td></tr>'; }).join(''); };
+    $('#paro').innerHTML = fp([['Hombres', p[2]], ['Mujeres', p[3]]]) + fp(T.paro.edad, ' años') + fp(T.paro.sectores);
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
+  if (page === 'trabajadores') Promise.all([get('/brujula/data/trabajadores.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { trabajadores(r[0]); })  // con la fuente cargada, Chart.js no corta las etiquetas
+   .catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();
