@@ -1,0 +1,53 @@
+name: Brújula, población y causas de muerte
+
+on:
+  schedule:
+    # El INE publica por la mañana (09:00-12:00 en Madrid): población cada trimestre,
+    # defunciones cada mes y causas de muerte en junio y diciembre. Cada día laborable se
+    # mira solo la fecha de las tablas; si no hay nada nuevo, no se descarga ni se escribe nada.
+    - cron: '35 12 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brujula-fichas   # compartido con ibex35.yml y brujula-oro.yml: escriben el índice y el sitemap de fichas
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # la punta de la rama, no el commit del disparo
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Actualizar datos y fichas
+        run: |
+          python3 scripts/brujula/build_poblacion.py
+          if [ -z "$(git status --porcelain brujula/data/poblacion.json brujula/data/mortalidad.json)" ]; then
+            echo "Sin datos nuevos."
+            exit 0
+          fi
+          python3 scripts/brujula/build_fichas.py --solo poblacion
+
+      - name: Commit y push de lo que haya cambiado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add brujula/data/poblacion.json brujula/data/mortalidad.json brujula/data/poblacion-tablas.json brujula/fichas/indicador/poblacion brujula/fichas/indicador/causas-de-muerte brujula/fichas/indicador/muertes-por-virus brujula/fichas/index.html brujula/fichas/sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "Actualiza población y causas de muerte ($(date +%F))"
+          git pull --rebase
+          git push

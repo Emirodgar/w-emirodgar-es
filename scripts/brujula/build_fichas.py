@@ -58,7 +58,8 @@ NOAS = "Información divulgativa elaborada con datos públicos; no constituye as
 PAGINAS = []  # (ruta, fecha) para el sitemap
 
 
-def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article"):
+def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article", conservar=False):
+    """conservar=True: si lo único que cambia es la fecha de actualización, deja la ficha como está."""
     url = f"{BASE}/brujula/fichas/{ruta}"
     d = OUT / ruta.rstrip("/")
     previa = re.search(r'"datePublished": "([^"]+)"', (d / "index.html").read_text(encoding="utf8")) if (d / "index.html").exists() else None
@@ -91,6 +92,15 @@ def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article"):
 </body>
 </html>
 """
+    if conservar and previa:
+        vieja = (d / "index.html").read_text(encoding="utf8")
+        antes = re.search(r'"dateModified": "([^"]+)"', vieja)[1]
+        def sin_fecha(x):
+            for f in (antes, FECHA):
+                x = x.replace(f, "@").replace(fecha_es(f), "@")
+            return x
+        if sin_fecha(vieja) == sin_fecha(html):
+            return
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(html, encoding="utf8")
     PAGINAS.append(ruta)
@@ -259,7 +269,7 @@ def ficha_demografica(slug, titulo, desc, meta, resp, secciones, pares, fuente, 
     bc, bcl = migas(("Población", "/brujula/fichas/#poblacion"), (tema, None))
     dataset = {"@context": "https://schema.org", "@type": "Dataset", "name": f"{tema} en España", "description": desc, "inLanguage": "es", "creator": AUTOR, "dateModified": FECHA,
                "url": url, "spatialCoverage": "España", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{BASE}/brujula/data/{datos}"}}
-    pagina(ruta, titulo, desc, h1, cuerpo, [articulo(url, h1, desc, f"{tema} en España"), bcl, faq_ld(pares), dataset], bc)
+    pagina(ruta, titulo, desc, h1, cuerpo, [articulo(url, h1, desc, f"{tema} en España"), bcl, faq_ld(pares), dataset], bc, conservar=True)
 
 
 def fichas_poblacion():
@@ -513,7 +523,7 @@ def metodologia():
 <h2>Oro</h2>
 <p>Precio de cierre del futuro del oro en COMEX (GC=F), de Yahoo Finance, en dólares por onza troy. No es el precio al contado ni la referencia de Londres (LBMA). Se convierte a euros con el tipo de cambio de referencia diario del BCE y a gramos dividiendo entre 31,1035; el de 18 quilates es el 75 % del oro puro. La serie une contratos de futuros sucesivos, por lo que puede tener pequeños saltos al cambiar de vencimiento. La comparación con el IBEX 35 (sin dividendos) y con los precios de consumo (IPCA de Eurostat) usa el último cierre de cada mes. Se actualiza de forma automática tras cada sesión, de lunes a viernes, y no usa sesiones sin terminar.</p>
 <h2>Población, causas de muerte y virus</h2>
-<p>La población, el sexo, la edad y la nacionalidad proceden de la Estadística Continua de Población del INE; los nacimientos y las defunciones, del Movimiento Natural de la Población; y la esperanza de vida, de Eurostat. Las causas de muerte son las de la Estadística de Defunciones según la Causa de Muerte del INE (lista reducida), que asigna a cada muerte una sola causa. Por eso las muertes por gripe u otros virus son un <b>mínimo</b>: cuando el virus agrava otra enfermedad, la muerte suele contarse en esa otra causa. Las tasas dividen las muertes entre la población a 1 de julio, sin ajustar por edad, así que parte de su aumento se debe al envejecimiento. Antes de publicar se comprueba que las sumas por causa, edad y nacionalidad cuadran con los totales oficiales. Los datos del hantavirus son los del informe final del Ministerio de Sanidad.</p>
+<p>La población, el sexo, la edad y la nacionalidad proceden de la Estadística Continua de Población del INE; los nacimientos y las defunciones, del Movimiento Natural de la Población; y la esperanza de vida, de Eurostat. Las causas de muerte son las de la Estadística de Defunciones según la Causa de Muerte del INE (lista reducida), que asigna a cada muerte una sola causa. Por eso las muertes por gripe u otros virus son un <b>mínimo</b>: cuando el virus agrava otra enfermedad, la muerte suele contarse en esa otra causa. Las tasas dividen las muertes entre la población a 1 de julio, sin ajustar por edad, así que parte de su aumento se debe al envejecimiento. Antes de publicar se comprueba que las sumas por causa, edad y nacionalidad cuadran con los totales oficiales. Los datos del hantavirus son los del informe final del Ministerio de Sanidad. Cada día laborable se comprueba si el INE o Eurostat han actualizado sus tablas y, si hay datos nuevos, se publican de forma automática.</p>
 <h2>Grandes empresas por facturación</h2>
 <p>El ranking de grandes empresas es propio y <b>no es exhaustivo</b>: se parte de una lista de empresas candidatas y solo entran las que tienen la facturación respaldada por un documento oficial, por lo que puede haber grandes empresas todavía sin incorporar y su puesto es relativo al conjunto publicado. Se ordena por la facturación consolidada del último ejercicio cerrado, tomada del informe anual, las cuentas anuales o la nota de resultados de cada empresa, con la URL del documento en su ficha (y se indica si la cifra procede de una nota de resultados y no de las cuentas auditadas). Una cifra que solo aparece en medios de comunicación, o que es provisional, no se publica. No se copian rankings de terceros. La cifra es la línea de ventas totales del grupo (cifra de negocios o ingresos); en bancos se usa el margen bruto y en aseguradoras las primas, por lo que no son estrictamente comparables y la ficha indica siempre el tipo de cifra. En filiales de multinacionales se usa el perímetro España publicado. Si una cifra no se puede verificar en un documento, no se publica: la empresa queda fuera del ranking y consta como excluida en los datos abiertos. Los ejercicios no coinciden siempre con el año natural (por ejemplo, Inditex y El Corte Inglés cierran en enero y febrero), y cada ficha indica el ejercicio y su fecha de cierre.</p>
 <h2>Patrimonio bursátil de personas y familias</h2>
@@ -590,6 +600,9 @@ def main():
         if not solo:
             raise SystemExit("Uso: build_fichas.py [--solo oro|ibex|poblacion]")
         solo()
+        if not PAGINAS:
+            print("Fichas sin cambios")
+            return
         indice()
         sitemap_parcial()
         print(f"{len(PAGINAS)} fichas actualizadas")

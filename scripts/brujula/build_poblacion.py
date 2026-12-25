@@ -10,9 +10,11 @@ Fuentes (todas oficiales):
   - Eurostat demo_mlexpec  Esperanza de vida al nacer
 
 Antes de escribir comprueba que las sumas cuadran con los totales oficiales; si no, termina con error.
-Uso (raíz del repo): python3 scripts/brujula/build_poblacion.py [--cache CARPETA]   (descarga unos 60 MB)
+Primero mira la fecha de cada tabla (cabecera Last-Modified) y la compara con poblacion-tablas.json: si ninguna
+ha cambiado, termina sin descargar nada. Los JSON de datos solo se escriben si cambia algún dato.
+Uso (raíz del repo): python3 scripts/brujula/build_poblacion.py [--forzar] [--cache CARPETA]   (descarga unos 60 MB)
 Después: python3 scripts/brujula/build_fichas.py --solo poblacion
-El INE publica la población cada trimestre y las causas de muerte definitivas en diciembre: actualizar ESTADO entonces.
+Lo ejecuta cada día laborable .github/workflows/brujula-poblacion.yml.
 """
 import csv
 import io
@@ -23,13 +25,18 @@ import urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[2] / "brujula/data"
 INE = "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/{}.csv"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; brujula-bot)"}
 EVO = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_mlexpec?geo=ES&age=Y_LT1"
-ESTADO = {"2025": "definitivos, publicados por el INE el 21 de diciembre de 2026"}  # último año de causas de muerte
+TABLAS = ("56934", "56936", "6566", "7947", "62277")
+# Años cuya condición de definitivos se ha comprobado a mano; para los demás, ver estado()
+ESTADO = {"2025": "definitivos, publicados por el INE el 21 de diciembre de 2026"}
 TODAS = "001-102"
+NOMBRE_MES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 MESES = {"enero": "01", "abril": "04", "julio": "07", "octubre": "10"}
 GRUPOS = [f"{a}-{a + 4}" for a in range(0, 85, 5)] + ["85+"]
 CONT = {"País de la UE27_2020 sin España": "Unión Europea", "País de Europa menos UE27_2020": "Resto de Europa", "De Africa": "África",
@@ -46,6 +53,24 @@ CORTO = {"062": "Gripe", "046": "Demencias y otros trastornos mentales orgánico
 RESIDUAL = re.compile(r"^(otr[oa]s?|resto|tumores? malignos? de sitios mal)\b", re.I)
 
 
+def estado(anio, modificada):
+    """Los datos definitivos salen en diciembre del año siguiente; antes de esa fecha pueden ser provisionales."""
+    if str(anio) in ESTADO:
+        return ESTADO[str(anio)]
+    a, m, d = (int(x) for x in modificada[:10].split("-"))
+    return f"actualizados por el INE el {d} de {NOMBRE_MES[m - 1]} de {a}" + ("; pueden ser provisionales" if (a, m) < (anio + 1, 12) else "")
+
+
+def fecha_tabla(t):
+    for intento in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(INE.format(t), method="HEAD", headers=UA), timeout=60)
+            return parsedate_to_datetime(r.headers["Last-Modified"]).isoformat()
+        except Exception as e:  # noqa: BLE001 - red: se reintenta
+            if intento == 2:
+                raise SystemExit(f"No se pudo consultar la fecha de la tabla {t}: {e}")
+
+
 def num(s):
     s = (s or "").strip()
     return int(s.replace(".", "")) if s and s not in ("..", ".") else None
@@ -57,7 +82,7 @@ def bajar(url, nombre, cache):
         return f.read_bytes().decode("utf-8-sig")
     for intento in range(3):
         try:
-            b = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; brujula-bot)"}), timeout=120).read()
+            b = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
             break
         except Exception as e:  # noqa: BLE001 - red: se reintenta
             if intento == 2:
@@ -93,7 +118,7 @@ def poblacion(t_edad, t_nac, t_mnp, t_ev):
         elif d.endswith("-01-01"):
             edad[(d, s)][e] = v
     serie = [[d, tot[d]["T"], tot[d]["H"], tot[d]["M"]] for d in sorted(tot)]
-    ult = max(d for d in tot if d.endswith("-01-01"))
+
 
     def grupos(d, s):
         g = [0] * len(GRUPOS)
@@ -107,7 +132,9 @@ def poblacion(t_edad, t_nac, t_mnp, t_ev):
         exige(abs(sum(g) - tot[d][s]) <= tot[d][s] / 1e5,  # redondeos del INE en años antiguos
               f"edades {d} {s}: {sum(g)} frente a {tot[d][s]}")
         return g
-    eneros = [d for d in sorted(tot) if d.endswith("-01-01")]
+    # Último 1 de enero que está en las dos tablas: el INE puede publicar antes el total que las nacionalidades
+    ult = max(d for d in tot if d.endswith("-01-01") and int(d[:4]) in {int(p[-4:]) for p in re.findall(r"1 de enero de \d{4}", t_nac)})
+    eneros = [d for d in sorted(tot) if d.endswith("-01-01") and d <= ult]
     piram, estructura = {}, []
     for d in eneros:
         h, m = grupos(d, "H"), grupos(d, "M")
@@ -121,7 +148,8 @@ def poblacion(t_edad, t_nac, t_mnp, t_ev):
         if r["Grupo quinquenal de edad"] == "Todas las edades" and r["Periodo"].startswith("1 de enero"):
             nac[r["Nacionalidad"]][(int(r["Periodo"][-4:]), r["Sexo"][0])] = num(r["Total"])
     anios = sorted({a for a, _ in nac["Extranjera"]})
-    an = anios[-1]
+    an = int(ult[:4])
+    anios = [a for a in anios if a <= an]
     exige(nac["Total"][(an, "T")] == nac["Española"][(an, "T")] + nac["Extranjera"][(an, "T")], "españoles + extranjeros no suman el total")
     exige(nac["Total"][(an, "T")] == tot[f"{an}-01-01"]["T"], "las dos tablas de población no coinciden")
     cont = {CONT[k]: nac[k][(an, "T")] for k in CONT}
@@ -154,7 +182,7 @@ def poblacion(t_edad, t_nac, t_mnp, t_ev):
                     "esperanza": "Eurostat, demo_mlexpec"}}
 
 
-def mortalidad(t_causas, t_mes, tot):
+def mortalidad(t_causas, t_mes, tot, modificada):
     dat, nombre, edades = {}, {}, []
     for r in filas(t_causas):
         c = re.match(r"\d\d[\dA-C](-\d{3})?", r["Causa de muerte"])[0]
@@ -171,7 +199,7 @@ def mortalidad(t_causas, t_mes, tot):
         exige(sum(v(c, a=a) for c in CAP) == v(TODAS, a=a), f"los capítulos de {a} no suman el total")
     for s in "TH":
         exige(sum(v(TODAS, s, e) for e in edades[1:]) == v(TODAS, s), f"las edades de {an} no suman el total ({s})")
-    pob = lambda a: tot[f"{a}-07-01"]["T"]
+    pob = lambda a: (tot.get(f"{a}-07-01") or tot[f"{a}-01-01"])["T"]  # a 1 de julio; si aún no está publicada, a 1 de enero
     tasa = lambda n, a: round(n / pob(a) * 1e5, 2)
 
     simples = [c for c in nombre if "-" not in c and c not in VIRUS["covid"] and not RESIDUAL.match(nombre[c])]
@@ -183,7 +211,7 @@ def mortalidad(t_causas, t_mes, tot):
     mens = sorted([f"{r['Periodo'][:4]}-{r['Periodo'][5:]}", num(r["Total"])] for r in filas(t_mes)
                   if r["Total Nacional"] == "Total Nacional" and not r["Comunidades y Ciudades Autónomas"].strip() and r["Tipo de dato"] == "Dato base" and r["Total"].strip())
     return {
-        "anio": an, "estado": ESTADO.get(str(an), "sin confirmar si son provisionales o definitivos"), "anios": anios,
+        "anio": an, "estado": estado(an, modificada), "anios": anios,
         "total": {"t": [v(TODAS, a=a) for a in anios], "h": [v(TODAS, "H", a=a) for a in anios], "m": [v(TODAS, "M", a=a) for a in anios], "tasa": [tasa(v(TODAS, a=a), a) for a in anios]},
         "capitulos": sorted(({"n": CAP[c], "t": v(c), "h": v(c, "H"), "m": v(c, "M"), "serie": [v(c, a=a) for a in anios],
                               "edad": [sum(v(c, e=e) for e in es) for es in corte.values()]} for c in CAP), key=lambda x: -x["t"]),
@@ -200,18 +228,42 @@ def mortalidad(t_causas, t_mes, tot):
                     "hantavirus": "Ministerio de Sanidad, CCAES, informe final del brote (22 de junio de 2026)"}}
 
 
-def main():
-    cache = Path(sys.argv[2]) if sys.argv[1:2] == ["--cache"] else None
-    pet = [(INE.format(t), f"{t}.csv") for t in ("56934", "56936", "6566", "7947", "62277")] + [(EVO, "evo.json")]
-    with ThreadPoolExecutor(3) as ex:
-        t = list(ex.map(lambda p: bajar(*p, cache), pet))
-    tot, pob = poblacion(t[0], t[1], t[2], t[5])
-    mor = mortalidad(t[3], t[4], tot)
-    exige(pob["movimiento"][-1][2] == mor["total"]["t"][-1] or pob["movimiento"][-1][0] != mor["anio"], "las defunciones de las dos tablas no coinciden")
+def escribe(nombre, datos):
+    """Escribe el JSON solo si cambia algún dato (la fecha de generación no cuenta)."""
+    f = OUT / nombre
+    datos = json.loads(json.dumps(datos))
+    if f.exists():
+        previo = json.loads(f.read_text(encoding="utf8"))
+        previo.pop("generado", None)
+        if previo == datos:
+            return False
     ahora = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    for f, d in (("poblacion.json", pob), ("mortalidad.json", mor)):
-        (OUT / f).write_text(json.dumps({"generado": ahora, **d}, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
-    print(f"población {pob['fecha']}: {pob['serie'][-1]} · extranjeros {pob['nacionalidad']['serie'][-1]} · muertes {mor['anio']}: {mor['total']['t'][-1]}")
+    f.write_text(json.dumps({"generado": ahora, **datos}, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
+    return True
+
+
+def main():
+    cache = Path(sys.argv[sys.argv.index("--cache") + 1]) if "--cache" in sys.argv else None
+    f_tablas = OUT / "poblacion-tablas.json"
+    previas = json.loads(f_tablas.read_text(encoding="utf8")) if f_tablas.exists() else {}
+    with ThreadPoolExecutor(3) as ex:
+        t_ev = bajar(EVO, "evo.json", cache)
+        tablas = {**dict(zip(TABLAS, ex.map(fecha_tabla, TABLAS))), "demo_mlexpec": json.loads(t_ev)["updated"]}
+        nuevas = [k for k in tablas if tablas[k] != previas.get(k)]
+        if not nuevas and "--forzar" not in sys.argv:
+            print("Sin cambios en las tablas de origen.")
+            return
+        print("Tablas actualizadas:", ", ".join(nuevas) or "ninguna (forzado)")
+        t = list(ex.map(lambda x: bajar(INE.format(x), f"{x}.csv", cache), TABLAS))
+    tot, pob = poblacion(t[0], t[1], t[2], t_ev)
+    mor = mortalidad(t[3], t[4], tot, tablas["7947"])
+    # Las dos estadísticas se publican en fechas distintas: una puede ser provisional y la otra definitiva
+    mnp = {a: d for a, _, d in pob["movimiento"]}.get(mor["anio"])
+    exige(mnp is None or abs(mnp / mor["total"]["t"][-1] - 1) < 0.02, "las defunciones de las dos estadísticas difieren más de un 2 %")
+    cambios = [n for n, d in (("poblacion.json", pob), ("mortalidad.json", mor)) if escribe(n, d)]
+    f_tablas.write_text(json.dumps(tablas, indent=1) + "\n", encoding="utf8")
+    print("Datos cambiados:", ", ".join(cambios) or "ninguno")
+    print(f"población {pob['fecha']}: {pob['nacionalidad']['serie'][-1]} · muertes {mor['anio']}: {mor['total']['t'][-1]} ({mor['estado']}) · último mes {mor['mensual'][-1]}")
 
 
 if __name__ == "__main__":

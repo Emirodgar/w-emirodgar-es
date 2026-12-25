@@ -35,7 +35,7 @@
   }
 
   function poblacion(p) {
-    var s = p.serie, u = fin(s), a1 = s.filter(function (x) { return x[0] === (+p.fecha.slice(0, 4) - 1) + '-01-01'; })[0];
+    var s = p.serie, u = s.filter(function (x) { return x[0] === p.fecha; })[0], a1 = s.filter(function (x) { return x[0] === (+p.fecha.slice(0, 4) - 1) + '-01-01'; })[0];
     var N = p.nacionalidad, ex = fin(N.serie), mv = fin(p.movimiento), es = fin(p.estructura), ev = fin(p.esperanza);
     $('#fecha').textContent = 'Población a 1 de enero de ' + p.fecha.slice(0, 4) + ' · INE';
     $('#kpis').innerHTML = kpi('Habitantes', n(u[1]), varp(u[1], a1[1]) + ' en un año') + kpi('Mujeres', pct(u[3], u[1]), n(u[3] - u[2]) + ' más que hombres') +
