@@ -3,25 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mapa de sedes (maqueta) | Brújula</title>
-<meta name="description" content="Maqueta del mapa de sedes de grandes empresas y fortunas de España.">
+<title>Mapa de sedes de las grandes empresas de España | Brújula</title>
+<meta name="description" content="Dónde tienen su domicilio social las grandes empresas de España, según el registro LEI. Mapa por municipios, empresas de más de 250 empleados por provincia y sociedades creadas y disueltas.">
 <meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/mapa-sedes/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/brujula/assets/shell.css">
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
-<link rel="stylesheet" href="/brujula/assets/brujula.css?v=4">
-<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 <script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
 </head>
 <body data-page="mapa-sedes">
-<script src="/brujula/assets/shell.js?v=4"></script>
-<header class="top"><h1><em>Mapa de sedes</em> · Dónde están las empresas y las grandes fortunas</h1><span class="meta">Maqueta</span></header>
-<div class="maqueta"><b>Maqueta</b><span>Maqueta: sedes tomadas del ranking de Empresas (algunas sin verificar); cada fortuna se ubica por la sede de su principal participación.</span></div>
+<script src="/brujula/assets/shell.js?v=24"></script>
+<header class="top"><h1><em>Mapa de sedes</em> · Dónde tienen su domicilio las grandes empresas</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="split"><section class="card"><h2><span>Sedes <em>centrales</em></span><div class="tabs" id="capas" role="group" aria-label="Capas"></div></h2><div class="mapwrap"><div id="mapa" class="mapa alto" role="img" aria-label="Mapa de España con las sedes"></div><div class="leyenda"><b style="color:#e8ebf3">Leyenda</b><br><span style="color:#f5b942">●</span> Empresa (tamaño = facturación)<br><span style="color:#60a5fa">●</span> Fortuna (tamaño = patrimonio bursátil)</div></div></section><div style="display:grid;gap:10px;align-content:start"><section class="card"><h2><span>Facturación <em>por comunidad</em></span></h2><div class="body" id="ccaa"></div></section><section class="card"><h2><span>Municipios</span></h2><div class="body"><ul class="lista" id="muni"></ul></div></section></div></div>
-<p class="note">Esta página es una maqueta para decidir el diseño del panel. Ninguna cifra es real ni verificada; cuando el panel se construya, cada dato llevará su fuente y su fecha como en el resto de Brújula.</p>
-<script src="/brujula/assets/maquetas.js?v=7"></script>
+
+<div class="split"><section class="card"><h2 style="flex-wrap:wrap"><span>Sedes <em>sociales</em></span><div class="tabs" id="capas" role="group" aria-label="Qué se ve en el mapa"></div></h2><div class="mapwrap" style="isolation:isolate"><div id="mapa" class="mapa alto"></div></div><p class="note" style="padding-bottom:12px"><span style="color:#f5b942">●</span> Empresas del ranking: cuanto mayor es el círculo, más facturan. <span style="color:#60a5fa">●</span> Grandes patrimonios en bolsa, en la sede de su principal empresa. <span style="color:#34d399">●</span> Cuanto más verde es la provincia, más empresas con 250 empleados o más tiene.</p></section><div style="display:grid;gap:10px;align-content:start"><section class="card"><h2 style="flex-wrap:wrap"><span>Por <em>comunidad</em></span><div class="tabs" id="modoc" role="group" aria-label="Medida"></div></h2><div class="body"><div class="chart" style="height:330px"><canvas id="ccaa" role="img" aria-label="Sedes y facturación de las grandes empresas por comunidad"></canvas></div></div></section><section class="card"><h2><span>Municipios <em>con más sedes</em></span></h2><div class="body"><ul class="lista" id="muni"></ul></div></section></div></div>
+<div class="grid"><section class="card"><h2><span>Empresas con 250 empleados <em>o más</em> <small id="grandesa"></small></span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="grandes" role="img" aria-label="Provincias con más empresas de 250 empleados o más"></canvas></div></div></section><section class="card"><h2><span>Peso de <em>cada provincia</em></span></h2><div class="body"><div class="chart" style="height:360px"><canvas id="peso" role="img" aria-label="Reparto por provincias de las empresas con 250 empleados o más"></canvas></div></div><p class="note" style="padding-bottom:12px" id="peson"></p></section></div>
+<div class="grid one"><section class="card"><h2><span>Sociedades <em>creadas y disueltas</em> <small id="soca"></small></span></h2><div class="body"><div class="chart" style="height:560px"><canvas id="soc" role="img" aria-label="Sociedades mercantiles creadas y disueltas por comunidad"></canvas></div></div><p class="note" style="padding-bottom:12px" id="socn"></p></section></div>
+<div class="grid one"><section class="card"><h2><span>Todas <em>las empresas</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Empresa</th><th>Sede social</th><th>Comunidad</th><th>Facturación</th><th>Empleados</th><th>Registro</th></tr></thead><tbody id="te"></tbody></table></div><p class="note" style="padding-bottom:12px" id="ten"></p></section></div>
+<div class="grid one"><section class="card"><h2><span>Grandes <em>patrimonios en bolsa</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Persona o familia</th><th>Valor</th><th>Empresa principal</th><th>Sede de la empresa</th></tr></thead><tbody id="tf"></tbody></table></div><p class="note" style="padding-bottom:12px" id="tfn"></p></section></div>
+
+<p class="note">Fuentes, consultadas el <span id="fbd"></span>: domicilio social, <a href="https://search.gleif.org/">registro mundial LEI (GLEIF)</a>, que se contrasta con el Registro Mercantil; empresas por provincia y tamaño, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=39374">INE, Directorio Central de Empresas</a>; sociedades creadas y disueltas, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=13912">INE, Sociedades Mercantiles</a>; coordenadas, CartoCiudad (IGN); facturación, el panel de <a href="/brujula/empresas/">Empresas</a>; participaciones en bolsa, el de <a href="/brujula/patrimonios/">Patrimonios</a>. Notas: el domicilio social es la dirección legal y puede no coincidir con las oficinas centrales: el de Banco Santander está en Santander y su sede operativa, en Boadilla del Monte. El INE sitúa cada empresa en la provincia de su sede, aunque trabaje en toda España. Acciona Energía también está dentro de la facturación de Acciona. Datos en <a href="/brujula/data/sedes.json">JSON</a>.</p>
+<script src="/brujula/assets/empleo.js?v=15"></script>
 </body>
 </html>

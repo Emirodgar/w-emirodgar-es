@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/, /brujula/educacion/ y /brujula/territorios/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/, /brujula/educacion/, /brujula/territorios/ y /brujula/mapa-sedes/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -955,6 +955,78 @@
     $('#fbd').textContent = fecha(D.generado);
   }
 
+  function sedes(D, geo) {
+    base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var ult = function (s) { return s[s.length - 1]; }, corto = function (t) { return t.replace('Comunidad de ', '').replace('Región de ', ''); }, suma = function (l, k) { return l.reduce(function (a, x) { return a + (k ? x[k] : x); }, 0); }, M = ' M€', MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+    var idxY = { mode: 'index', axis: 'y', intersect: false }, ejeY = { grid: { display: false }, ticks: { autoSkip: false, font: { size: 10 } } };
+    var P = D.provincias, an = ult(D.anios), ES = P.ES, G = ult(ES[1]), E = D.empresas.filter(function (e) { return e.pais === 'ES'; }), F = D.fortunas.filter(function (f) { return f.pais === 'ES'; }), nomP = {};
+    geo.features.forEach(function (f) { nomP[f.properties.c] = f.properties.n; });
+    var mesT = MES[+D.fechas.sociedades.slice(5) - 1] + ' de ' + D.fechas.sociedades.slice(0, 4), S = D.sociedades;
+    var pct = function (v, t) { return n(v / t * 100, 1) + ' %'; }, plural = function (k, s) { return n(k) + ' ' + s + (k === 1 ? '' : 's'); };
+
+    /* Municipios y comunidades con sedes */
+    var mun = {}, com = {};
+    E.forEach(function (e) { var m = mun[e.municipio] = mun[e.municipio] || { n: e.municipio, s: e, e: [], f: [] }; m.e.push(e); var c = com[e.ccaa] = com[e.ccaa] || { n: e.ccaa, k: 0, fact: 0 }; c.k++; c.fact += e.fact; });
+    F.forEach(function (f) { var m = mun[f.municipio] = mun[f.municipio] || { n: f.municipio, s: f, e: [], f: [] }; m.f.push(f); });
+    var L1 = Object.keys(mun).map(function (k) { return mun[k]; }).sort(function (a, b) { return b.e.length - a.e.length || suma(b.e, 'fact') - suma(a.e, 'fact'); }), CC = Object.keys(com).map(function (k) { return com[k]; });
+
+    $('#fecha').textContent = 'Sedes: ' + fecha(D.generado) + ' · Empresas: 1 de enero de ' + an;
+    kpis([['Sedes en la Comunidad de Madrid', com['Comunidad de Madrid'].k + ' de ' + D.empresas.length, 'del ranking de grandes empresas'],
+          ['Municipios con alguna sede', n(L1.filter(function (m) { return m.e.length; }).length), 'el primero, ' + L1[0].n + ', con ' + L1[0].e.length],
+          ['Empresas con 250 empleados o más', n(G), 'en España, 1 de enero de ' + an],
+          ['De ellas, en Madrid', pct(ult(P['28'][1]), G), 'y en Barcelona, ' + pct(ult(P['08'][1]), G)],
+          ['Sociedades creadas en 12 meses', n(S.ES[0]), n(S.ES[1]) + ' disueltas, hasta ' + mesT]]);
+
+    /* Mapa: provincias según sus empresas y, encima, las sedes */
+    var map = L.map('mapa', { attributionControl: false, zoomSnap: .25, minZoom: 4.5, scrollWheelZoom: false }), max = Math.max.apply(null, Object.keys(P).filter(function (p) { return p !== 'ES'; }).map(function (p) { return ult(P[p][1]); }));
+    var capa = L.geoJSON(geo, { style: function (f) { return { fillColor: '#34d399', fillOpacity: .04 + .56 * Math.log(1 + ult(P[f.properties.c][1])) / Math.log(1 + max), color: '#33456b', weight: .7 }; },
+      onEachFeature: function (f, l) { var p = P[f.properties.c]; l.bindTooltip('<b>' + esc(f.properties.n) + '</b><br>' + plural(ult(p[1]), 'empresa') + ' con 250 empleados o más<br>' + n(ult(p[0])) + ' empresas en total', { sticky: true, className: 'tip' }); } }).addTo(map);
+    var ajusta = function () { map.invalidateSize(); map.fitBounds(capa.getBounds(), { padding: [10, 10] }); }; ajusta(); setTimeout(ajusta, 200); window.addEventListener('resize', ajusta);
+    var caja = geo.canarias_caja; L.rectangle(caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
+    var cE = L.layerGroup(), cF = L.layerGroup();
+    L1.slice().sort(function (a, b) { return suma(b.e, 'fact') - suma(a.e, 'fact'); }).forEach(function (m) {
+      var pop = '<b>' + esc(m.n) + '</b>' + (m.e.length ? '<br>' + m.e.map(function (e) { return esc(e.n) + ' · ' + n(e.fact) + M; }).join('<br>') : '') + (m.f.length ? '<br><b>Patrimonios en bolsa</b><br>' + m.f.map(function (f) { return esc(f.n) + ' · ' + n(f.total) + M + ' (' + esc(f.via) + ')'; }).join('<br>') : '');
+      var pon = function (g, r, col, lat, lon, t) { L.circleMarker([lat, lon], { radius: r, color: '#0d1322', weight: 1, fillColor: col, fillOpacity: .85 }).bindPopup(pop, { maxHeight: 220, maxWidth: Math.min(300, map.getSize().x - 100), autoPanPaddingTopLeft: [48, 12], autoPanPaddingBottomRight: [12, 12] }).bindTooltip('<b>' + esc(m.n) + '</b><br>' + t + '<br>Pulsa para ver la lista', { className: 'tip' }).addTo(g); };
+      if (m.e.length) pon(cE, 4 + Math.sqrt(suma(m.e, 'fact')) / 40, COL.acc, m.s.lat, m.s.lon, plural(m.e.length, 'empresa') + ', ' + n(suma(m.e, 'fact')) + M);
+      if (m.f.length) pon(cF, 4 + Math.sqrt(suma(m.f, 'total')) / 25, COL.blue, m.s.lat - .18, m.s.lon + .2, plural(m.f.length, 'patrimonio') + ', ' + n(suma(m.f, 'total')) + M);
+    });
+    tabs('capas', [['e', 'Empresas'], ['f', 'Patrimonios'], ['a', 'Ambos'], ['n', 'Solo provincias']], function (v) { [[cE, 'ea'], [cF, 'fa']].forEach(function (c) { if (c[1].indexOf(v) >= 0) c[0].addTo(map); else map.removeLayer(c[0]); }); });
+
+    tabs('modoc', [['k', 'Sedes'], ['fact', 'Facturación']], function (k) {
+      var X = CC.slice().sort(function (a, b) { return b[k] - a[k]; }), t = suma(CC, k);
+      chart('ccaa', { type: 'bar', data: { labels: X.map(function (c) { return corto(c.n); }), datasets: [{ data: X.map(function (c) { return k === 'k' ? c.k : c.fact / 1000; }), backgroundColor: COL.acc }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (i) { var c = X[i.dataIndex]; return [plural(c.k, 'sede'), n(c.fact) + M, pct(c[k], t) + ' del total']; } } } }, scales: { x: { title: { display: true, text: k === 'k' ? 'número de sedes' : 'miles de millones de €' }, ticks: { precision: 0, maxTicksLimit: 6 } }, y: ejeY } } });
+    });
+    $('#muni').innerHTML = L1.filter(function (m) { return m.e.length; }).slice(0, 8).map(function (m) { return '<li><span>' + esc(m.n) + '</span><span>' + plural(m.e.length, 'sede') + ' · ' + n(suma(m.e, 'fact')) + M + '</span></li>'; }).join('');
+
+    /* Todas las empresas grandes, no solo el ranking (INE) */
+    var pr = Object.keys(P).filter(function (p) { return p !== 'ES'; }).sort(function (a, b) { return ult(P[b][1]) - ult(P[a][1]); }), T15 = pr.slice(0, 15);
+    chart('grandes', { type: 'bar', data: { labels: T15.map(function (p) { return nomP[p]; }), datasets: [{ data: T15.map(function (p) { return ult(P[p][1]); }), backgroundColor: COL.ok }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (i) { var p = P[T15[i.dataIndex]]; return [n(ult(p[1])) + ' empresas, ' + pct(ult(p[1]), G) + ' de España', 'En ' + D.anios[0] + ': ' + n(p[1][0])]; } } } }, scales: { x: { ticks: { maxTicksLimit: 6, callback: function (v) { return n(v); } } }, y: ejeY } } });
+    $('#grandesa').textContent = '(' + an + ')';
+    var otras = pr.slice(5), SER = pr.slice(0, 5).map(function (p) { return [nomP[p], P[p][1]]; }).concat([['Otras ' + otras.length + ' provincias', D.anios.map(function (_, i) { return suma(otras.map(function (p) { return P[p][1][i]; })); })]]), CS = [COL.acc, COL.blue, COL.ok, '#a78bfa', '#fb923c', COL.mut];
+    chart('peso', { type: 'bar', data: { labels: D.anios, datasets: SER.map(function (s, i) { return { label: s[0], data: s[1].map(function (v, j) { return v / ES[1][j] * 100; }), backgroundColor: CS[i] }; }) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + ' % (' + n(SER[t.datasetIndex][1][t.dataIndex]) + ')'; } } } }, scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, max: 100, ticks: { callback: function (v) { return n(v) + ' %'; } } } } } });
+    $('#peson').textContent = 'Reparto de las empresas con 250 empleados o más. Eran ' + n(ES[1][0]) + ' en ' + D.anios[0] + ' y son ' + n(G) + ' en ' + an + '.';
+
+    var CS2 = Object.keys(D.ccaa).filter(function (c) { return c !== 'Ceuta' && c !== 'Melilla'; }).sort(function (a, b) { return S[b][0] - S[a][0]; });
+    chart('soc', { type: 'bar', data: { labels: CS2.map(corto), datasets: [{ label: 'Creadas', data: CS2.map(function (c) { return S[c][0]; }), backgroundColor: COL.ok }, { label: 'Disueltas', data: CS2.map(function (c) { return S[c][1]; }), backgroundColor: COL.bad }] },
+      options: { indexAxis: 'y', interaction: idxY, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.x) + ' (un año antes, ' + n(S[CS2[t.dataIndex]][t.datasetIndex + 2]) + ')'; }, footer: function (t) { var s = S[CS2[t[0].dataIndex]]; return 'Por cada disuelta se crean ' + n(s[0] / s[1], 1); } } } }, scales: { x: { ticks: { maxTicksLimit: 7, callback: function (v) { return n(v); } } }, y: ejeY } } });
+    $('#soca').textContent = '(12 meses hasta ' + mesT + ')';
+    $('#socn').textContent = 'Sociedades mercantiles inscritas en el Registro Mercantil, de cualquier tamaño. En España se crearon ' + n(S.ES[0]) + ' y se disolvieron ' + n(S.ES[1]) + '; un año antes, ' + n(S.ES[2]) + ' y ' + n(S.ES[3]) + '. No incluye a los autónomos ni los traslados de sede.';
+
+    $('#te').innerHTML = D.empresas.map(function (e) {
+      var sede = e.pais === 'ES' ? esc(e.municipio) : e.pais ? esc(e.municipio === 'Amsterdam' ? 'Ámsterdam' : e.municipio) + ' (fuera de España)' : 'sin registro';
+      return '<tr><td>' + esc(e.n) + '</td><td>' + sede + '</td><td>' + (e.ccaa ? esc(corto(e.ccaa)) : '–') + '</td><td>' + n(e.fact) + '</td><td>' + n(e.empleados) + '</td><td>' + (e.lei ? '<a href="https://search.gleif.org/#/record/' + e.lei + '" rel="noopener">' + e.registro.split('-').reverse().join('/') + '</a>' + (e.vigente ? '' : '*') : '–') + '</td></tr>';
+    }).join('');
+    var ver = D.empresas.filter(function (e) { return e.lei && !e.vigente; }).map(function (e) { return e.n; }), nolei = D.empresas.filter(function (e) { return !e.lei; }).map(function (e) { return e.n; });
+    $('#ten').textContent = 'Domicilio social y fecha en que se actualizó su registro. La facturación, en millones de euros, es la de todo el grupo en el mundo, no la que hace en ese municipio.' + (ver.length ? ' * Registro sin renovar: el domicilio puede haber cambiado (' + ver.join(', ') + ').' : '') + (nolei.length ? ' No está en el registro: ' + nolei.join(', ') + '.' : '');
+    $('#tf').innerHTML = D.fortunas.map(function (f) { return '<tr><td>' + esc(f.n) + '</td><td>' + n(f.total) + '</td><td>' + esc(f.via) + '</td><td>' + (f.pais === 'ES' ? esc(f.municipio) : f.pais ? 'fuera de España' : 'sin registro') + '</td></tr>'; }).join('');
+    $('#tfn').textContent = 'Valor de sus participaciones en bolsa el ' + fecha(D.fechas.patrimonios) + ', en millones de euros. La sede es la de la empresa cotizada donde tienen más valor: no indica dónde viven.';
+    $('#fbd').textContent = fecha(D.generado);
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -970,5 +1042,6 @@
   if (page === 'sindicatos') Promise.all([get('/brujula/data/sindicatos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sindicatos(r[0]); }).catch(err);
   if (page === 'educacion') Promise.all([get('/brujula/data/educacion.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { educacion(r[0]); }).catch(err);
   if (page === 'territorios') Promise.all([get('/brujula/data/territorios.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { territorios(r[0], r[1]); }).catch(err);
+  if (page === 'mapa-sedes') Promise.all([get('/brujula/data/sedes.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sedes(r[0], r[1]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

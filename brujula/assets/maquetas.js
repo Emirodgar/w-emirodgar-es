@@ -90,56 +90,7 @@
       options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', min: 20, max: 130, title: { display: true, text: 'deuda, % del PIB' } }, y1: { position: 'right', min: -4, max: 14, grid: { drawOnChartArea: false }, title: { display: true, text: 'déficit, % del PIB' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
   }
 
-  /* ================= Mapa base ================= */
-  function mapaBase(id, geo) {
-    var map = L.map(id, { zoomControl: true, attributionControl: false, zoomSnap: .25, minZoom: 4.5, scrollWheelZoom: false });
-    var capa = L.geoJSON(geo, { style: { fillColor: '#1a2640', fillOpacity: 1, color: '#33456b', weight: .6 } }).addTo(map);
-    map.fitBounds(capa.getBounds(), { padding: [10, 10] });
-    L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
-    L.marker([geo.canarias_caja[0][0] - .35, geo.canarias_caja[0][1] + .1], { interactive: false, icon: L.divIcon({ className: '', html: '<span style="color:#5d6a86;font:10px Inter,sans-serif">Canarias</span>' }) }).addTo(map);
-    setTimeout(function () { map.invalidateSize(); map.fitBounds(capa.getBounds(), { padding: [10, 10] }); }, 200);
-    window.addEventListener('resize', function () { map.invalidateSize(); });
-    return map;
-  }
-
-  /* ================= Mapa de sedes ================= */
-  function sedes(sedesJ, geo) {
-    var map = mapaBase('mapa', geo), capaE = L.layerGroup().addTo(map), capaF = L.layerGroup().addTo(map);
-    var totE = 0, totF = 0, porCcaa = {};
-    sedesJ.sedes.forEach(function (s) {
-      var f = s.empresas.reduce(function (a, e) { return a + e.facturacion_meur; }, 0);
-      totE += s.empresas.length; totF += s.fortunas.length;
-      porCcaa[s.ccaa] = (porCcaa[s.ccaa] || 0) + f;
-      var html = '<b>' + esc(s.municipio) + '</b><br>' + (s.empresas.length ? s.empresas.map(function (e) { return esc(e.nombre) + ' · ' + n(e.facturacion_meur) + ' M€'; }).join('<br>') : '') +
-        (s.fortunas.length ? '<br><span style="color:#60a5fa">Fortunas:</span> ' + s.fortunas.map(function (e) { return esc(e.nombre) + ' (' + n(e.total_meur / 1000, 1) + ' mil M€)'; }).join('; ') : '');
-      if (s.empresas.length) {
-        L.circleMarker([s.lat, s.lon], { radius: 4 + Math.sqrt(f) / 40, color: '#2a1c02', weight: 1, fillColor: COL.acc, fillOpacity: .75 }).bindPopup(html).bindTooltip(esc(s.municipio) + ': ' + s.empresas.length + ' empresa' + (s.empresas.length > 1 ? 's' : ''), { className: 'tip' }).addTo(capaE);
-      }
-      if (s.fortunas.length) {
-        var tf = s.fortunas.reduce(function (a, x) { return a + x.total_meur; }, 0);
-        L.circleMarker([s.lat - .18, s.lon + .2], { radius: 4 + Math.sqrt(tf) / 25, color: '#06182f', weight: 1, fillColor: COL.blue, fillOpacity: .8 }).bindPopup(html).bindTooltip(esc(s.municipio) + ': ' + s.fortunas.length + ' fortuna' + (s.fortunas.length > 1 ? 's' : ''), { className: 'tip' }).addTo(capaF);
-      }
-    });
-    tabs('capas', [['ambas', 'Empresas y fortunas'], ['e', 'Solo empresas'], ['f', 'Solo fortunas']], function (v) {
-      if (v === 'f') map.removeLayer(capaE); else if (!map.hasLayer(capaE)) capaE.addTo(map);
-      if (v === 'e') map.removeLayer(capaF); else if (!map.hasLayer(capaF)) capaF.addTo(map);
-    });
-    var tot = Object.keys(porCcaa).reduce(function (a, k) { return a + porCcaa[k]; }, 0);
-    kpis([{ etiqueta: 'Municipios con sede', valor: String(sedesJ.sedes.length), nota: 'Maqueta' }, { etiqueta: 'Empresas ubicadas', valor: String(totE), nota: 'Del ranking de Empresas' },
-          { etiqueta: 'Fortunas ubicadas', valor: String(totF), nota: 'Por la sede de su principal participación' }, { etiqueta: 'Comunidad con más facturación', valor: Object.keys(porCcaa).sort(function (a, b) { return porCcaa[b] - porCcaa[a]; })[0], nota: n(Math.max.apply(null, Object.values(porCcaa)) / tot * 100, 0) + ' % del total ubicado' }]);
-    var orden = Object.keys(porCcaa).sort(function (a, b) { return porCcaa[b] - porCcaa[a]; });
-    $('#ccaa').innerHTML = orden.map(function (k) { return '<div class="cmp" style="grid-template-columns:150px 1fr 90px"><small>' + esc(k) + '</small><div class="bar"><i style="width:' + (porCcaa[k] / porCcaa[orden[0]] * 100) + '%"></i></div><b>' + n(porCcaa[k] / 1000, 0) + ' mil M€</b></div>'; }).join('');
-    $('#muni').innerHTML = sedesJ.sedes.map(function (s) { return '<li><span>' + esc(s.municipio) + '</span><span>' + s.empresas.length + ' emp. · ' + s.fortunas.length + ' fort.</span></li>'; }).join('');
-  }
-
   /* ================= Arranque ================= */
-  var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { 'mapa-sedes': ['sedes', 'espana'] }[page] || [];
-  var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
-  Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
-    if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); }
-     
-  }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();
