@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T19:32:48+00:00",
+ "actualizado": "2026-12-26T15:48:02+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -111,13 +111,17 @@
     {
      "f": "2026-12-25",
      "n": 5800
+    },
+    {
+     "f": "2026-12-26",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 5,
+    "dias": 6,
     "mensajes": 1,
     "por_dia": 0.2,
     "vistas_total": 335,
@@ -292,13 +296,17 @@
     {
      "f": "2026-12-25",
      "n": 18400
+    },
+    {
+     "f": "2026-12-26",
+     "n": 18400
     }
    ],
    "mensajes_archivados": 159,
    "primero": "2026-05-11",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 2,
     "por_dia": 0.1,
     "vistas_total": 5080,
@@ -478,6 +486,10 @@
     {
      "f": "2026-12-25",
      "n": 3930
+    },
+    {
+     "f": "2026-12-26",
+     "n": 3930
     }
    ],
    "mensajes_archivados": 181,
@@ -485,9 +497,9 @@
    "ultimo": "2026-12-24",
    "ventana": {
     "dias": 30,
-    "mensajes": 36,
-    "por_dia": 1.2,
-    "vistas_total": 16272,
+    "mensajes": 34,
+    "por_dia": 1.1,
+    "vistas_total": 15277,
     "vistas_mediana": 482,
     "vistas_por_seguidor": 0.12,
     "temas": {
@@ -496,16 +508,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 22,
-     "texto": 7,
-     "enlace": 7
+     "imagen": 21,
+     "enlace": 7,
+     "texto": 6
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 2
-     },
      {
       "f": "2026-11-26",
       "n": 4
@@ -728,6 +736,10 @@
     {
      "f": "2026-12-25",
      "n": 544
+    },
+    {
+     "f": "2026-12-26",
+     "n": 544
     }
    ],
    "mensajes_archivados": 200,
@@ -735,10 +747,10 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 90,
-    "por_dia": 3.0,
-    "vistas_total": 7053,
-    "vistas_mediana": 81,
+    "mensajes": 83,
+    "por_dia": 2.8,
+    "vistas_total": 6421,
+    "vistas_mediana": 80,
     "vistas_por_seguidor": 0.15,
     "temas": {
      "seguridad": 4,
@@ -750,16 +762,12 @@
     },
     "con_tema": 9,
     "formatos": {
-     "vídeo": 57,
-     "imagen": 32,
+     "vídeo": 54,
+     "imagen": 28,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 7
-     },
      {
       "f": "2026-11-26",
       "n": 12
@@ -1018,17 +1026,21 @@
     {
      "f": "2026-12-25",
      "n": 2840
+    },
+    {
+     "f": "2026-12-26",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 135,
+   "mensajes_archivados": 136,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-26",
    "ventana": {
     "dias": 30,
-    "mensajes": 74,
-    "por_dia": 2.5,
-    "vistas_total": 42528,
-    "vistas_mediana": 578,
+    "mensajes": 72,
+    "por_dia": 2.4,
+    "vistas_total": 40777,
+    "vistas_mediana": 561,
     "vistas_por_seguidor": 0.2,
     "temas": {
      "empleo": 3,
@@ -1039,17 +1051,13 @@
     },
     "con_tema": 6,
     "formatos": {
-     "imagen": 37,
-     "vídeo": 22,
+     "imagen": 36,
+     "vídeo": 21,
      "enlace": 12,
      "texto": 3
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 3
-     },
      {
       "f": "2026-11-26",
       "n": 8
@@ -1145,10 +1153,23 @@
      {
       "f": "2026-12-24",
       "n": 4
+     },
+     {
+      "f": "2026-12-26",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-26T08:28:22+00:00",
+     "t": "Entrevista a Oskar Matute, portavoz de EH Bildu en el Congreso, en ElHuffPost: «Sabemos que vamos a ser el enemigo a batir y es un honor ser la némesis de PP y Vox en esta nueva fase de la historia». «No vamos a permitir",
+     "u": "https://t.me/ehbildu/10853",
+     "v": 405,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-24T11:20:03+00:00",
      "t": "Hay que construir refugios democráticos y poner las instituciones al servicio de nuestro pueblo frente a la agenda de involución que nos quieren imponer. Nos quieren separados, pero les responderemos unidos. ENTREVISTA E",
@@ -1181,15 +1202,6 @@
      "t": "🎙 ENTREVISTA Egun on! A partir de las 9:00, entrevistarán al portavoz de EH Bildu en el Congreso, Oskar Matute, en 'Boulevard' de Radio Euskadi. Sigue la entrevista EN DIRECTO",
      "u": "https://t.me/ehbildu/10849",
      "v": 577,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-23T19:51:39+00:00",
-     "t": "Madrilen aginduko dutenak gutxiengo dira Euskal Herrian. Eta gero eta gutxiago izango dira herri gisa eta herritar gisa dagozkigun eskubideak ukatzen tematzen badira. Hitzematen dugu: herri honi zor gatzaizkio eta ez dio",
-     "u": "https://t.me/ehbildu/10839",
-     "v": 617,
      "fmt": [
       "imagen"
      ]
@@ -1304,6 +1316,10 @@
     {
      "f": "2026-12-25",
      "n": 1420
+    },
+    {
+     "f": "2026-12-26",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 179,
@@ -1311,27 +1327,23 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 31,
-    "por_dia": 1.0,
-    "vistas_total": 6334,
-    "vistas_mediana": 191,
-    "vistas_por_seguidor": 0.13,
+    "mensajes": 27,
+    "por_dia": 0.9,
+    "vistas_total": 5257,
+    "vistas_mediana": 173,
+    "vistas_por_seguidor": 0.12,
     "temas": {
      "economía": 1,
      "corrupción y justicia": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 16,
-     "vídeo": 12,
+     "imagen": 13,
+     "vídeo": 11,
      "enlace": 3
     },
     "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 4
-     },
      {
       "f": "2026-11-26",
       "n": 6
@@ -1546,6 +1558,10 @@
     {
      "f": "2026-12-25",
      "n": 83
+    },
+    {
+     "f": "2026-12-26",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
@@ -1752,6 +1768,10 @@
     {
      "f": "2026-12-25",
      "n": 5020
+    },
+    {
+     "f": "2026-12-26",
+     "n": 5020
     }
    ],
    "mensajes_archivados": 184,
@@ -1759,30 +1779,25 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 28,
-    "por_dia": 0.9,
-    "vistas_total": 14628,
-    "vistas_mediana": 574,
+    "mensajes": 25,
+    "por_dia": 0.8,
+    "vistas_total": 12427,
+    "vistas_mediana": 541,
     "vistas_por_seguidor": 0.11,
     "temas": {
-     "vivienda": 1,
      "corrupción y justicia": 1,
      "economía": 1,
      "educación": 1
     },
-    "con_tema": 3,
+    "con_tema": 2,
     "formatos": {
-     "texto": 14,
-     "enlace": 7,
-     "imagen": 5,
+     "texto": 13,
+     "enlace": 6,
+     "imagen": 4,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 3
-     },
      {
       "f": "2026-11-26",
       "n": 2
@@ -1997,6 +2012,10 @@
     {
      "f": "2026-12-25",
      "n": 6860
+    },
+    {
+     "f": "2026-12-26",
+     "n": 6860
     }
    ],
    "mensajes_archivados": 169,
@@ -2004,26 +2023,22 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 22,
+    "mensajes": 21,
     "por_dia": 0.7,
-    "vistas_total": 11508,
-    "vistas_mediana": 569,
+    "vistas_total": 10863,
+    "vistas_mediana": 563,
     "vistas_por_seguidor": 0.08,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 11,
      "imagen": 10,
+     "vídeo": 10,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 1
-     },
      {
       "f": "2026-11-26",
       "n": 4
@@ -2230,6 +2245,10 @@
     {
      "f": "2026-12-25",
      "n": 3220
+    },
+    {
+     "f": "2026-12-26",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 155,
@@ -2237,25 +2256,21 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 23,
-    "por_dia": 0.8,
-    "vistas_total": 8647,
-    "vistas_mediana": 356,
+    "mensajes": 18,
+    "por_dia": 0.6,
+    "vistas_total": 6508,
+    "vistas_mediana": 349,
     "vistas_por_seguidor": 0.11,
     "temas": {
-     "sanidad": 2
+     "sanidad": 1
     },
-    "con_tema": 2,
+    "con_tema": 1,
     "formatos": {
-     "imagen": 15,
-     "vídeo": 8
+     "imagen": 13,
+     "vídeo": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 5
-     },
      {
       "f": "2026-11-26",
       "n": 5
@@ -2454,6 +2469,10 @@
     {
      "f": "2026-12-25",
      "n": 1010
+    },
+    {
+     "f": "2026-12-26",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2491,7 +2510,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 592000,
+   "seguidores": 595000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2584,6 +2603,10 @@
     {
      "f": "2026-12-25",
      "n": 592000
+    },
+    {
+     "f": "2026-12-26",
+     "n": 595000
     }
    ],
    "mensajes_archivados": 232,
@@ -2591,10 +2614,10 @@
    "ultimo": "2026-12-24",
    "ventana": {
     "dias": 30,
-    "mensajes": 106,
-    "por_dia": 3.5,
-    "vistas_total": 6130680,
-    "vistas_mediana": 59400,
+    "mensajes": 101,
+    "por_dia": 3.4,
+    "vistas_total": 5711380,
+    "vistas_mediana": 58500,
     "vistas_por_seguidor": 0.1,
     "temas": {
      "corrupción y justicia": 12,
@@ -2607,17 +2630,13 @@
     },
     "con_tema": 26,
     "formatos": {
-     "imagen": 48,
-     "vídeo": 36,
+     "imagen": 45,
+     "vídeo": 34,
      "texto": 17,
-     "enlace": 6
+     "enlace": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 5
-     },
      {
       "f": "2026-11-26",
       "n": 7
@@ -2872,6 +2891,10 @@
     {
      "f": "2026-12-25",
      "n": 2430
+    },
+    {
+     "f": "2026-12-26",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 144,
@@ -2879,28 +2902,24 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 24,
-    "por_dia": 0.8,
-    "vistas_total": 19471,
+    "mensajes": 20,
+    "por_dia": 0.7,
+    "vistas_total": 16001,
     "vistas_mediana": 696,
     "vistas_por_seguidor": 0.29,
     "temas": {
-     "vivienda": 4,
+     "vivienda": 2,
      "economía": 1,
      "empleo": 1,
      "inmigración": 1
     },
-    "con_tema": 5,
+    "con_tema": 3,
     "formatos": {
-     "vídeo": 14,
-     "imagen": 10
+     "vídeo": 13,
+     "imagen": 7
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-25",
-      "n": 4
-     },
      {
       "f": "2026-11-26",
       "n": 6
