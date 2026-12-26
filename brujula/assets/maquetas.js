@@ -106,31 +106,6 @@
     }).join('');
   }
 
-  function presupuestosExtra(p) {
-    var D = p.deuda, S = D.serie, F = D.flujo;
-    chartG('deuda', { data: { labels: S.map(function (x) { return x.anio; }), datasets: [
-      { type: 'line', label: 'Deuda pública (% del PIB)', data: S.map(function (x) { return x.deuda_pib; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 1.5, yAxisID: 'y', order: 1 },
-      { type: 'bar', label: 'Déficit (% del PIB; negativo = superávit)', data: S.map(function (x) { return -x.deficit_pib; }), backgroundColor: S.map(function (x) { return x.deficit_pib >= 0 ? 'rgba(52,211,153,.75)' : 'rgba(251,146,60,.7)'; }), yAxisID: 'y1', order: 2 }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', min: 20, max: 130, title: { display: true, text: 'deuda, % del PIB' } }, y1: { position: 'right', min: -4, max: 14, grid: { drawOnChartArea: false }, title: { display: true, text: 'déficit, % del PIB' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    chartG('interes', { data: { labels: S.map(function (x) { return x.anio; }), datasets: [
-      { type: 'bar', label: 'Intereses (mil M€)', data: S.map(function (x) { return x.intereses_meur / 1000; }), backgroundColor: 'rgba(248,113,113,.6)', yAxisID: 'y' },
-      { type: 'line', label: '% de los ingresos públicos', data: S.map(function (x) { return x.intereses_pct_ingresos; }), borderColor: COL.acc, backgroundColor: COL.acc, tension: .25, pointRadius: 1.5, yAxisID: 'y1' }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'mil M€' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '% de los ingresos' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    chartG('aumento', { type: 'bar', data: { labels: D.aumento.map(function (x) { return x.anio; }), datasets: [
-      { label: 'Déficit primario (antes de intereses)', data: D.aumento.map(function (x) { return x.primario; }), backgroundColor: COL.blue },
-      { label: 'Intereses de la deuda', data: D.aumento.map(function (x) { return x.intereses; }), backgroundColor: COL.bad }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'mil M€ (por encima de 0: se crea deuda; por debajo: se reduce)' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    ['gob-deuda', 'gob-interes', 'gob-aumento'].forEach(function (id) { leyendaGob(id, 2004); });
-    chart('flujo', { type: 'bar', data: { labels: ['Cómo se financia', 'En qué se gasta'], datasets: F.financiacion.map(function (x, i) { return { label: x.concepto, data: [x.pct, null], backgroundColor: [COL.ok, COL.bad][i] }; })
-      .concat(F.gasto.map(function (x, i) { return { label: x.politica, data: [null, x.pct], backgroundColor: PAL[i % PAL.length] }; })) },
-      options: { indexAxis: 'y', scales: { x: { stacked: true, max: 100, ticks: { callback: function (v) { return v + ' %'; } } }, y: { stacked: true } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } }, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.x, 1) + ' %'; } } } } } });
-    var deudaNueva = F.financiacion[1].pct, interes = F.gasto.filter(function (x) { return x.politica.indexOf('Intereses') === 0; })[0].pct;
-    $('#frase').innerHTML = 'De cada 100 € que gastan las administraciones en ' + F.anio + ', <b>' + n(deudaNueva, 1) + ' €</b> se financian con deuda nueva y <b>' + n(interes, 1) + ' €</b> se van en pagar los intereses de la deuda anterior.';
-    chart('admin', { type: 'bar', data: { labels: D.por_administracion.map(function (x) { return x.admin; }), datasets: [{ label: '% del PIB', data: D.por_administracion.map(function (x) { return x.pct_pib; }), backgroundColor: COL.acc }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
-    chart('tenedores', { type: 'doughnut', data: { labels: D.tenedores.map(function (x) { return x.tenedor; }), datasets: [{ data: D.tenedores.map(function (x) { return x.pct; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 10 } } } } } });
-    chart('uso', { type: 'bar', data: { labels: D.uso_gasto.map(function (x) { return x.uso; }), datasets: [{ label: '% del gasto', data: D.uso_gasto.map(function (x) { return x.pct; }), backgroundColor: [COL.blue, COL.ok, COL.acc, COL.bad, COL.mut] }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
-  }
-
   function inicioLargo(m) {
     GOB = m.gobiernos; chartBase();
     var I = m.inicio;
@@ -160,20 +135,6 @@
     chart('huelga', { type: 'bar', data: { labels: s.huelgas.map(function (x) { return x.anio; }), datasets: [{ label: 'Jornadas perdidas (miles)', data: s.huelgas.map(function (x) { return x.jornadas_perdidas_miles; }), backgroundColor: COL.orange }] }, options: { plugins: { legend: { display: false } } } });
     sindicatosExtra(s);
     $('#tb').innerHTML = s.tabla.map(function (x) { return '<tr><td>' + esc(x.sindicato) + '</td><td>' + esc(x.ambito) + '</td><td>' + n(x.afiliados_miles) + '</td><td>' + n(x.delegados_miles) + '</td><td>' + n(x.subvenciones_meur, 1) + '</td></tr>'; }).join('');
-  }
-
-  /* ================= Presupuestos ================= */
-  function presupuestos(m) {
-    GOB = m.gobiernos; var p = m.presupuestos; kpis(p.kpis); chartBase(); presupuestosExtra(p);
-    chart('evo', { type: 'line', data: { labels: p.evolucion.map(function (x) { return x.anio + (x.prorrogado ? ' (prorr.)' : ''); }), datasets: [
-      { label: 'Ingresos (mil M€)', data: p.evolucion.map(function (x) { return x.ingresos; }), borderColor: COL.ok, backgroundColor: COL.ok, tension: .25, pointRadius: 2 },
-      { label: 'Gastos (mil M€)', data: p.evolucion.map(function (x) { return x.gastos; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 2 }] }, options: { interaction: { mode: 'index', intersect: false } } });
-    var pp = p.por_politica;
-    chart('apil', { type: 'bar', data: { labels: pp.anios, datasets: pp.series.map(function (s, i) { return { label: s.politica, data: s.valores, backgroundColor: PAL[i % PAL.length] }; }) },
-      options: { scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'mil M€' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    var act = p.actual, tot = act.reduce(function (a, x) { return a + x.meur; }, 0);
-    $('#actual').innerHTML = act.map(function (x, i) { return '<div class="cmp" style="grid-template-columns:200px 1fr 90px"><small>' + esc(x.politica) + '</small><div class="bar"><i style="width:' + (x.meur / act[0].meur * 100) + '%;background:' + PAL[i % PAL.length] + '"></i></div><b>' + n(x.meur / tot * 100, 1) + ' %</b></div>'; }).join('');
-    $('#tbp').innerHTML = p.evolucion.slice().reverse().map(function (x) { var s = x.ingresos - x.gastos; return '<tr><td>' + x.anio + '</td><td>' + n(x.ingresos) + '</td><td>' + n(x.gastos) + '</td><td class="' + cls(s) + '">' + sg(s) + '</td><td>' + (x.prorrogado ? '<span class="pill warn">Prorrogado</span>' : '<span class="pill">Aprobado</span>') + '</td></tr>'; }).join('');
   }
 
   /* ================= Ayudas ================= */
@@ -289,10 +250,10 @@
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
+  var cargas = { sindicatos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
-    if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
+    if (page === 'sindicatos') sindicatos(d[0]);
     else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
      
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });

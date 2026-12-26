@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/ y /brujula/pensiones/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/ y /brujula/presupuestos/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -558,6 +558,84 @@
     [['f1', D.fondo.url], ['f2', J.url_comision], ['f3', J.url_airef], ['f4', D.revalorizacion.url]].forEach(function (x) { $('#' + x[0]).href = x[1]; });
   }
 
+  /* ================= Presupuestos ================= */
+  function presupuestos(D) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var col = function (s, k) { return s.map(function (x) { return x[k]; }); }, ult = function (s) { return s[s.length - 1]; }, suma = function (s, k) { return s.reduce(function (a, x) { return a + x[k]; }, 0); };
+    var MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
+    var idx = { mode: 'index', intersect: false }, pct = { ticks: { callback: function (x) { return n(x) + ' %'; } } }, mil = { ticks: { callback: function (x) { return n(x / 1000) + ' mil M€'; } } }, sinX = { grid: { display: false } };
+    var linea = function (label, data, color, mas) { return Object.assign({ type: 'line', label: label, data: data, borderColor: color, backgroundColor: color, borderWidth: 2.5, pointRadius: 2, pointHoverRadius: 4, tension: .2 }, mas || {}); };
+    var L = D.leyes, V = D.vigencia.serie, v = ult(V), C = D.cuentas.serie, c = ult(C), T = ult(D.trimestre.serie), E = D.ejecucion.serie, e = ult(E), l = ult(L), tri = T[0].slice(6) + '.º trimestre de ' + T[0].slice(0, 4);
+    var parte = function (s) { var p = s.split(' '), r = [''], k; p.forEach(function (x) { k = r.length - 1; if ((r[k] + ' ' + x).length > (innerWidth < 640 ? 19 : 30) && r[k]) r.push(x); else r[k] += (r[k] ? ' ' : '') + x; }); return r; };
+    $('#fecha').textContent = 'Presupuesto en vigor: ' + v[1] + ' · Cuentas: ' + c[0] + ' · Deuda: ' + tri;
+    kpis([['Presupuesto en vigor', 'El de ' + v[1], n(l.total) + ' M€ · ' + (v[1] === v[0] ? 'aprobado para este año' : v[0] - v[1] === 1 ? 'prorrogado en ' + v[0] : 'prorrogado ' + (v[0] - v[1]) + ' años')],
+          ['Gasto público total', n(c[2]) + ' M€', n(c[2] / D.pib * 100, 1) + ' % del PIB · ' + c[0]],
+          [c[3] < 0 ? 'Déficit' : 'Superávit', n(Math.abs(c[3])) + ' M€', n(Math.abs(c[7]), 1) + ' % del PIB · ' + c[0]],
+          ['Deuda pública', n(T[2], 1) + ' %', 'del PIB · ' + n(T[1]) + ' M€ · ' + T[0].slice(6) + '.º trim. ' + T[0].slice(0, 4)],
+          ['Intereses de la deuda', n(c[4]) + ' M€', n(c[4] / c[1] * 100, 1) + ' % de los ingresos · ' + c[0]]]);
+
+    var GP = D.grupos, PAL9 = [COL.acc, COL.blue, COL.bad, '#fb923c', '#a78bfa', '#94a3b8', COL.ok, '#22d3ee', '#475569'];
+    tabs('apilt', [['m', 'Millones'], ['p', '% del total']], function (k) {
+      var val = function (x, i) { return k === 'm' ? x[i + 1] : x[i + 1] / x.slice(1).reduce(function (a, y) { return a + y; }, 0) * 100; };
+      chart('apil', { type: 'bar', data: { labels: col(GP.serie, 0), datasets: GP.nombres.map(function (g, i) { return { label: g, data: GP.serie.map(function (x) { return val(x, i); }), backgroundColor: PAL9[i] }; }) },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { itemSort: function (a, b) { return b.datasetIndex - a.datasetIndex; }, callbacks: { label: function (t) { return t.dataset.label + ': ' + (k === 'm' ? n(t.parsed.y) + ' M€' : n(t.parsed.y, 1) + ' %'); } } } }, scales: { x: Object.assign({ stacked: true }, sinX), y: Object.assign({ stacked: true, min: 0 }, k === 'm' ? mil : Object.assign({ max: 100 }, pct)) } } });
+    });
+    var P0 = L[0], pe = function (x) { return x.politicas.filter(function (p) { return p[0] === 'Pensiones'; })[0][1]; };
+    $('#apiln').textContent = 'Solo aparecen los años con presupuesto propio. Las pensiones han pasado de ' + n(pe(P0) / P0.total * 100) + ' de cada 100 € en ' + P0.anio + ' a ' + n(pe(l) / l.total * 100) + ' en ' + l.anio + '. No incluye la devolución de deuda que vence.';
+    var Q = l.politicas.slice().sort(function (a, b) { return b[1] - a[1]; });
+    chart('pol', { type: 'bar', data: { labels: Q.map(function (x) { var p = parte(x[0]); return p.length > 2 ? [p[0], p[1] + '…'] : p; }), datasets: [{ data: col(Q, 1), backgroundColor: COL.acc }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { title: function (t) { return Q[t[0].dataIndex][0]; }, label: function (t) { return n(t.parsed.x) + ' M€ (' + n(t.parsed.x / l.total * 100, 1) + ' %)'; } } } }, scales: { x: Object.assign({}, mil, { ticks: { maxTicksLimit: 5, callback: mil.ticks.callback } }), y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 10 } } } } } });
+    $('#poln').textContent = 'Gasto por políticas de la ' + l.ley + ', la última aprobada. Sanidad y educación pesan poco porque las pagan sobre todo las comunidades.';
+    var por = {}; L.forEach(function (x) { por[x.anio] = x; });
+    $('#leyes').innerHTML = V.slice().reverse().map(function (x) {
+      var y = por[x[1]], est = x[2] === null ? '<span class="pill warn">Prorrogado</span>' : x[2] ? '<span class="pill warn">Desde el ' + +x[2].slice(8) + ' de ' + MESES[x[2].slice(5, 7) - 1] + '</span>' : '<span class="pill">A tiempo</span>';
+      return '<tr><td>' + x[0] + '</td><td><a href="https://www.boe.es/buscar/doc.php?id=' + y.ref + '">' + (x[2] === null ? 'El de ' + x[1] : esc(y.ley.replace('Ley ', ''))) + '</a></td><td>' + est + '</td><td>' + (x[2] === null ? '–' : n(y.total) + ' M€') + '</td></tr>';
+    }).join('');
+
+    chart('ejec', { type: 'bar', data: { labels: E.map(function (x) { return x[1] < 12 ? [String(x[0]), 'hasta ' + MESES[x[1] - 1].slice(0, 3)] : String(x[0]); }), datasets: [{ label: 'Presupuesto inicial', data: col(E, 2), backgroundColor: COL.mut }, { label: 'Presupuesto tras los cambios', data: col(E, 3), backgroundColor: COL.blue }, { label: 'Gastado', data: col(E, 4), backgroundColor: COL.acc }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y) + ' M€'; } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, mil) } } });
+    $('#ejecn').textContent = 'Solo el Estado, sin la Seguridad Social ni la deuda pública. ' + (e[1] < 12 ? 'En ' + e[0] + ', los cambios durante el año ' + (e[3] < e[2] ? 'recortan' : 'amplían') + ' el presupuesto inicial en ' + n(Math.abs(e[3] - e[2])) + ' M€; hasta ' + MESES[e[1] - 1] + ' se había gastado el ' + n(e[4] / e[3] * 100) + ' %. ' : '') + 'Desde 2021 incluye fondos europeos. Los datos de ' + E.filter(function (x) { return x[5]; }).map(function (x) { return x[0]; }).join(', ').replace(/, (\d+)$/, ' y $1') + ' son avances.';
+    var F = D.funciones;
+    chart('cien', { type: 'bar', data: { labels: F.datos.map(function (x) { return parte(x[0]); }), datasets: [{ data: F.datos.map(function (x) { return x[1] / F.total * 100; }), backgroundColor: F.datos.map(function (x) { return x[0].indexOf('Intereses') === 0 ? COL.bad : COL.acc; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.x, 1) + ' € de cada 100 (' + n(F.datos[t.dataIndex][1]) + ' M€)'; } } } }, scales: { x: { ticks: { callback: function (x) { return n(x) + ' €'; } } }, y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 10 } } } } } });
+    var cf = C.filter(function (x) { return x[0] === F.anio; })[0];
+    $('#cienn').textContent = 'Todas las administraciones en ' + F.anio + ', último año con este detalle.' + (cf && cf[3] < 0 ? ' De cada 100 € gastados, ' + n(-cf[3] / cf[2] * 100, 1) + ' se pagaron con deuda nueva.' : '');
+
+    var an = col(C, 0);
+    chartG('saldo', { type: 'line', data: { labels: an, datasets: [linea('Ingresos', col(C, 1), COL.ok), linea('Gastos', col(C, 2), COL.bad)] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y) + ' M€'; }, afterBody: function (t) { var x = C[t[0].dataIndex]; return 'Saldo: ' + n(x[3]) + ' M€ (' + n(x[7], 1) + ' % del PIB)'; } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, mil) } } });
+    leyendaGob('gob-saldo', an[0], c[0], 'las crisis bajan los ingresos y suben el gasto en paro y ayudas.');
+    var sup = C.filter(function (x) { return x[3] > 0; }).map(function (x) { return x[0]; });
+    $('#saldon').textContent = 'Estado, Seguridad Social, comunidades y ayuntamientos. Desde ' + an[0] + ' solo hubo superávit en ' + sup.join(', ').replace(/, (\d+)$/, ' y $1') + '.';
+    chartG('deuda', { type: 'line', data: { labels: an, datasets: [linea('Deuda pública', col(C, 6), COL.acc, { fill: false })] },
+      options: { interaction: idx, plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.y, 1) + ' % del PIB (' + n(C[t.dataIndex][5]) + ' M€)'; } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, pct) } } });
+    leyendaGob('gob-deuda', an[0], c[0], 'el porcentaje depende también de cuánto crece la economía.');
+    $('#deudan').textContent = 'A final de cada año. El último dato, del ' + tri + ', es del ' + n(T[2], 1) + ' % del PIB: ' + n(T[1]) + ' M€.';
+    chartG('prim', { type: 'bar', data: { labels: an, datasets: [{ label: 'Déficit antes de intereses', data: C.map(function (x) { return -(x[3] + x[4]); }), backgroundColor: COL.blue }, { label: 'Intereses de la deuda', data: col(C, 4), backgroundColor: COL.bad }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y) + ' M€'; } } } }, scales: { x: Object.assign({ stacked: true }, sinX), y: Object.assign({ stacked: true }, mil) } } });
+    leyendaGob('gob-prim', an[0], c[0], 'los intereses pagan deuda de todos los gobiernos anteriores.');
+    var pr = c[3] + c[4];
+    $('#primn').textContent = 'Las barras por debajo de cero son superávit antes de pagar intereses. En ' + c[0] + ', sin intereses, ' + (Math.abs(pr) < 1000 ? 'las cuentas habrían quedado casi en equilibrio (' + n(pr) + ' M€).' : 'habría habido un ' + (pr < 0 ? 'déficit' : 'superávit') + ' de ' + n(Math.abs(pr)) + ' M€.');
+    chartG('inte', { type: 'bar', data: { labels: an, datasets: [linea('% de los ingresos públicos', C.map(function (x) { return x[4] / x[1] * 100; }), COL.acc, { yAxisID: 'y1' }), { label: 'Intereses', data: col(C, 4), backgroundColor: COL.bad }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + (t.datasetIndex ? n(t.parsed.y) + ' M€' : n(t.parsed.y, 1) + ' %'); } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, mil), y1: Object.assign({ position: 'right', min: 0, grid: { drawOnChartArea: false } }, pct) } } });
+    leyendaGob('gob-inte', an[0], c[0], 'pesan más los tipos de interés y la deuda acumulada.');
+    $('#inten').textContent = 'En ' + c[0] + ', ' + n(c[4] / c[1] * 100, 1) + ' de cada 100 € que ingresaron las administraciones se fueron en intereses.';
+
+    var barras = function (id, X, tot) {
+      chart(id, { type: 'bar', data: { labels: X.map(function (x) { return parte(x[0]); }), datasets: [{ data: col(X, 1), backgroundColor: COL.acc }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.x) + ' M€' + (tot ? ' (' + n(t.parsed.x / tot * 100, 1) + ' %)' : ''); } } } }, scales: { x: { ticks: { maxTicksLimit: 5, callback: mil.ticks.callback } }, y: { grid: { display: false }, ticks: { autoSkip: false } } } } });
+    };
+    barras('admin', D.administraciones.datos);
+    $('#adminn').textContent = 'A final de ' + D.administraciones.anio + '. Suman más que el total porque unas administraciones se deben dinero a otras: buena parte de la deuda de comunidades y Seguridad Social es con el Estado.';
+    var te = D.tenedores, tt = suma(te.datos, 1); barras('tened', te.datos, tt);
+    $('#tenedn').textContent = 'A final de ' + te.anio + '. Inversores y organismos de fuera de España tienen el ' + n(te.datos[0][1] / tt * 100) + ' % de la deuda.';
+    var Z = D.paises.datos.concat([['Media UE', D.paises.ue]]).sort(function (a, b) { return b[1] - a[1]; }); $('#paisa').textContent = '(% del PIB, ' + D.paises.anio + ')';
+    chart('paises', { type: 'bar', data: { labels: col(Z, 0), datasets: [{ data: col(Z, 1), backgroundColor: Z.map(function (x) { return x[0] === 'España' ? COL.acc : x[0] === 'Media UE' ? COL.blue : '#33456b'; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.x, 1) + ' % del PIB'; } } } }, scales: { x: pct, y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 11 } } } } } });
+    $('#f1').href = D.ejecucion.url;
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -568,5 +646,6 @@
   if (page === 'energia') Promise.all([get('/brujula/data/energia.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { energia(r[0]); }).catch(err);
   if (page === 'economia-sumergida') Promise.all([get('/brujula/data/economia-sumergida.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sumergida(r[0], r[1]); }).catch(err);
   if (page === 'pensiones') Promise.all([get('/brujula/data/pensiones.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { pensiones(r[0], r[1]); }).catch(err);
+  if (page === 'presupuestos') Promise.all([get('/brujula/data/presupuestos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { presupuestos(r[0]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

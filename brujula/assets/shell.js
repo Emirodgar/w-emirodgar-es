@@ -15,7 +15,7 @@
     ['Patrimonios', '/brujula/patrimonios/', I('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 7v6M14.5 9.5h5"/>')],
     ['Mapa de sedes', '/brujula/mapa-sedes/', I('<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'), true],
     'Estado',
-    ['Presupuestos', '/brujula/presupuestos/', I('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>'), true],
+    ['Presupuestos', '/brujula/presupuestos/', I('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>')],
     ['Pensiones', '/brujula/pensiones/', I('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>')],
     ['Ayudas', '/brujula/ayudas/', I('<path d="M12 21s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.4-8 11-8 11z"/>'), true],
     ['Sindicatos', '/brujula/sindicatos/', I('<path d="M3 20c0-3.2 2.7-5.5 6-5.5s6 2.300 6 5.500M9 11.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM17 11a3 3 0 1 0 0-6M18 14.700c2 .6 3.500 2.300 3.500 5.300"/>'), true],
