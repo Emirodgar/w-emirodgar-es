@@ -1,0 +1,851 @@
+{
+  "fecha": "2026-12-26",
+  "generado_en": "2026-12-26T11:31:54+00:00",
+  "modelo": "gemini-2.5-flash",
+  "titular": "Tensiones internacionales y debates políticos marcan la actualidad de la jornada",
+  "resumen": "La actualidad internacional de las últimas horas viene marcada por nuevos episodios bélicos y de tensión en Europa y Oriente Medio. Según The Objective, se han registrado ataques con misiles contra Kiev tras el fin de una tregua navideña, mientras que en el ámbito político nacional e internacional se suceden las reacciones ante posibles escenarios de conflicto, advertencias de Irán sobre el petróleo y movimientos diplomáticos y militares en torno a Cuba, según El Mundo y The Objective.\n\nEn el plano nacional, la política y la economía acaparan gran parte de la atención informativa. Según El Mundo y The Objective, la sucesión en el PSOE y los movimientos de la vieja guardia generan debate, al tiempo que se analizan las consecuencias económicas de diferentes medidas gubernamentales, como el incremento del crédito privado y la gestión de contratos menores, además del impacto de incidencias en infraestructuras y transportes.",
+  "temas": [
+    {
+      "tema": "Ataques y tensiones bélicas en Europa",
+      "categoria": "Internacional",
+      "descripcion": "Rusia ha lanzado nuevos ataques con misiles contra Kiev tras finalizar la tregua navideña, mientras que otros países europeos refuerzan sus medidas de seguridad y preparación ciudadana.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "Rusia lanza misiles contra Kiev que dejan un muerto y 13 heridos tras la tregua por Navidad",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "Al menos 11 heridos en Kiev en un ataque ruso tras el fin de la tregua de Navidad",
+          "url": "https://theobjective.com/internacional/2026-12-26/heridos-kiev-ataque-ruso/"
+        },
+        {
+          "medio": "El Mundo",
+          "titulo": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html"
+        }
+      ]
+    },
+    {
+      "tema": "Presión de Estados Unidos sobre Cuba",
+      "categoria": "Internacional",
+      "descripcion": "Estados Unidos ha restringido el tráfico aéreo sobre Miami y ha desplegado un buque de guerra frente a las costas de Cuba, país al que Donald Trump ha calificado de nación fallida.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "EEUU restringe el tráfico aéreo sobre Miami y un buque de guerra es avistado frente a Cuba",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "EEUU eleva la presión sobre Cuba con un buque de guerra frente a sus costas",
+          "url": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/"
+        },
+        {
+          "medio": "El Mundo",
+          "titulo": "Donald Trump: \"Veremos qué pasa con Cuba. Es una nación fallida\"",
+          "url": "https://www.elmundo.es/internacional/2026/12/25/6b2ea36be85ecebe0f8b4573-video.html"
+        }
+      ]
+    },
+    {
+      "tema": "Movimientos para la sucesión en el PSOE",
+      "categoria": "Política",
+      "descripcion": "Sectores afines a la vieja guardia del partido presionan para arrancar una elección exprés del nuevo líder a partir de enero, en medio de un escenario de negociaciones y pugnas entre facciones.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
+          "url": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "Carrera por la sucesión en el PSOE: cuatro facciones pugnan por la secretaría general",
+          "url": "https://theobjective.com/espana/politica/2026-12-26/facciones-psoe-sucesion-sanchez-armengol/"
+        }
+      ]
+    },
+    {
+      "tema": "Crecimiento del crédito privado y fiscalización",
+      "categoria": "Economía",
+      "descripcion": "El crédito privado se ha disparado un 7,5% situándose como un riesgo financiero, mientras Hacienda declara confidencial parte de su software para fiscalizar criptomonedas.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "Las empresas puentean cada vez más a la banca: el crédito privado se dispara un 7,5%",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "Hacienda declara confidencial parte de su ‘software’ para fiscalizar las criptomonedas",
+          "url": "https://theobjective.com/economia/2026-12-26/hacienda-confidencial-fiscalizar-criptomonedas/"
+        }
+      ]
+    },
+    {
+      "tema": "Incidencias en infraestructuras y seguridad vial",
+      "categoria": "Sociedad",
+      "descripcion": "La DGT experimenta caos y retrasos tras un ciberataque, al tiempo que las estadísticas apuntan a un mínimo histórico en las muertes en accidente de tráfico en carretera.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "The Objective",
+          "titulo": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+          "url": "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares/"
+        },
+        {
+          "medio": "El Mundo",
+          "titulo": "Las muertes en accidente de tráfico en carretera apuntan a un mínimo histórico",
+          "url": "https://www.elmundo.es/motor/2026/12/26/6b2f798efc6c830b098b4590.html"
+        }
+      ]
+    }
+  ],
+  "enfoques": "Ambos diarios coinciden en destacar los principales acontecimientos de política nacional y los conflictos internacionales, como la situación en Ucrania y las tensiones en torno a Cuba. No obstante, El Mundo otorga mayor espacio a reportajes de profundidad sobre cultura, tendencias sociales y análisis internacionales detallados, mientras que The Objective presta especial atención a la crónica política parlamentaria nacional, las opiniones de actualidad y las incidencias administrativas o de ciberseguridad.",
+  "por_medio": {
+    "El Mundo": 25,
+    "The Objective": 73
+  },
+  "por_categoria": {
+    "Internacional": 2,
+    "Política": 1,
+    "Economía": 1,
+    "Sociedad": 1
+  },
+  "hitos": [
+    {
+      "fecha": "2026-12-26",
+      "edicion": "2026-12-26",
+      "titulo": "Ataque con misiles contra Kiev tras la tregua",
+      "categoria": "Internacional",
+      "descripcion": "Rusia lanza una ofensiva con misiles contra la capital ucraniana que deja al menos un muerto y varios heridos tras concluir el periodo de tregua navideña.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Rusia lanza misiles contra Kiev que dejan un muerto y 13 heridos tras la tregua por Navidad",
+        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
+      }
+    },
+    {
+      "fecha": "2026-12-26",
+      "edicion": "2026-12-26",
+      "titulo": "Despliegue militar y restricciones aéreas de EE.UU. ante Cuba",
+      "categoria": "Internacional",
+      "descripcion": "Estados Unidos restringe el tráfico aéreo sobre Miami y sitúa un buque de guerra frente a las costas cubanas en un contexto de alta presión política.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "EEUU restringe el tráfico aéreo sobre Miami y un buque de guerra es avistado frente a Cuba",
+        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html"
+      }
+    }
+  ],
+  "noticias": [
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Extinguido un incendio forestal en la Sierra de la Cuerda de Mula (Murcia)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-26/extinguido-incendio-forestal-sierra-murcia/",
+      "fecha": "2026-12-26T11:28:29+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Matute ve a Bildu como el nuevo «enemigo a batir» de PP y Vox tras Sánchez",
+      "url": "https://theobjective.com/espana/politica/2026-12-26/matute-bildu-enemigo-pp-vox/",
+      "fecha": "2026-12-26T11:09:38+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Un afectado por inhalación de humo en el incendio de un garaje en Llanes (Asturias)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-26/afectado-inhalacion-incendio-asturias/",
+      "fecha": "2026-12-26T10:50:35+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El mensaje del Rey alcanza el 66,1% de cuota y reúne a más de 5,5 millones de espectadores",
+      "url": "https://theobjective.com/espana/2026-12-26/rey-cuota-5-5-millones-espectadores/",
+      "fecha": "2026-12-26T10:39:03+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Comparece ante el juez el presunto autor del ataque mortal contra dos gemelas en Francia",
+      "url": "https://theobjective.com/internacional/2026-12-26/prision-provisional-muerte-gemelas-paris/",
+      "fecha": "2026-12-26T10:24:06+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Andalucía destina 30 millones a sumar unas 300 casas de alquiler social",
+      "url": "https://theobjective.com/espana/andalucia/2026-12-26/andalucia-millones-casas-alquiler-social/",
+      "fecha": "2026-12-26T10:09:07+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Piden siete años de cárcel por intentar captar a una joven marroquí como esclava sexual",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-26/carcel-joven-marroqui-esclava-sexual/",
+      "fecha": "2026-12-26T10:06:36+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Indignación por un 'selfie' de policías israelíes junto a una mujer palestina inconsciente",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html",
+      "fecha": "2026-12-26T09:41:14+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "PP y Vox alargan las negociaciones, y Abascal mantiene la incógnita de entrar en el Gobierno",
+      "url": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/",
+      "fecha": "2026-12-26T09:05:07+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "motor",
+      "titulo": "Las muertes en accidente de tráfico en carretera apuntan a un mínimo histórico",
+      "url": "https://www.elmundo.es/motor/2026/12/26/6b2f798efc6c830b098b4590.html",
+      "fecha": "2026-12-26T08:53:45+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "EEUU eleva la presión sobre Cuba con un buque de guerra frente a sus costas",
+      "url": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/",
+      "fecha": "2026-12-26T08:46:08+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Rusia lanza misiles contra Kiev que dejan un muerto y 13 heridos tras la tregua por Navidad",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
+      "fecha": "2026-12-26T08:28:09+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Al menos 11 heridos en Kiev en un ataque ruso tras el fin de la tregua de Navidad",
+      "url": "https://theobjective.com/internacional/2026-12-26/heridos-kiev-ataque-ruso/",
+      "fecha": "2026-12-26T07:46:34+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "EEUU restringe el tráfico aéreo sobre Miami y un buque de guerra es avistado frente a Cuba",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+      "fecha": "2026-12-26T06:49:40+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "Adiós a ‘Emily en París’: la tendencia que deja Lily Collins y que ya puedes encontrar en Zara",
+      "url": "https://theobjective.com/lifestyle/moda/2026-12-26/adios-a-emily-en-paris-la-tendencia-que-deja-lily-collins-y-que-ya-puedes-encontrar-en-zara/",
+      "fecha": "2026-12-26T06:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "Uno de cada cuatro españoles no consigue mantener el hábito de hacer deporte: cinco trucos para no abandonar el gimnasio en enero",
+      "url": "https://theobjective.com/lifestyle/fitness/2026-12-26/uno-de-cada-cuatro-espanoles-no-consigue-mantener-el-habito-de-hacer-deporte-cinco-trucos-para-no-abandonar-el-gimnasio-en-enero/",
+      "fecha": "2026-12-26T05:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "Los valores, según Savater",
+      "url": "https://theobjective.com/podcasts/sostiene-savater-podcast/podcast-valores-savater-sostiene/",
+      "fecha": "2026-12-26T04:25:57+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "La letra pequeña de tener hijos… en dos minutos",
+      "url": "https://theobjective.com/podcasts/en-dos-minutos/podcast-en-dos-minutos-letra-pequena-tener-hijos/",
+      "fecha": "2026-12-26T04:25:26+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Salvar la Cámara de los Lores",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/salvar-camara-de-los-lores-articulo-llop/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Cambios inminentes",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/cambios-inminentes-articulo-felix-azua/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "¿Qué haría Milei si gobernara España?",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/milei-gobernara-espana-articulo-martin-varsavsky/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Eastwood y la intemperie del individuo",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/eastwood-intemperie-individuo-articulo-pablo-de-lora/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Vox: gobernar o gritar",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/vox-gobernar-o-gritar-articulo-benedicto/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Que vuelva el Parlamento",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/que-vuelva-parlamento-articulo-dudda/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "El pinganillo del nacionalista",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2026-12-26/el-pinganillo-del-nacionalista-articulo-vilches/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "El Gobierno adjudica en un año 3.000 contratos al borde del límite legal de 15.000 euros",
+      "url": "https://theobjective.com/economia/2026-12-26/gobierno-contratos-menores-dedo-limite-legal/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "España triplica la media de la OCDE en centros educativos sin evaluación del profesorado",
+      "url": "https://theobjective.com/sociedad/educacion/2026-12-26/espana-triplica-media-ocde-centros-sin-evaluacion-formal-profesorado/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "deportes",
+      "titulo": "Las normas arbitrales obligaban a Negreira a pedir permiso para cobrar de un club",
+      "url": "https://theobjective.com/deportes/2026-12-26/circular-1-cta-negreira-cobrar-club/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Enrique Riquelme, el empresario que desafió a Florentino y que quiere conquistar América",
+      "url": "https://theobjective.com/economia/2026-12-26/enrique-riquelme-empresario-desafio-florentino-america/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gastronomia",
+      "titulo": "Jordi Cruz, chef catalán con tres estrellas Michelin: «El mejor relleno para el roscón de Reyes no solo lleva nata, sino esta crema de pistacho con leche, azúcar y chocolate blanco»",
+      "url": "https://theobjective.com/gastronomia/2026-12-26/jordi-cruz-chef-catalan-con-tres-estrellas-michelin-el-mejor-relleno-para-el-roscon-de-reyes-no-solo-lleva-nata-sino-esta-crema-de-pistacho-con-leche-azucar-y-chocolate-blanco/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Los valores de Fernando Savater",
+      "url": "https://theobjective.com/cultura/2026-12-26/sostiene-savater-valores-fernando-savater/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Hacienda concede 49 millones a una empresa de Cádiz que prevé crear solo 42 empleos",
+      "url": "https://theobjective.com/economia/2026-12-26/hacienda-49-millones-empresa-cadiz-42-empleos/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Robles frenó tras el asalto de Ceuta una orden que favorecía a los espías militares del CNI",
+      "url": "https://theobjective.com/espana/politica/2026-12-26/robles-ceuta-espias-cni/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+      "url": "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Hacienda declara confidencial parte de su ‘software’ para fiscalizar las criptomonedas",
+      "url": "https://theobjective.com/economia/2026-12-26/hacienda-confidencial-fiscalizar-criptomonedas/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gastronomia",
+      "titulo": "Roberto Bousquet, cocinero: «El turrón navideño más original y espectacular para Nochevieja se hace con solo 150 g de chocolate fundido, 200 g de dátiles y 250 g de leche»",
+      "url": "https://theobjective.com/gastronomia/2026-12-26/roberto-bousquet-cocinero-el-turron-navideno-mas-original-y-espectacular-para-nochevieja-se-hace-con-solo150-g-de-chocolate-fundido-200-g-datiles-y-250-g-leche/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Carrera por la sucesión en el PSOE: cuatro facciones pugnan por la secretaría general",
+      "url": "https://theobjective.com/espana/politica/2026-12-26/facciones-psoe-sucesion-sanchez-armengol/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Feijóo se queda sin margen para cambiar el presupuesto de la UE negociado por Sánchez",
+      "url": "https://theobjective.com/espana/politica/2026-12-26/feijoo-ue-presupuestos/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "opinion",
+      "titulo": "El cayetanismo institucional y la legislatura de las plañideras",
+      "url": "https://theobjective.com/opinion/2026-12-26/cayetanismo-institucional-legislatura-planideras/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Los nuevos diputados suspenden: solo uno de cada cuatro acredita una buena preparación",
+      "url": "https://theobjective.com/espana/politica/2026-12-26/diputados-suspenden-buena-preparacion/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Secretos de dos exespías convertidos en novelas",
+      "url": "https://theobjective.com/espana/2026-12-26/secretos-dos-exespias-convertidos-novelas/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Los mejores libros de 2026, según Jorge Freire",
+      "url": "https://theobjective.com/cultura/literatura/2026-12-26/mejores-libros-2026-jorge-freire/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Vicente Luis Mora, de «poeta de provincias» a primer español en ganar el National Book Award",
+      "url": "https://theobjective.com/cultura/literatura/2026-12-26/vicente-luis-mora-primer-espanol-ganar-national-book-award/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Las mejores series de 2026",
+      "url": "https://theobjective.com/cultura/cine/2026-12-26/mejores-series-2026/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "opinion",
+      "titulo": "La salud mental: los responsables y la irresponsabilidad",
+      "url": "https://theobjective.com/opinion/2026-12-26/salud-mental-responsables-irresponsabilidad-contraluz/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El Gobierno en funciones ha aprobado 156 millones en ayudas al extranjero desde el 29-N",
+      "url": "https://theobjective.com/espana/politica/2026-12-26/gobierno-funciones-156-millones-ayudas-extranjero-elecciones/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Buckingham ante el fin de los Lores: siete siglos de historia y por qué es peligroso para la Corona",
+      "url": "https://theobjective.com/internacional/2026-12-26/buckingham-fin-los-lores-peligroso-corona-palco-real/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Para ver antes de Nochevieja en Amazon Prime Video: Halle Berry, Robert De Niro, Michelle Pfeiffer y Ashton Kutcher protagonizan la película que deberías ver cada fin de año",
+      "url": "https://theobjective.com/cultura/cine/2026-12-26/para-ver-antes-de-nochevieja-en-amazon-prime-video-halle-berry-robert-de-niro-michelle-pfeiffer-y-ashton-kutcher-protagonizan-la-pelicula-que-deberias-ver-cada-fin-de-ano/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Tomás Marco: música, experimentación y compromiso con la cultura",
+      "url": "https://theobjective.com/cultura/musica/2026-12-26/tomas-marco-musica-experimentacion-compromiso-cultura/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Solo ocho episodios para verla exprés en Navidad: los Javis ya triunfan en Netflix con su miniserie más exitosa de la temporada",
+      "url": "https://theobjective.com/cultura/series/2026-12-26/solo-8-episodios-para-verla-expres-en-navidad-los-javis-ya-triunfan-en-netflix-con-su-miniserie-mas-exitosa-de-la-temporada/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Aurelio González, funcionario: «He trabajado desde los 14 y he cotizado más de 43 años, pero mi pensión está penalizada. Ha sido un orgullo contribuir al país, pero no nos merecemos esto»",
+      "url": "https://theobjective.com/economia/2026-12-26/aurelio-gonzalez-funcionario-he-trabajado-desde-los-14-y-he-cotizado-mas-de-43-anos-pero-mi-pension-esta-penalizada-ha-sido-un-orgullo-contribuir-al-pais-pero-no-nos-merecemos-esto/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Jannik Sinner (25 años) y su expansión empresarial más allá del tenis: vínculos en Mónaco y una inversión inmobiliaria de 7,5 millones de dólares en Milán",
+      "url": "https://theobjective.com/gente/2026-12-26/jannik-sinner-25-anos-y-su-expansion-empresarial-mas-alla-del-tenis-vinculos-en-monaco-y-una-inversion-inmobiliaria-de-75-millones-de-dolares-en-milan/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "tecnologia",
+      "titulo": "España podrá detectar un misil como el de Finlandia gracias a un radar de Alicante",
+      "url": "https://theobjective.com/tecnologia/2026-12-26/espana-detectaria-misil-finlandia-nuevo-radar-alicante/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Retiran alimentos por presencia de semillas tóxicas: ¿qué debemos saber?",
+      "url": "https://theobjective.com/sociedad/ciencia/2026-12-26/retiran-alimentos-presencia-semillas-toxicas-debemos-saber/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Volver a casa por Navidad puede cambiar nuestra forma de comer",
+      "url": "https://theobjective.com/sociedad/ciencia/2026-12-26/volver-casa-navidad-cambiar-forma-comer/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | La letra pequeña de tener hijos (lo que nadie te cuenta)",
+      "url": "https://theobjective.com/videos/sociedad/2026-12-26/cuanto-cuesta-hijo-media-espana/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | Hacienda declara confidencial parte de su herramienta para analizar criptoactivos",
+      "url": "https://theobjective.com/videos/economia/2026-12-26/video-hacienda-confidencial-herramienta-criptoactivos-agencia-tributaria/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | La inédita «Circular n º 1» obligaba a pedir permiso al CTA de Negreira para cobrar de un club",
+      "url": "https://theobjective.com/videos/deportes/futbol/2026-12-26/video-caso-negreira-barcelona-arbitraje-circular-permiso-federacion-espanola/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | Los valores | SOSTIENE SAVATER",
+      "url": "https://theobjective.com/videos/cultura/2026-12-26/video-sostiene-savater-valores-filosofia-sostiene-objective/",
+      "fecha": "2026-12-26T04:25:00+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Finlandia informa de otra presunta violación de su espacio aéreo por parte de un avión ruso",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
+      "fecha": "2026-12-26T00:39:25+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "madrid",
+      "titulo": "El año de todas las tormentas, entre Rumasa, ETA, los GAL, Alcalá 20...: \"En 1983, Madrid y toda España era como un tren que va a toda hostia y los rieles están a medio apuntalar\"",
+      "url": "https://www.elmundo.es/madrid/2026/12/25/6b2aee28e85ecedc558b45a1.html",
+      "fecha": "2026-12-26T00:19:22+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "la-lectura",
+      "titulo": "Ian McEwan, autor del mejor libro de 2026: \"Cuando el mundo se encamina hacia la guerra, el escritor debe utilizar un lenguaje sencillo. Hay demasiado en juego\"",
+      "url": "https://www.elmundo.es/la-lectura/2026/12/26/6b28ebe3fdddffba0e8b457e.html",
+      "fecha": "2026-12-26T00:18:22+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "deportes",
+      "titulo": "Un polémico Boxing Day: los aficionados protestan por los horarios y el Manchester United, colista, vive \"un desastre\"",
+      "url": "https://www.elmundo.es/deportes/futbol/premier-league/2026/12/25/6b2a66a5e9cf4a4a568b45ab.html",
+      "fecha": "2026-12-26T00:17:49+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "cultura",
+      "titulo": "Así funciona el streaming musical que controlan las tres grandes discográficas",
+      "url": "https://www.elmundo.es/cultura/musica/2026/12/25/6b2bb7b421efa07b6e8b4576.html",
+      "fecha": "2026-12-26T00:17:23+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html",
+      "fecha": "2026-12-26T00:16:56+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "andalucia",
+      "titulo": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
+      "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
+      "fecha": "2026-12-26T00:16:31+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "2026, el año en el que el Felipe VI se convirtió en la figura clave que siempre está cuando fallan el resto de instituciones",
+      "url": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html",
+      "fecha": "2026-12-25T23:40:13+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "Las empresas puentean cada vez más a la banca: el crédito privado se dispara un 7,5%",
+      "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
+      "fecha": "2026-12-25T23:40:12+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "Organizarse bien no evita la asfixia a fin de mes para el 84% de los hogares: así salta la presión económica a la jornada laboral",
+      "url": "https://www.elmundo.es/economia/2026/12/26/6b2ba39321efa0da568b4589.html",
+      "fecha": "2026-12-25T23:40:11+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "El giro antiinmigración de los países nórdicos: por qué el discurso del Gran Reemplazo cala ya desde la izquierda hasta la derecha",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b12fc51fc6c8320798b45a9.html",
+      "fecha": "2026-12-25T23:40:05+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "El poder de obligarse",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2e369ce4d4d86d318b4591.html",
+      "fecha": "2026-12-25T23:40:03+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "metropoli",
+      "titulo": "Hay (mucha) vida más allá de los callos y el cocidito madrileño",
+      "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/26/6b2025d0e85eceb2038b45a6.html",
+      "fecha": "2026-12-25T23:18:05+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "madrid",
+      "titulo": "El cruce de la Castellana donde los accidentes se han multiplicado por 13 desde el inicio de las obras y otros puntos negros del tráfico en Madrid",
+      "url": "https://www.elmundo.es/madrid/2026/12/26/6b2eb15a21efa0d9708b4583.html",
+      "fecha": "2026-12-25T23:02:34+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "album",
+      "titulo": "Los mejores looks del año de Isabel Díaz Ayuso: su gusto por el rojo y por el estilo taurino",
+      "url": "https://www.elmundo.es/album/yodona/moda/2026/12/26/6b2a815521efa0d33e8b45b8.html",
+      "fecha": "2026-12-25T23:01:34+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "yodona",
+      "titulo": "Las ocho heridas emocionales que condicionan tu vida y tus relaciones, según el psicólogo Oriol Lugo",
+      "url": "https://www.elmundo.es/yodona/vida-saludable/2026/12/26/6b1ceea821efa092708b456f.html",
+      "fecha": "2026-12-25T23:01:32+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Muere una bebé de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-bebe-un-ano-caer-piscina-cadiz/",
+      "fecha": "2026-12-25T22:44:57+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Bruselas condena la incursión de un presunto misil ruso en Finlandia: «Es inaceptable»",
+      "url": "https://theobjective.com/internacional/2026-12-25/bruselas-condena-misil-ruso-finlandia-inaceptable/",
+      "fecha": "2026-12-25T22:14:34+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Trump felicita la Navidad a los estadounidenses con críticas a demócratas e inmigrantes",
+      "url": "https://theobjective.com/internacional/2026-12-25/trump-felicita-navidad-criticas-democratas-inmigrantes/",
+      "fecha": "2026-12-25T21:41:09+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
+      "url": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html",
+      "fecha": "2026-12-25T21:40:34+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Los submarinos de Kim Jong-un: la apuesta de Corea del Norte por esconder sus armas nucleares bajo el mar",
+      "url": "https://www.elmundo.es/internacional/2026/12/25/6b222426fc6c836e768b45b9.html",
+      "fecha": "2026-12-25T21:40:08+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Detenido un hombre por disparar a un joven tras una discusión por lanzar petardos en Sevilla",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-25/detenido-hombre-disparar-joven-discusion-petardos-sevilla/",
+      "fecha": "2026-12-25T20:59:31+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "deportes",
+      "titulo": "Mikaela Shiffrin, la esquiadora que ha llegado más lejos que nadie",
+      "url": "https://www.elmundo.es/deportes/nieve/2026/12/25/6b2e4e7dfc6c8376158b457f.html",
+      "fecha": "2026-12-25T20:46:07+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Quevedo anuncia que actuará en los carnavales de Tenerife y Gran Canaria en 2027",
+      "url": "https://theobjective.com/cultura/musica/2026-12-25/quevedo-actuara-carnavales-tenerife-gran-canaria-2027/",
+      "fecha": "2026-12-25T20:11:35+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Francia anuncia que aumentará la presión sobre Rusia tras la incursión aérea en Finlandia",
+      "url": "https://theobjective.com/internacional/2026-12-25/francia-aumentara-presion-rusia-incursion-aerea-finlandia/",
+      "fecha": "2026-12-25T19:26:59+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Teherán avisa a EEUU de que cortará el petróleo de la región \"varios años\" si le ataca",
+      "url": "https://www.elmundo.es/internacional/2026/12/25/6b2ebe09fdddff4a3e8b459c-video.html",
+      "fecha": "2026-12-25T19:03:41+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Pérez Llorca pedirá a Feijóo más financiación «con las mismas palabras» que a Sánchez",
+      "url": "https://theobjective.com/espana/politica/2026-12-25/perez-llorca-feijoo-financiacion-mismas-palabras-sanchez/",
+      "fecha": "2026-12-25T18:34:06+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "China amenaza con represalias si Trump restringe la exportación de chips de IA",
+      "url": "https://theobjective.com/internacional/2026-12-25/china-represalias-trump-restringe-exportacion-chips-ia/",
+      "fecha": "2026-12-25T17:49:15+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Donald Trump: \"Veremos qué pasa con Cuba. Es una nación fallida\"",
+      "url": "https://www.elmundo.es/internacional/2026/12/25/6b2ea36be85ecebe0f8b4573-video.html",
+      "fecha": "2026-12-25T17:10:06+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sanidad",
+      "titulo": "Consumo retira un aceite de oliva picante por contener posibles semillas «altamente tóxicas»",
+      "url": "https://theobjective.com/sanidad/2026-12-25/consumo-retira-aceite-oliva-picante-semillas-toxicas/",
+      "fecha": "2026-12-25T17:05:39+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Un inmigrante se fractura ambas piernas al saltar de un camión de basura en Jaén",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-25/inmigrante-fractura-piernas-saltar-camion-basura-jaen/",
+      "fecha": "2026-12-25T16:35:26+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Iberia sufre un ciberataque que compromete datos personales de sus clientes",
+      "url": "https://theobjective.com/economia/2026-12-25/iberia-ciberataque-datos-personales-clientes/",
+      "fecha": "2026-12-25T15:50:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Putin asegura que Rusia no ha recibido ninguna petición para ampliar la tregua navideña",
+      "url": "https://theobjective.com/internacional/2026-12-25/putin-rusia-ninguna-peticion-ampliar-tregua-navidena/",
+      "fecha": "2026-12-25T15:24:55+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Sanz se descarta como ministro en el futuro Gobierno de Feijóo: «No está en los planes»",
+      "url": "https://theobjective.com/espana/politica/2026-12-25/sanz-descarta-ministro-gobierno-feijoo/",
+      "fecha": "2026-12-25T14:38:07+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
+      "url": "https://theobjective.com/espana/tribunales/2026-12-25/juez-archiva-causa-barrabes-caso-begona/",
+      "fecha": "2026-12-25T14:17:25+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "CCOO celebra el «amplio» seguimiento de la primera jornada de huelga de los ‘riders’",
+      "url": "https://theobjective.com/espana/politica/2026-12-25/ccoo-seguimiento-huelga-riders/",
+      "fecha": "2026-12-25T13:45:20+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Muere un piragüista de 56 años en aguas de Motrico (Guipúzcoa)",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-25/muere-un-piraguista-de-56-anos-en-aguas-de-motrico-guipuzcoa/",
+      "fecha": "2026-12-25T13:24:49+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Finlandia convoca al embajador ruso tras la incursión de un posible misil crucero Kh-101",
+      "url": "https://theobjective.com/internacional/2026-12-25/finlandia-convoca-al-embajador-ruso-tras-la-incursion-de-un-posible-misil-crucero-kh-101/",
+      "fecha": "2026-12-25T13:11:46+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "El Papa apela a la humanidad ante el sufrimiento de los niños en las guerras de Ucrania y Gaza",
+      "url": "https://theobjective.com/sociedad/2026-12-25/papa-humanidad-ninos-ucrania-gaza/",
+      "fecha": "2026-12-25T12:15:34+00:00"
+    }
+  ]
+}

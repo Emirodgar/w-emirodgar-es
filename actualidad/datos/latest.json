@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-25",
-  "generado_en": "2026-12-25T12:00:11+00:00",
-  "titular": "Mensajes navideños y debates políticos marcan la actualidad navideña en España",
+  "fecha": "2026-12-26",
+  "generado_en": "2026-12-26T11:31:54+00:00",
+  "titular": "Tensiones internacionales y debates políticos marcan la actualidad de la jornada",
   "por_medio": {
-    "El Mundo": 23,
-    "The Objective": 79
+    "El Mundo": 25,
+    "The Objective": 73
   },
   "temas": [
     {
-      "tema": "Reacciones al discurso del Rey",
-      "categoria": "Política",
-      "descripcion": "El mensaje navideño de Felipe VI genera apoyos en el Partido Popular y el PSOE, frente a las críticas de sectores independentistas y de izquierdas."
-    },
-    {
-      "tema": "Actividad institucional y política en Cataluña",
-      "categoria": "Política",
-      "descripcion": "Los homenajes a Francesc Macià y los debates sobre el uso del catalán en el Congreso marcan la agenda política catalana y su relación con el Estado."
-    },
-    {
-      "tema": "Llamamiento del Papa por los conflictos internacionales",
+      "tema": "Ataques y tensiones bélicas en Europa",
       "categoria": "Internacional",
-      "descripcion": "Durante la bendición Urbi et Orbi, el papa Francisco lamenta el impacto de las guerras sobre la infancia en Ucrania, Gaza y Sudán."
+      "descripcion": "Rusia ha lanzado nuevos ataques con misiles contra Kiev tras finalizar la tregua navideña, mientras que otros países europeos refuerzan sus medidas de seguridad y preparación ciudadana."
     },
     {
-      "tema": "Balance de incidencias en Nochebuena",
-      "categoria": "Sucesos",
-      "descripcion": "Se registra una elevada actividad policial y sanitaria en Madrid durante Nochebuena, así como el hallazgo de un menor desorientado en Mijas."
+      "tema": "Presión de Estados Unidos sobre Cuba",
+      "categoria": "Internacional",
+      "descripcion": "Estados Unidos ha restringido el tráfico aéreo sobre Miami y ha desplegado un buque de guerra frente a las costas de Cuba, país al que Donald Trump ha calificado de nación fallida."
+    },
+    {
+      "tema": "Movimientos para la sucesión en el PSOE",
+      "categoria": "Política",
+      "descripcion": "Sectores afines a la vieja guardia del partido presionan para arrancar una elección exprés del nuevo líder a partir de enero, en medio de un escenario de negociaciones y pugnas entre facciones."
+    },
+    {
+      "tema": "Crecimiento del crédito privado y fiscalización",
+      "categoria": "Economía",
+      "descripcion": "El crédito privado se ha disparado un 7,5% situándose como un riesgo financiero, mientras Hacienda declara confidencial parte de su software para fiscalizar criptomonedas."
     }
   ]
 }
