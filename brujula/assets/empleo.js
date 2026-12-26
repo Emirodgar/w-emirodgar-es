@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/ y /brujula/economia-sumergida/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/ y /brujula/pensiones/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -482,6 +482,82 @@
     [['f1', D.fraude.url], ['f2', D.fraude.url_avance], ['f3', D.inspeccion.url], ['f4', D.trabajo.url], ['f5', C.url]].forEach(function (x) { $('#' + x[0]).href = x[1]; });
   }
 
+  /* ================= Pensiones ================= */
+  function pensiones(D, geo) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var sg = function (v, d) { return (v > 0 ? '+' : '') + n(v, d); }, col = function (s, k) { return s.map(function (x) { return x[k]; }); }, ult = function (s) { return s[s.length - 1]; };
+    var MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' '), mes = function (m) { return MESES[m.slice(5) - 1] + ' de ' + m.slice(0, 4); };
+    var idx = { mode: 'index', intersect: false }, pct = { ticks: { callback: function (x) { return n(x) + ' %'; } } }, sinX = { grid: { display: false } };
+    var U = D.ultimo, H = D.hace1, var1 = function (k, i) { return (U[k][i] / H[k][i] - 1) * 100; }, R = D.ratio.serie, r = ult(R), G = D.gasto.serie, g = ult(G), F = D.fondo.serie, f = ult(F), C = D.cuentas.serie, c = ult(C), P = D.pensionistas;
+    var linea = function (label, data, color, mas) { return Object.assign({ type: 'line', label: label, data: data, borderColor: color, backgroundColor: color, borderWidth: 2.5, pointRadius: 2, pointHoverRadius: 4, tension: .2 }, mas || {}); };
+    $('#fecha').textContent = 'Pensiones de ' + mes(D.fecha) + ' · Cuentas: ' + c[0] + ' · Gasto europeo: ' + g[0];
+    kpis([['Nómina mensual', n(U.imp[5] / 1000) + ' M€', sg(var1('imp', 5), 1) + ' % en un año · ' + mes(D.fecha)],
+          ['Pensiones', n(U.num[5]), 'las cobran ' + n(P.total) + ' personas'],
+          ['Jubilación media', n(U.med[1], 0) + ' €/mes', sg(var1('med', 1), 1) + ' % en un año · 14 pagas'],
+          ['Trabajadores por pensión', n(r[3], 2), n(R[0][3], 2) + ' en ' + R[0][0].slice(0, 4) + ' · ' + mes(r[0])],
+          ['Gasto en pensiones', n(g[1], 1) + ' %', 'del PIB · UE: ' + n(g[2], 1) + ' % · ' + g[0]],
+          ['Fondo de Reserva', n(f[1]) + ' M€', 'a final de ' + f[0] + ' · máximo: ' + n(Math.max.apply(null, col(F, 1))) + ' M€']]);
+
+    chartG('ratio', { type: 'bar', data: { labels: R.map(function (x) { return x[0].slice(0, 4); }), datasets: [linea('Afiliados por pensión', col(R, 3), COL.ok, { yAxisID: 'y1' }), { label: 'Afiliados', data: col(R, 1), backgroundColor: COL.blue }, { label: 'Pensiones', data: col(R, 2), backgroundColor: COL.acc }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return mes(R[t[0].dataIndex][0]); }, label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, t.datasetIndex ? 0 : 2); } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x / 1e6) + ' M'; } } }, y1: { position: 'right', min: 0, max: 2.5, grid: { drawOnChartArea: false }, ticks: { callback: function (x) { return n(x, 1); } } } } } });
+    leyendaGob('gob-ratio', +R[0][0].slice(0, 4), +r[0].slice(0, 4), 'pesan más el empleo y la edad de la población.');
+    $('#ration').textContent = 'Personas afiliadas a la Seguridad Social por cada pensión contributiva, en diciembre de cada año y en ' + mes(r[0]) + '.';
+    var MT = { n: ['num', 1, 0, '', 'Pensiones que se pagan de cada tipo.'], i: ['imp', 1000, 0, ' M€', 'Lo que cuesta cada tipo al mes.'], m: ['med', 1, 0, ' €', 'Euros al mes de media, en catorce pagas.'] };
+    tabs('tipot', [['n', 'Número'], ['i', 'Nómina'], ['m', 'Media']], function (k) {
+      var m = MT[k], v = U[m[0]].slice(0, 5).map(function (x) { return x / m[1]; });
+      chart('tipo', { type: 'bar', data: { labels: D.clases.map(function (x) { return x === 'Incapacidad permanente' ? ['Incapacidad', 'permanente'] : x === 'Favor de familiares' ? ['Favor de', 'familiares'] : x; }), datasets: [{ data: v, backgroundColor: COL.acc }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.x, m[2]) + m[3] + ' (' + sg(var1(m[0], t.dataIndex), 1) + ' % en un año)'; } } } }, scales: { x: { ticks: { maxTicksLimit: 6, callback: function (x) { return k === 'n' ? n(x / 1e6) + ' M' : n(x) + m[3]; } } }, y: { grid: { display: false } } } } });
+      $('#tipon').textContent = m[4] + ' ' + n(P.minimos / P.total * 100, 0) + ' de cada 100 pensionistas cobran un complemento para llegar a la pensión mínima.';
+    });
+
+    var mm = function (k) { return C.map(function (x) { return x[k]; }); };
+    chartG('cuentas', { type: 'bar', data: { labels: col(C, 0), datasets: [linea('Gasto total', mm(4), COL.bad, { stack: 'g' }), { label: 'Cotizaciones', data: mm(1), backgroundColor: COL.blue, stack: 'i' }, { label: 'Transferencias de otras administraciones', data: mm(2), backgroundColor: COL.acc, stack: 'i' }, { label: 'Otros ingresos', data: mm(3), backgroundColor: COL.mut, stack: 'i' }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y) + ' M€'; }, afterBody: function (t) { return 'Saldo: ' + sg(C[t[0].dataIndex][5]) + ' M€'; } } } }, scales: { x: Object.assign({ stacked: true }, sinX), y: { stacked: true, min: 0, ticks: { callback: function (x) { return n(x / 1000) + ' mil M€'; } } } } } });
+    leyendaGob('gob-cuentas', C[0][0], c[0], 'influyen el empleo, los sueldos y las crisis.');
+    $('#cuentasn').textContent = 'En ' + c[0] + ' las cotizaciones cubrieron el ' + n(c[1] / c[4] * 100) + ' % del gasto y otras administraciones, sobre todo el Estado, aportaron ' + n(c[2]) + ' M€. El saldo fue de ' + sg(c[5]) + ' M€. Son las cuentas de toda la Seguridad Social: incluyen el paro, las bajas y otras prestaciones, no solo las pensiones.';
+    chartG('gasto', { type: 'line', data: { labels: col(G, 0), datasets: [linea('España', col(G, 1), COL.acc), linea('Unión Europea', col(G, 2), COL.blue)] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + ' % del PIB'; } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, pct) } } });
+    leyendaGob('gob-gasto', G[0][0], g[0], 'el porcentaje sube también cuando cae el PIB, como en 2009 y 2020.');
+    $('#gaston').textContent = 'En porcentaje del PIB. Incluye todas las pensiones, también las de los funcionarios y las no contributivas. Eurostat marca parte de los datos como estimados o provisionales.';
+    chartG('fondo', { type: 'bar', data: { labels: col(F, 0), datasets: [{ data: col(F, 1), backgroundColor: COL.acc }] },
+      options: { interaction: idx, plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.y) + ' M€'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x / 1000) + ' mil M€'; } } } } } });
+    leyendaGob('gob-fondo', F[0][0], f[0], 'entre 2012 y 2019 se usó para pagar pensiones; desde 2023 lo alimenta una cotización nueva.');
+    $('#fondon').textContent = 'Valor a 31 de diciembre. Lo que había a final de ' + f[0] + ' equivale a ' + n(f[1] / (U.imp[5] / 1000), 1) + ' veces la nómina de ' + mes(D.fecha) + '.';
+
+    var S = D.jubilacion_sexo;
+    chart('sexo', { type: 'bar', data: { labels: col(S, 0), datasets: [{ label: 'Hombres', data: col(S, 2), backgroundColor: COL.blue }, { label: 'Mujeres', data: col(S, 3), backgroundColor: COL.acc }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y) + ' €/mes'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x) + ' €'; } } } } } });
+    $('#sexon').textContent = 'La jubilación media de las mujeres es un ' + n((1 - S[0][3] / S[0][2]) * 100) + ' % más baja que la de los hombres. La de un autónomo es un ' + n((1 - S[2][1] / S[1][1]) * 100) + ' % más baja que la del Régimen General. Datos de ' + mes(D.fecha_detalle) + '.';
+    var E = D.edad.serie, e = ult(E);
+    chart('edad', { type: 'bar', data: { labels: col(E, 0), datasets: [linea('Edad media', col(E, 1), COL.acc, { yAxisID: 'y1' }), { label: '% que se jubila antes de los 65', data: col(E, 2), backgroundColor: COL.blue }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + (t.datasetIndex ? ' %' : ' años'); } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, pct), y1: { position: 'right', min: 63, max: 66, grid: { drawOnChartArea: false }, ticks: { stepSize: 1, callback: function (x) { return n(x) + ' años'; } } } } } });
+    $('#edadn').textContent = 'Nuevas jubilaciones de cada año' + (D.fecha_detalle.slice(5) === '01' ? '' : '; ' + e[0] + ' es un año incompleto') + '. El eje de la edad empieza en 63 años.';
+
+    var J = D.proyeccion;
+    var en = function (s) { return s.map(function (x) { return { x: x[0], y: x[1] }; }); };
+    chart('proy', { type: 'line', data: { datasets: [linea('Comisión Europea (2024)', en(J.comision), COL.acc), linea('AIReF (2026)', en(J.airef), COL.blue, { borderDash: [5, 4], pointRadius: 4 })] },
+      options: { interaction: { mode: 'nearest', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return String(t[0].parsed.x); }, label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + ' % del PIB'; } } } }, scales: { x: { type: 'linear', min: 2020, max: 2070, grid: { display: false }, ticks: { stepSize: 10, callback: function (x) { return String(x); } } }, y: Object.assign({ min: 0 }, pct) } } });
+    $('#proyn').textContent = 'Gasto público en pensiones, en porcentaje del PIB. Son proyecciones, no previsiones seguras: dependen de la natalidad, la inmigración, el empleo y de que no cambien las leyes. De la AIReF solo se muestran 2025 y 2050.';
+    var Q = D.dependencia.serie;
+    chart('dep', { type: 'line', data: { labels: col(Q, 0), datasets: [[1, 'España', COL.acc], [2, 'Unión Europea', COL.blue]].map(function (x) { return linea(x[1], col(Q, x[0]), x[2], { segment: { borderDash: function (s) { return Q[s.p1DataIndex][0] > D.dependencia.observado ? [5, 4] : undefined; } } }); }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + (Q[t.dataIndex][0] > D.dependencia.observado ? ' (proyección)' : ''); } } } }, scales: { x: sinX, y: { min: 0 } } } });
+    $('#depn').textContent = 'Personas de 65 años o más por cada 100 de 15 a 64. Desde ' + D.dependencia.observado + ', en línea discontinua, es una proyección de Eurostat.';
+
+    var V = D.revalorizacion.serie;
+    chart('reval', { type: 'bar', data: { labels: col(V, 0), datasets: [{ data: col(V, 1), backgroundColor: COL.ok }] }, options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return '+' + n(t.parsed.y, 1) + ' %'; } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, pct) } } });
+    $('#revaln').textContent = 'Subida general de las contributivas en enero. Desde 2022 la ley la liga a la inflación media de los doce meses anteriores. Las mínimas suelen subir más.' + (ult(V)[0] > +D.fecha.slice(0, 4) ? ' La de ' + ult(V)[0] + ' está aprobada por decreto y debe convalidarla la Diputación Permanente del Congreso.' : '');
+    var Z = D.gasto.paises; $('#paisa').textContent = '(% del PIB, ' + g[0] + ')';
+    chart('paises', { type: 'bar', data: { labels: col(Z, 0), datasets: [{ data: col(Z, 1), backgroundColor: Z.map(function (x) { return x[0] === 'España' ? COL.acc : '#33456b'; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.x, 1) + ' % del PIB'; } } } }, scales: { x: pct, y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 11 } } } } } });
+
+    var K = D.ccaa;
+    $('#ccaa').innerHTML = K.slice().sort(function (x, y) { return y.jub - x.jub; }).map(function (x) { return '<tr><td>' + esc(x.n) + '</td><td>' + n(x.num) + '</td><td>' + n(x.imp, 1) + ' M€</td><td>' + n(x.med) + ' €</td><td>' + n(x.jub) + ' €</td><td>' + n(x.afi, 2) + '</td></tr>'; }).join('');
+    $('#ccaan').textContent = 'Datos de ' + mes(D.fecha_detalle) + '; afiliados, de ' + mes(D.afiliacion_ccaa) + '. La pensión media depende sobre todo de los sueldos y los años cotizados en cada territorio.';
+    mapaCcaa(geo, K, { j: ['Jubilación media', function (x) { return Math.round(x.jub); }, ' €'], a: ['Afiliados por pensión', function (x) { return x.afi; }, ''], m: ['Pensión media', function (x) { return Math.round(x.med); }, ' €'] });
+    [['f1', D.fondo.url], ['f2', J.url_comision], ['f3', J.url_airef], ['f4', D.revalorizacion.url]].forEach(function (x) { $('#' + x[0]).href = x[1]; });
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -491,5 +567,6 @@
   if (page === 'vivienda') Promise.all([get('/brujula/data/vivienda.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { vivienda(r[0], r[1]); }).catch(err);
   if (page === 'energia') Promise.all([get('/brujula/data/energia.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { energia(r[0]); }).catch(err);
   if (page === 'economia-sumergida') Promise.all([get('/brujula/data/economia-sumergida.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sumergida(r[0], r[1]); }).catch(err);
+  if (page === 'pensiones') Promise.all([get('/brujula/data/pensiones.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { pensiones(r[0], r[1]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

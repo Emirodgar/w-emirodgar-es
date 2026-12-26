@@ -77,27 +77,6 @@
   function fila(vals) { return '<tr>' + vals.map(function (v, i) { return '<td' + (i === 1 && typeof v === 'string' && v.indexOf('<') === -1 ? '' : '') + '>' + v + '</td>'; }).join('') + '</tr>'; }
   function gobPill(a) { var g = gobEn(a); return g ? '<span class="pill" style="color:' + g.color + ';border-color:' + g.color + '">' + esc(gobTxt(a)) + '</span>' : '–'; }
 
-  function pensionesExtra(p) {
-    var c = p.cotizantes;
-    chartG('cotiz', { type: 'line', data: { labels: c.map(function (x) { return x.anio; }), datasets: [
-      { label: 'Cotizantes (millones)', data: c.map(function (x) { return x.total; }), borderColor: COL.ok, backgroundColor: COL.ok, tension: .25, pointRadius: 1.5, yAxisID: 'y' },
-      { label: 'Pensiones en vigor (millones)', data: c.map(function (x) { return x.pensiones; }), borderColor: COL.acc, backgroundColor: COL.acc, tension: .25, pointRadius: 1.5, yAxisID: 'y' },
-      { label: 'Cotizantes por pensionista', data: c.map(function (x) { return x.ratio; }), borderColor: COL.blue, backgroundColor: COL.blue, borderDash: [5, 4], tension: .25, pointRadius: 0, yAxisID: 'y1' }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'millones' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, min: 1.5, max: 3, title: { display: true, text: 'por pensionista' } } } } });
-    leyendaGob('gob-cotiz', 2004);
-    var P = p.piramide, GR = P.grupos.slice().reverse();
-    tabs('piratabs', P.anios.map(function (a, i) { return [i, String(a.anio)]; }), function (i) {
-      var a = P.anios[i];
-      chart('pira', { type: 'bar', data: { labels: GR, datasets: [
-        { label: 'Hombres', data: a.hombres.slice().reverse().map(function (v) { return -v; }), backgroundColor: COL.blue },
-        { label: 'Mujeres', data: a.mujeres.slice().reverse(), backgroundColor: COL.acc }] },
-        options: { indexAxis: 'y', categoryPercentage: 1, barPercentage: .95, scales: { x: { stacked: true, ticks: { callback: function (v) { return n(Math.abs(v)); } }, title: { display: true, text: 'miles de personas' } }, y: { stacked: true } },
-          plugins: { tooltip: { callbacks: { label: function (ctx) { return ctx.dataset.label + ': ' + n(Math.abs(ctx.parsed.x)) + ' mil'; } } } } } });
-      $('#pirakpi').innerHTML = '<span class="chip"><b>' + n(a.poblacion_miles / 1000, 1) + ' M</b> habitantes</span><span class="chip"><b>' + n(a.pct_65, 1) + ' %</b> tiene 65 años o más</span><span class="chip"><b>' + n(a.ratio_dependencia, 1) + ' %</b> ratio de dependencia (65+ / 16-64)</span>';
-    });
-    chart('dep', { type: 'line', data: { labels: p.dependencia.map(function (x) { return x.anio; }), datasets: [{ label: 'Ratio de dependencia (%)', data: p.dependencia.map(function (x) { return x.ratio; }), borderColor: COL.bad, backgroundColor: 'rgba(248,113,113,.15)', fill: true, tension: .3, pointRadius: 2 }] }, options: { plugins: { legend: { display: false } } } });
-  }
-
   function sindicatosExtra(s) {
     var S = s.subvenciones, K = ['CCOO', 'UGT', 'USO', 'Otros'];
     chartG('subv', { type: 'bar', data: { labels: S.map(function (x) { return x.anio; }), datasets: K.map(function (k, i) { return { label: k, data: S.map(function (x) { return x[k]; }), backgroundColor: PAL[i] }; }) },
@@ -152,16 +131,6 @@
     chart('uso', { type: 'bar', data: { labels: D.uso_gasto.map(function (x) { return x.uso; }), datasets: [{ label: '% del gasto', data: D.uso_gasto.map(function (x) { return x.pct; }), backgroundColor: [COL.blue, COL.ok, COL.acc, COL.bad, COL.mut] }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
   }
 
-  function pensionesFinan(p) {
-    var f = p.financiacion;
-    chartG('finan', { data: { labels: f.anios, datasets: [
-      { type: 'bar', label: 'Cotizaciones sociales (mil M€)', data: f.cotizaciones, backgroundColor: COL.ok, stack: 'a', yAxisID: 'y' },
-      { type: 'bar', label: 'Transferencias del Estado (mil M€)', data: f.transferencias, backgroundColor: COL.bad, stack: 'a', yAxisID: 'y' },
-      { type: 'line', label: 'Fondo de reserva (mil M€)', data: f.fondo_reserva, borderColor: COL.acc, backgroundColor: COL.acc, tension: .25, pointRadius: 2, yAxisID: 'y1' }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { x: { stacked: true }, y: { stacked: true, position: 'left', title: { display: true, text: 'mil M€' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Fondo de reserva (mil M€)' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    leyendaGob('gob-finan', 2012);
-  }
-
   function inicioLargo(m) {
     GOB = m.gobiernos; chartBase();
     var I = m.inicio;
@@ -179,21 +148,6 @@
       { type: 'line', label: 'Deuda pública (% del PIB)', data: I.deuda_pib, borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 1.5, yAxisID: 'y', order: 1 },
       { type: 'bar', label: 'Déficit (% del PIB; negativo = superávit)', data: I.deficit_pib.map(function (v) { return -v; }), backgroundColor: I.deficit_pib.map(function (v) { return v >= 0 ? 'rgba(52,211,153,.75)' : 'rgba(251,146,60,.7)'; }), yAxisID: 'y1', order: 2 }] },
       options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', min: 20, max: 130, title: { display: true, text: 'deuda, % del PIB' } }, y1: { position: 'right', min: -4, max: 14, grid: { drawOnChartArea: false }, title: { display: true, text: 'déficit, % del PIB' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-  }
-
-  /* ================= Pensiones ================= */
-  function pensiones(m) {
-    GOB = m.gobiernos; var p = m.pensiones; kpis(p.kpis); chartBase(); pensionesExtra(p); pensionesFinan(p);
-    chart('gasto', { data: { labels: p.evolucion.map(function (x) { return x.anio; }), datasets: [
-      { type: 'bar', label: 'Gasto (M€)', data: p.evolucion.map(function (x) { return x.gasto_meur; }), backgroundColor: 'rgba(245,185,66,.55)', yAxisID: 'y' },
-      { type: 'line', label: '% del PIB', data: p.evolucion.map(function (x) { return x.pct_pib; }), borderColor: COL.blue, backgroundColor: COL.blue, yAxisID: 'y1', tension: .25, pointRadius: 2 }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left' }, y1: { position: 'right', grid: { drawOnChartArea: false }, ticks: { callback: function (v) { return v + ' %'; } } } } } });
-    chart('tipo', { type: 'doughnut', data: { labels: p.por_tipo.map(function (x) { return x.tipo; }), datasets: [{ data: p.por_tipo.map(function (x) { return x.n; }), backgroundColor: PAL, borderColor: '#0d1322' }] },
-      options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
-    var cc = p.por_ccaa.slice().sort(function (a, b) { return b.pension_media - a.pension_media; });
-    chart('ccaa', { type: 'bar', data: { labels: cc.map(function (x) { return x.ccaa; }), datasets: [{ label: '€/mes', data: cc.map(function (x) { return x.pension_media; }), backgroundColor: COL.acc }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
-    chart('reval', { type: 'bar', data: { labels: p.revalorizacion.map(function (x) { return x.anio; }), datasets: [{ label: 'Revalorización (%)', data: p.revalorizacion.map(function (x) { return x.pct; }), backgroundColor: COL.ok }] }, options: { plugins: { legend: { display: false } } } });
-    chart('proy', { type: 'line', data: { labels: p.proyeccion.map(function (x) { return x.anio; }), datasets: [{ label: 'Gasto en pensiones (% PIB)', data: p.proyeccion.map(function (x) { return x.pct_pib; }), borderColor: COL.bad, backgroundColor: 'rgba(248,113,113,.15)', fill: true, tension: .3, pointRadius: 2 }] }, options: { plugins: { legend: { display: false } } } });
   }
 
   /* ================= Sindicatos ================= */
@@ -335,10 +289,10 @@
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
+  var cargas = { sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
-    if (page === 'pensiones') pensiones(d[0]); else if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
+    if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
     else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
      
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
