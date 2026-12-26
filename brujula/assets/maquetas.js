@@ -74,28 +74,6 @@
       return '<span class="chip"><i style="background:' + g.color + '"></i>' + esc(g.partido) + ' · ' + esc(g.presidente) + ' (' + Math.floor(Math.max(g.desde, desde)) + '–' + f(g.hasta) + ')</span>';
     }).join('') + '<span class="chipn">El color indica el partido del presidente del Gobierno a mitad de año. No implica que el resultado dependa de quién gobernaba.</span>';
   }
-  function fila(vals) { return '<tr>' + vals.map(function (v, i) { return '<td' + (i === 1 && typeof v === 'string' && v.indexOf('<') === -1 ? '' : '') + '>' + v + '</td>'; }).join('') + '</tr>'; }
-  function gobPill(a) { var g = gobEn(a); return g ? '<span class="pill" style="color:' + g.color + ';border-color:' + g.color + '">' + esc(gobTxt(a)) + '</span>' : '–'; }
-
-  function sindicatosExtra(s) {
-    var S = s.subvenciones, K = ['CCOO', 'UGT', 'USO', 'Otros'];
-    chartG('subv', { type: 'bar', data: { labels: S.map(function (x) { return x.anio; }), datasets: K.map(function (k, i) { return { label: k, data: S.map(function (x) { return x[k]; }), backgroundColor: PAL[i] }; }) },
-      options: { scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'M€' } } }, interaction: { mode: 'index', intersect: false }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    var H = s.huelgas;
-    chartG('huelgas', { data: { labels: H.map(function (x) { return x.anio; }), datasets: [
-      { type: 'bar', label: 'Huelgas (nº)', data: H.map(function (x) { return x.n_huelgas; }), backgroundColor: 'rgba(251,146,60,.7)', yAxisID: 'y' },
-      { type: 'line', label: 'Jornadas perdidas (miles)', data: H.map(function (x) { return x.jornadas_perdidas_miles; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 2, yAxisID: 'y1' }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'huelgas' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'jornadas (miles)' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    chartG('afil', { type: 'line', data: { labels: s.afiliacion.map(function (x) { return x.anio; }), datasets: [
-      { label: 'CCOO (miles)', data: s.afiliacion.map(function (x) { return x.ccoo; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 1.5 },
-      { label: 'UGT (miles)', data: s.afiliacion.map(function (x) { return x.ugt; }), borderColor: COL.blue, backgroundColor: COL.blue, tension: .25, pointRadius: 1.5 }] }, options: { interaction: { mode: 'index', intersect: false } } });
-    ['gob-subv', 'gob-huelgas', 'gob-afil'].forEach(function (id) { leyendaGob(id, 2004); });
-    $('#tby').innerHTML = S.slice().reverse().map(function (x, i) {
-      var h = H[H.length - 1 - i];
-      return fila([x.anio, gobPill(x.anio), n(x.total, 1), n(h.n_huelgas), n(h.participantes_miles), n(h.jornadas_perdidas_miles), h.general ? '<span class="pill warn">Huelga general</span>' : '']);
-    }).join('');
-  }
-
   function inicioLargo(m) {
     GOB = m.gobiernos; chartBase();
     var I = m.inicio;
@@ -113,18 +91,6 @@
       { type: 'line', label: 'Deuda pública (% del PIB)', data: I.deuda_pib, borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 1.5, yAxisID: 'y', order: 1 },
       { type: 'bar', label: 'Déficit (% del PIB; negativo = superávit)', data: I.deficit_pib.map(function (v) { return -v; }), backgroundColor: I.deficit_pib.map(function (v) { return v >= 0 ? 'rgba(52,211,153,.75)' : 'rgba(251,146,60,.7)'; }), yAxisID: 'y1', order: 2 }] },
       options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', min: 20, max: 130, title: { display: true, text: 'deuda, % del PIB' } }, y1: { position: 'right', min: -4, max: 14, grid: { drawOnChartArea: false }, title: { display: true, text: 'déficit, % del PIB' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-  }
-
-  /* ================= Sindicatos ================= */
-  function sindicatos(m) {
-    GOB = m.gobiernos; var s = m.sindicatos; kpis(s.kpis); chartBase();
-    chart('repr', { type: 'doughnut', data: { labels: s.representatividad.map(function (x) { return x.sindicato; }), datasets: [{ data: s.representatividad.map(function (x) { return x.pct; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
-    chart('afil', { type: 'line', data: { labels: s.afiliacion.map(function (x) { return x.anio; }), datasets: [
-      { label: 'CCOO (miles)', data: s.afiliacion.map(function (x) { return x.ccoo; }), borderColor: COL.bad, backgroundColor: COL.bad, tension: .25, pointRadius: 2 },
-      { label: 'UGT (miles)', data: s.afiliacion.map(function (x) { return x.ugt; }), borderColor: COL.blue, backgroundColor: COL.blue, tension: .25, pointRadius: 2 }] }, options: { interaction: { mode: 'index', intersect: false } } });
-    chart('huelga', { type: 'bar', data: { labels: s.huelgas.map(function (x) { return x.anio; }), datasets: [{ label: 'Jornadas perdidas (miles)', data: s.huelgas.map(function (x) { return x.jornadas_perdidas_miles; }), backgroundColor: COL.orange }] }, options: { plugins: { legend: { display: false } } } });
-    sindicatosExtra(s);
-    $('#tb').innerHTML = s.tabla.map(function (x) { return '<tr><td>' + esc(x.sindicato) + '</td><td>' + esc(x.ambito) + '</td><td>' + n(x.afiliados_miles) + '</td><td>' + n(x.delegados_miles) + '</td><td>' + n(x.subvenciones_meur, 1) + '</td></tr>'; }).join('');
   }
 
   /* ================= Mapa base ================= */
@@ -225,11 +191,10 @@
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { sindicatos: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
+  var cargas = { 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
-    if (page === 'sindicatos') sindicatos(d[0]);
-    else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
+    if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
      
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();

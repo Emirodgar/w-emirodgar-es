@@ -713,6 +713,89 @@
     $('#numn').textContent = 'Número de convocatorias registradas, no su importe. Las de ' + ult(N)[0] + ' llegan hasta el ' + dia(C.hasta) + '. La obligación de registrarlas todas empezó en 2016, y ese año constan muchas menos.';
   }
 
+  /* ================= Sindicatos ================= */
+  function sindicatos(D) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var col = function (s, k) { return s.map(function (x) { return x[k]; }); }, ult = function (s) { return s[s.length - 1]; }, ord = function (s, k) { return s.slice().sort(function (a, b) { return b[k] - a[k]; }); };
+    var MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' '), dia = function (f) { return +f.slice(8) + ' de ' + MESES[f.slice(5, 7) - 1] + ' de ' + f.slice(0, 4); };
+    var idx = { mode: 'index', intersect: false }, sinX = { grid: { display: false } }, ejeY = { grid: { display: false }, ticks: { autoSkip: false, font: { size: 10 } } }, pct = { min: 0, ticks: { callback: function (x) { return n(x) + ' %'; } } };
+    var barras = function (id, X, k, color, txt, eje) { return chart(id, { type: 'bar', data: { labels: col(X, 0), datasets: [{ data: col(X, k), backgroundColor: color }] }, options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: txt } } }, scales: { x: eje, y: ejeY } } }); };
+    var S = D.subvenciones, s = ult(S.serie), as = Object.keys(S.repartos).sort(), a = ult(as), R = S.repartos[a], ra = as[as.length - 2], RA = S.repartos[ra], H = D.huelgas, h = ult(H.serie), F = D.irpf, f = ult(F.serie), f0 = F.serie[0], A = D.afiliacion, af = ult(A.serie), C = D.convenios, cu = ult(C.serie);
+    var de = function (r, nif) { return r && r.datos.filter(function (x) { return x[0] === nif; })[0]; }, dos = [R.datos[0], R.datos[1]];
+
+    $('#fecha').textContent = 'Subvención: ' + s[0] + ' · Huelgas: ' + (H.avance[h[0] + 1] ? H.avance[h[0] + 1][0] + ' de ' + (h[0] + 1) : h[0]);
+    kpis([['Subvención anual', n(s[1] / 1e6, 1) + ' M€', s[0] + ', la principal del Estado'],
+          [dos[0][1] + ' y ' + dos[1][1], n((dos[0][2] + dos[1][2]) / R.delegados * 100, 1) + ' %', 'de los delegados contados en ' + a],
+          ['Afiliación', n(af[1], 1) + ' %', 'de los asalariados, ' + af[0]],
+          ['Declaran cuota', n(f[2] / 1e6, 2) + ' M', 'declaraciones de la renta de ' + f[0]],
+          ['Huelgas', n(h[1]), h[0] + ', con ' + n(h[2] / 1000) + ' mil participantes']]);
+
+    chartG('subv', { type: 'bar', data: { labels: col(S.serie, 0), datasets: [{ label: 'Subvención', data: S.serie.map(function (x) { return x[1] / 1e6; }), backgroundColor: COL.acc }] },
+      options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return n(t.parsed.y, 1) + ' M€'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x) + ' M€'; } } } } } });
+    leyendaGob('gob-subv', S.serie[0][0], s[0], 'el importe depende también del presupuesto vigente y de los acuerdos que lo cambian.');
+    $('#subvn').textContent = 'Lo que el Ministerio de Trabajo convoca cada año para repartir entre los sindicatos según sus delegados. No incluye las ayudas de comunidades y ayuntamientos ni el dinero para cursos de formación. No descuenta la inflación.';
+
+    var top = R.datos.slice(0, 8), resto = R.datos.slice(8), PC = [COL.bad, COL.blue, COL.acc, COL.ok, '#a78bfa', '#22d3ee', '#fb923c', '#f472b6', COL.mut];
+    var T = top.map(function (x) { return [x[1], x[2]]; }).concat([['Otros ' + resto.length, resto.reduce(function (t, x) { return t + x[2]; }, 0)]]);
+    chart('repr', { type: 'doughnut', data: { labels: col(T, 0), datasets: [{ data: col(T, 1), backgroundColor: PC, borderColor: '#0d1322' }] },
+      options: { plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } }, tooltip: { callbacks: { label: function (t) { return t.label + ': ' + n(t.parsed) + ' delegados (' + n(t.parsed / R.delegados * 100, 1) + ' %)'; } } } } } });
+    $('#repra').textContent = '(' + a + ')';
+    $('#reprn').textContent = 'De los ' + n(R.delegados) + ' delegados de los ' + R.datos.length + ' sindicatos que cobraron la subvención de ' + a + '. Los sindicatos que no la pidieron o no cumplían los requisitos no aparecen.';
+
+    $('#tb').innerHTML = R.datos.slice(0, 16).map(function (x) {
+      var y = de(RA, x[0]), v = y ? x[2] - y[2] : null;
+      return '<tr><td style="white-space:normal;min-width:120px">' + esc(x[1]) + '</td><td>' + n(x[2]) + '</td><td>' + n(x[2] / R.delegados * 100, 1) + ' %</td><td class="' + cls(v) + '">' + (v == null ? 'no consta' : (v > 0 ? '+' : '') + n(v)) + '</td><td>' + n(x[3]) + ' €</td></tr>';
+    }).join('');
+    $('#tbh').textContent = 'Frente a ' + ra; $('#tbs').textContent = 'Subvención ' + a;
+    $('#tbn').textContent = 'Los 16 que más reciben de ' + R.datos.length + '. Delegados a 1 de enero, deducidos del reparto oficial: el dinero se divide a partes iguales entre todos los delegados, a ' + n(R.por_delegado, 2) + ' € cada uno en ' + a + '. «No consta» significa que ese sindicato no figura en el reparto de ' + ra + ', no que careciera de delegados.';
+
+    chart('afil', { type: 'line', data: { labels: col(A.serie, 0), datasets: [{ label: 'España', data: col(A.serie, 1), borderColor: COL.acc, backgroundColor: COL.acc, borderWidth: 2.5, pointRadius: 0, tension: 0 }, { label: 'Media de la OCDE', data: col(A.serie, 2), borderColor: COL.blue, backgroundColor: COL.blue, borderWidth: 2, borderDash: [6, 4], pointRadius: 0, tension: 0 }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + ' %'; } } } }, scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 10 } }, y: pct } } });
+    var mx = ord(A.serie, 1)[0];
+    $('#afiln').textContent = 'Porcentaje de asalariados que pertenecen a un sindicato. En España el máximo fue el ' + n(mx[1], 1) + ' % de ' + mx[0] + '. CCOO, UGT y los demás publican su número de afiliados, pero ninguna fuente oficial lo comprueba: por eso no se incluye.';
+    barras('pais', A.paises, 2, A.paises.map(function (x) { return x[0] === 'España' ? COL.acc : x[0].indexOf('Media') === 0 ? COL.blue : COL.mut; }), function (t) { return n(t.parsed.x, 1) + ' % en ' + A.paises[t.dataIndex][1]; }, pct);
+    var viejos = A.paises.filter(function (x) { return x[1] < af[0]; }).map(function (x) { return x[0] + ', ' + x[1]; });
+    $('#paisn').textContent = 'Último dato de cada país' + (viejos.length ? '; los más antiguos: ' + viejos.join('; ') : '') + '. En Suecia, Dinamarca y Bélgica los sindicatos ayudan a gestionar el seguro de paro, lo que anima a afiliarse.';
+
+    chart('cuota', { data: { labels: col(F.serie, 0), datasets: [{ type: 'bar', label: 'Declaraciones con cuota sindical (millones)', data: F.serie.map(function (x) { return x[2] / 1e6; }), backgroundColor: COL.acc, order: 2 }, { type: 'line', label: '% del total (eje derecho)', data: F.serie.map(function (x) { return x[2] / x[1] * 100; }), borderColor: COL.blue, backgroundColor: COL.blue, pointRadius: 2, tension: 0, yAxisID: 'y1', order: 1 }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.yAxisID === 'y1' ? n(t.parsed.y, 1) + ' % de las declaraciones' : n(F.serie[t.dataIndex][2]) + ' declaraciones, ' + n(F.serie[t.dataIndex][3] / 1e6) + ' M€'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x, 1) + ' M'; } } }, y1: { position: 'right', min: 0, max: 15, grid: { drawOnChartArea: false }, ticks: { callback: function (x) { return x + ' %'; } } } } } });
+    $('#cuotan').textContent = 'En ' + f[0] + ' se declararon ' + n(f[3] / 1e6) + ' M€ en cuotas, ' + n(f[3] / f[2]) + ' € de media por declaración. Las declaraciones con cuota han subido un ' + n((f[2] / f0[2] - 1) * 100) + ' % desde ' + f0[0] + ' y su peso ha pasado del ' + n(f0[2] / f0[1] * 100, 1) + ' % al ' + n(f[2] / f[1] * 100, 1) + ' %. Faltan quienes no declaran, quienes no apuntan la cuota y todo el País Vasco y Navarra, que tienen su propio impuesto. Una declaración conjunta cuenta como una.';
+    var TR = F.tramos.datos.map(function (x) { return [x[0], x[2] / x[1] * 100, x[2]]; });
+    barras('tramo', TR, 1, COL.acc, function (t) { return n(t.parsed.x, 1) + ' % (' + n(TR[t.dataIndex][2]) + ' declaraciones)'; }, pct);
+    $('#tramoa').textContent = '(' + F.tramos.anio + ')';
+    $('#tramon').textContent = 'De cada 100 declaraciones de cada nivel de ingresos anuales, cuántas incluyen una cuota sindical. Las mismas limitaciones que el gráfico de al lado.';
+
+    chartG('huelga', { data: { labels: col(H.serie, 0), datasets: [{ type: 'bar', label: 'Huelgas', data: col(H.serie, 1), backgroundColor: COL.acc, order: 2 }, { type: 'line', label: 'Días de trabajo perdidos (miles, eje derecho)', data: H.serie.map(function (x) { return x[3] / 1000; }), borderColor: COL.bad, backgroundColor: COL.bad, borderWidth: 2.5, pointRadius: 2, tension: 0, yAxisID: 'y1', order: 1 }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.yAxisID === 'y1' ? n(H.serie[t.dataIndex][3]) + ' días de trabajo perdidos' : n(t.parsed.y) + ' huelgas, ' + n(H.serie[t.dataIndex][2]) + ' participantes'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x); } } }, y1: { position: 'right', min: 0, grid: { drawOnChartArea: false }, ticks: { callback: function (x) { return n(x); } } } } } });
+    leyendaGob('gob-huelga', H.serie[0][0], h[0], 'influyen la economía y la negociación de convenios.');
+    var v1 = H.avance[h[0] + 1], v0 = H.avance[h[0]];
+    $('#huelgan').textContent = (v1 ? 'De ' + v1[0].replace('-', ' a ') + ' de ' + (h[0] + 1) + ', dato provisional: ' + n(v1[1]) + ' huelgas y ' + n(v1[3]) + ' días de trabajo perdidos, frente a ' + n(v0[1]) + ' y ' + n(v0[3]) + ' en los mismos meses de ' + h[0] + '. ' : '') + 'La estadística oficial deja fuera las huelgas generales: no están las del 29 de septiembre de 2010, el 29 de marzo de 2012 y el 14 de noviembre de 2012. Incluye los pocos cierres decididos por la empresa.';
+
+    var jor = function (x) { return n(x / 1000) + ' mil'; }, ejeJ = { min: 0, ticks: { maxTicksLimit: 6, callback: jor } }, txtJ = function (X) { return function (t) { var x = X[t.dataIndex]; return [n(x[3]) + ' días perdidos', n(x[1]) + ' huelgas, ' + n(x[2]) + ' participantes']; }; };
+    var X1 = ord(H.sectores, 3).filter(function (x) { return x[3]; }), X2 = ord(H.comunidades, 3).filter(function (x) { return x[3]; });
+    barras('sect', X1, 3, COL.acc, txtJ(X1), ejeJ); barras('ccaa', X2, 3, COL.acc, txtJ(X2), ejeJ);
+    document.querySelectorAll('.anioh').forEach(function (e) { e.textContent = '(' + h[0] + ')'; });
+    $('#sectn').textContent = 'Días de trabajo perdidos. Por convocante: ' + H.ambito.slice().reverse().map(function (x) { return x[0].toLowerCase() + ', ' + n(x[3] / h[3] * 100) + ' %'; }).join('; ') + '. Por motivo: ' + H.motivos.map(function (x) { return x[0].toLowerCase() + ', ' + n(x[3] / h[3] * 100) + ' %'; }).join('; ') + '.';
+    $('#ccaan').textContent = 'Días de trabajo perdidos, sin descontar que unas comunidades tienen más trabajadores que otras. Una huelga que afecta a varias cuenta en cada una de ellas, pero sus días se reparten.';
+
+    var P = {}; D.ipc.forEach(function (x) { P[x[0]] = x[1]; });
+    var CI = C.serie.filter(function (x) { return P[x[0]] != null; }), ac = function (g) { return (CI.reduce(function (t, x) { return t * (1 + g(x) / 100); }, 1) - 1) * 100; }, sal = ac(function (x) { return x[4]; }), pre = ac(function (x) { return P[x[0]]; });
+    chart('conv', { data: { labels: col(CI, 0), datasets: [{ type: 'bar', label: 'Subida salarial de los convenios', data: col(CI, 4), backgroundColor: COL.acc, order: 2 }, { type: 'line', label: 'Inflación media del año', data: CI.map(function (x) { return P[x[0]]; }), borderColor: COL.bad, backgroundColor: COL.bad, borderWidth: 2.5, pointRadius: 2, tension: 0, order: 1 }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + ' %'; } } } }, scales: { x: sinX, y: { ticks: { callback: function (x) { return n(x) + ' %'; } } } } } });
+    $('#convn').textContent = 'Desde ' + CI[0][0] + ', los convenios han subido los salarios un ' + n(sal, 1) + ' % acumulado y los precios un ' + n(pre, 1) + ' %. Subida media, con las revisiones por inflación.' + (C.avance ? ' En los registrados hasta ' + MESES[C.avance[1] - 1] + ' de ' + C.avance[0] + ' es del ' + n(C.avance[4], 1) + ' %.' : '');
+    chart('cubre', { type: 'bar', data: { labels: C.serie.map(function (x) { return x[0]; }), datasets: [{ label: 'Trabajadores', data: C.serie.map(function (x) { return x[2] / 1e6; }), backgroundColor: COL.blue }] },
+      options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { var x = C.serie[t.dataIndex]; return n(x[2] / 1e6, 1) + ' millones de trabajadores, ' + n(x[1]) + ' convenios'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x) + ' M'; } } } } } });
+    $('#cubren').textContent = 'Trabajadores con un convenio que fija su salario de ese año: ' + n(cu[2] / 1e6, 1) + ' millones en ' + cu[0] + (cu[5] ? ', dato provisional' : '') + '. El convenio se aplica a todos, afiliados o no. No están los convenios que siguen en vigor sin pactar una subida para ese año.';
+
+    $('#tby').innerHTML = H.serie.slice().reverse().map(function (x) {
+      var g = gobEn(x[0]), y = S.serie.filter(function (z) { return z[0] === x[0]; })[0];
+      return '<tr><td>' + x[0] + '</td><td>' + (g ? '<span class="pill" style="color:' + g.color + ';border-color:' + g.color + '">' + esc(gobTxt(x[0])) + '</span>' : '–') + '</td><td>' + (y ? n(y[1] / 1e6, 1) + ' M€' : 'sin dato') + '</td><td>' + n(x[1]) + '</td><td>' + n(x[2]) + '</td><td>' + n(x[3]) + '</td></tr>';
+    }).join('');
+    $('#tbo').innerHTML = [['Subvención anual según delegados', s[3], s[2], s[1]]].concat(S.otras).map(function (x) { return '<tr><td style="white-space:normal;min-width:200px"><a href="https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/' + x[2] + '">' + esc(x[0]) + '</a></td><td>' + n(x[3]) + ' €</td><td>' + dia(x[1]) + '</td></tr>'; }).join('');
+    $('#fbd').textContent = dia(new Date(D.generado).toLocaleDateString('sv-SE'));
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -725,5 +808,6 @@
   if (page === 'pensiones') Promise.all([get('/brujula/data/pensiones.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { pensiones(r[0], r[1]); }).catch(err);
   if (page === 'presupuestos') Promise.all([get('/brujula/data/presupuestos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { presupuestos(r[0]); }).catch(err);
   if (page === 'ayudas') Promise.all([get('/brujula/data/ayudas.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { ayudas(r[0]); }).catch(err);
+  if (page === 'sindicatos') Promise.all([get('/brujula/data/sindicatos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sindicatos(r[0]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();
