@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/, /brujula/educacion/, /brujula/territorios/ y /brujula/mapa-sedes/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/, /brujula/educacion/, /brujula/territorios/, /brujula/mapa-sedes/ y series de largo plazo de la portada */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -1027,6 +1027,47 @@
     $('#fbd').textContent = fecha(D.generado);
   }
 
+  /* ================= Portada: series de largo plazo (salen de los paneles de Trabajadores, Presupuestos y Mapa de sedes) ================= */
+  function largoPlazo(T, P, S) {
+    GOB = P.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var ult = function (s) { return s[s.length - 1]; }, col = function (s, k) { return s.map(function (x) { return x[k]; }); };
+    var MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
+    var C = P.cuentas.serie, c = ult(C), D0 = C[0][0], t = ult(P.trimestre.serie), A = T.afiliacion.serie, a = ult(A), E = T.epa.serie, e = ult(E), B = S.asalariadas.filter(function (x) { return x[0] >= D0; }), b = ult(B);
+    /* Media de los meses o trimestres publicados de cada año */
+    var medias = function (s, ks) {
+      var g = {}; s.forEach(function (x) { var y = +x[0].slice(0, 4); if (y >= D0) (g[y] = g[y] || []).push(x); });
+      return Object.keys(g).map(function (y) { return [+y].concat(ks.map(function (k) { return g[y].reduce(function (r, x) { return r + x[k]; }, 0) / g[y].length; })); });
+    };
+    var AM = medias(A, [1, 3]), EM = medias(E, [3]), mes = MESES[+a[0].slice(5) - 1], ya = a[0].slice(0, 4), a1 = A[A.length - 13], tri = function (q) { return q.slice(-1) + '.º trim. ' + q.slice(0, 4); };
+    $('#kpis-largo').innerHTML = [
+      ['trabajadores', 'Afiliados a la Seguridad Social', n(a[1] / 1e6, 2) + ' M', sg(a[1] - a1[1]) + ' en un año · ' + mes + ' ' + ya],
+      ['mapa-sedes', 'Empresas con asalariados', n(b[1] / 1e6, 2) + ' M', '1 de enero de ' + b[0]],
+      ['presupuestos', 'Deuda pública', n(t[2], 1) + ' %', 'del PIB · ' + n(t[1]) + ' M€ · ' + tri(t[0])],
+      ['presupuestos', c[3] < 0 ? 'Déficit público' : 'Superávit público', n(Math.abs(c[7]), 1) + ' %', 'del PIB · ' + n(Math.abs(c[3])) + ' M€ · ' + c[0]],
+      ['presupuestos', 'Intereses de la deuda', n(c[4]) + ' M€', n(c[4] / c[1] * 100, 1) + ' % de los ingresos · ' + c[0]]
+    ].map(function (k) { return '<a class="kpi" href="/brujula/' + k[0] + '/"><span>' + esc(k[1]) + '</span><b>' + esc(k[2]) + '</b><small>' + esc(k[3]) + '</small></a>'; }).join('');
+    leyendaGob('gob-inicio', D0, +ya, 'también pesan la economía mundial y otras administraciones.');
+
+    var idx = { mode: 'index', intersect: false }, sinX = { grid: { display: false } }, eje = function (txt, d, mas) { return Object.assign({ title: { display: innerWidth > 700, text: txt }, ticks: { callback: function (v) { return n(v, d); } } }, mas || {}); };
+    var linea = function (d, color, fondo) { return [{ data: d, borderColor: color, backgroundColor: fondo, fill: true, tension: .2, pointRadius: 1.5, borderWidth: 2 }]; };
+    chartG('ic-cot', { type: 'bar', data: { labels: col(AM, 0), datasets: [
+      { label: 'Asalariados y resto', data: AM.map(function (x) { return (x[1] - x[2]) / 1e6; }), backgroundColor: COL.ok }, { label: 'Autónomos', data: AM.map(function (x) { return x[2] / 1e6; }), backgroundColor: COL.acc }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (i) { return i.dataset.label + ': ' + n(i.parsed.y, 2) + ' millones'; }, afterBody: function (i) { return 'Total: ' + n(AM[i[0].dataIndex][1] / 1e6, 2) + ' millones'; } } } }, scales: { x: Object.assign({ stacked: true }, sinX), y: eje('millones de afiliados', 0, { stacked: true }) } } });
+    $('#ic-cotn').textContent = 'Media de cada año' + (mes === 'diciembre' ? '' : '; en ' + ya + ', hasta ' + mes) + '. Fuente: Seguridad Social, afiliados medios.';
+    chartG('ic-emp', { type: 'line', data: { labels: col(B, 0), datasets: linea(B.map(function (x) { return x[1] / 1e6; }), COL.blue, 'rgba(96,165,250,.15)') },
+      options: { interaction: idx, plugins: { legend: { display: false }, rupt: { anios: [2023], texto: ' ' }, tooltip: { callbacks: { label: function (i) { return n(B[i.dataIndex][1]) + ' empresas'; } } } }, scales: { x: sinX, y: eje('millones de empresas', 2) } } });
+    $('#ic-empn').textContent = 'A 1 de enero de cada año. El eje no empieza en cero. La línea discontinua marca un cambio en la definición de empresa activa: el INE avisa de que las cifras posteriores no son comparables con las anteriores. Fuente: INE, Directorio Central de Empresas.';
+    chartG('ic-paro', { type: 'line', data: { labels: col(EM, 0), datasets: linea(col(EM, 1), COL.bad, 'rgba(248,113,113,.15)') },
+      options: { interaction: idx, plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (i) { return n(i.parsed.y, 1) + ' % de paro'; } } } }, scales: { x: sinX, y: eje('% de la población activa', 0, { min: 0 }) } } });
+    $('#ic-paron').textContent = 'Media de los trimestres de cada año' + (e[0].slice(-1) === '4' ? '' : '; en ' + e[0].slice(0, 4) + ', hasta el ' + e[0].slice(-1) + '.º') + '. Último dato: ' + n(e[3], 2) + ' % (' + tri(e[0]) + '). Fuente: INE, Encuesta de Población Activa.';
+    chartG('ic-deuda', { data: { labels: col(C, 0), datasets: [
+      { type: 'line', label: 'Deuda', data: col(C, 6), borderColor: COL.bad, backgroundColor: COL.bad, tension: .2, pointRadius: 1.5, borderWidth: 2, order: 1 },
+      { type: 'bar', label: 'Déficit', data: C.map(function (x) { return -x[7]; }), backgroundColor: C.map(function (x) { return x[7] >= 0 ? COL.ok : '#fb923c'; }), order: 2 }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (i) { var x = C[i.dataIndex]; return i.datasetIndex ? (x[7] < 0 ? 'Déficit: ' : 'Superávit: ') + n(Math.abs(x[7]), 1) + ' % del PIB' : 'Deuda: ' + n(x[6], 1) + ' % del PIB'; } } } }, scales: { x: sinX, y: eje('% del PIB', 0) } } });
+    $('#ic-deudan').textContent = 'Total de las administraciones públicas a cierre de año, en % del PIB. Las barras verdes, por debajo de cero, son años con superávit. Fuente: Eurostat e IGAE.';
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -1043,5 +1084,6 @@
   if (page === 'educacion') Promise.all([get('/brujula/data/educacion.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { educacion(r[0]); }).catch(err);
   if (page === 'territorios') Promise.all([get('/brujula/data/territorios.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { territorios(r[0], r[1]); }).catch(err);
   if (page === 'mapa-sedes') Promise.all([get('/brujula/data/sedes.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sedes(r[0], r[1]); }).catch(err);
+  if (page === 'panel') Promise.all([get('/brujula/data/trabajadores.json'), get('/brujula/data/presupuestos.json'), get('/brujula/data/sedes.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { largoPlazo(r[0], r[1], r[2]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

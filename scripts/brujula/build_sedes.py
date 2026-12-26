@@ -4,6 +4,7 @@
 Fuentes:
   - Registro mundial LEI (GLEIF, API abierta): domicilio social de cada empresa, contrastado con el Registro Mercantil
   - INE, Directorio Central de Empresas (tabla 39374): empresas por provincia y número de asalariados, a 1 de enero
+  - INE, Directorio Central de Empresas (tabla 299, 1999-2020): enlaza hacia atrás el total de empresas con asalariados (portada)
   - INE, Sociedades Mercantiles (tabla 13912): sociedades creadas y disueltas por comunidad y mes
   - brujula/data/empresas.json (facturación) y patrimonios.json (participaciones en bolsa)
 
@@ -97,6 +98,23 @@ def directorio(b):
     return anios, d
 
 
+def asalariadas(viejo, nuevo):
+    """INE → [[año, empresas con asalariados en España]] desde 1999, uniendo la tabla antigua y la actual."""
+    def lee(b, cab, vale):
+        t = defaultdict(dict)
+        for f in filas(b, cab):
+            if vale(f):
+                t[int(f[-2])]["Sin" if "Sin asalariados" in f else "Total"] = num(f[-1])
+        return {a: x["Total"] - x["Sin"] for a, x in t.items()}
+    v = lee(viejo, ["Estrato de asalariados", "Condición jurídica", "Periodo", "Total"], lambda f: f[1] == "Total" and f[0] in ("Total", "Sin asalariados"))
+    u = lee(nuevo, ["Provincias", "Estrato de asalariados", "Periodo", "Total"], lambda f: f[0].startswith("Total") and f[1] in ("Total", "Sin asalariados"))
+    comunes = set(v) & set(u)
+    exige(comunes and all(v[a] == u[a] for a in comunes), "las dos tablas de empresas con asalariados no enlazan")
+    r = sorted({**v, **u}.items())
+    exige([a for a, _ in r] == list(range(r[0][0], r[-1][0] + 1)), "faltan años en las empresas con asalariados")
+    return [list(x) for x in r]
+
+
 def sociedades(b):
     """INE → (último mes, {comunidad: [creadas, disueltas, creadas un año antes, disueltas un año antes]}) en 12 meses."""
     t = defaultdict(dict)
@@ -120,9 +138,10 @@ def main():
     lee = lambda p: json.loads(p.read_text(encoding="utf8"))
     lei, mun = ({k: v for k, v in lee(CONF / f).items() if k != "_nota"} for f in ("lei.json", "municipios.json"))
     emp, pat = lee(DATOS / "empresas.json"), lee(DATOS / "patrimonios.json")
-    with ThreadPoolExecutor(3) as ex:
-        fr, fd, fs = (ex.submit(bajar, u, n, cache) for u, n in ((GLEIF + ",".join(c for c, _ in lei.values()), "lei.json"), (INE.format(39374), "directorio.csv"), (INE.format(13912), "sociedades.csv")))
+    with ThreadPoolExecutor(4) as ex:
+        fr, fd, fs, fa = (ex.submit(bajar, u, n, cache) for u, n in ((GLEIF + ",".join(c for c, _ in lei.values()), "lei.json"), (INE.format(39374), "directorio.csv"), (INE.format(13912), "sociedades.csv"), (INE.format(299), "directorio-1999.csv")))
         reg, (anios, dire), (mes, soc) = registro(fr.result(), lei, mun), directorio(fd.result()), sociedades(fs.result())
+        asal = asalariadas(fa.result(), fd.result())
 
     empresas = [{"n": e["nombre"], "slug": e["slug"], "sector": e["sector_grupo"], "ejercicio": e["ejercicio"], "fact": round(e["facturacion_meur"]), "empleados": e["empleados"], **(reg.get(e["slug"]) or {"lei": None})} for e in emp["empresas"]]
     por_ticker = {e["ticker"]: (e["nombre"], reg[e["slug"]]) for e in emp["empresas"] if e["ticker"] and e["slug"] in reg}
@@ -138,7 +157,7 @@ def main():
     exige(len(sin) <= 5, f"demasiadas empresas o patrimonios sin sede: {sin}")
     exige(abs(sum(x["total"] for x in fortunas) - pat["total_meur"]) < 30, "los patrimonios no suman su total")
     datos = {"fechas": {"empresas": emp["generado"][:10], "patrimonios": pat["fecha_precios"], "sociedades": mes}, "anios": anios, "empresas": empresas, "fortunas": fortunas,
-             "provincias": {p: v for p, v in dire.items()}, "ccaa": {c: ps.split() for c, ps in CCAA.items()}, "sociedades": soc}
+             "provincias": {p: v for p, v in dire.items()}, "ccaa": {c: ps.split() for c, ps in CCAA.items()}, "sociedades": soc, "asalariadas": asal}
     datos = json.loads(json.dumps(datos))
     previo = lee(OUT) if OUT.exists() else {}
     previo.pop("generado", None)

@@ -10,11 +10,11 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/brujula/assets/shell.css">
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
-<link rel="stylesheet" href="/brujula/assets/brujula.css?v=4">
+<link rel="stylesheet" href="/brujula/assets/brujula.css?v=5">
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="panel">
-<script src="/brujula/assets/shell.js?v=12"></script>
+<script src="/brujula/assets/shell.js?v=24"></script>
 <header class="top"><h1><em>Brújula</em> · Inteligencia económica de España</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
@@ -29,19 +29,19 @@
 <div class="grid one">
   <section class="card"><h2><span>Variación diaria por <em>sector</em></span></h2><div class="body" id="sectores"></div></section>
 </div>
-<div class="maqueta" id="largoplazo" style="margin-top:12px"><b>Muestra</b><span>Gráficos de largo plazo con datos de muestra, no reales: sirven para definir el diseño de esta sección. El resto del panel usa datos reales.</span></div>
-<div class="kpis" id="kpis-muestra" style="padding-bottom:0"></div>
+<h2 class="sep" id="largoplazo">España a <em>largo plazo</em></h2>
+<div class="kpis" id="kpis-largo" style="padding-bottom:0"></div>
 <div class="gobleg" id="gob-inicio" style="padding-top:10px"></div>
 <div class="grid">
-  <section class="card"><h2><span>Cotizantes <em>a la Seguridad Social</em></span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-cot" role="img" aria-label="Cotizantes por año: asalariados y autónomos"></canvas></div></div></section>
-  <section class="card"><h2><span>Número de <em>empresas</em> con asalariados</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-emp" role="img" aria-label="Empresas con asalariados por año"></canvas></div></div></section>
+  <section class="card"><h2><span>Afiliados <em>a la Seguridad Social</em></span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-cot" role="img" aria-label="Afiliados por año: asalariados y autónomos"></canvas></div><p class="note" style="padding:8px 0 0" id="ic-cotn"></p></div></section>
+  <section class="card"><h2><span>Número de <em>empresas</em> con asalariados</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-emp" role="img" aria-label="Empresas con asalariados por año"></canvas></div><p class="note" style="padding:8px 0 0" id="ic-empn"></p></div></section>
 </div>
 <div class="grid">
-  <section class="card"><h2><span>Tasa de <em>paro</em> (EPA) a largo plazo</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-paro" role="img" aria-label="Tasa de paro por año"></canvas></div></div></section>
-  <section class="card"><h2><span>Deuda <em>y déficit</em> públicos</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-deuda" role="img" aria-label="Deuda pública y déficit por año"></canvas></div></div></section>
+  <section class="card"><h2><span>Tasa de <em>paro</em> (EPA) a largo plazo</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-paro" role="img" aria-label="Tasa de paro por año"></canvas></div><p class="note" style="padding:8px 0 0" id="ic-paron"></p></div></section>
+  <section class="card"><h2><span>Deuda <em>y déficit</em> públicos</span></h2><div class="body"><div class="chart" style="height:300px"><canvas id="ic-deuda" role="img" aria-label="Deuda pública y déficit por año"></canvas></div><p class="note" style="padding:8px 0 0" id="ic-deudan"></p></div></section>
 </div>
-<p class="note">Datos de INE, BCE, Eurostat, Banco de España y Yahoo Finance (cierre diario). Cada cifra enlaza a una <a href="/brujula/fichas/">ficha</a> con su fuente y fecha; cómo se obtiene todo está en la <a href="/brujula/fichas/metodologia/">metodología</a>. Información divulgativa: no constituye asesoramiento financiero ni recomendación de inversión.</p>
+<p class="note">Datos de INE, Seguridad Social, IGAE, BCE, Eurostat, Banco de España y Yahoo Finance (cierre diario). Las cifras enlazan a su panel o a su <a href="/brujula/fichas/">ficha</a>, con fuente y fecha; cómo se obtiene todo está en la <a href="/brujula/fichas/metodologia/">metodología</a>. Información divulgativa: no constituye asesoramiento financiero ni recomendación de inversión.</p>
 <script src="/brujula/assets/app.js?v=6"></script>
-<script src="/brujula/assets/maquetas.js?v=7"></script>
+<script src="/brujula/assets/empleo.js?v=16"></script>
 </body>
 </html>
