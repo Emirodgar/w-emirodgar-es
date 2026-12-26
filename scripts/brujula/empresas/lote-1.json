@@ -105,8 +105,8 @@
   "nombre": "Banco Sabadell",
   "razon_social": "Banco de Sabadell, S.A.",
   "sector": "Banca",
-  "sede_municipio": "Alicante",
-  "sede_ccaa": "Comunitat Valenciana",
+  "sede_municipio": "Sabadell",
+  "sede_ccaa": "Cataluña",
   "propiedad": "cotizada",
   "ticker": "SAB",
   "ejercicio": "2025",
@@ -125,6 +125,12 @@
     "url": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Bc183c38d-7a65-4c05-a12d-34788d0cf7a6%7D",
     "documento": "Nota de prensa FY2025 Banco Sabadell (CNMV), 6-feb-2026",
     "pagina": 8
+   },
+   {
+    "campo": "sede",
+    "url": "https://search.gleif.org/#/record/SI5RG2M0WQQLZCXKRM20",
+    "documento": "Registro mundial LEI (GLEIF), domicilio social; registro actualizado el 08/10/2026",
+    "pagina": null
    }
   ],
   "notas": "Resultado = beneficio neto atribuido (1.775; 1.827 en 2024, -2,8%). Empleados del Grupo a dic-2025 (14.117 sin TSB). Sin TSB el margen bruto seria 4.951 M. Cifras en formato de gestion de la nota de prensa; no contrastadas con cuentas anuales auditadas. pct_espana null: consolida TSB (Reino Unido) y Mexico, desglose geografico no leido."
@@ -262,8 +268,8 @@
   "nombre": "Catalana Occidente",
   "razon_social": "Grupo Catalana Occidente, S.A.",
   "sector": "Seguros",
-  "sede_municipio": "Sant Cugat del Vallès",
-  "sede_ccaa": "Cataluña",
+  "sede_municipio": "Madrid",
+  "sede_ccaa": "Comunidad de Madrid",
   "propiedad": "cotizada",
   "ticker": "GCO",
   "ejercicio": "2025",
@@ -294,9 +300,15 @@
     "url": "https://www.gco.com/doc/eng/gco/consolidated-annual-report/informe%20financiero%20anual%20gco%20consolidado%202025_eng.pdf",
     "documento": "Global Presence - Diversification by countries (Spain 65.8%)",
     "pagina": 9
+   },
+   {
+    "campo": "sede",
+    "url": "https://search.gleif.org/#/record/959800H2P9S8MS95DT42",
+    "documento": "Registro mundial LEI (GLEIF), domicilio social; registro actualizado el 23/12/2026",
+    "pagina": null
    }
   ],
-  "notas": "Resultado = attributable profit 674,4 (623,2 en 2024); resultado consolidado total 742,4 incluye minoritarios. Otras medidas: insurance turnover 5.981,4 (5.734,9); total turnover 6.260,4 (5.997,7) incluye Mémora. Empleados = FTE. pct_espana 65,8% del grafico 'Diversification by countries'; la base (probablemente volumen de negocio) no se precisa. Cotizada hasta 5-ene-2026 (OPA de Inocsa); domicilio en Sant Cugat del Vallès segun conocimiento general, no leido en el documento."
+  "notas": "Resultado = attributable profit 674,4 (623,2 en 2024); resultado consolidado total 742,4 incluye minoritarios. Otras medidas: insurance turnover 5.981,4 (5.734,9); total turnover 6.260,4 (5.997,7) incluye Mémora. Empleados = FTE. pct_espana 65,8% del grafico 'Diversification by countries'; la base (probablemente volumen de negocio) no se precisa. Cotizada hasta 5-ene-2026 (OPA de Inocsa)."
  },
  {
   "nombre": "Santalucía",

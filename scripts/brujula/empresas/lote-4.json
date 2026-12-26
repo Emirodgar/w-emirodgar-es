@@ -43,7 +43,7 @@
   "nombre": "Mercadona",
   "razon_social": "Mercadona, S.A.",
   "sector": "Distribución alimentaria (supermercados)",
-  "sede_municipio": "Tavernes Blanques",
+  "sede_municipio": "Albalat dels Sorells",
   "sede_ccaa": "Comunitat Valenciana",
   "propiedad": "familiar",
   "ticker": null,
@@ -69,9 +69,15 @@
     "url": "https://info.mercadona.es/en/current-affairs/mercadona-records-a-turnover-of-38835-million-an-increase-of-9-and-creates-more-than-6000-new-jobs/news",
     "documento": "Nota de prensa resultados Mercadona 2024 (11-03-2025)",
     "pagina": "web"
+   },
+   {
+    "campo": "sede",
+    "url": "https://search.gleif.org/#/record/959800G1STVUPYU6NU22",
+    "documento": "Registro mundial LEI (GLEIF), domicilio social; registro actualizado el 02/12/2026",
+    "pagina": null
    }
   ],
-  "notas": "Cifras redondeadas a millones tal como las publica la empresa (resultado 1.729, +25%; 2024: 1.384). Plantilla a cierre: 107.500 España + 7.500 Portugal. pct_espana = 39.766/41.858 (calculado). No se pudo descargar la Memoria Anual PDF (403 del servidor); sede y fecha de cierre (dic) no verificadas en documento leido. Razon social, sector, propiedad y sede no extraidos de un documento citado salvo indicacion; las cifras si."
+  "notas": "Cifras redondeadas a millones tal como las publica la empresa (resultado 1.729, +25%; 2024: 1.384). Plantilla a cierre: 107.500 España + 7.500 Portugal. pct_espana = 39.766/41.858 (calculado). No se pudo descargar la Memoria Anual PDF (403 del servidor); fecha de cierre (dic) no verificada en documento leido. Razon social, sector y propiedad no extraidos de un documento citado salvo indicacion; las cifras si."
  },
  {
   "nombre": "El Corte Inglés",

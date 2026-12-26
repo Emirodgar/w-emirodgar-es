@@ -480,7 +480,7 @@ def ficha_gran_empresa(e):
     var = e.get("variacion_pct")
     vtxt = "" if var is None else f", un {nf(abs(var), 1)} % {'más' if var > 0 else 'menos'} que el ejercicio anterior" if var != 0 else ", igual que el ejercicio anterior"
     rn, emp, pe = e.get("resultado_neto_meur"), e.get("empleados"), e.get("pct_espana")
-    docs = ", ".join(dict.fromkeys(E(x.get("documento") or "documento") for x in e.get("fuentes", []) if url_ok(x.get("url"))))
+    docs = ", ".join(dict.fromkeys(E(x.get("documento") or "documento") for x in e.get("fuentes", []) if url_ok(x.get("url")) and x.get("campo") != "sede"))
     resp = (f"{E(n_)} {VERBO.get(tipo, 'registró')} <b>{nf(f, 0)} millones de euros</b> en el ejercicio {E(ej)} ({E(detalle)}){vtxt}. "
             f"Ocupa el puesto {e['rank']} de {GE['n_ranking']} en el ranking de Brújula, que no es exhaustivo. "
             + (f"Resultado neto: {nf(rn, 0)} millones de euros. " if rn is not None else "")
