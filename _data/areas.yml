@@ -10,8 +10,8 @@
 #         en-construccion -> no se publica (hace falta al menos un panel propio)
 # Las publicaciones se asignan a un área con `area: [slug, ...]` en su front matter.
 # No enlazar las maquetas de Brújula ni sus secciones con «Datos de muestra»
-# (educacion, comparativas).
-# Con datos reales (dic-2026): macro, ibex, bancos, empresas, patrimonios, funcionarios, smi, trabajadores, inmigracion, vivienda, energia, economia-sumergida, pensiones, presupuestos, ayudas.
+# (comparativas).
+# Con datos reales (dic-2026): macro, ibex, bancos, empresas, patrimonios, funcionarios, smi, trabajadores, inmigracion, vivienda, energia, economia-sumergida, pensiones, presupuestos, ayudas, sindicatos, educacion.
 
 areas:
   - slug: politica
@@ -122,7 +122,7 @@ areas:
     icono: graduation
     estado: en-construccion
     descripcion: Sistema educativo, universidades y resultados.
-    paneles: []   # /brujula/educacion/ es maqueta con datos de muestra
+    paneles: []   # /brujula/educacion/ ya tiene datos reales
     enlaces:
       - titulo: Becas y ayudas al estudio
         url: /catalogo-ayudas-espana/

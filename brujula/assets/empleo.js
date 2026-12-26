@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/ y /brujula/ayudas/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/ y /brujula/educacion/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -796,6 +796,85 @@
     $('#fbd').textContent = dia(new Date(D.generado).toLocaleDateString('sv-SE'));
   }
 
+  function educacion(D) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var col = function (s, k) { return s.map(function (x) { return x[k]; }); }, ult = function (s) { return s[s.length - 1]; }, p1 = function (v) { return v == null ? 'sin dato' : n(v, 1) + ' %'; };
+    var idx = { mode: 'index', intersect: false }, sinX = { grid: { display: false } }, pct = { min: 0, ticks: { callback: function (x) { return n(x) + ' %'; } } }, enPct = { callbacks: { label: function (t) { return t.dataset.label + ': ' + p1(t.parsed.y); } } };
+    var L = function (label, data, c, raya) { return { label: label, data: data, borderColor: c, backgroundColor: c, borderWidth: raya ? 2 : 2.5, borderDash: raya ? [6, 4] : [], pointRadius: raya ? 0 : 2, tension: 0, spanGaps: true }; };
+    var lineas = function (id, anios, ds, rup) { return (rup ? chartG : chart)(id, { type: 'line', data: { labels: anios, datasets: ds }, options: { interaction: idx, plugins: { legend: leyenda, tooltip: enPct, rupt: { anios: rup || [], texto: innerWidth < 700 ? ' ' : '' } }, scales: { x: sinX, y: pct } } }); };
+    var A = D.abandono.serie, a = ult(A), a0 = A[0], V = D.nivel.serie, v = ult(V), J = D.paro_juvenil.serie, j = ult(J), N = D.ninis.serie, ni = ult(N), Q = D.paro_estudios.serie, q = ult(Q), G = D.gasto.serie, g = ult(G), U = D.alumnado, P = D.pisa, pe = ult(P.espana), pu = ult(P.ue), curso = function (y) { return (y - 1) + '-' + y; };
+
+    $('#fecha').textContent = 'Jóvenes: ' + a[0] + ' · Alumnado: curso ' + curso(U.curso);
+    kpis([['Abandono escolar', p1(a[1]), 'de 18 a 24 años, ' + a[0] + '; UE, ' + p1(a[2])],
+          ['Estudios superiores', p1(v[3]), 'de 25 a 34 años, ' + v[0]],
+          ['Paro juvenil', p1(j[1]), 'menores de 25 años, ' + j[0] + '; UE, ' + p1(j[2])],
+          ['Alumnado', n(U.total / 1e6, 2) + ' M', 'curso ' + curso(U.curso) + ', de infantil a doctorado'],
+          ['Gasto público', n(g[2], 1) + ' % del PIB', n(g[1]) + ' M€ en ' + g[0]]]);
+
+    lineas('aban', col(A, 0), [L('España', col(A, 1), COL.acc), L('Hombres, España', col(A, 3), COL.blue), L('Mujeres, España', col(A, 5), '#f472b6'), L('Unión Europea', col(A, 2), '#e2e8f0', 1)], D.abandono.rupturas);
+    leyendaGob('gob-aban', a0[0], a[0], 'las competencias educativas son de las comunidades y también influye la economía.');
+    $('#abann').textContent = 'Jóvenes de 18 a 24 años que tienen como mucho la ESO y no siguen estudiando ni formándose. En ' + a[0] + ' es el ' + p1(a[3]) + ' de los hombres y el ' + p1(a[5]) + ' de las mujeres. Las líneas verticales marcan cambios en la forma de medirlo: las cifras de antes y de después no son del todo comparables.';
+
+    var F = D.comunidades, IND = ['Abandono escolar', 'Estudios superiores', 'Paro juvenil', 'Ni estudian ni trabajan'];
+    var DEF = ['Jóvenes de 18 a 24 años que tienen como mucho la ESO y no siguen formándose', 'Jóvenes de 25 a 34 años con FP superior o estudios universitarios', 'Menores de 25 años sin trabajo que lo buscan, sobre el total de los que trabajan o buscan trabajo', 'Jóvenes de 15 a 29 años que ni trabajan ni se forman'];
+    tabs('modo', IND.map(function (x, i) { return [i + 1, x]; }), function (k) {
+      var X = F.datos.filter(function (x) { return x[k] != null; }).sort(function (x, y) { return y[k] - x[k]; }), du = F.poco_fiables[k - 1], falta = F.datos.filter(function (x) { return x[k] == null; }).map(function (x) { return x[0]; });
+      chart('ccaa', { type: 'bar', data: { labels: X.map(function (x) { return x[0] + (du.indexOf(x[0]) >= 0 ? ' *' : ''); }), datasets: [{ data: col(X, k), backgroundColor: X.map(function (x) { return x[0] === 'España' ? COL.blue : COL.acc; }) }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return p1(t.parsed.x); } } } }, scales: { x: pct, y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 10 } } } } } });
+      $('#ccaan').textContent = DEF[k - 1] + ', ' + F.fechas[k - 1] + '.' + (du.length ? ' * Dato poco fiable: la encuesta entrevista allí a pocos jóvenes.' : '') + (falta.length ? ' Sin dato de ' + falta.join(' y ') + '.' : '');
+    });
+
+    lineas('pisa', col(P.espana, 0), [L('Matemáticas', col(P.espana, 1), COL.acc), L('Lectura', col(P.espana, 2), COL.blue), L('Ciencias', col(P.espana, 3), COL.ok)]);
+    var peor = P.campos.slice(1).filter(function (m, i) { return P.espana.every(function (x) { return x[i + 1] == null || x[i + 1] <= pe[i + 1]; }); });
+    $('#pisan').textContent = 'Alumnos de 15 años que no llegan al nivel básico (nivel 2) en las pruebas PISA de la OCDE.' + (peor.length === 3 ? ' En las tres materias, el porcentaje de ' + pe[0] + ' es el más alto de la serie.' : '') + ' Falta la lectura de 2018: la OCDE no la dio por comparable.';
+    chart('pisau', { type: 'bar', data: { labels: P.campos.slice(1), datasets: [{ label: 'España', data: pe.slice(1), backgroundColor: COL.acc }, { label: 'Unión Europea', data: pu.slice(1), backgroundColor: COL.blue }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: enPct }, scales: { x: sinX, y: pct } } });
+    $('#pisaa').textContent = '(' + pe[0] + ')';
+    $('#pisaun').textContent = 'Alumnos de 15 años por debajo del nivel básico. Cuanto más baja la barra, mejor.';
+
+    var NV = D.nivel.campos.slice(1), NC = [COL.bad, COL.acc, COL.ok];
+    chart('nivel', { type: 'bar', data: { labels: col(V, 0), datasets: NV.map(function (x, i) { return { label: x, data: col(V, i + 1), backgroundColor: NC[i] }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: enPct }, scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, min: 0, max: 100, ticks: pct.ticks } } } });
+    $('#niveln').textContent = 'Estudios terminados por los jóvenes de 25 a 34 años. Desde ' + V[0][0] + ', los que se quedan en la ESO o menos han pasado del ' + p1(V[0][1]) + ' al ' + p1(v[1]) + '.';
+    lineas('paro', col(Q, 0), NV.map(function (x, i) { return L(x, col(Q, i + 1), NC[i]); }));
+    $('#paron').textContent = 'Tasa de paro de 25 a 64 años. En ' + q[0] + ', la de quienes tienen como mucho la ESO era ' + n(q[1] / q[3], 1) + ' veces la de quienes tienen estudios superiores.';
+
+    lineas('joven', col(J, 0), [L('España', col(J, 1), COL.acc), L('Unión Europea', col(J, 2), COL.blue, 1)], []);
+    leyendaGob('gob-joven', J[0][0], j[0], 'el paro depende sobre todo de la economía.');
+    var mx = J.slice().sort(function (x, y) { return y[1] - x[1]; })[0];
+    $('#jovenn').textContent = 'Menores de 25 años sin trabajo que lo buscan, sobre los que trabajan o buscan trabajo: no cuenta a los que solo estudian. El máximo fue el ' + p1(mx[1]) + ' de ' + mx[0] + '.';
+    lineas('nini', col(N, 0), [L('España', col(N, 1), COL.acc), L('Unión Europea', col(N, 2), COL.blue, 1)]);
+    $('#ninin').textContent = 'Jóvenes de 15 a 29 años que ni trabajan ni se forman, busquen trabajo o no: ' + p1(ni[1]) + ' en España y ' + p1(ni[2]) + ' en la UE en ' + ni[0] + '.' + (D.ninis.rupturas.indexOf(2021) >= 0 ? ' En 2021 cambió la forma de medirlo.' : '');
+
+    $('#tn').innerHTML = U.niveles.concat([['Total', U.total, U.niveles.reduce(function (t, x) { return t + x[2]; }, 0), U.niveles.reduce(function (t, x) { return t + x[3]; }, 0)]]).map(function (x, i) {
+      var d = (x[1] / x[3] - 1) * 100, b = i === U.niveles.length ? ['<b>', '</b>'] : ['', ''];
+      return '<tr><td style="white-space:normal;min-width:150px">' + b[0] + esc(x[0]) + b[1] + '</td><td>' + n(x[1]) + '</td><td>' + p1(x[2] / x[1] * 100) + '</td><td>' + p1(100 - x[2] / x[1] * 100) + '</td><td class="' + cls(d) + '">' + (d > 0 ? '+' : '') + n(d, 1) + ' %</td></tr>';
+    }).join('');
+    $('#tnh').textContent = 'Desde ' + curso(U.curso - 5); $('#tna').textContent = '(' + curso(U.curso) + ')';
+    $('#tnn').textContent = 'Los centros concertados cuentan como privados. Eurostat agrupa los estudios para poder comparar países: el bachillerato y la FP media incluyen también idiomas, enseñanzas artísticas y cursos de adultos equivalentes.';
+    var mil = { stacked: true, min: 0, ticks: { callback: function (x) { return n(x, 1) + ' M'; } } }, apil = function (id, S, noms, cs) {
+      chart(id, { type: 'bar', data: { labels: S.map(function (x) { return curso(x[0]); }), datasets: noms.map(function (m, i) { return { label: m, data: S.map(function (x) { return x[i + 1] / 1e6; }), backgroundColor: cs[i] }; }) },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(S[t.dataIndex][t.datasetIndex + 1]); } } } }, scales: { x: { stacked: true, grid: { display: false } }, y: mil } } });
+    };
+    var W = U.universidad, w = ult(W), w0 = W[0], fp = ult(U.fp), f0 = U.fp[0], pr = function (x) { return x[2] / (x[1] + x[2]) * 100; }, fpr = function (x) { return x[3] / (x[1] + x[2]) * 100; };
+    apil('fp', U.fp, ['FP básica, media y similares', 'FP superior y similares'], [COL.acc, COL.blue]);
+    $('#fpn').textContent = 'El alumnado ha crecido un ' + n(((fp[1] + fp[2]) / (f0[1] + f0[2]) - 1) * 100) + ' % desde ' + curso(f0[0]) + '. El que estudia en centros privados o concertados ha pasado del ' + p1(fpr(f0)) + ' al ' + p1(fpr(fp)) + '.';
+    apil('uni', W, ['Pública', 'Privada'], [COL.acc, '#a78bfa']);
+    $('#unin').textContent = 'Grados, másteres y doctorados. La privada ha pasado del ' + p1(pr(w0)) + ' al ' + p1(pr(w)) + ' del alumnado desde ' + curso(w0[0]) + '.';
+
+    chartG('gasto', { data: { labels: col(G, 0), datasets: [{ type: 'bar', label: 'Gasto (miles de millones de €)', data: G.map(function (x) { return x[1] / 1000; }), backgroundColor: COL.acc, order: 2 }, { type: 'line', label: '% del PIB (eje derecho)', data: col(G, 2), borderColor: '#e2e8f0', backgroundColor: '#e2e8f0', borderWidth: 2, pointRadius: 2, tension: 0, yAxisID: 'y1', order: 1 }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.yAxisID === 'y1' ? p1(t.parsed.y) + ' del PIB' : n(G[t.dataIndex][1]) + ' M€'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x); } } }, y1: { position: 'right', min: 0, max: 6, grid: { drawOnChartArea: false }, ticks: { callback: function (x) { return x + ' %'; } } } } } });
+    leyendaGob('gob-gasto', G[0][0], g[0], 'la mayor parte la deciden las comunidades autónomas.');
+    $('#gaston').textContent = 'Gasto de todas las administraciones, sin descontar la inflación. No incluye lo que pagan las familias. El porcentaje sube también cuando cae la economía, como en 2009 y 2020.';
+
+    var X = D.paises;
+    $('#tph').innerHTML = '<th>País</th>' + ['Abandono escolar', 'Estudios superiores', 'Ni estudian ni trabajan', 'Paro juvenil', 'Trabajo por debajo de sus estudios', 'Sin nivel básico en matemáticas', 'Gasto (% del PIB)'].map(function (x, i) { return '<th style="white-space:normal;min-width:88px">' + x + ' <small>' + X.fechas[i] + '</small></th>'; }).join('');
+    $('#tp').innerHTML = X.datos.map(function (x) { return '<tr' + (x[0] === 'España' ? ' style="color:var(--acc)"' : '') + '><td>' + esc(x[0]) + '</td>' + x.slice(1).map(function (y) { return '<td>' + p1(y) + '</td>'; }).join('') + '</tr>'; }).join('');
+    $('#tpn').textContent = '«Trabajo por debajo de sus estudios»: de los ocupados de 20 a 64 años con estudios superiores, los que tienen un puesto que no los exige.';
+    $('#fbd').textContent = fecha(D.generado);
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -809,5 +888,6 @@
   if (page === 'presupuestos') Promise.all([get('/brujula/data/presupuestos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { presupuestos(r[0]); }).catch(err);
   if (page === 'ayudas') Promise.all([get('/brujula/data/ayudas.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { ayudas(r[0]); }).catch(err);
   if (page === 'sindicatos') Promise.all([get('/brujula/data/sindicatos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sindicatos(r[0]); }).catch(err);
+  if (page === 'educacion') Promise.all([get('/brujula/data/educacion.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { educacion(r[0]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();
