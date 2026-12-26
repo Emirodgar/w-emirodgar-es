@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vivienda | Brújula</title>
-<meta name="description" content="Mercado de vivienda en España: precios, transacciones, hipotecas y ocupación turística por comunidad autónoma. Datos de muestra para definir el diseño.">
+<meta name="description" content="Vivienda en España con datos oficiales: precio por metro cuadrado desde 1995, años de renta para comprar, compraventas, hipotecas, viviendas iniciadas, alquiler y mapa por comunidades.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://emirodgar.es/brujula/vivienda/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -16,28 +16,29 @@
 <link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
 </head>
 <body data-page="vivienda">
-<script src="/brujula/assets/shell.js?v=6"></script>
-<header class="top"><h1><em>Vivienda</em> · Mercado inmobiliario en España</h1><span class="meta" id="fecha"></span></header>
-<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<script src="/brujula/assets/shell.js?v=15"></script>
+<header class="top"><h1><em>Vivienda</em> · Cuánto cuesta comprar, cuánto se vende y cuánto se construye</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid one"><section class="card"><h2><span>Evolución del <em>precio medio</em> (€/m²)</span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evoPrecio" role="img" aria-label="Evolución del precio medio de vivienda por año"></canvas></div></div></section></div>
-<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
-<div class="grid one"><section class="card"><h2><span>Precio por <em>comunidad autónoma</em></span></h2><div class="mapwrap"><div id="mapaPrecio" class="mapa" style="height:600px"></div></div></section></div>
-<div class="grid"><section class="card"><h2><span>Hipotecas vs <em>precio medio</em></span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="hipotecas" role="img" aria-label="Hipotecas nuevas y evolución de precios"></canvas></div></div></section><section class="card"><h2><span>Ocupación <em>turística</em> por CCAA</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="ocupacion" role="img" aria-label="Ocupación media en alojamientos turísticos"></canvas></div></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Transacciones por <em>tipo de vivienda</em></span></h2><div class="body"><table class="t"><thead><tr><th>Tipo</th><th>Transacciones (miles)</th><th>% del total</th><th>Precio medio €/m²</th></tr></thead><tbody id="tipos"></tbody></table></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Top 10 CCAA por <em>precio medio</em></span></h2><div class="body"><table class="t"><thead><tr><th>Comunidad</th><th>Precio €/m²</th><th>Cambio YoY</th><th>Transacciones</th></tr></thead><tbody id="ccaaTop"></tbody></table></div></section></div>
-<p class="note" style="margin-top:12px">Fuente: Ministerio de Vivienda, Instituto Nacional de Estadística. Datos de muestra para visualizar el diseño.</p>
-<script src="/brujula/assets/maquetas.js?v=9"></script>
-<script>
-if (document.body.dataset.page === 'vivienda') {
-  fetch('/brujula/data/maquetas/muestra.json')
-    .then(r => r.json())
-    .then(d => {
-      var geo; fetch('/brujula/data/maquetas/espana.geojson').then(r => r.json()).then(g => window.viviendaPage(d.vivienda, g)).catch(e => console.error('No GeoJSON'));
-    })
-    .catch(e => document.getElementById('err').textContent = e.message);
-}
-</script>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Precio y <em>esfuerzo de compra</em></span><div class="tabs" id="modo" role="group" aria-label="Medida"></div></h2>
+<div class="body"><div class="chart" style="height:400px"><canvas id="precio" role="img" aria-label="Precio de la vivienda y esfuerzo de compra desde 1995"></canvas></div></div>
+<div class="gobleg" id="gob-precio"></div>
+<p class="note" style="padding-bottom:12px" id="modon"></p></section></div>
+
+<div class="grid"><section class="card"><h2><span>Cuánto sube <em>cada año</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="ipv" role="img" aria-label="Variación anual del precio de la vivienda nueva y de segunda mano"></canvas></div></div></section><section class="card"><h2><span>Subida anual <em>en Europa</em> <small id="paisf"></small></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="paises" role="img" aria-label="Variación anual del precio de la vivienda en varios países"></canvas></div></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Compraventas <em>en 12 meses</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="ventas" role="img" aria-label="Compraventas de vivienda nueva y usada acumuladas en doce meses"></canvas></div></div></section><section class="card"><h2><span>Hipotecas <em>y tipo de interés</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="hipotecas" role="img" aria-label="Hipotecas sobre viviendas en doce meses y tipo de interés medio"></canvas></div></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Viviendas iniciadas <em>en 12 meses</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="iniciadas" role="img" aria-label="Viviendas libres y protegidas iniciadas en doce meses"></canvas></div></div></section><section class="card"><h2><span>Propiedad <em>o alquiler</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="tenencia" role="img" aria-label="Porcentaje de hogares por régimen de tenencia de su vivienda"></canvas></div></div></section></div>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Por <em>comunidad autónoma</em></span><div class="tabs" id="metrica" role="group" aria-label="Medida del mapa"></div></h2><div class="mapwrap" style="isolation:isolate"><div id="mapa" class="mapa" style="height:520px"></div></div></section></div>
+<div class="grid one"><section class="card"><div class="scroll"><table class="t"><thead><tr><th>Comunidad</th><th>Precio, en 1 año</th><th>Precio, desde 2015</th><th>Alquiler, 2015-<span id="alqa"></span></th><th>Ventas en 12 meses</th><th>Por 1.000 hab.</th><th>Hipoteca media</th></tr></thead><tbody id="ccaa"></tbody></table></div></section></div>
+
+<div class="grid one"><section class="card"><h2><span>Precio tasado <em>en las grandes zonas</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Zona</th><th>€/m²</th><th>En 1 año</th></tr></thead><tbody id="zonas"></tbody></table></div></section></div>
+
+<p class="note">Fuentes: precio por m² (valor tasado de la vivienda libre) y viviendas iniciadas, Ministerio de Vivienda, a través del <a href="https://www.bde.es/webbe/es/estadisticas/compartido/datos/pdf/si_1_5.pdf">Banco de España</a>, que calcula los años de renta y el esfuerzo y publica el tipo de interés y el régimen de tenencia; variación de precios, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=79563">INE, Índice de Precios de Vivienda</a>; <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=6150">compraventas</a>, <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=13896">hipotecas</a> y <a href="https://www.ine.es/jaxiT3/Tabla.htm?t=59057">precio del alquiler</a>, INE.
+Notas: los precios no descuentan la inflación. El valor tasado y el índice del INE miden cosas distintas y no suben igual: el primero sale de tasaciones y el segundo, de compraventas ante notario. Las compraventas e hipotecas se cuentan cuando se inscriben en el Registro, a menudo semanas después de la firma. El precio del alquiler del INE sale de datos fiscales e incluye los contratos ya vigentes, por lo que sube menos que los anuncios; no cubre el País Vasco ni Navarra. No se muestra el precio por m² de cada comunidad porque el servidor del Ministerio no permite descargarlo de forma automática. Datos en <a href="/brujula/data/vivienda.json">JSON</a>.</p>
+<script src="/brujula/assets/empleo.js?v=6"></script>
 </body>
 </html>

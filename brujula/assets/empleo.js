@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/ e /brujula/inmigracion/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/ y /brujula/vivienda/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -221,6 +221,22 @@
     $('#paro').innerHTML = fp([['Hombres', p[2]], ['Mujeres', p[3]]]) + fp(T.paro.edad, ' años') + fp(T.paro.sectores);
   }
 
+  /* Mapa por comunidades, compartido por Inmigración y Vivienda: el color va del azul oscuro al ámbar según el valor.
+     met = { clave: [título, función(comunidad), unidad] }; extra(comunidad) añade líneas al globo */
+  function mapaCcaa(geo, ccaa, met, extra) {
+    var por = {}; ccaa.forEach(function (c) { por[c.n] = c; }); por['Illes Balears'] = por.Baleares; por['Principado de Asturias'] = por.Asturias;
+    var map = L.map('mapa', { attributionControl: false, zoomSnap: .25, minZoom: 4.5, scrollWheelZoom: false }), capa = null;
+    L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
+    tabs('metrica', Object.keys(met).map(function (k) { return [k, met[k][0]]; }), function (k) {
+      var g = met[k][1], vals = ccaa.map(g).filter(function (x) { return x != null; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+      if (capa) capa.remove();
+      capa = L.geoJSON(geo, { style: function (x) { var y = g(por[x.properties.ccaa]), t = (y - lo) / (hi - lo), z = function (a, b) { return Math.round(a + (b - a) * t); }; return { fillColor: y == null ? '#111827' : 'rgb(' + z(30, 245) + ',' + z(44, 185) + ',' + z(76, 66) + ')', fillOpacity: 1, color: '#0d1322', weight: .6 }; },
+        onEachFeature: function (x, l) { var c = por[x.properties.ccaa], y = g(c); l.bindTooltip('<b>' + esc(c.n) + '</b><br>' + met[k][0] + ': ' + (y == null ? 'sin datos' : y.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + met[k][2]) + (extra ? '<br>' + extra(c) : ''), { sticky: true, className: 'tip' }); } }).addTo(map);
+    });
+    var ajusta = function () { map.invalidateSize(); map.fitBounds(capa.getBounds(), { padding: [10, 10] }); };
+    ajusta(); setTimeout(ajusta, 200); window.addEventListener('resize', ajusta);
+  }
+
   /* ================= Inmigración ================= */
   function inmigracion(I, geo) {
     GOB = I.gobiernos; base();
@@ -266,19 +282,70 @@
       options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return trim(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' %'; } } } },
         scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 12, maxRotation: 0, callback: function (x) { return this.getLabelForValue(x).slice(0, 4); } } }, y: { min: 0, ticks: { callback: function (x) { return x + ' %'; } } } } } });
 
-    /* Mapa: el color va del azul oscuro al ámbar según el porcentaje */
-    var por = {}; I.ccaa.forEach(function (c) { por[c.n] = c; }); por['Illes Balears'] = por.Baleares; por['Principado de Asturias'] = por.Asturias;
-    var map = L.map('mapa', { attributionControl: false, zoomSnap: .25, minZoom: 4.5, scrollWheelZoom: false }), capa = null;
-    var MET = { ext: ['% de población extranjera', function (c) { return c.ext / c.pob * 100; }], nac: ['% de nacidos fuera', function (c) { return c.nacidos / c.pob * 100; }], afi: ['% de los afiliados', function (c) { return c.afi / c.afi_total * 100; }] };
-    L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
-    tabs('metrica', Object.keys(MET).map(function (k) { return [k, MET[k][0]]; }), function (k) {
-      var g = MET[k][1], vals = I.ccaa.map(g), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
-      if (capa) capa.remove();
-      capa = L.geoJSON(geo, { style: function (x) { var t = (g(por[x.properties.ccaa]) - lo) / (hi - lo), z = function (a, b) { return Math.round(a + (b - a) * t); }; return { fillColor: 'rgb(' + z(30, 245) + ',' + z(44, 185) + ',' + z(76, 66) + ')', fillOpacity: 1, color: '#0d1322', weight: .6 }; },
-        onEachFeature: function (x, l) { var c = por[x.properties.ccaa]; l.bindTooltip('<b>' + esc(c.n) + '</b><br>' + MET[k][0] + ': ' + n(g(c), 1) + ' %<br>Origen principal: ' + esc(c.origen), { sticky: true, className: 'tip' }); } }).addTo(map);
+    mapaCcaa(geo, I.ccaa, { ext: ['% de población extranjera', function (c) { return c.ext / c.pob * 100; }, ' %'], nac: ['% de nacidos fuera', function (c) { return c.nacidos / c.pob * 100; }, ' %'], afi: ['% de los afiliados', function (c) { return c.afi / c.afi_total * 100; }, ' %'] },
+      function (c) { return 'Origen principal: ' + esc(c.origen); });
+  }
+
+  /* ================= Vivienda ================= */
+  function vivienda(V, geo) {
+    GOB = V.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var sg = function (v, d) { return (v > 0 ? '+' : '') + n(v, d); };
+    var MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+    var mesT = function (m) { return MES[+m.slice(5) - 1] + ' de ' + m.slice(0, 4); }, trim = function (t) { return t.slice(5) + '.º trimestre de ' + t.slice(0, 4); };
+    var ult = function (s, k) { return s[s.length - 1 - (k || 0)]; }, v = function (a, b) { return (a / b - 1) * 100; };
+    var P = V.precio.serie, I = V.ipv.serie, C = V.compraventas.serie, H = V.hipotecas.serie, N = V.iniciadas.serie, T = V.tenencia.serie, A = V.alquiler;
+    var p = ult(P), i = ult(I), c = ult(C), c1 = ult(C, 12), h = ult(H), h1 = ult(H, 12), o = ult(N), o1 = ult(N, 12);
+    var anual = function (s) { return { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 0, callback: function (x) { var l = this.getLabelForValue(x), a = +l.slice(0, 4); return /(T1|-01)$/.test(l) && a % (this.width / (s.length / (l.length > 6 ? 12 : 4)) < 34 ? 5 : 2) === 0 ? a : null; } } }; };
+    var eje = function (u, d) { return { ticks: { callback: function (x) { return n(x, d) + u; } } }; };
+    $('#fecha').textContent = 'Precio: ' + trim(p[0]) + ' · índice: ' + trim(i[0]) + ' · ventas: ' + mesT(c[0]);
+    kpis([['Precio de la vivienda libre', n(p[1]) + ' €/m²', sg(v(p[1], ult(P, 4)[1]), 1) + ' % en un año · ' + trim(p[0])],
+          ['Índice de precios del INE', sg(i[1], 1) + ' %', 'en un año · ' + trim(i[0])],
+          ['Precio en años de renta', n(p[2], 1) + ' años', 'de ingresos brutos de un hogar · hace un año, ' + n(ult(P, 4)[2], 1)],
+          ['Compraventas', n(c[1] + c[2]), sg(v(c[1] + c[2], c1[1] + c1[2]), 1) + ' % · 12 meses hasta ' + mesT(c[0])],
+          ['Viviendas iniciadas', n(o[1] + o[2]), sg(v(o[1] + o[2], o1[1] + o1[2]), 1) + ' % · 12 meses hasta ' + mesT(o[0])],
+          ['Alquiler (IPC)', sg(A.ipc[1], 1) + ' %', 'en un año · ' + mesT(A.ipc[0])]]);
+
+    var MODO = { m2: [1, '€/m²', 0, 'Precio medio de tasación de la vivienda libre, sin descontar la inflación.'],
+                 renta: [2, 'años', 1, 'Años de ingresos brutos completos que un hogar mediano necesitaría para pagar una vivienda media.'],
+                 esf: [3, '%', 1, 'Parte de la renta anual disponible de un hogar mediano que se llevaría la hipoteca durante el primer año, con un préstamo por el 80 % del precio. Depende del precio y también de los tipos de interés.'] };
+    tabs('modo', [['m2', '€ por m²'], ['renta', 'Años de renta'], ['esf', '% de la renta']], function (k) {
+      var M = MODO[k];
+      chartG('precio', { type: 'line', data: { labels: P.map(function (x) { return x[0]; }), datasets: [{ data: P.map(function (x) { return x[M[0]]; }), borderColor: COL.acc, backgroundColor: COL.acc, borderWidth: 2.5, pointRadius: 0, pointHoverRadius: 4 }] },
+        options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false }, tooltip: { callbacks: { title: function (t) { return trim(t[0].label); }, label: function (x) { return n(x.parsed.y, M[2]) + ' ' + M[1]; } } } }, scales: { x: anual(P), y: Object.assign({ min: 0 }, eje(' ' + M[1])) } } });
+      $('#modon').textContent = M[3];
     });
-    var ajusta = function () { map.invalidateSize(); map.fitBounds(capa.getBounds(), { padding: [10, 10] }); };
-    ajusta(); setTimeout(ajusta, 200); window.addEventListener('resize', ajusta);
+    leyendaGob('gob-precio', +P[0][0].slice(0, 4), +p[0].slice(0, 4), 'los precios dependen también de los tipos de interés, los salarios y las viviendas que se construyen.');
+
+    var linea = function (r, s) { return { label: r[1], data: s.map(function (x) { return x[r[0]]; }), borderColor: r[2], backgroundColor: r[2], borderWidth: 2, pointRadius: 0, pointHoverRadius: 4 }; };
+    var barra = function (r, s) { return { label: r[1], data: s.map(function (x) { return x[r[0]]; }), borderColor: r[2], backgroundColor: r[2] + '99', fill: true, borderWidth: 1.5, pointRadius: 0, pointHoverRadius: 4 }; };
+    var pct = function (x) { return x.dataset.label + ': ' + n(x.parsed.y, 1) + ' %'; };
+    chart('ipv', { type: 'line', data: { labels: I.map(function (x) { return x[0]; }), datasets: [[2, 'Nueva', COL.blue], [3, 'Segunda mano', COL.acc]].map(function (r) { return linea(r, I); }) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return trim(t[0].label); }, label: pct, footer: function (t) { return 'Total: ' + n(I[t[0].dataIndex][1], 1) + ' %'; } } } }, scales: { x: anual(I), y: eje(' %') } } });
+    var E = V.paises.datos; $('#paisf').textContent = '(' + trim(V.paises.fecha) + ')';
+    chart('paises', { type: 'bar', data: { labels: E.map(function (x) { return x[0]; }), datasets: [{ data: E.map(function (x) { return x[1]; }), backgroundColor: E.map(function (x) { return x[0] === 'España' ? COL.acc : '#33456b'; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (x) { return sg(x.parsed.x, 1) + ' %'; } } } }, scales: { x: eje(' %'), y: { grid: { display: false } } } } });
+    var apilado = function (id, s, r) {
+      chart(id, { type: 'line', data: { labels: s.map(function (x) { return x[0]; }), datasets: r.map(function (q) { return barra(q, s); }) },
+        options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return '12 meses hasta ' + mesT(t[0].label); }, label: function (x) { return x.dataset.label + ': ' + n(x.parsed.y); }, footer: function (t) { var x = s[t[0].dataIndex]; return 'Total: ' + n(x[1] + x[2]); } } } },
+          scales: { x: anual(s), y: { stacked: true, min: 0, ticks: { callback: function (x) { return n(x / 1000) + ' mil'; } } } } } });
+    };
+    apilado('ventas', C, [[2, 'Usada', COL.acc], [1, 'Nueva', COL.blue]]);
+    apilado('iniciadas', N, [[1, 'Libres', COL.acc], [2, 'Protegidas', COL.ok]]);
+    chart('hipotecas', { type: 'line', data: { labels: H.map(function (x) { return x[0]; }), datasets: [Object.assign(barra([1, 'Hipotecas en 12 meses', COL.blue], H), { yAxisID: 'y' }), Object.assign(linea([2, 'Tipo de interés', COL.acc], H), { yAxisID: 'y1' })] },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return mesT(t[0].label); }, label: function (x) { return x.dataset.label + ': ' + (x.datasetIndex ? n(x.parsed.y, 2) + ' %' : n(x.parsed.y)); } } } },
+        scales: { x: anual(H), y: { min: 0, ticks: { callback: function (x) { return n(x / 1000) + ' mil'; } } }, y1: Object.assign({ position: 'right', min: 0, grid: { drawOnChartArea: false } }, eje(' %')) } } });
+    chart('tenencia', { type: 'line', data: { labels: T.map(function (x) { return x[0]; }), datasets: [[1, 'Propiedad', COL.acc], [2, 'Alquiler', COL.blue], [3, 'Cedida', COL.mut]].map(function (r) { return linea(r, T); }) },
+      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: pct } } }, scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 9, maxRotation: 0 } }, y: Object.assign({ min: 0, max: 100 }, eje(' %')) } } });
+
+    $('#alqa').textContent = A.anio;
+    var pc = function (x) { return x == null ? 'sin datos' : sg(x, 1) + ' %'; };
+    var filaC = function (x, b) { return '<tr' + (b ? ' style="font-weight:700"' : '') + '><td>' + esc(x.n) + '</td><td>' + pc(x.ipv) + '</td><td>' + pc(x.ipv_acum) + '</td><td>' + pc(x.alquiler) + '</td><td>' + n(x.ventas) + '</td><td>' + n(x.ventas_mil, 1) + '</td><td>' + n(x.hipoteca) + ' €</td></tr>'; };
+    var hab = V.ccaa.reduce(function (s, x) { return s + x.ventas / x.ventas_mil; }, 0);
+    $('#ccaa').innerHTML = filaC({ n: 'España', ipv: i[1], ipv_acum: V.ipv.acumulado, alquiler: A.acumulado, ventas: c[1] + c[2], ventas_mil: (c[1] + c[2]) / hab, hipoteca: V.hipotecas.importe_medio }, true) +
+      V.ccaa.slice().sort(function (a, b) { return b.ipv - a.ipv; }).map(function (x) { return filaC(x); }).join('');
+    $('#zonas').innerHTML = V.precio.zonas.concat([['España', p[1], ult(P, 4)[1]]]).map(function (z) { return '<tr><td>' + esc(z[0]) + '</td><td>' + n(z[1]) + '</td><td>' + pc(v(z[1], z[2])) + '</td></tr>'; }).join('');
+    mapaCcaa(geo, V.ccaa, { ipv: ['Precio, en 1 año', function (x) { return x.ipv; }, ' %'], acum: ['Precio, desde 2015', function (x) { return x.ipv_acum; }, ' %'], alq: ['Alquiler, 2015-' + A.anio, function (x) { return x.alquiler; }, ' %'], ven: ['Ventas por 1.000 hab.', function (x) { return x.ventas_mil; }, ''] });
   }
 
   var page = document.body.getAttribute('data-page');
@@ -287,5 +354,6 @@
   if (page === 'trabajadores') Promise.all([get('/brujula/data/trabajadores.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { trabajadores(r[0]); })  // con la fuente cargada, Chart.js no corta las etiquetas
    .catch(err);
   if (page === 'inmigracion') Promise.all([get('/brujula/data/inmigracion.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { inmigracion(r[0], r[1]); }).catch(err);
+  if (page === 'vivienda') Promise.all([get('/brujula/data/vivienda.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { vivienda(r[0], r[1]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

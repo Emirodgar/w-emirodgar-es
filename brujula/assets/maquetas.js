@@ -372,44 +372,15 @@
       options: { scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'MtCO₂e' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
   };
 
-  /* ================= Vivienda ================= */
-  window.viviendaPage = function (v, geo) {
-    GOB = v.gobiernos || { gobiernos: [] }; var g = (v && v.gobiernos) ? v : (arguments[2] || { gobiernos: [] }); GOB = (g && g.gobiernos) ? g.gobiernos : []; chartBase(); kpis(v.kpis);
-    chartG('evoPrecio', { type: 'line', data: { labels: v.evolucion.map(function (x) { return x.anio; }), datasets: [{ label: 'Precio medio (€/m²)', data: v.evolucion.map(function (x) { return x.precio_m2; }), borderColor: COL.acc, backgroundColor: 'rgba(245,185,66,.15)', fill: true, tension: .25, pointRadius: 1.5 }] },
-      options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { display: false } }, scales: { y: { title: { display: true, text: '€/m²' } } } } });
-    leyendaGob('gobleg', 2004);
-    var map = mapaBase('mapaPrecio', geo), ccaaMap = {}; v.por_ccaa.forEach(function (c) { ccaaMap[c.ccaa] = c; });
-    var preciosArr = v.por_ccaa.map(function (c) { return c.precio_m2; }), mnP = Math.min.apply(null, preciosArr), mxP = Math.max.apply(null, preciosArr);
-    if (geo) {
-      var capa = L.geoJSON(geo, {
-        style: function (f) { var c = ccaaMap[f.properties.ccaa]; return { fillColor: c ? mezcla('#2f3d5e', '#f5b942', (c.precio_m2 - mnP) / (mxP - mnP || 1)) : '#1a2640', fillOpacity: 1, color: '#33456b', weight: .6 }; },
-        onEachFeature: function (f, l) {
-          var c = ccaaMap[f.properties.ccaa];
-          if (c) l.bindTooltip('<b>' + esc(c.ccaa) + '</b><br>' + n(c.precio_m2) + ' €/m² · +' + n(c.cambio_yoy, 1) + ' %', { sticky: true, className: 'tip' });
-        }
-      }).addTo(map);
-      L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
-      L.marker([geo.canarias_caja[0][0] - .35, geo.canarias_caja[0][1] + .1], { interactive: false, icon: L.divIcon({ className: '', html: '<span style="color:#5d6a86;font:10px Inter,sans-serif">Canarias</span>' }) }).addTo(map);
-    }
-    chartG('hipotecas', { data: { labels: v.hipotecas.map(function (x) { return x.anio; }), datasets: [
-      { type: 'bar', label: 'Hipotecas nuevas (miles)', data: v.hipotecas.map(function (x) { return x.hipotecas_miles; }), backgroundColor: 'rgba(96,165,250,.7)', yAxisID: 'y' },
-      { type: 'line', label: 'Precio medio (€/m²)', data: v.hipotecas.map(function (x) { return x.precio_m2; }), borderColor: COL.acc, backgroundColor: COL.acc, tension: .25, pointRadius: 1.5, yAxisID: 'y1' }] },
-      options: { interaction: { mode: 'index', intersect: false }, scales: { y: { position: 'left', title: { display: true, text: 'miles de hipotecas' } }, y1: { position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: '€/m²' } } }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    chart('ocupacion', { type: 'bar', data: { labels: v.ocupacion.map(function (x) { return x.ccaa; }), datasets: [{ label: 'Ocupación (%)', data: v.ocupacion.map(function (x) { return x.ocupacion; }), backgroundColor: COL.ok }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
-    $('#tipos').innerHTML = v.tipos.map(function (t) { return fila([esc(t.tipo), n(t.transacciones_miles), n(t.pct, 1) + ' %', n(t.precio_m2)]); }).join('');
-    var top10 = v.por_ccaa.slice().sort(function (a, b) { return b.precio_m2 - a.precio_m2; }).slice(0, 10);
-    $('#ccaaTop').innerHTML = top10.map(function (c) { return fila([esc(c.ccaa), n(c.precio_m2), '<span class="' + cls(c.cambio_yoy) + '">+' + n(c.cambio_yoy, 1) + ' %</span>', n(c.transacciones_miles)]); }).join('');
-  };
-
   /* ================= Arranque ================= */
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], 'economia-sumergida': ['muestra'], energia: ['muestra'], vivienda: ['muestra', 'espana'] }[page] || [];
+  var cargas = { pensiones: ['muestra'], sindicatos: ['muestra'], presupuestos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'], 'economia-sumergida': ['muestra'], energia: ['muestra'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
     if (page === 'pensiones') pensiones(d[0]); else if (page === 'sindicatos') sindicatos(d[0]); else if (page === 'presupuestos') presupuestos(d[0]);
     else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
-    else if (page === 'economia-sumergida') window.economiaSumergidaPage(d[0]); else if (page === 'energia') window.energiaPage(d[0]); else if (page === 'vivienda') window.viviendaPage(d[0], d[1]);
+    else if (page === 'economia-sumergida') window.economiaSumergidaPage(d[0]); else if (page === 'energia') window.energiaPage(d[0]); 
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();
