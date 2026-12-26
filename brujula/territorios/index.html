@@ -3,25 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Territorios (maqueta) | Brújula</title>
-<meta name="description" content="Maqueta del mapa por comunidad autónoma: ingresos, gasto y aportación al conjunto.">
+<title>Comunidades autónomas: cuentas, deuda y riqueza | Brújula</title>
+<meta name="description" content="Las comunidades autónomas con datos oficiales. Ingresos, gasto, déficit, deuda, PIB por habitante y qué aporta o recibe cada una en el sistema de financiación.">
 <meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/territorios/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/brujula/assets/shell.css">
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
-<link rel="stylesheet" href="/brujula/assets/brujula.css?v=4">
-<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 <script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
 </head>
 <body data-page="territorios">
-<script src="/brujula/assets/shell.js?v=4"></script>
-<header class="top"><h1><em>Territorios</em> · Qué ingresa y qué gasta cada comunidad</h1><span class="meta">Maqueta</span></header>
-<div class="maqueta"><b>Maqueta</b><span>Datos de muestra, no reales: sirven para definir el diseño del panel.</span></div>
+<script src="/brujula/assets/shell.js?v=23"></script>
+<header class="top"><h1><em>Territorios</em> · Qué ingresa, qué gasta y qué debe cada comunidad</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="split"><section class="card"><h2><span>Mapa <em>por comunidad</em></span><div class="tabs" id="metricas" role="group" aria-label="Métrica"></div></h2><div class="mapwrap"><div id="mapa" class="mapa alto" role="img" aria-label="Mapa de España por comunidad autónoma"></div><div class="leyenda" id="leyenda"></div></div></section><div style="display:grid;gap:10px;align-content:start"><section class="card"><h2><span>Detalle <em>de la comunidad</em> (haz clic en el mapa)</span></h2><div class="ficha-mapa" id="det"></div><div class="body"><div class="chart" style="height:200px"><canvas id="pol" role="img" aria-label="Gasto por política"></canvas></div></div></section></div></div><div class="grid one"><section class="card"><h2><span>Ranking <em>de comunidades</em> según la métrica elegida</span></h2><div class="body"><div class="chart" style="height:520px"><canvas id="rank" role="img" aria-label="Gráfico rank"></canvas></div></div></section></div>
-<p class="note">Esta página es una maqueta para decidir el diseño del panel. Ninguna cifra es real ni verificada; cuando el panel se construya, cada dato llevará su fuente y su fecha como en el resto de Brújula.</p>
-<script src="/brujula/assets/maquetas.js?v=7"></script>
+
+<div class="split"><section class="card"><h2 style="flex-wrap:wrap"><span>Mapa <em>por comunidad</em></span><div class="tabs" id="metrica" role="group" aria-label="Medida del mapa"></div></h2><div class="mapwrap" style="isolation:isolate"><div id="mapa" class="mapa" style="height:520px"></div></div></section><section class="card"><h2><span>Detalle <em>de la comunidad</em></span></h2><div class="ficha-mapa"><p style="margin-bottom:10px"><label for="ccaasel" style="color:var(--mut);font-size:13px">Elige una o pulsa en el mapa</label><br><select id="ccaasel" style="margin-top:6px;width:100%;padding:9px 10px;background:var(--panel);border:1px solid var(--line);border-radius:8px"></select></p><div id="det" aria-live="polite"></div></div></section></div>
+<div class="grid"><section class="card"><h2><span>Ingresos <em>y gasto</em> <small class="nomc"></small></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="cta" role="img" aria-label="Ingresos y gasto por año de la comunidad elegida"></canvas></div></div></section><section class="card"><h2><span>Deuda, <em>% del PIB</em> <small class="nomc"></small></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="deu" role="img" aria-label="Deuda en porcentaje del PIB de la comunidad elegida"></canvas></div></div></section></div>
+<div class="grid"><section class="card"><h2><span>De dónde sale <em>el dinero</em> <small class="nomc"></small></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="ing" role="img" aria-label="Ingresos por origen de la comunidad elegida"></canvas></div></div><p class="note" style="padding-bottom:12px" id="ingn"></p></section><section class="card"><h2><span>En qué <em>se gasta</em> <small class="nomc"></small></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="gas" role="img" aria-label="Gasto por tipo de la comunidad elegida"></canvas></div></div><p class="note" style="padding-bottom:12px" id="gasn"></p></section></div>
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Quién aporta <em>y quién recibe</em> <small id="fondosa"></small></span><div class="tabs" id="modof" role="group" aria-label="Unidad"></div></h2><div class="body"><div class="chart" style="height:480px"><canvas id="fondos" role="img" aria-label="Fondos del sistema de financiación por comunidad"></canvas></div></div><p class="note" style="padding-bottom:12px" id="fondosn"></p></section></div>
+<div class="grid one"><section class="card"><h2><span>Lo que pagan <em>y reciben los hogares</em> <small id="hoga"></small></span></h2><div class="body"><div class="chart" style="height:600px"><canvas id="hog" role="img" aria-label="Impuestos y cotizaciones pagados y prestaciones y servicios recibidos por habitante y comunidad"></canvas></div></div><p class="note" style="padding-bottom:12px" id="hogn"></p></section></div>
+<div class="grid"><section class="card"><h2><span>Superávit <em>o déficit</em> <small id="sala"></small></span></h2><div class="body"><div class="chart" style="height:440px"><canvas id="sal" role="img" aria-label="Saldo de las cuentas de cada comunidad en porcentaje del PIB"></canvas></div></div><p class="note" style="padding-bottom:12px" id="saln"></p></section><section class="card"><h2><span>Deuda <em>por habitante</em> <small id="dpca"></small></span></h2><div class="body"><div class="chart" style="height:440px"><canvas id="dpc" role="img" aria-label="Deuda por habitante de cada comunidad"></canvas></div></div><p class="note" style="padding-bottom:12px" id="dpcn"></p></section></div>
+<div class="grid one"><section class="card"><h2><span>Todas <em>las comunidades</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Comunidad</th><th>PIB por hab.</th><th>UE = 100</th><th>Renta por hab.</th><th>Ingresos</th><th>Gasto</th><th>Saldo</th><th>Fondos</th><th>Deuda</th></tr></thead><tbody id="tb"></tbody></table></div><p class="note" style="padding-bottom:12px" id="tbn"></p></section></div>
+
+<p class="note">Fuentes, consultadas el <span id="fbd"></span>: ingresos, gasto y saldo, <a href="https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/Paginas/ianofinancierasCA.aspx">Intervención General de la Administración del Estado</a>; deuda, <a href="https://www.bde.es/webbe/es/estadisticas/compartido/datos/csv/be1309.csv">Banco de España</a>; fondos, <a href="https://www.hacienda.gob.es/es-ES/CDI/Paginas/SistemasFinanciacionDeuda/InformacionCCAAs/Informes%20financiacion%20comunidades%20autonomas2.aspx">Ministerio de Hacienda, liquidación del sistema de financiación</a>; <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table?lang=en">PIB</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2hhinc/default/table?lang=en">cuentas de los hogares</a> y <a href="https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan/default/table?lang=en">población</a>, Eurostat. Notas: las cuentas son las de los gobiernos autonómicos, sin ayuntamientos ni gasto directo del Estado. No descuentan la inflación. No se muestra una balanza fiscal porque Hacienda dejó de publicarla completa: la última es la de 2014. Ceuta y Melilla no figuran en estas cuentas. Datos en <a href="/brujula/data/territorios.json">JSON</a>.</p>
+<script src="/brujula/assets/empleo.js?v=14"></script>
 </body>
 </html>

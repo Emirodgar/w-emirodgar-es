@@ -38,9 +38,6 @@
     });
     onSel(labels[first || 0][0]);
   }
-  function lerp(a, b, t) { return Math.round(a + (b - a) * t); }
-  function hex(c) { return [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)]; }
-  function mezcla(c1, c2, t) { var a = hex(c1), b = hex(c2); t = Math.max(0, Math.min(1, t)); return 'rgb(' + lerp(a[0], b[0], t) + ',' + lerp(a[1], b[1], t) + ',' + lerp(a[2], b[2], t) + ')'; }
 
   /* ================= Gobiernos: bandas de color por partido en los gráficos anuales ================= */
   var GOB = [];
@@ -135,66 +132,14 @@
     $('#muni').innerHTML = sedesJ.sedes.map(function (s) { return '<li><span>' + esc(s.municipio) + '</span><span>' + s.empresas.length + ' emp. · ' + s.fortunas.length + ' fort.</span></li>'; }).join('');
   }
 
-  /* ================= Territorios ================= */
-  var METRICAS = {
-    aportacion_pct: { t: 'Aportación al conjunto (% de los ingresos)', f: function (v) { return n(v, 1) + ' %'; }, div: false },
-    ingresos_meur: { t: 'Ingresos (M€)', f: function (v) { return n(v) + ' M€'; }, div: false },
-    gasto_meur: { t: 'Gasto (M€)', f: function (v) { return n(v) + ' M€'; }, div: false },
-    saldo_meur: { t: 'Saldo: aporta (+) o recibe (−) (M€)', f: function (v) { return sg(v) + ' M€'; }, div: true },
-    ingresos_pc: { t: 'Ingresos por habitante (€)', f: function (v) { return n(v) + ' €'; }, div: false },
-    gasto_pc: { t: 'Gasto por habitante (€)', f: function (v) { return n(v) + ' €'; }, div: false },
-    deuda_pct_pib: { t: 'Deuda regional (% del PIB)', f: function (v) { return n(v, 1) + ' %'; }, div: false },
-    deuda_meur: { t: 'Deuda en euros (M€)', f: function (v) { return n(v) + ' M€'; }, div: false },
-    deuda_pc: { t: 'Deuda por habitante (€)', f: function (v) { return n(v) + ' €'; }, div: false }
-  };
-  function territorios(m, geo) {
-    var T = m.territorios, por = {}; T.ccaa.forEach(function (c) { por[c.ccaa] = c; });
-    var map = mapaBase('mapa', geo), capa, sel = null, met = 'saldo_meur';
-    function escala(v, mn, mx, div) {
-      if (div) { var a = Math.max(Math.abs(mn), Math.abs(mx)), t = Math.pow(Math.abs(v) / a, .6); return v >= 0 ? mezcla('#2f3d5e', '#34d399', t) : mezcla('#2f3d5e', '#f87171', t); }
-      return mezcla('#2f3d5e', '#f5b942', Math.pow((v - mn) / (mx - mn || 1), .75));
-    }
-    function pinta() {
-      var M = METRICAS[met], vals = T.ccaa.map(function (c) { return c[met]; }), mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals);
-      if (capa) map.removeLayer(capa);
-      capa = L.geoJSON(geo, {
-        style: function (f) { var c = por[f.properties.ccaa]; return { fillColor: escala(c[met], mn, mx, M.div), fillOpacity: 1, color: sel === f.properties.ccaa ? '#ffffff' : '#0a0f1c', weight: sel === f.properties.ccaa ? 1.6 : .5 }; },
-        onEachFeature: function (f, l) {
-          var c = por[f.properties.ccaa];
-          l.bindTooltip('<b>' + esc(c.corto) + '</b><br>' + esc(M.t.split(' (')[0]) + ': ' + M.f(c[met]), { sticky: true, className: 'tip' });
-          l.on('click', function () { sel = f.properties.ccaa; pinta(); detalle(c); });
-        }
-      }).addTo(map);
-      var g = M.div ? 'linear-gradient(90deg,#f87171,#2f3d5e,#34d399)' : 'linear-gradient(90deg,#2f3d5e,#f5b942)';
-      $('#leyenda').innerHTML = '<b style="color:#e8ebf3">' + esc(M.t) + '</b><div class="esc" style="background:' + g + '"></div><div class="rng"><span>' + M.f(mn) + '</span><span>' + M.f(mx) + '</span></div>';
-      barras();
-    }
-    function barras() {
-      var M = METRICAS[met], l = T.ccaa.slice().sort(function (a, b) { return b[met] - a[met]; });
-      chart('rank', { type: 'bar', data: { labels: l.map(function (c) { return c.corto; }), datasets: [{ data: l.map(function (c) { return c[met]; }), backgroundColor: l.map(function (c) { return M.div ? (c[met] >= 0 ? COL.ok : COL.bad) : COL.acc; }) }] },
-        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (ctx) { return M.f(ctx.parsed.x); } } } } } });
-    }
-    function detalle(c) {
-      $('#det').innerHTML = '<h3>' + esc(c.ccaa) + '</h3><dl><dt>Población</dt><dd>' + n(c.poblacion_miles) + ' mil</dd><dt>Ingresos</dt><dd>' + n(c.ingresos_meur) + ' M€</dd><dt>Gasto</dt><dd>' + n(c.gasto_meur) + ' M€</dd>' +
-        '<dt>Saldo</dt><dd class="' + cls(c.saldo_meur) + '">' + sg(c.saldo_meur) + ' M€</dd><dt>Aporta al conjunto</dt><dd>' + n(c.aportacion_pct, 1) + ' %</dd><dt>Recibe del conjunto</dt><dd>' + n(c.recepcion_pct, 1) + ' %</dd><dt>Ingresos por habitante</dt><dd>' + n(c.ingresos_pc) + ' €</dd><dt>Gasto por habitante</dt><dd>' + n(c.gasto_pc) + ' €</dd><dt>Deuda</dt><dd>' + n(c.deuda_meur) + ' M€ (' + n(c.deuda_pct_pib, 1) + ' % del PIB)</dd><dt>Deuda por habitante</dt><dd>' + n(c.deuda_pc) + ' €</dd></dl>';
-      chart('pol', { type: 'doughnut', data: { labels: c.gasto_por_politica.map(function (x) { return x.politica; }), datasets: [{ data: c.gasto_por_politica.map(function (x) { return x.meur; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'right', labels: { boxWidth: 10, font: { size: 10 } } } } } });
-    }
-    chartBase();
-    var top = T.ccaa.slice().sort(function (a, b) { return b.saldo_meur - a.saldo_meur; });
-    kpis([{ etiqueta: 'Ingresos del conjunto', valor: n(T.total_ingresos_meur / 1000) + ' mil M€', nota: 'Suma de comunidades · muestra' }, { etiqueta: 'Gasto del conjunto', valor: n(T.total_gasto_meur / 1000) + ' mil M€', nota: 'Suma de comunidades · muestra' },
-          { etiqueta: 'Más aporta (saldo)', valor: top[0].corto, nota: sg(top[0].saldo_meur) + ' M€' }, { etiqueta: 'Más recibe (saldo)', valor: top[top.length - 1].corto, nota: sg(top[top.length - 1].saldo_meur) + ' M€' }]);
-    tabs('metricas', Object.keys(METRICAS).map(function (k) { return [k, METRICAS[k].t.split(' (')[0]]; }), function (k) { met = k; pinta(); }, 3);
-    detalle(por['Comunidad de Madrid']);
-  }
-
   /* ================= Arranque ================= */
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
+  var cargas = { 'mapa-sedes': ['sedes', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
-    if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
+    if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); }
      
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();

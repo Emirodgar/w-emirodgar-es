@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/ y /brujula/educacion/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/, /brujula/educacion/ y /brujula/territorios/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -221,9 +221,9 @@
     $('#paro').innerHTML = fp([['Hombres', p[2]], ['Mujeres', p[3]]]) + fp(T.paro.edad, ' años') + fp(T.paro.sectores);
   }
 
-  /* Mapa por comunidades, compartido por Inmigración y Vivienda: el color va del azul oscuro al ámbar según el valor.
-     met = { clave: [título, función(comunidad), unidad] }; extra(comunidad) añade líneas al globo */
-  function mapaCcaa(geo, ccaa, met, extra) {
+  /* Mapa por comunidades, compartido por varios paneles: el color va del azul oscuro al ámbar según el valor.
+     met = { clave: [título, función(comunidad), unidad] }; extra(comunidad) añade líneas al globo; un cuarto valor en met fija los decimales; onClic(nombre) al pulsar */
+  function mapaCcaa(geo, ccaa, met, extra, onClic) {
     var por = {}; ccaa.forEach(function (c) { por[c.n] = c; }); por['Illes Balears'] = por.Baleares; por['Principado de Asturias'] = por.Asturias;
     var map = L.map('mapa', { attributionControl: false, zoomSnap: .25, minZoom: 4.5, scrollWheelZoom: false }), capa = null;
     L.rectangle(geo.canarias_caja, { color: '#2a3858', weight: 1, fill: false, dashArray: '4 4', interactive: false }).addTo(map);
@@ -231,7 +231,7 @@
       var g = met[k][1], vals = ccaa.map(g).filter(function (x) { return x != null; }), lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
       if (capa) capa.remove();
       capa = L.geoJSON(geo, { style: function (x) { var y = g(por[x.properties.ccaa]), t = (y - lo) / (hi - lo), z = function (a, b) { return Math.round(a + (b - a) * t); }; return { fillColor: y == null ? '#111827' : 'rgb(' + z(30, 245) + ',' + z(44, 185) + ',' + z(76, 66) + ')', fillOpacity: 1, color: '#0d1322', weight: .6 }; },
-        onEachFeature: function (x, l) { var c = por[x.properties.ccaa], y = g(c); l.bindTooltip('<b>' + esc(c.n) + '</b><br>' + met[k][0] + ': ' + (y == null ? 'sin datos' : y.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + met[k][2]) + (extra ? '<br>' + extra(c) : ''), { sticky: true, className: 'tip' }); } }).addTo(map);
+        onEachFeature: function (x, l) { var c = por[x.properties.ccaa], y = g(c); l.bindTooltip('<b>' + esc(c.n) + '</b><br>' + met[k][0] + ': ' + (y == null ? 'sin datos' : n(y, met[k][3] === undefined ? 1 : met[k][3]) + met[k][2]) + (extra ? '<br>' + extra(c) : ''), { sticky: true, className: 'tip' }); if (onClic) l.on('click', function () { onClic(c.n); }); } }).addTo(map);
     });
     var ajusta = function () { map.invalidateSize(); map.fitBounds(capa.getBounds(), { padding: [10, 10] }); };
     ajusta(); setTimeout(ajusta, 200); window.addEventListener('resize', ajusta);
@@ -875,6 +875,86 @@
     $('#fbd').textContent = fecha(D.generado);
   }
 
+  function territorios(D, geo) {
+    base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var ult = function (s) { return s[s.length - 1]; }, corto = function (t) { return t.replace('Comunidad de ', '').replace('Región de ', ''); }, tri = function (t) { return t.slice(5) + '.º trimestre de ' + t.slice(0, 4); }, mas = function (v, d) { return (v > 0 ? '+' : '') + n(v, d); };
+    var idx = { mode: 'index', intersect: false }, sinX = { grid: { display: false } }, ejeY = { grid: { display: false }, ticks: { autoSkip: false, font: { size: 10 } } };
+    var A = D.anios, T = D.total, C = D.ccaa, M = ' M€', cu = ult(T.cuentas), de = ult(T.deuda), FO = D.campos.financiacion.slice(2).map(function (x) { return x.charAt(0).toUpperCase() + x.slice(1); });
+    var def = function (c) { var x = ult(c.cuentas); return x[3] / x[4] * 100; }, neto = function (f) { return f[2] + f[3] + f[4] + f[5]; }, por = function (g) { return C.slice().sort(function (a, b) { return g(b) - g(a); }); };
+    var rico = por(function (c) { return c.pib_hab; });
+
+    $('#fecha').textContent = 'Cuentas: ' + A.cuentas + ' · Deuda: ' + tri(A.deuda);
+    kpis([['Gasto de las comunidades', n(cu[2] / 1000) + ' mil' + M, A.cuentas + ', ' + n(T.gasto_hab) + ' € por habitante'],
+          [cu[3] < 0 ? 'Déficit' : 'Superávit', n(Math.abs(def(T)), 1) + ' % del PIB', n(Math.abs(cu[3])) + M + ' en ' + A.cuentas],
+          ['Deuda', n(de[1] / 1000) + ' mil' + M, n(de[2], 1) + ' % del PIB, ' + tri(de[0])],
+          ['Más PIB por habitante', corto(rico[0].n), n(rico[0].pib_hab) + ' € en ' + A.pib],
+          ['Menos PIB por habitante', corto(rico[16].n), n(rico[16].pib_hab) + ' € en ' + A.pib]]);
+
+    /* Detalle de la comunidad elegida */
+    var sel = $('#ccaasel');
+    sel.innerHTML = C.slice().sort(function (a, b) { return corto(a.n).localeCompare(corto(b.n), 'es'); }).map(function (c) { return '<option>' + esc(c.n) + '</option>'; }).join('');
+    function elige(nombre) {
+      var c = C.filter(function (x) { return x.n === nombre; })[0]; if (!c) return;  // Ceuta y Melilla no están en estas cuentas
+      sel.value = nombre;
+      var x = ult(c.cuentas), d = ult(c.deuda), f = c.financiacion && ult(c.financiacion), anios = c.cuentas.map(function (y) { return y[0]; });
+      $('#det').innerHTML = '<dl>' + [['Población, ' + A.poblacion, n(c.poblacion)], ['PIB por habitante, ' + A.pib, n(c.pib_hab) + ' €'], ['Media de la UE = 100', n(c.pib_ue)], ['Renta por habitante, ' + A.renta, n(c.renta_hab) + ' €'],
+        ['Ingresos, ' + A.cuentas, n(x[1]) + M], ['Gasto, ' + A.cuentas, n(x[2]) + M], ['Gasto por habitante', n(c.gasto_hab) + ' €'], ['Saldo', mas(x[3]) + M, x[3]], ['Saldo, % del PIB', mas(def(c), 1) + ' %', x[3]],
+        ['Fondos de financiación, ' + A.financiacion, f ? mas(neto(f)) + M : 'régimen foral', f ? neto(f) : 0], ['Deuda', n(d[1]) + M], ['Deuda, % del PIB', n(d[2], 1) + ' %'], ['Deuda por habitante', n(c.deuda_hab) + ' €']]
+        .map(function (r) { return '<dt>' + r[0] + '</dt><dd' + (r[2] ? ' class="' + cls(r[2]) + '"' : '') + '>' + r[1] + '</dd>'; }).join('') + '</dl>';
+      document.querySelectorAll('.nomc').forEach(function (e) { e.textContent = '(' + corto(c.n) + ')'; });
+      chart('cta', { type: 'bar', data: { labels: anios, datasets: [{ label: 'Ingresos', data: c.cuentas.map(function (y) { return y[1] / 1000; }), backgroundColor: COL.ok }, { label: 'Gasto', data: c.cuentas.map(function (y) { return y[2] / 1000; }), backgroundColor: COL.bad }] },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(c.cuentas[t.dataIndex][t.datasetIndex + 1]) + M; }, footer: function (t) { return 'Saldo: ' + mas(c.cuentas[t[0].dataIndex][3]) + M; } } } }, scales: { x: sinX, y: { min: 0, title: { display: true, text: 'miles de millones de €' } } } } });
+      chart('deu', { type: 'line', data: { labels: c.deuda.map(function (y) { return y[0].slice(5) === '4' ? y[0].slice(0, 4) : y[0].slice(5) + 'T ' + y[0].slice(0, 4); }), datasets: [{ label: corto(c.n), data: c.deuda.map(function (y) { return y[2]; }), borderColor: COL.acc, backgroundColor: COL.acc, borderWidth: 2.5, pointRadius: 2 }, { label: 'Conjunto de comunidades', data: T.deuda.map(function (y) { return y[2]; }), borderColor: COL.blue, backgroundColor: COL.blue, borderWidth: 2, borderDash: [6, 4], pointRadius: 0 }] },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 1) + ' % del PIB (' + n((t.datasetIndex ? T : c).deuda[t.dataIndex][1]) + M + ')'; } } } }, scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 12 } }, y: { min: 0, ticks: { callback: function (v) { return n(v) + ' %'; } } } } } });
+      [['ing', D.campos.ingresos, c.ingresos], ['gas', D.campos.gastos, c.gastos]].forEach(function (g) {
+        var s = g[2].reduce(function (a, b) { return a + b; }, 0);
+        chart(g[0], { type: 'doughnut', data: { labels: g[1], datasets: [{ data: g[2], backgroundColor: [COL.acc, COL.blue, COL.ok, '#a78bfa', '#fb923c', COL.bad, COL.mut], borderColor: '#0d1322' }] }, options: { plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.label + ': ' + n(t.parsed) + M + ' (' + n(t.parsed / s * 100, 1) + ' %)'; } } } } } });
+      });
+      $('#ingn').textContent = c.n === 'País Vasco' ? 'En el País Vasco los impuestos los cobran las diputaciones forales, que pasan parte al Gobierno vasco: por eso aparecen como transferencias.' : c.n === 'Navarra' ? 'Navarra cobra casi todos los impuestos y paga al Estado una aportación por los servicios comunes, incluida en su gasto.' : 'Las transferencias llegan sobre todo del Estado. «Impuestos» son los propios y la parte del IRPF y otros que el Estado cede. La parte del IVA y de los impuestos especiales se cuenta como transferencia.';
+      $('#gasn').textContent = '«Conciertos y recetas» son los servicios que la comunidad paga a otros: medicamentos, colegios concertados y sanidad concertada.' + (c.dana ? ' El gasto incluye ' + n(c.dana) + M + ' por la dana.' : '');
+    }
+    sel.onchange = function () { elige(sel.value); };
+
+    var vacias = ['Ceuta', 'Melilla'].map(function (x) { return { n: x }; }), V = function (k) { return function (c) { return c[k]; }; };
+    mapaCcaa(geo, C.concat(vacias), { pib: ['PIB por habitante', V('pib_hab'), ' €', 0], renta: ['Renta por habitante', V('renta_hab'), ' €', 0], gasto: ['Gasto por habitante', V('gasto_hab'), ' €', 0], fondos: ['Fondos por habitante', V('fondos_hab'), ' €', 0],
+      saldo: ['Saldo, % del PIB', function (c) { return c.cuentas && def(c); }, ' %'], deuda: ['Deuda, % del PIB', function (c) { return c.deuda && ult(c.deuda)[2]; }, ' %'], deudah: ['Deuda por habitante', V('deuda_hab'), ' €', 0] }, null, elige);
+    elige(rico[0].n);
+
+    /* Quién pone y quién recibe en el sistema de financiación */
+    var F = C.filter(function (c) { return c.financiacion; }), CF = [COL.acc, COL.blue, COL.ok, '#a78bfa'];
+    tabs('modof', [['m', 'Millones de €'], ['h', '€ por habitante']], function (m) {
+      var hab = m === 'h', k = function (c) { return hab ? c.fondos_hab / neto(ult(c.financiacion)) : 1; }, X = F.slice().sort(function (a, b) { return neto(ult(b.financiacion)) * k(b) - neto(ult(a.financiacion)) * k(a); });
+      chart('fondos', { type: 'bar', data: { labels: X.map(function (c) { return corto(c.n); }), datasets: FO.map(function (f, i) { return { label: f, data: X.map(function (c) { return ult(c.financiacion)[i + 2] * k(c); }), backgroundColor: CF[i] }; }) },
+        options: { indexAxis: 'y', interaction: { mode: 'index', axis: 'y', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + mas(t.parsed.x) + (hab ? ' €' : M); }, footer: function (t) { var c = X[t[0].dataIndex]; return 'Resultado: ' + (hab ? mas(c.fondos_hab) + ' €' : mas(neto(ult(c.financiacion))) + M); } } } },
+          scales: { x: { stacked: true, ticks: { maxTicksLimit: 7, callback: function (v) { return n(v); } } }, y: Object.assign({ stacked: true }, ejeY) } } });
+    });
+    var G = F.filter(function (c) { return ult(c.financiacion)[2] < 0; }).sort(function (a, b) { return ult(a.financiacion)[2] - ult(b.financiacion)[2]; }), neg = F.filter(function (c) { return neto(ult(c.financiacion)) < 0; }), lista = function (l) { return l.length > 1 ? l.slice(0, -1).join(', ') + ' y ' + l[l.length - 1] : l[0] || 'ninguna'; };
+    $('#fondosa').textContent = '(' + A.financiacion + ')';
+    $('#fondosn').textContent = 'A la derecha, lo que recibe cada comunidad además de sus impuestos; a la izquierda, lo que aporta. Al fondo de garantía cada una pone el 75 % de sus impuestos y se reparte según la población y las necesidades: ponen más de lo que reciben ' + lista(G.map(function (c) { return corto(c.n) + ' (' + n(-ult(c.financiacion)[2]) + M + ')'; })) + '. Contando los cuatro fondos, el resultado es negativo en ' + lista(neg.map(function (c) { return corto(c.n) + ' (' + n(neto(ult(c.financiacion))) + M + ')'; })) + '. El Estado añade dinero, por eso la suma no da cero. El País Vasco y Navarra tienen su propio sistema. No es una balanza fiscal: no cuenta las pensiones ni lo que el Estado gasta o invierte en cada comunidad.';
+
+    /* Lo que pagan y reciben los hogares */
+    var H = por(function (c) { return c.hogares[0] + c.hogares[1]; }), CH = [COL.bad, '#fb923c', COL.ok, COL.blue], NH = ['Paga: impuestos', 'Paga: cotizaciones', 'Recibe: pensiones y otras prestaciones', 'Recibe: sanidad, educación y otros servicios'];
+    chart('hog', { type: 'bar', data: { labels: H.map(function (c) { return corto(c.n); }), datasets: NH.map(function (x, i) { return { label: x, data: H.map(function (c) { return c.hogares[i]; }), backgroundColor: CH[i], stack: i < 2 ? 'p' : 'r' }; }) },
+      options: { indexAxis: 'y', interaction: { mode: 'index', axis: 'y', intersect: false }, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.x) + ' €'; } } } }, scales: { x: { stacked: true, ticks: { maxTicksLimit: 7, callback: function (v) { return n(v) + ' €'; } } }, y: Object.assign({ stacked: true }, ejeY) } } });
+    $('#hoga').textContent = '(' + A.hogares + ')';
+    $('#hogn').textContent = 'Euros por habitante. Las cotizaciones incluyen las que paga la empresa. Faltan el IVA y el resto de impuestos al consumo y los de las empresas, que también financian los servicios: por eso en casi todas se recibe más de lo que se paga. Depende sobre todo de los sueldos y del número de pensionistas.';
+
+    var barras = function (id, g, color, txt, eje) { var X = por(g).map(function (c) { return [corto(c.n), g(c), c]; }); chart(id, { type: 'bar', data: { labels: X.map(function (x) { return x[0]; }), datasets: [{ data: X.map(function (x) { return x[1]; }), backgroundColor: X.map(color) }] }, options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return txt(X[t.dataIndex]); } } } }, scales: { x: { ticks: { maxTicksLimit: 7, callback: eje } }, y: ejeY } } }); };
+    barras('sal', def, function (x) { return x[1] >= 0 ? COL.ok : COL.bad; }, function (x) { return mas(x[1], 2) + ' % del PIB (' + mas(ult(x[2].cuentas)[3]) + M + ')'; }, function (v) { return n(v, 1) + ' %'; });
+    barras('dpc', function (c) { return c.deuda_hab; }, function () { return COL.acc; }, function (x) { return n(x[1]) + ' € por habitante, ' + n(ult(x[2].deuda)[2], 1) + ' % del PIB'; }, function (v) { return n(v) + ' €'; });
+    $('#sala').textContent = '(' + A.cuentas + ')'; $('#dpca').textContent = '(' + tri(A.deuda) + ')';
+    $('#saln').textContent = 'Ingresos menos gasto, en porcentaje del PIB de cada comunidad. En verde, superávit; en rojo, déficit. Dato provisional.';
+    $('#dpcn').textContent = 'Deuda entre los habitantes a 1 de enero de ' + A.poblacion + '. Buena parte se la deben al Estado, que les presta desde 2012. No incluye la deuda de los ayuntamientos.';
+
+    $('#tb').innerHTML = rico.concat([T]).map(function (c) {
+      var x = ult(c.cuentas), f = c.financiacion && neto(ult(c.financiacion)), b = c === T ? ' style="font-weight:700"' : '';
+      return '<tr' + b + '><td>' + esc(corto(c.n)) + '</td><td>' + n(c.pib_hab) + ' €</td><td>' + n(c.pib_ue) + '</td><td>' + n(c.renta_hab) + ' €</td><td>' + n(x[1]) + '</td><td>' + n(x[2]) + '</td><td class="' + cls(x[3]) + '">' + mas(x[3]) + '</td><td class="' + (c === T || f == null ? '' : cls(f)) + '">' + (f == null ? 'foral' : mas(f)) + '</td><td>' + n(ult(c.deuda)[1]) + '</td></tr>';
+    }).join('');
+    $('#tbn').textContent = 'De más a menos PIB por habitante (' + A.pib + '). Renta de los hogares después de impuestos, ' + A.renta + '. Cuentas de ' + A.cuentas + ', fondos de ' + A.financiacion + ' y deuda del ' + tri(A.deuda) + ', en millones de euros. En la última fila, el PIB y la renta son los de España. El total de ingresos y gasto descuenta lo que unas comunidades pagan a otras.';
+    $('#fbd').textContent = fecha(D.generado);
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -889,5 +969,6 @@
   if (page === 'ayudas') Promise.all([get('/brujula/data/ayudas.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { ayudas(r[0]); }).catch(err);
   if (page === 'sindicatos') Promise.all([get('/brujula/data/sindicatos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sindicatos(r[0]); }).catch(err);
   if (page === 'educacion') Promise.all([get('/brujula/data/educacion.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { educacion(r[0]); }).catch(err);
+  if (page === 'territorios') Promise.all([get('/brujula/data/territorios.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { territorios(r[0], r[1]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();
