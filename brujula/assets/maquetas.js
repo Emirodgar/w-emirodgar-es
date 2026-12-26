@@ -96,16 +96,6 @@
     }).join('');
   }
 
-  function ayudasExtra(a) {
-    var E_ = a.evolucion, tot = E_.anios.map(function (_, i) { return E_.series.reduce(function (s, x) { return s + x.valores[i]; }, 0); });
-    chartG('evol', { type: 'bar', data: { labels: E_.anios, datasets: E_.series.map(function (s, i) { return { label: s.destinatario, data: s.valores, backgroundColor: PAL[i % PAL.length] }; }) },
-      options: { scales: { x: { stacked: true }, y: { stacked: true, title: { display: true, text: 'M€ concedidos' } } }, interaction: { mode: 'index', intersect: false }, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10 } } } } });
-    leyendaGob('gob-evol', 2012);
-    $('#tby').innerHTML = E_.anios.map(function (y, i) { return [y, tot[i], i ? (tot[i] / tot[i - 1] - 1) * 100 : null]; }).reverse().map(function (r) {
-      return fila([r[0], gobPill(r[0]), n(r[1]), r[2] === null ? '–' : '<span class="' + cls(r[2]) + '">' + sg(r[2], 1) + ' %</span>']);
-    }).join('');
-  }
-
   function inicioLargo(m) {
     GOB = m.gobiernos; chartBase();
     var I = m.inicio;
@@ -135,21 +125,6 @@
     chart('huelga', { type: 'bar', data: { labels: s.huelgas.map(function (x) { return x.anio; }), datasets: [{ label: 'Jornadas perdidas (miles)', data: s.huelgas.map(function (x) { return x.jornadas_perdidas_miles; }), backgroundColor: COL.orange }] }, options: { plugins: { legend: { display: false } } } });
     sindicatosExtra(s);
     $('#tb').innerHTML = s.tabla.map(function (x) { return '<tr><td>' + esc(x.sindicato) + '</td><td>' + esc(x.ambito) + '</td><td>' + n(x.afiliados_miles) + '</td><td>' + n(x.delegados_miles) + '</td><td>' + n(x.subvenciones_meur, 1) + '</td></tr>'; }).join('');
-  }
-
-  /* ================= Ayudas ================= */
-  function ayudas(m) {
-    GOB = m.gobiernos; var a = m.ayudas; kpis(a.kpis); chartBase(); ayudasExtra(a);
-    chart('dest', { type: 'doughnut', data: { labels: a.por_destinatario.map(function (x) { return x.destinatario; }), datasets: [{ data: a.por_destinatario.map(function (x) { return x.meur; }), backgroundColor: PAL, borderColor: '#0d1322' }] }, options: { plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
-    chart('org', { type: 'bar', data: { labels: a.por_organismo.map(function (x) { return x.organismo; }), datasets: [{ label: 'M€', data: a.por_organismo.map(function (x) { return x.meur; }), backgroundColor: COL.acc }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } } } });
-    chart('tipo', { type: 'bar', data: { labels: a.por_tipo.map(function (x) { return x.tipo; }), datasets: [{ label: 'Nº de líneas', data: a.por_tipo.map(function (x) { return x.n; }), backgroundColor: COL.blue }] }, options: { plugins: { legend: { display: false } } } });
-    var dest = Array.from(new Set(a.convocatorias.map(function (c) { return c.destinatario; })));
-    tabs('filtro', [['', 'Todas']].concat(dest.map(function (d) { return [d, d]; })), function (d) {
-      $('#tb').innerHTML = a.convocatorias.filter(function (c) { return !d || c.destinatario === d; }).map(function (c) {
-        var pc = c.estado === 'Abierta' ? 'ok' : c.estado === 'Cerrada' ? 'bad' : c.estado === 'Cierra pronto' ? 'warn' : '';
-        return '<tr><td>' + esc(c.nombre) + '</td><td>' + esc(c.organismo) + '</td><td>' + esc(c.destinatario) + '</td><td>' + esc(c.cuantia) + '</td><td>' + esc(c.plazo) + '</td><td><span class="pill ' + pc + '">' + esc(c.estado) + '</span></td></tr>';
-      }).join('');
-    });
   }
 
   /* ================= Mapa base ================= */
@@ -250,11 +225,11 @@
   var page = document.body.getAttribute('data-page');
   var D = '/brujula/data/maquetas/';
   if ($('#largoplazo')) get(D + 'muestra.json').then(inicioLargo).catch(function () {});  // sección de muestra dentro del panel inicial
-  var cargas = { sindicatos: ['muestra'], ayudas: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
+  var cargas = { sindicatos: ['muestra'], 'mapa-sedes': ['sedes', 'espana'], territorios: ['muestra', 'espana'] }[page] || [];
   var nombres = { muestra: 'muestra.json', sedes: 'sedes.json', espana: 'espana.geojson' };
   Promise.all(cargas.map(function (k) { return get(D + nombres[k]); })).then(function (d) {
     if (page === 'sindicatos') sindicatos(d[0]);
-    else if (page === 'ayudas') ayudas(d[0]); else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
+    else if (page === 'mapa-sedes') { chartBase(); sedes(d[0], d[1]); } else if (page === 'territorios') territorios(d[0], d[1]);
      
   }).catch(function (e) { var m = $('#err'); if (m) { m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; } });
 })();

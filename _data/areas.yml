@@ -11,7 +11,7 @@
 # Las publicaciones se asignan a un área con `area: [slug, ...]` en su front matter.
 # No enlazar las maquetas de Brújula ni sus secciones con «Datos de muestra»
 # (educacion, comparativas).
-# Con datos reales (dic-2026): macro, ibex, bancos, empresas, patrimonios, funcionarios, smi, trabajadores, inmigracion, vivienda, energia, economia-sumergida, pensiones, presupuestos.
+# Con datos reales (dic-2026): macro, ibex, bancos, empresas, patrimonios, funcionarios, smi, trabajadores, inmigracion, vivienda, energia, economia-sumergida, pensiones, presupuestos, ayudas.
 
 areas:
   - slug: politica

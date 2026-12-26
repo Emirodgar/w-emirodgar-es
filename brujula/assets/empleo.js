@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/ y /brujula/presupuestos/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/ y /brujula/ayudas/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -636,6 +636,83 @@
     $('#f1').href = D.ejecucion.url;
   }
 
+  /* ================= Ayudas ================= */
+  function ayudas(D) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var col = function (s, k) { return s.map(function (x) { return x[k]; }); }, ult = function (s) { return s[s.length - 1]; }, suma = function (x, a, b) { return x.slice(a, b).reduce(function (t, y) { return t + y; }, 0); };
+    var MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' '), dia = function (f) { return +f.slice(8) + ' de ' + MESES[f.slice(5, 7) - 1] + ' de ' + f.slice(0, 4); }, corta = function (f) { return +f.slice(8) + ' ' + MESES[f.slice(5, 7) - 1].slice(0, 3) + ' ' + f.slice(0, 4); };
+    var idx = { mode: 'index', intersect: false }, mil = { ticks: { maxTicksLimit: 6, callback: function (x) { return n(x / 1000) + ' mil M€'; } } }, sinX = { grid: { display: false } }, eur = { label: function (t) { return t.dataset.label + ': ' + n(t.chart.options.indexAxis === 'y' ? t.parsed.x : t.parsed.y) + ' M€'; } };
+    var parte = function (s) { var r = [''], m = innerWidth < 640 ? 19 : 30; s.split(' ').forEach(function (x) { var k = r.length - 1; if ((r[k] + ' ' + x).length > m && r[k]) r.push(x); else r[k] += (r[k] ? ' ' : '') + x; }); return r.length > 2 ? [r[0], r[1] + '…'] : r; };
+    var ejeY = { stacked: true, grid: { display: false }, ticks: { autoSkip: false, font: { size: 10 } } };
+    var C = D.convocatorias, H = D.hogares, h = ult(H.serie), P = D.produccion.serie, p = ult(P), B = D.beneficiarios, bc = B.serie.filter(function (x) { return x[0] === B.tops.anio; })[0], b = ult(B.serie), hoy = new Date().toLocaleDateString('sv-SE');
+    $('#fecha').textContent = 'Convocatorias: hasta el ' + dia(C.hasta) + ' · Gasto: ' + h[0];
+    $('#fbd').textContent = dia(C.hasta);
+    $('#errata').textContent = (C.erratas.length ? 'La convocatoria ' + C.erratas.join(', ') + ' figura en la base con 80.000 M€ por error; aquí se usa el importe de su extracto oficial, 80 M€. ' : '') + (C.dudosas.length ? 'No se suma el importe de ' + C.dudosas.join(', ') + ', que parece un error de la base y está por revisar. ' : '') + (C.repetidas[0] ? 'Las ayudas registradas varias veces cuentan una sola: ' + n(C.repetidas[0]) + ' fichas repetidas, por ' + n(C.repetidas[1]) + ' M€. ' : '');
+
+    var A = D.abiertas.datos.map(function (x) {
+      var o = { cod: x[0], fecha: x[1], tit: x[2], org: x[3], para: x[4], imp: x[5], plazo: '', orden: x[7] || '9999', ok: true, firme: true }, dias = x[7] ? Math.round((new Date(x[7]) - new Date(hoy)) / 864e5) : null;
+      if (x[7]) { o.ok = dias >= 0; o.plazo = x[6] && x[6] > hoy ? '<span class="pill">Del ' + corta(x[6]) + ' al ' + corta(x[7]) + '</span>' : '<span class="pill warn">' + (dias === 0 ? 'Acaba hoy' : dias === 1 ? 'Acaba mañana' : 'Hasta el ' + corta(x[7])) + '</span>'; }
+      else if (x[9]) { o.firme = false; o.plazo = 'Publicada el ' + corta(x[1]) + '. ' + (x[8] ? esc(x[8]) + '. ' : '') + 'Consta como abierta, sin fecha límite.'; }
+      else { o.firme = false; o.plazo = 'Publicada el ' + corta(x[1]) + '. ' + esc(x[8] || 'Sin plazo indicado'); }
+      return o;
+    }).filter(function (x) { return x.ok; }).sort(function (x, y) { return y.firme - x.firme || (x.orden < y.orden ? -1 : x.orden > y.orden ? 1 : y.fecha < x.fecha ? -1 : 1); });
+    var firmes = A.filter(function (x) { return x.firme; }).length;
+    kpis([['Ayudas con plazo', n(firmes), 'del Estado, con fecha límite'],
+          ['Convoca el Estado', n(C.importe) + ' M€', n(C.n) + ' convocatorias en 12 meses'],
+          ['Concesión directa', n(C.directa / C.importe * 100) + ' %', 'del dinero que convoca el Estado'],
+          ['Ayudas a hogares', n(suma(h, 1, 6)) + ' M€', h[0] + ', sin jubilación ni viudedad'],
+          ['Empresas e inversión', n(p[1] + p[2]) + ' M€', p[0] + ', todas las administraciones']]);
+    var PARA = [['', 'Todas'], ['Particulares', 'Particulares'], ['Pymes y autónomos', 'Pymes y autónomos'], ['Grandes empresas', 'Grandes empresas'], ['Entidades sin ánimo de lucro y administraciones', 'Entidades']];
+    tabs('filtro', PARA, function (k) {
+      var X = A.filter(function (x) { return !k || x.para.indexOf(k) >= 0; });
+      $('#tb').innerHTML = X.map(function (x) {
+        return '<tr><td style="white-space:normal;min-width:230px"><a href="https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/' + x.cod + '">' + esc(x.tit) + '</a><div style="margin-top:5px;font-weight:400">' + x.plazo + '</div></td><td>' + (x.imp >= 1 ? n(x.imp, 1) + ' M€' : n(x.imp * 1e6) + ' €') + '</td><td style="white-space:normal;min-width:130px">' + esc(x.para.join(', ').replace('Entidades sin ánimo de lucro y administraciones', 'Entidades')) + '</td><td style="white-space:normal;min-width:130px">' + esc(x.org) + '</td></tr>';
+      }).join('') || '<tr><td colspan="4">Ahora no hay ninguna de este tipo.</td></tr>';
+    });
+    $('#tbn').textContent = 'Solo ayudas del Estado que se reparten por concurso. Primero, las ' + firmes + ' con fecha límite (algunas aún no han abierto); después, las que no la indican, casi siempre porque el plazo cuenta desde que salen en el BOE: comprueba en el enlace si siguen abiertas. Comunidades y ayuntamientos publican muchas más, en la misma base de datos. «Entidades» son asociaciones, fundaciones y administraciones.';
+
+    var CH = ['#a78bfa', COL.blue, COL.ok, COL.acc, COL.mut], an = col(H.serie, 0);
+    chartG('hogar', { type: 'bar', data: { labels: an, datasets: H.campos.slice(1, 6).map(function (g, i) { return { label: g, data: col(H.serie, i + 1), backgroundColor: CH[i] }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: Object.assign({ footer: function (t) { return 'Total: ' + n(suma(H.serie[t[0].dataIndex], 1, 6)) + ' M€'; } }, eur) } }, scales: { x: Object.assign({ stacked: true }, sinX), y: Object.assign({ stacked: true, min: 0 }, mil) } } });
+    leyendaGob('gob-hogar', an[0], h[0], 'el gasto en paro sube con las crisis, gobierne quien gobierne.');
+    $('#hogarn').textContent = 'Todas las administraciones. No suma las pensiones de jubilación, viudedad y orfandad, que en ' + h[0] + ' fueron ' + n(h[6]) + ' M€. «Enfermedad e incapacidad» incluye bajas y pensiones de incapacidad; «Paro» incluye los ERTE.';
+    chartG('prod', { type: 'bar', data: { labels: col(P, 0), datasets: [{ label: 'Subvenciones a la producción', data: col(P, 1), backgroundColor: COL.acc }, { label: 'Ayudas a la inversión', data: col(P, 2), backgroundColor: COL.blue }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: eur } }, scales: { x: Object.assign({ stacked: true }, sinX), y: Object.assign({ stacked: true, min: 0 }, mil) } } });
+    leyendaGob('gob-prod', P[0][0], p[0], 'influyen también las crisis y los fondos europeos.');
+    $('#prodn').textContent = 'Todas las administraciones. Las primeras abaratan producir o vender (transporte, energía, contratación); las segundas pagan parte de una inversión.';
+
+    var O = C.organos;
+    chart('org', { type: 'bar', data: { labels: O.map(function (x) { return parte(x[0]); }), datasets: [{ label: 'Por concurso', data: col(O, 1), backgroundColor: COL.ok }, { label: 'Concesión directa', data: col(O, 2), backgroundColor: COL.acc }] },
+      options: { indexAxis: 'y', interaction: { mode: 'index', intersect: false, axis: 'y' }, plugins: { legend: leyenda, tooltip: { callbacks: Object.assign({ title: function (t) { return O[t[0].dataIndex][0]; }, footer: function (t) { return n(O[t[0].dataIndex][3]) + ' convocatorias'; } }, eur) } }, scales: { x: Object.assign({ stacked: true }, mil), y: ejeY } } });
+    $('#orgn').textContent = 'Del ' + dia(C.desde) + ' al ' + dia(C.hasta) + '. En la concesión directa el dinero va a quien cumple los requisitos o a alguien ya elegido, sin comparar solicitudes: así son ' + n(C.n_directa) + ' de las ' + n(C.n) + '. Del total, ' + n(C.prestamos) + ' M€ no son dinero a fondo perdido, sino sobre todo préstamos y avales.';
+    var J = C.objetos;
+    chart('obj', { type: 'bar', data: { labels: J.map(function (x) { return parte(x[0]); }), datasets: [{ label: 'Convocado', data: col(J, 1), backgroundColor: COL.acc }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: Object.assign({ title: function (t) { return J[t[0].dataIndex][0]; }, footer: function (t) { return n(J[t[0].dataIndex][2]) + ' convocatorias'; } }, eur) } }, scales: { x: mil, y: { grid: { display: false }, ticks: ejeY.ticks } } } });
+    $('#objn').textContent = 'Las mismas convocatorias, por la finalidad que declara cada ministerio. Se dirigen a: ' + C.para.map(function (x) { return x[0].toLowerCase() + ' (' + n(x[1]) + ')'; }).join(', ') + '. Una misma convocatoria puede admitir a varios.';
+
+    var CB = [COL.acc, COL.blue, '#22d3ee', COL.ok, '#a78bfa', COL.mut];
+    chart('ben', { type: 'bar', data: { labels: B.serie.map(function (x) { return x[0] === b[0] && String(C.hasta).slice(5) < '12-31' && x[0] === +C.hasta.slice(0, 4) ? [String(x[0]), 'incompleto'] : String(x[0]); }), datasets: B.campos.slice(2).map(function (g, i) { return { label: g, data: col(B.serie, i + 2), backgroundColor: CB[i] }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: Object.assign({ footer: function (t) { var x = B.serie[t[0].dataIndex]; return 'Total: ' + n(suma(x, 2)) + ' M€ · ' + n(x[1]) + ' beneficiarios'; } }, eur) } }, scales: { x: Object.assign({ stacked: true }, sinX), y: Object.assign({ stacked: true, min: 0 }, mil) } } });
+    $('#benn').textContent = 'Quienes reciben 100.000 € o más en un año, de cualquier administración: ' + n(bc[1]) + ' en ' + bc[0] + ', con ' + n(suma(bc, 2)) + ' M€. «Otros» son cooperativas, comunidades de vecinos y particulares, entre otros. La base solo conserva los últimos años.';
+    $('#topa').textContent = '(' + B.tops.anio + ')';
+    tabs('topt', [['Empresas', 'Empresas'], ['Ayuntamientos, universidades y otros organismos', 'Organismos'], ['Asociaciones, fundaciones y partidos', 'Asociaciones y partidos']], function (k) {
+      var X = B.tops.datos[k];
+      chart('top', { type: 'bar', data: { labels: X.map(function (x) { return parte(x[0]); }), datasets: [{ label: 'Ayuda', data: col(X, 1), backgroundColor: COL.acc }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { title: function (t) { return X[t[0].dataIndex][0]; }, label: function (t) { return n(t.parsed.x, 1) + ' M€'; } } } }, scales: { x: { ticks: { maxTicksLimit: 6, callback: function (x) { return n(x) + ' M€'; } } }, y: { grid: { display: false }, ticks: ejeY.ticks } } } });
+    });
+    $('#topn').textContent = 'Nombres tal como figuran en la base oficial. En préstamos y avales cuenta la ventaja que suponen, no el importe entero. No aparecen el Estado ni las comunidades.';
+
+    var S = D.sectores;
+    chart('sect', { type: 'bar', data: { labels: S.datos.map(function (x) { return parte(x[0]); }), datasets: [{ label: 'Subvenciones a la producción', data: col(S.datos, 1), backgroundColor: COL.acc }, { label: 'Ayudas a la inversión', data: col(S.datos, 2), backgroundColor: COL.blue }] },
+      options: { indexAxis: 'y', interaction: { mode: 'index', intersect: false, axis: 'y' }, plugins: { legend: leyenda, tooltip: { callbacks: eur } }, scales: { x: Object.assign({ stacked: true }, mil), y: ejeY } } });
+    $('#sectn').textContent = 'Todas las administraciones en ' + S.anio + ', último año con este detalle. Las ayudas europeas al campo que paga directamente la UE no están incluidas.';
+    var N = D.numero;
+    chart('num', { type: 'line', data: { labels: col(N, 0), datasets: [['Ayuntamientos y diputaciones', 3, COL.blue], ['Comunidades autónomas', 2, COL.ok], ['Estado', 1, COL.acc]].map(function (x) { return { label: x[0], data: col(N, x[1]), borderColor: x[2], backgroundColor: x[2], borderWidth: 2.5, pointRadius: 2, tension: .2 }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y); } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x); } } } } } });
+    $('#numn').textContent = 'Número de convocatorias registradas, no su importe. Las de ' + ult(N)[0] + ' llegan hasta el ' + dia(C.hasta) + '. La obligación de registrarlas todas empezó en 2016, y ese año constan muchas menos.';
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -647,5 +724,6 @@
   if (page === 'economia-sumergida') Promise.all([get('/brujula/data/economia-sumergida.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sumergida(r[0], r[1]); }).catch(err);
   if (page === 'pensiones') Promise.all([get('/brujula/data/pensiones.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { pensiones(r[0], r[1]); }).catch(err);
   if (page === 'presupuestos') Promise.all([get('/brujula/data/presupuestos.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { presupuestos(r[0]); }).catch(err);
+  if (page === 'ayudas') Promise.all([get('/brujula/data/ayudas.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { ayudas(r[0]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

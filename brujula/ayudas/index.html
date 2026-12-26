@@ -3,23 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ayudas (maqueta) | Brújula</title>
-<meta name="description" content="Maqueta del panel de ayudas y subvenciones: evolución, gobierno de cada momento, importes y convocatorias.">
+<title>Ayudas y subvenciones públicas | Brújula</title>
+<meta name="description" content="Ayudas y subvenciones públicas en España con datos oficiales: convocatorias del Estado con plazo abierto, a quién van las ayudas, qué ministerio las da y quién recibe más.">
 <meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://emirodgar.es/brujula/ayudas/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/brujula/assets/shell.css">
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
-<link rel="stylesheet" href="/brujula/assets/brujula.css?v=4">
+<link rel="stylesheet" href="/brujula/assets/brujula.css">
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="ayudas">
-<script src="/brujula/assets/shell.js?v=4"></script>
-<header class="top"><h1><em>Ayudas</em> · Ayudas y subvenciones de ámbito nacional</h1><span class="meta">Maqueta</span></header>
-<div class="maqueta"><b>Maqueta</b><span>Datos de muestra, no reales: sirven para definir el diseño del panel.</span></div>
+<script src="/brujula/assets/shell.js?v=20"></script>
+<header class="top"><h1><em>Ayudas</em> · Cuánto se da, a quién y qué se puede pedir</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid"><section class="card"><h2><span>Ayudas concedidas <em>por año</em> y gobierno (M€)</span></h2><div class="body"><div class="chart" style="height:360px"><canvas id="evol" role="img" aria-label="Gráfico evol"></canvas></div></div><div class="gobleg" id="gob-evol"></div></section><section class="card"><h2><span>Cada año: <em>gobierno y total</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>Año</th><th>Gobierno</th><th>Total M€</th><th>Variación</th></tr></thead><tbody id="tby"></tbody></table></div></section></div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))"><section class="card"><h2><span>Por <em>destinatario</em> (M€)</span></h2><div class="body"><div class="chart" style="height:280px"><canvas id="dest" role="img" aria-label="Gráfico dest"></canvas></div></div></section><section class="card"><h2><span>Por <em>organismo</em> (M€)</span></h2><div class="body"><div class="chart" style="height:280px"><canvas id="org" role="img" aria-label="Gráfico org"></canvas></div></div></section><section class="card"><h2><span>Por <em>tipo</em> de ayuda</span></h2><div class="body"><div class="chart" style="height:280px"><canvas id="tipo" role="img" aria-label="Gráfico tipo"></canvas></div></div></section></div><div class="grid one"><section class="card"><h2><span>Convocatorias</span><div class="tabs" id="filtro" role="group" aria-label="Destinatario"></div></h2><div class="scroll"><table class="t"><thead><tr><th>Ayuda</th><th>Organismo</th><th>Destinatario</th><th>Cuantía</th><th>Plazo</th><th>Estado</th></tr></thead><tbody id="tb"></tbody></table></div></section></div>
-<p class="note">Esta página es una maqueta para decidir el diseño del panel. Ninguna cifra es real ni verificada; cuando el panel se construya, cada dato llevará su fuente y su fecha como en el resto de Brújula.</p>
-<script src="/brujula/assets/maquetas.js?v=7"></script>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Convocatorias del Estado <em>para pedir ahora</em></span><div class="tabs" id="filtro" role="group" aria-label="Para quién"></div></h2><div class="scroll" style="max-height:560px"><table class="t"><thead><tr><th>Ayuda y plazo</th><th>Presupuesto</th><th>Para quién</th><th>Ministerio</th></tr></thead><tbody id="tb"></tbody></table></div><p class="note" style="padding-bottom:12px" id="tbn"></p></section></div>
+
+<div class="grid"><section class="card"><h2><span>Ayudas en dinero <em>a los hogares</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="hogar" role="img" aria-label="Ayudas en dinero a hogares por motivo y año"></canvas></div></div><div class="gobleg" id="gob-hogar"></div><p class="note" style="padding-bottom:12px" id="hogarn"></p></section><section class="card"><h2><span>Subvenciones a <em>empresas e inversión</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="prod" role="img" aria-label="Subvenciones a la producción y ayudas a la inversión por año"></canvas></div></div><div class="gobleg" id="gob-prod"></div><p class="note" style="padding-bottom:12px" id="prodn"></p></section></div>
+<div class="grid"><section class="card"><h2><span>Qué ministerios <em>convocan más dinero</em></span></h2><div class="body"><div class="chart" style="height:660px"><canvas id="org" role="img" aria-label="Importe convocado por ministerio"></canvas></div></div><p class="note" style="padding-bottom:12px" id="orgn"></p></section><section class="card"><h2><span>Para qué <em>son</em></span></h2><div class="body"><div class="chart" style="height:660px"><canvas id="obj" role="img" aria-label="Importe convocado por finalidad"></canvas></div></div><p class="note" style="padding-bottom:12px" id="objn"></p></section></div>
+<div class="grid"><section class="card"><h2><span>Quién recibe <em>las grandes ayudas</em></span></h2><div class="body"><div class="chart" style="height:360px"><canvas id="ben" role="img" aria-label="Ayudas a grandes beneficiarios por tipo y año"></canvas></div></div><p class="note" style="padding-bottom:12px" id="benn"></p></section><section class="card"><h2 style="flex-wrap:wrap"><span>Los que <em>más reciben</em> <small id='topa'></small></span><div class="tabs" id="topt" role="group" aria-label="Filtro"></div></h2><div class="body"><div class="chart" style="height:440px"><canvas id="top" role="img" aria-label="Mayores beneficiarios de ayudas públicas"></canvas></div></div><p class="note" style="padding-bottom:12px" id="topn"></p></section></div>
+<div class="grid"><section class="card"><h2><span>Qué actividades <em>se subvencionan</em></span></h2><div class="body"><div class="chart" style="height:420px"><canvas id="sect" role="img" aria-label="Subvenciones y ayudas a la inversión por actividad"></canvas></div></div><p class="note" style="padding-bottom:12px" id="sectn"></p></section><section class="card"><h2><span>Cuántas convocatorias <em>salen cada año</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="num" role="img" aria-label="Número de convocatorias por administración y año"></canvas></div></div><p class="note" style="padding-bottom:12px" id="numn"></p></section></div>
+
+<p class="note">Fuentes: convocatorias y beneficiarios, <a href="https://www.infosubvenciones.es/bdnstrans/GE/es/index">Base de Datos Nacional de Subvenciones</a> (origen de los datos: Intervención General de la Administración del Estado), consultada el <span id="fbd"></span>; ayudas a hogares y empresas por año, <a href="https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table?lang=en">Eurostat, gov_10a_exp</a>.
+Notas: el importe de una convocatoria es lo máximo que se puede repartir, no lo que acaba pagándose. <span id="errata"></span>Solo se nombran empresas y entidades, nunca personas. Los importes no descuentan la inflación. Para prestaciones como el Ingreso Mínimo Vital, el paro o las becas, con requisitos y cuantías, está el <a href="/catalogo-ayudas-espana/">catálogo de ayudas sociales</a>. Datos en <a href="/brujula/data/ayudas.json">JSON</a>.</p>
+<script src="/brujula/assets/empleo.js?v=11"></script>
 </body>
 </html>
