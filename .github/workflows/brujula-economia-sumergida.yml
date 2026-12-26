@@ -1,0 +1,48 @@
+name: Brújula, economía sumergida
+
+on:
+  schedule:
+    # Son datos anuales: basta con mirar cada lunes. Si una fuente cambia de formato, el script falla y GitHub avisa.
+    - cron: '5 14 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brujula-fichas   # compartido con los demás workflows de Brújula: escriben el índice y el sitemap de fichas
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # la punta de la rama, no el commit del disparo
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install openpyxl xlrd
+
+      - name: Actualizar datos
+        run: python3 scripts/brujula/build_sumergida.py
+
+      - name: Commit y push de lo que haya cambiado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add brujula/data/economia-sumergida.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "Actualiza economía sumergida ($(date +%F))"
+          git pull --rebase
+          git push

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Economía Sumergida | Brújula</title>
-<meta name="description" content="Dinero ilícito en España: estimación anual, desglose por tipo, dinero que sale del país. Datos de muestra para definir el diseño.">
+<title>Economía sumergida | Brújula</title>
+<meta name="description" content="Economía sumergida en España con fuentes citadas: cuánto pesa según cada método, IVA que no se ingresa, lucha contra el fraude, trabajo no declarado y mapa por comunidades.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://emirodgar.es/brujula/economia-sumergida/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -12,27 +12,27 @@
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
 <link rel="stylesheet" href="/brujula/assets/brujula.css">
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
+<script src="/brujula/assets/vendor/leaflet/leaflet.js"></script>
+<link rel="stylesheet" href="/brujula/assets/vendor/leaflet/leaflet.css">
 </head>
 <body data-page="economia-sumergida">
-<script src="/brujula/assets/shell.js?v=8"></script>
-<header class="top"><h1><em>Economía Sumergida</em> · Dinero ilícito y no declarado</h1><span class="meta" id="fecha"></span></header>
-<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<script src="/brujula/assets/shell.js?v=17"></script>
+<header class="top"><h1><em>Economía sumergida</em> · Lo que no se declara, según quién lo mida</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid one"><section class="card"><h2><span>Dinero ilícito generado <em>anualmente</em></span></h2><div class="body"><div class="chart" style="height:400px"><canvas id="evoDineroIlicito" role="img" aria-label="Evolución del dinero ilícito generado en España"></canvas></div></div></section></div>
-<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
-<div class="grid"><section class="card"><h2><span>Desglose por <em>tipo</em> (% del dinero ilícito)</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="desglose" role="img" aria-label="Distribución del dinero ilícito por tipo"></canvas></div></div></section><section class="card"><h2><span>Dinero que se queda en <em>España</em> vs sale</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="transido" role="img" aria-label="Dinero ilícito que permanece en España versus sale del país"></canvas></div></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Comparativa internacional <em>dinero ilícito</em> (% PIB)</span></h2><div class="body"><table class="t"><thead><tr><th>País</th><th>% del PIB (rango)</th><th>M€ anuales (estimado)</th></tr></thead><tbody id="comparativa"></tbody></table></div></section></div>
-<div class="grid"><section class="card"><h2><span>Dinero ilícito por <em>tipo y origen</em></span></h2><div class="body"><table class="t"><thead><tr><th>Tipo de ilícito</th><th>M€ anuales</th><th>% del total</th><th>% que sale de España</th></tr></thead><tbody id="tipos"></tbody></table></div></section><section class="card"><h2><span>Regiones con mayor <em>dinero ilícito</em></span></h2><div class="body"><table class="t"><thead><tr><th>Comunidad Autónoma</th><th>M€ anuales</th><th>% de población</th></tr></thead><tbody id="regiones"></tbody></table></div></section></div>
-<p class="note" style="margin-top:12px">Fuente: Órgano Centralizado de Prevención (Notarios), Policía Nacional, UNODC. Datos de muestra para visualizar el diseño.</p>
-<script src="/brujula/assets/maquetas.js?v=11"></script>
-<script>
-if (document.body.dataset.page === 'economia-sumergida') {
-  fetch('/brujula/data/maquetas/muestra.json')
-    .then(r => r.json())
-    .then(d => window.economiaSumergidaPage && window.economiaSumergidaPage(d.economia_sumergida || {}))
-    .catch(e => document.getElementById('err').textContent = e.message);
-}
-</script>
+
+<div class="grid"><section class="card"><h2><span>Cuánto pesa <em>según cada método</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="estima" role="img" aria-label="Economía sumergida en porcentaje del PIB según tres métodos, España y Unión Europea"></canvas></div></div><p class="note" style="padding-bottom:12px" id="estiman"></p></section><section class="card"><h2><span>Qué hay en la <em>cifra oficial</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="partes" role="img" aria-label="Componentes de la economía no observada en porcentaje del PIB"></canvas></div></div><p class="note" style="padding-bottom:12px" id="partesn"></p></section></div>
+
+<div class="grid one"><section class="card"><h2><span>IVA que <em>no se ingresa</em></span></h2><div class="body"><div class="chart" style="height:360px"><canvas id="iva" role="img" aria-label="IVA que se debería ingresar y no se ingresa, España y Unión Europea"></canvas></div></div><div class="gobleg" id="gob-iva"></div><p class="note" style="padding-bottom:12px" id="ivan"></p></section></div>
+<div class="grid one"><section class="card"><h2><span>IVA que no se ingresa, <em>por países</em> <small id='paisa'></small></span></h2><div class="body"><div class="chart" style="height:560px"><canvas id="paises" role="img" aria-label="IVA no ingresado por país de la Unión Europea"></canvas></div></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Lo que recupera <em>Hacienda</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="fraude" role="img" aria-label="Resultados de la lucha contra el fraude de la Agencia Tributaria"></canvas></div></div><div class="gobleg" id="gob-fraude"></div><p class="note" style="padding-bottom:12px" id="frauden"></p></section><section class="card"><h2 style="flex-wrap:wrap"><span>Lo que descubre <em>la Inspección de Trabajo</em></span><div class="tabs" id="itsst" role="group" aria-label="Medida"></div></h2><div class="body"><div class="chart" style="height:320px"><canvas id="itss" role="img" aria-label="Empleos aflorados y falsos autónomos regularizados por la Inspección de Trabajo"></canvas></div></div><p class="note" style="padding-bottom:12px" id="itssn"></p></section></div>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Economía sumergida <em>por comunidad autónoma</em></span><div class="tabs" id="metrica" role="group" aria-label="Medida del mapa"></div></h2><div class="mapwrap" style="isolation:isolate"><div id="mapa" class="mapa" style="height:520px"></div></div><p class="note" style="padding-bottom:12px" id="ccaan"></p></section></div>
+<div class="grid one"><section class="card"><div class="scroll"><table class="t"><thead><tr><th>Comunidad</th><th>% del PIB en <span id="c0"></span></th><th>% del PIB en <span id="c1"></span></th><th>Cambio, en puntos</th></tr></thead><tbody id="ccaa"></tbody></table></div></section></div>
+
+<p class="note">Fuentes: estimaciones y cifra oficial, <a href="https://data.consilium.europa.eu/doc/document/ST-16481-2026-ADD-26/en/pdf">Comisión Europea, ficha de España de «Mind the Gap 2026»</a>; IVA, <a href="https://taxation-customs.ec.europa.eu/taxation/vat/fight-against-vat-fraud/vat-gap_en">Comisión Europea, brecha del IVA</a>; fraude, Agencia Tributaria, <a id="f1">memoria anual</a> y <a id="f2">avance del último año</a>; Inspección de Trabajo, <a id="f3">informe anual</a>; trabajo no declarado, <a id="f4">Autoridad Laboral Europea</a>; comunidades, Universidad de Murcia para el Consejo Económico y Social de la Región de Murcia, según la <a id="f5">tabla que reproduce Ángel Martínez</a>.
+Notas: nadie mide la economía sumergida de forma directa; todo lo que se expresa en porcentaje del PIB es una estimación. Hay cálculos más altos: un <a href="https://www.infobae.com/espana/2025/03/21/espana-es-el-tercer-pais-de-la-union-europea-con-mayor-peso-de-la-economia-sumergida-supone-el-24-del-pib/">estudio de Pappadà y Rogoff</a> la sitúa en el 24 % del PIB. No se publica cuánto dinero ilícito mueve cada delito, cuánto sale del país ni su reparto por regiones, así que no se muestra. Los importes no descuentan la inflación. Datos en <a href="/brujula/data/economia-sumergida.json">JSON</a>.</p>
+<script src="/brujula/assets/empleo.js?v=8"></script>
 </body>
 </html>

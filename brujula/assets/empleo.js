@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/ y /brujula/energia/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/ y /brujula/economia-sumergida/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -430,6 +430,58 @@
     $('#paises').innerHTML = P.datos.map(function (x) { return '<tr' + (x[0] === 'España' ? ' style="font-weight:700"' : '') + '><td>' + esc(x[0]) + '</td><td>' + n(x[1], 1) + ' %</td><td>' + n(x[2], 1) + ' %</td><td>' + n(x[3], 3) + '</td><td>' + n(x[4], 3) + '</td></tr>'; }).join('');
   }
 
+  /* ================= Economía sumergida ================= */
+  function sumergida(D, geo) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var sg = function (v, d) { return (v > 0 ? '+' : '') + n(v, d); };
+    var ult = function (s, k) { return s[s.length - 1 - (k || 0)]; }, v = function (a, b) { return (a / b - 1) * 100; }, col = function (s, k) { return s.map(function (x) { return x[k]; }); };
+    var idx = { mode: 'index', intersect: false }, pct = { ticks: { callback: function (x) { return n(x) + ' %'; } } }, sinX = { grid: { display: false } };
+    var E = D.estimaciones, of = E[0], NO = D.no_observada, I = D.iva, i = ult(I.serie), F = D.fraude.serie, f = ult(F), T = ult(D.trabajo.serie), A = D.inspeccion.aflorado, a = ult(A), S = D.inspeccion.falsos_autonomos;
+    $('#fecha').textContent = 'Últimos datos: estimaciones de ' + of.anio + ' y ' + E[1].anio + ' · IVA: ' + i[0] + ' · Hacienda e Inspección: ' + f[0];
+    kpis([['Economía no observada, oficial', n(of.es, 1) + ' % del PIB', 'unos ' + n(NO.meur / 1000) + '.000 M€ · UE: ' + n(of.ue, 1) + ' % · ' + of.anio],
+          ['Otras estimaciones', n(E[1].es, 1) + '–' + n(E[2].es, 1) + ' %', 'del PIB, según el método · ' + E[1].anio + ' y ' + E[2].anio],
+          ['IVA que no se ingresa', n(i[3]) + ' M€', n(i[1], 1) + ' % del total · UE: ' + n(i[2], 1) + ' % · ' + i[0]],
+          ['Trabajo no declarado', n(T[1], 1) + ' %', 'del sector privado · UE: ' + n(T[2], 1) + ' % · ' + T[0]],
+          ['Recuperado por Hacienda', n(f[1]) + ' M€', sg(v(f[1], ult(F, 1)[1]), 1) + ' % en un año · ' + f[0]],
+          ['Empleos aflorados', n(a[1]), sg(v(a[1], ult(A, 1)[1]), 1) + ' % en un año · ' + a[0]]]);
+
+    chart('estima', { type: 'bar', data: { labels: [['Oficial', '(estadística)'], ['EY', '(uso de efectivo)'], ['Schneider', '(modelo)']], datasets: [{ label: 'España', data: E.map(function (x) { return x.es; }), backgroundColor: COL.acc }, { label: 'Unión Europea', data: E.map(function (x) { return x.ue; }), backgroundColor: COL.blue }] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { var x = E[t[0].dataIndex]; return x.quien + ' · ' + x.anio; }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' % del PIB'; } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, pct) } } });
+    $('#estiman').textContent = 'En porcentaje del PIB. La cifra oficial ya está sumada al PIB que publica el INE. Los modelos parten de indicios, como el dinero en efectivo o el paro, y suelen dar resultados más altos.';
+    chart('partes', { type: 'bar', data: { labels: NO.partes.map(function (x) { var p = x[0].split(' '), m = Math.ceil(p.length / 2); return [p.slice(0, m).join(' '), p.slice(m).join(' ')]; }), datasets: [{ data: col(NO.partes, 1), backgroundColor: [COL.acc, COL.bad, COL.mut, COL.blue] }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return n(c.parsed.x, 1) + ' % del PIB'; } } } }, scales: { x: { ticks: { callback: function (x) { return n(x, 1) + ' %'; } } }, y: { grid: { display: false } } } } });
+    $('#partesn').textContent = 'En porcentaje del PIB de ' + of.anio + '. Los sectores con más actividad oculta son ' + NO.sectores.map(function (x) { return x[0].toLowerCase() + ' (' + n(x[1], 1) + ' % de lo que produce)'; }).join(', ').replace(/, ([^,]*\([^)]*\))$/, ' y $1') + '.';
+
+    var P = I.serie;
+    chartG('iva', { type: 'line', data: { labels: col(P, 0), datasets: [[1, 'España', COL.acc], [2, 'Unión Europea', COL.blue]].map(function (r) { return { label: r[1], data: col(P, r[0]), borderColor: r[2], backgroundColor: r[2], borderWidth: 2.5, pointRadius: 2, pointHoverRadius: 4, tension: .2 }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' %' + (c.datasetIndex ? '' : ' (' + n(P[c.dataIndex][3]) + ' M€)'); } } } }, scales: { x: sinX, y: Object.assign({ min: 0 }, pct) } } });
+    leyendaGob('gob-iva', P[0][0], i[0], 'influyen también las quiebras, los impagos y el ciclo económico.');
+    $('#ivan').textContent = 'Parte del IVA que debería ingresarse y no llega. Incluye fraude, pero también impagos, quiebras y errores. Para ' + I.prevision[0] + ' la Comisión adelanta un ' + n(I.prevision[1], 1) + ' % en España (' + n(I.prevision[2]) + ' M€), aún como previsión.';
+    var L = I.paises; $('#paisa').textContent = '(' + i[0] + ')';
+    chart('paises', { type: 'bar', data: { labels: col(L, 0), datasets: [{ data: col(L, 1), backgroundColor: L.map(function (x) { return x[0] === 'España' ? COL.acc : '#33456b'; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return n(c.parsed.x, 1) + ' % del IVA debido'; } } } }, scales: { x: pct, y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 11 } } } } } });
+
+    chartG('fraude', { type: 'bar', data: { labels: col(F, 0), datasets: [{ label: 'Resultados', data: col(F, 1), backgroundColor: COL.acc }] },
+      options: { interaction: idx, plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { var x = F[c.dataIndex]; return n(x[1]) + ' M€' + (x[2] ? ' · ' + n(x[2], 2) + ' € por cada euro gastado' : ''); } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x) + ' M€'; } } } } } });
+    leyendaGob('gob-fraude', F[0][0], f[0], 'las devoluciones extraordinarias denegadas mueven mucho la cifra de cada año.');
+    $('#frauden').textContent = 'Suma lo ingresado tras las inspecciones, las devoluciones denegadas y las declaraciones presentadas fuera de plazo. No es todo economía sumergida.';
+    var MI = { a: [A, 'Empleos aflorados', 'Suma altas en la Seguridad Social, extranjeros sin permiso de trabajo y jornadas ampliadas. Depende de cuánto se inspecciona, no solo de cuánto fraude hay.'],
+               f: [S, 'Falsos autónomos regularizados', 'Trabajadores que figuraban como autónomos y debían ser asalariados. Los saltos se deben sobre todo a las plataformas digitales.'] };
+    tabs('itsst', [['a', 'Empleos aflorados'], ['f', 'Falsos autónomos']], function (k) {
+      var X = MI[k]; $('#itssn').textContent = X[2];
+      chart('itss', { type: 'bar', data: { labels: col(X[0], 0), datasets: [{ label: X[1], data: col(X[0], 1), backgroundColor: COL.blue }] }, options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return n(c.parsed.y) + ' personas'; } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (x) { return n(x); } } } } } });
+    });
+
+    var C = D.ccaa, dif = function (c) { return c.v[0] == null ? null : c.v[1] - c.v[0]; };
+    $('#c0').textContent = C.anios[0]; $('#c1').textContent = C.anios[1];
+    var fila = function (x, b) { return '<tr' + (b ? ' style="font-weight:700"' : '') + '><td>' + esc(x.n) + '</td><td>' + n(x.v[0], 1) + ' %</td><td>' + n(x.v[1], 1) + ' %</td><td>' + sg(dif(x), 1) + '</td></tr>'; };
+    $('#ccaa').innerHTML = fila({ n: 'España', v: C.espana }, true) + C.datos.filter(function (x) { return x.v[0] != null; }).sort(function (x, y) { return y.v[1] - x.v[1]; }).map(function (x) { return fila(x); }).join('');
+    $('#ccaan').textContent = 'Estimación de la Universidad de Murcia, en porcentaje del PIB de cada comunidad. No cubre Ceuta ni Melilla. 2020 fue el año de la pandemia, con el PIB hundido.';
+    mapaCcaa(geo, C.datos, { b: ['% del PIB, ' + C.anios[1], function (c) { return c.v[1]; }, ' %'], a: ['% del PIB, ' + C.anios[0], function (c) { return c.v[0]; }, ' %'] });
+    [['f1', D.fraude.url], ['f2', D.fraude.url_avance], ['f3', D.inspeccion.url], ['f4', D.trabajo.url], ['f5', C.url]].forEach(function (x) { $('#' + x[0]).href = x[1]; });
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -438,5 +490,6 @@
   if (page === 'inmigracion') Promise.all([get('/brujula/data/inmigracion.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { inmigracion(r[0], r[1]); }).catch(err);
   if (page === 'vivienda') Promise.all([get('/brujula/data/vivienda.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { vivienda(r[0], r[1]); }).catch(err);
   if (page === 'energia') Promise.all([get('/brujula/data/energia.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { energia(r[0]); }).catch(err);
+  if (page === 'economia-sumergida') Promise.all([get('/brujula/data/economia-sumergida.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sumergida(r[0], r[1]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();
