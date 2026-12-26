@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Energía | Brújula</title>
-<meta name="description" content="Sector energético en España: producción renovable, independencia energética, precios de gas y electricidad. Datos de muestra para definir el diseño.">
+<meta name="description" content="Energía en España con datos oficiales: de dónde sale la electricidad, precio mayorista, luz y gas en los hogares, dependencia exterior, origen del gas, emisiones y comparación europea.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://emirodgar.es/brujula/energia/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -14,25 +14,27 @@
 <script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="energia">
-<script src="/brujula/assets/shell.js?v=7"></script>
-<header class="top"><h1><em>Energía</em> · Producción, precios e independencia energética</h1><span class="meta" id="fecha"></span></header>
-<div class="maqueta"><b>Maqueta</b><span>Gráficos con datos de muestra, no reales: sirven para definir el diseño. El resto del dashboard usa datos reales.</span></div>
+<script src="/brujula/assets/shell.js?v=16"></script>
+<header class="top"><h1><em>Energía</em> · De dónde sale, cuánto cuesta y cuánto depende España del exterior</h1><span class="meta" id="fecha"></span></header>
 <p id="err" class="note" hidden></p>
 <div class="kpis" id="kpis" aria-live="polite"></div>
-<div class="grid"><section class="card"><h2><span>Mix energético nacional</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="mix" role="img" aria-label="Composición del mix energético nacional"></canvas></div></div></section><section class="card"><h2><span>Evolución de <em>renovables</em> (%)</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="renovables" role="img" aria-label="Porcentaje de energía renovable a lo largo del tiempo"></canvas></div></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Independencia energética y <em>precios</em></span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="independencia" role="img" aria-label="Independencia energética y precios de gas/electricidad"></canvas></div></div></section></div>
-<div class="gobleg" id="gobleg" style="padding-top:10px"></div>
-<div class="grid"><section class="card"><h2><span>Producción de <em>electricidad</em> por fuente</span></h2><div class="body"><table class="t"><thead><tr><th>Fuente</th><th>GWh/año</th><th>% del total</th><th>Cambio YoY</th></tr></thead><tbody id="produccion"></tbody></table></div></section><section class="card"><h2><span>Precio medio de <em>electricidad</em> por CCAA</span></h2><div class="body"><table class="t"><thead><tr><th>Comunidad</th><th>€/MWh</th><th>Cambio YoY</th></tr></thead><tbody id="preciosccaa"></tbody></table></div></section></div>
-<div class="grid one"><section class="card"><h2><span>Emisiones de CO₂ por <em>sector energético</em></span></h2><div class="body"><div class="chart" style="height:350px"><canvas id="emisiones" role="img" aria-label="Emisiones de CO2 por sector energético"></canvas></div></div></section></div>
-<p class="note" style="margin-top:12px">Fuente: Red Eléctrica de España (REE), Ministerio de Transición Ecológica. Datos de muestra para visualizar el diseño.</p>
-<script src="/brujula/assets/maquetas.js?v=10"></script>
-<script>
-if (document.body.dataset.page === 'energia') {
-  fetch('/brujula/data/maquetas/muestra.json')
-    .then(r => r.json())
-    .then(d => window.energiaPage && window.energiaPage(d.energia || {}))
-    .catch(e => document.getElementById('err').textContent = e.message);
-}
-</script>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>Electricidad <em>por fuente, en 12 meses</em></span><div class="tabs" id="modo" role="group" aria-label="Medida"></div></h2><div class="body"><div class="chart" style="height:400px"><canvas id="mix" role="img" aria-label="Generación eléctrica por tecnología acumulada en doce meses"></canvas></div></div></section></div>
+
+<div class="grid one"><section class="card"><div class="scroll"><table class="t"><thead><tr><th>Fuente</th><th>GWh en 12 meses</th><th>% del total</th><th>En 1 año</th><th>% en <span id="tabla0"></span></th></tr></thead><tbody id="fuentes"></tbody></table></div></section></div>
+
+<div class="grid"><section class="card"><h2><span>Precio <em>mayorista</em> de la luz</span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="mayorista" role="img" aria-label="Precio medio mensual de la electricidad en el mercado diario"></canvas></div></div><p class="note" style="padding-bottom:12px" id="mayon"></p></section><section class="card"><h2 style="flex-wrap:wrap"><span>Lo que pagan <em>los hogares</em></span><div class="tabs" id="hog" role="group" aria-label="Medida"></div></h2><div class="body"><div class="chart" style="height:320px"><canvas id="hogares" role="img" aria-label="Precio de la luz o el gas para los hogares en España y la Unión Europea"></canvas></div></div><p class="note" style="padding-bottom:12px" id="hogn"></p></section></div>
+
+<div class="grid"><section class="card"><h2><span>Energía <em>que viene de fuera</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="dependencia" role="img" aria-label="Dependencia energética de España y de la Unión Europea"></canvas></div></div><div class="gobleg" id="gob-dep"></div><p class="note" style="padding-bottom:12px" id="depn"></p></section><section class="card"><h2 style="flex-wrap:wrap"><span>Peso de las <em>renovables</em></span><div class="tabs" id="renm" role="group" aria-label="Medida"></div></h2><div class="body"><div class="chart" style="height:320px"><canvas id="renovables" role="img" aria-label="Cuota de renovables en España y la Unión Europea"></canvas></div></div><p class="note" style="padding-bottom:12px" id="renn"></p></section></div>
+
+<div class="grid"><section class="card"><h2><span>Toda la energía <em>por fuente</em> <small id='bala'></small></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="balance" role="img" aria-label="Energía disponible en España por fuente"></canvas></div></div><p class="note" style="padding-bottom:12px" id="baln"></p></section><section class="card"><h2><span>De dónde viene <em>el gas</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="gas" role="img" aria-label="Importaciones de gas natural por país de origen"></canvas></div></div><p class="note" style="padding-bottom:12px" id="gasn"></p></section></div>
+
+<div class="grid"><section class="card"><h2><span>Emisiones <em>de la energía</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="emisiones" role="img" aria-label="Emisiones de gases de efecto invernadero de la energía por sector"></canvas></div></div><p class="note" style="padding-bottom:12px" id="emin"></p></section><section class="card"><h2><span>Electricidad <em>vendida a otros países</em></span></h2><div class="body"><div class="chart" style="height:320px"><canvas id="saldos" role="img" aria-label="Saldo de intercambios de electricidad con otros países"></canvas></div></div><p class="note" style="padding-bottom:12px" id="saln"></p></section></div>
+
+<div class="grid one"><section class="card"><h2><span>España <em>y otros países</em></span></h2><div class="scroll"><table class="t"><thead><tr><th>País</th><th>Energía de fuera <small id="p0"></small></th><th>Renovables, toda la energía <small id="p1"></small></th><th>Luz, €/kWh <small id="p2"></small></th><th>Gas, €/kWh <small id="p3"></small></th></tr></thead><tbody id="paises"></tbody></table></div></section></div>
+
+<p class="note">Fuentes: precio mayorista, <a href="https://ember-energy.org/data/european-wholesale-electricity-price-data/">Ember</a> (CC BY 4.0), con datos de ENTSO-E, la red europea de operadores eléctricos; Eurostat para la <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table">generación de electricidad</a>, los <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_te_eh/default/table">intercambios con otros países</a>, la <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table">dependencia energética</a>, las <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table">renovables</a>, el <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_s/default/table">balance de energía</a>, el precio de la <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table">luz</a> y del <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_202/default/table">gas</a>, el <a href="https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gas/default/table">origen del gas</a> y las <a href="https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table">emisiones</a>.
+Notas: los precios no descuentan la inflación. Los últimos datos de Eurostat son provisionales. La generación es neta: descuenta lo que gastan las propias centrales. El bombeo no cuenta como renovable, porque devuelve electricidad gastada antes en subir el agua. No hay datos por comunidad autónoma: los publica Red Eléctrica, que no permite descargarlos de forma automática. Datos en <a href="/brujula/data/energia.json">JSON</a>.</p>
+<script src="/brujula/assets/empleo.js?v=7"></script>
 </body>
 </html>

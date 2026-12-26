@@ -24,7 +24,7 @@
     ['Empleo público', '/brujula/funcionarios/', I('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18M12 12v2"/>')],
     ['SMI y salarios', '/brujula/smi/', I('<path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M5 20v-3M19 20V9"/>')],
     ['Vivienda', '/brujula/vivienda/', I('<path d="M3 12l9-9 9 9M5 10v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-11M9 15h6v6H9z"/>')],
-    ['Energía', '/brujula/energia/', I('<path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>'), true],
+    ['Energía', '/brujula/energia/', I('<path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>')],
     ['Educación', '/brujula/educacion/', I('<path d="M4 6h16M4 6L12 2l8 4M4 6v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6M9 10h6M9 14h6"/>'), true],
     'Población',
     ['Población', '/brujula/poblacion/', I('<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2 20c0-3.300 2.700-6 6-6s6 2.700 6 6M15.500 14.200c3.500-.6 6.500 1.800 6.500 5.300"/>')],

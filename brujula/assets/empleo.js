@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/ y /brujula/vivienda/ */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/ y /brujula/energia/ */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -348,6 +348,88 @@
     mapaCcaa(geo, V.ccaa, { ipv: ['Precio, en 1 año', function (x) { return x.ipv; }, ' %'], acum: ['Precio, desde 2015', function (x) { return x.ipv_acum; }, ' %'], alq: ['Alquiler, 2015-' + A.anio, function (x) { return x.alquiler; }, ' %'], ven: ['Ventas por 1.000 hab.', function (x) { return x.ventas_mil; }, ''] });
   }
 
+  /* ================= Energía ================= */
+  function energia(D) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }); };
+    var sg = function (v, d) { return (v > 0 ? '+' : '') + n(v, d); };
+    var MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+    var mesT = function (m) { return MES[+m.slice(5) - 1] + ' de ' + m.slice(0, 4); }, sem = function (s) { return s.slice(-1) + '.º semestre de ' + s.slice(0, 4); };
+    var ult = function (s, k) { return s[s.length - 1 - (k || 0)]; }, v = function (a, b) { return (a / b - 1) * 100; }, suma = function (x) { return x.reduce(function (a, b) { return a + b; }, 0); };
+    var S = D.electricidad.serie, G = D.electricidad.campos.slice(1), NR = D.electricidad.renovables, M = D.mayorista.serie;
+    // Suma de 12 meses: quita la estacionalidad del viento, el sol y la lluvia
+    var A = S.slice(11).map(function (x, i) { var w = S.slice(i, i + 12); return [x[0]].concat(x.slice(1).map(function (_, k) { return suma(w.map(function (y) { return y[k + 1]; })); })); });
+    var gen = function (x) { return suma(x.slice(1, G.length + 1)); }, ren = function (x) { return suma(x.slice(1, NR + 1)) / gen(x) * 100; };
+    var a = ult(A), a1 = ult(A, 12), m = ult(M), m1 = ult(M, 12), dep = ult(D.dependencia), R = D.renovables.serie, r = ult(R), luz = ult(D.hogares.luz), luz1 = ult(D.hogares.luz, 2), gas = ult(D.hogares.gas), gas1 = ult(D.hogares.gas, 2);
+    var eje = function (u, d) { return { ticks: { callback: function (x) { return n(x, d) + u; } } }; };
+    var ejeAnios = function (s) { return { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 0, callback: function (x) { var l = this.getLabelForValue(x), y = +l.slice(0, 4); return /(-01|-S1)$/.test(l) && y % (this.width / (s.length / (/S/.test(l) ? 2 : 12)) < 34 ? 5 : 2) === 0 ? y : null; } } }; };
+    var linea = function (t, d, c) { return { label: t, data: d, borderColor: c, backgroundColor: c, borderWidth: 2, pointRadius: 0, pointHoverRadius: 4 }; };
+    var col = function (s, k) { return s.map(function (x) { return x[k]; }); };
+    var idx = { mode: 'index', intersect: false };
+
+    $('#fecha').textContent = 'Electricidad: ' + mesT(a[0]) + ' · precio mayorista: ' + mesT(m[0]) + ' · hogares: ' + sem(luz[0]) + ' · dependencia: ' + dep[0];
+    kpis([['Electricidad renovable', n(ren(a), 1) + ' %', 'hace un año, ' + n(ren(a1), 1) + ' % · 12 meses hasta ' + mesT(a[0])],
+          ['Precio mayorista de la luz', n(m[1], 1) + ' €/MWh', 'hace un año, ' + n(m1[1], 1) + ' · ' + mesT(m[0])],
+          ['Luz en los hogares', n(luz[1] * 100, 1) + ' cts/kWh', sg(v(luz[1], luz1[1]), 1) + ' % en un año · UE: ' + n(luz[2] * 100, 1)],
+          ['Gas en los hogares', n(gas[1] * 100, 1) + ' cts/kWh', sg(v(gas[1], gas1[1]), 1) + ' % en un año · UE: ' + n(gas[2] * 100, 1)],
+          ['Energía que viene de fuera', n(dep[1], 1) + ' %', 'Unión Europea: ' + n(dep[2], 1) + ' % · ' + dep[0]],
+          ['Renovables en toda la energía', n(r[1], 1) + ' %', 'Unión Europea: ' + n(r[2], 1) + ' % · ' + r[0]]]);
+
+    var CG = ['#34d399', '#fbbf24', '#38bdf8', '#a3e635', '#a78bfa', '#fb923c', '#f87171', '#64748b', '#94a3b8'];
+    tabs('modo', [['pct', '% del total'], ['gwh', 'TWh']], function (k) {
+      chart('mix', { type: 'line', data: { labels: col(A, 0), datasets: G.map(function (g, i) { return { label: g, data: A.map(function (x) { return k === 'pct' ? x[i + 1] / gen(x) * 100 : x[i + 1] / 1000; }), borderColor: CG[i], backgroundColor: CG[i] + 'b3', fill: true, borderWidth: 1, pointRadius: 0, pointHoverRadius: 3 }; }) },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return '12 meses hasta ' + mesT(t[0].label) + ' · renovables: ' + n(ren(A[t[0].dataIndex]), 1) + ' %'; }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + (k === 'pct' ? ' %' : ' TWh'); } } } },
+          scales: { x: ejeAnios(A), y: Object.assign({ stacked: true, min: 0, max: k === 'pct' ? 100 : undefined }, eje(k === 'pct' ? ' %' : ' TWh')) } } });
+    });
+    var a0 = A[0], pc = function (x) { return '<td class="' + cls(x) + '">' + sg(x, 1) + ' %</td>'; };
+    $('#tabla0').textContent = a0[0].slice(0, 4);
+    $('#fuentes').innerHTML = G.map(function (g, i) { return [g, a[i + 1], a1[i + 1], a0[i + 1]]; }).sort(function (x, y) { return y[1] - x[1]; }).map(function (x) { return '<tr><td>' + esc(x[0]) + '</td><td>' + n(x[1]) + '</td><td>' + n(x[1] / gen(a) * 100, 1) + ' %</td>' + pc(v(x[1], x[2])) + '<td>' + n(x[3] / gen(a0) * 100, 1) + ' %</td></tr>'; }).join('') +
+      '<tr style="font-weight:700"><td>Total</td><td>' + n(gen(a)) + '</td><td>100 %</td>' + pc(v(gen(a), gen(a1))) + '<td>100 %</td></tr>';
+
+    chart('mayorista', { type: 'line', data: { labels: col(M, 0), datasets: [linea('España', col(M, 1), COL.acc), linea('Alemania', col(M, 2), COL.blue), linea('Francia', col(M, 3), '#a78bfa')] },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return mesT(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' €/MWh'; } } } }, scales: { x: ejeAnios(M), y: Object.assign({ min: 0 }, eje(' €')) } } });
+    $('#mayon').textContent = 'Media mensual del mercado diario, en €/MWh (100 €/MWh son 10 céntimos por kWh). No incluye peajes ni impuestos.';
+    var HN = { luz: 'Precio con impuestos de un hogar que gasta entre 2.500 y 5.000 kWh al año.', gas: 'Precio con impuestos de un hogar que gasta entre 20 y 200 GJ al año (de 5.600 a 55.600 kWh).' };
+    tabs('hog', [['luz', 'Luz'], ['gas', 'Gas']], function (k) {
+      var H = D.hogares[k]; $('#hogn').textContent = HN[k];
+      chart('hogares', { type: 'line', data: { labels: col(H, 0), datasets: [linea('España', H.map(function (x) { return x[1] * 100; }), COL.acc), linea('Unión Europea', H.map(function (x) { return x[2] * 100; }), COL.blue)] },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return sem(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' cts/kWh'; } } } }, scales: { x: ejeAnios(H), y: Object.assign({ min: 0 }, eje(' cts')) } } });
+    });
+
+    var dos = function (id, s, i, j, max, c) {
+      c(id, { type: 'line', data: { labels: col(s, 0), datasets: [linea('España', col(s, i), COL.acc), linea('Unión Europea', col(s, j), COL.blue)] },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (x) { return x.dataset.label + ': ' + n(x.parsed.y, 1) + ' %'; } } } }, scales: { x: { grid: { display: false }, ticks: { maxTicksLimit: 9, maxRotation: 0 } }, y: Object.assign({ min: 0, max: max }, eje(' %')) } } });
+    };
+    dos('dependencia', D.dependencia, 1, 2, 100, chartG);
+    leyendaGob('gob-dep', D.dependencia[0][0], dep[0], 'la dependencia cambia despacio y depende también del clima, los precios y la actividad económica.');
+    $('#depn').textContent = 'Parte de la energía usada que se importa, descontando lo que se exporta. Eurostat cuenta la nuclear como energía propia, aunque el uranio se importe.';
+    tabs('renm', [['t', 'Toda la energía'], ['e', 'Electricidad']], function (k) { dos('renovables', R, k === 't' ? 1 : 3, k === 't' ? 2 : 4, undefined, chart); });
+    $('#renn').textContent = 'Cuota sobre el consumo final según la norma europea, que suaviza los años de mucha o poca lluvia y viento. Por eso no coincide con la del primer gráfico.';
+
+    var B = D.balance, FB = B.fuentes; $('#bala').textContent = '(' + B.anio + ')';
+    chart('balance', { type: 'bar', data: { labels: col(FB, 0), datasets: [{ data: FB.map(function (x) { return x[1] / B.total * 100; }), backgroundColor: FB.map(function (x) { return x[0] === 'Renovables' ? COL.ok : x[0] === 'Nuclear' ? '#a78bfa' : '#fb923c'; }) }] },
+      options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return n(c.parsed.x, 1) + ' % · ' + n(FB[c.dataIndex][1] / 1000, 1) + ' millones de toneladas equivalentes de petróleo'; } } } }, scales: { x: eje(' %'), y: { grid: { display: false } } } } });
+    $('#baln').textContent = 'Incluye el combustible de coches, barcos y aviones, calefacciones e industria: la electricidad es solo una parte.';
+
+    var U = D.gas.ultimos, Y = D.gas.serie.concat([['12 meses'].concat(U.pct)]), CP = [COL.acc, COL.blue, COL.bad, COL.ok, '#475569'];
+    chart('gas', { type: 'bar', data: { labels: col(Y, 0), datasets: D.gas.campos.slice(1).map(function (p, i) { return { label: p, data: col(Y, i + 1), backgroundColor: CP[i] }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' %'; } } } }, scales: { x: { stacked: true, grid: { display: false }, ticks: { maxRotation: 0, font: { size: 10 } } }, y: Object.assign({ stacked: true, max: 100 }, eje(' %')) } } });
+    $('#gasn').textContent = 'La última barra son los 12 últimos meses con datos, hasta ' + mesT(U.hasta) + (U.sin_datos.length ? '. Eurostat no tiene aún ' + U.sin_datos.map(mesT).join(' ni ') + '.' : '.');
+
+    var E = D.emisiones.serie, e = ult(E), CE = [COL.acc, COL.blue, COL.ok, COL.bad, '#64748b'], tE = function (x) { return suma(x.slice(1, 6)); };
+    chart('emisiones', { type: 'bar', data: { labels: col(E, 0), datasets: CE.map(function (c, i) { return { label: D.emisiones.campos[i + 1], data: col(E, i + 1), backgroundColor: c }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' Mt'; }, footer: function (t) { return 'Total: ' + n(tE(E[t[0].dataIndex]), 1) + ' Mt'; } } } }, scales: { x: { stacked: true, grid: { display: false }, ticks: { maxTicksLimit: 9, maxRotation: 0 } }, y: Object.assign({ stacked: true }, eje(' Mt')) } } });
+    $('#emin').textContent = 'Millones de toneladas de CO₂ equivalente. En ' + e[0] + ' la energía causó el ' + n(tE(e) / e[6] * 100) + ' % de las emisiones de España.';
+
+    var X = D.intercambios.serie, CF = [COL.blue, COL.ok, COL.acc, COL.mut];
+    chart('saldos', { type: 'bar', data: { labels: col(X, 0), datasets: CF.map(function (c, i) { return { label: D.intercambios.campos[i + 1], data: X.map(function (x) { return x[i + 1] / 1000; }), backgroundColor: c }; }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (c) { return c.dataset.label + ': ' + sg(c.parsed.y, 1) + ' TWh'; }, footer: function (t) { return 'Total: ' + sg(suma(X[t[0].dataIndex].slice(1)) / 1000, 1) + ' TWh'; } } } }, scales: { x: { stacked: true, grid: { display: false }, ticks: { maxTicksLimit: 9, maxRotation: 0 } }, y: Object.assign({ stacked: true }, eje(' TWh')) } } });
+    $('#saln').textContent = 'Exportaciones menos importaciones: por encima de cero, España vende más electricidad de la que compra a ese país.';
+
+    var P = D.paises; ['p0', 'p1'].forEach(function (i, k) { $('#' + i).textContent = '(' + P.fechas[k] + ')'; }); ['p2', 'p3'].forEach(function (i, k) { var f = P.fechas[k + 2]; $('#' + i).textContent = '(' + f.slice(-1) + 'S ' + f.slice(0, 4) + ')'; });
+    $('#paises').innerHTML = P.datos.map(function (x) { return '<tr' + (x[0] === 'España' ? ' style="font-weight:700"' : '') + '><td>' + esc(x[0]) + '</td><td>' + n(x[1], 1) + ' %</td><td>' + n(x[2], 1) + ' %</td><td>' + n(x[3], 3) + '</td><td>' + n(x[4], 3) + '</td></tr>'; }).join('');
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -355,5 +437,6 @@
    .catch(err);
   if (page === 'inmigracion') Promise.all([get('/brujula/data/inmigracion.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { inmigracion(r[0], r[1]); }).catch(err);
   if (page === 'vivienda') Promise.all([get('/brujula/data/vivienda.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { vivienda(r[0], r[1]); }).catch(err);
+  if (page === 'energia') Promise.all([get('/brujula/data/energia.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { energia(r[0]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();
