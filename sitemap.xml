@@ -35,6 +35,30 @@
   <url><loc>https://emirodgar.es/catalogo-ayudas-espana/</loc></url>
   <url><loc>https://emirodgar.es/ayudas-castilla-leon-salamanca/</loc></url>
   <url><loc>https://emirodgar.es/lo-mas-leido-wikipedia/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/ayudas/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/bancos/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/economia-sumergida/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/educacion/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/empresas/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/energia/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/funcionarios/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/ibex/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/inmigracion/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/macro/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/mapa-sedes/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/mortalidad/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/oro/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/patrimonios/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/pensiones/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/poblacion/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/presupuestos/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/sindicatos/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/smi/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/territorios/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/trabajadores/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/virus/</loc></url>
+  <url><loc>https://emirodgar.es/brujula/vivienda/</loc></url>
 
   <!-- Publicaciones y proyectos (automático, vía site.pages) -->
   {% for page in site.pages %}

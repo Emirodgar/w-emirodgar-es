@@ -7,7 +7,7 @@ Solo usa datos del repositorio (brujula/data/*.json, generados por build_datos.p
 
 Salida: brujula/fichas/index.html, metodologia/, indicador/<slug>/, empresa/<slug>/, sitemap.xml
 Uso (raíz del repo): python3 scripts/brujula/build_fichas.py
-     python3 scripts/brujula/build_fichas.py --solo oro|ibex|poblacion|trabajadores   (solo esas fichas, el índice y sus fechas en el sitemap)
+     python3 scripts/brujula/build_fichas.py --solo oro|ibex|poblacion|trabajadores|temas   (solo esas fichas, el índice y sus fechas en el sitemap)
 """
 import json
 import re
@@ -16,6 +16,8 @@ import unicodedata
 from datetime import datetime, timezone
 from html import escape as E
 from pathlib import Path
+
+import fichas_temas
 
 RAIZ = Path(__file__).resolve().parents[2]
 D = RAIZ / "brujula/data"
@@ -50,12 +52,13 @@ h1{font-size:30px;line-height:1.2;margin:.2em 0 .4em}h2{font-size:21px;margin:1.
 .ans{background:#fff7e0;border-left:4px solid #d99a00;padding:14px 16px;border-radius:6px;font-size:18px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:.6em 0}th,td{border:1px solid #d9e0ea;padding:6px 8px;text-align:right}th:first-child,td:first-child{text-align:left}th{background:#f4f6fa}
 .meta,.src{color:#5b6778;font-size:14px}a{color:#9a6200}nav.bc{font-size:14px;color:#5b6778}.warn{background:#f1f4f9;border-left:4px solid #5b6778;padding:10px 14px;border-radius:6px;font-size:15px}
-li{margin:.3em 0}table{display:block;max-width:100%;overflow-x:auto}thead th{white-space:nowrap}main,h1{overflow-wrap:anywhere}details{margin:.5em 0}summary{cursor:pointer;font-weight:600}
+li{margin:.3em 0}table{display:block;max-width:100%;overflow-x:auto;overflow-wrap:break-word}thead th{white-space:nowrap}main,h1{overflow-wrap:anywhere}details{margin:.5em 0}summary{cursor:pointer;font-weight:600}
 .cite{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#f4f6fa;padding:10px 12px;border-radius:6px}
 @media (prefers-color-scheme:dark){body{background:#0d1322;color:#e8ebf3}h2{border-color:#1c2740}.ans{background:#2a2108}th{background:#121a2e}th,td{border-color:#243150}.meta,.src,nav.bc{color:#98a3bb}a{color:#f5b942}.warn,.cite{background:#121a2e}}"""
 
 NOAS = "Información divulgativa elaborada con datos públicos; no constituye asesoramiento financiero ni una recomendación de inversión."
-PAGINAS = []  # (ruta, fecha) para el sitemap
+PAGINAS = []  # rutas escritas en esta ejecución, para el sitemap
+IGUALES = []  # (ruta, fecha) de las que se dejan como estaban
 
 
 def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article", conservar=False):
@@ -100,6 +103,7 @@ def pagina(ruta, titulo, desc, h1, cuerpo, jsonld, bc, tipo="article", conservar
                 x = x.replace(f, "@").replace(fecha_es(f), "@")
             return x
         if sin_fecha(vieja) == sin_fecha(html):
+            IGUALES.append((ruta, antes))
             return
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(html, encoding="utf8")
@@ -263,7 +267,7 @@ def tabla_html(cab, filas):
 def ficha_demografica(slug, titulo, desc, meta, resp, secciones, pares, fuente, panel, datos, fecha_dato, tema, grupo=("Población", "poblacion")):
     ruta = f"indicador/{slug}/"
     url = f"{BASE}/brujula/fichas/{ruta}"
-    h1 = dict(FICHAS_POB + FICHAS_TRA)[slug]
+    h1 = dict(FICHAS_POB + FICHAS_TRA + fichas_temas.PREGUNTAS)[slug]
     pares = [(h1, resp)] + pares
     cuerpo = (f'<p class="meta">{E(meta)} · ficha actualizada el {fecha_es(FECHA)}</p><p class="ans">{resp}</p>'
               + "".join(f"<h2>{E(t)}</h2>{c}" for t, c in secciones)
@@ -605,6 +609,8 @@ def metodologia():
 <p>La población, el sexo, la edad y la nacionalidad proceden de la Estadística Continua de Población del INE; los nacimientos y las defunciones, del Movimiento Natural de la Población; y la esperanza de vida, de Eurostat. Las causas de muerte son las de la Estadística de Defunciones según la Causa de Muerte del INE (lista reducida), que asigna a cada muerte una sola causa. Por eso las muertes por gripe u otros virus son un <b>mínimo</b>: cuando el virus agrava otra enfermedad, la muerte suele contarse en esa otra causa. Las tasas dividen las muertes entre la población a 1 de julio, sin ajustar por edad, así que parte de su aumento se debe al envejecimiento. Antes de publicar se comprueba que las sumas por causa, edad y nacionalidad cuadran con los totales oficiales. Los datos del hantavirus son los del informe final del Ministerio de Sanidad. Cada día laborable se comprueba si el INE o Eurostat han actualizado sus tablas y, si hay datos nuevos, se publican de forma automática.</p>
 <h2>Trabajadores, autónomos y paro</h2>
 <p>Los trabajadores son los afiliados medios de cada mes que publica la Tesorería General de la Seguridad Social, sin ajuste estacional; por eso se comparan con el mismo mes de otros años. Una persona con dos empleos en regímenes o empresas distintas puede contar más de una vez. Para que la serie sea continua desde 2001, los autónomos del campo se cuentan siempre como autónomos, y los asalariados del campo y las empleadas de hogar se muestran aparte aunque desde 2012 estén en el Régimen General. El paro registrado es el del SEPE. Los ocupados, las tasas de empleo y paro y la temporalidad son de la Encuesta de Población Activa del INE. Antes de publicar se comprueba que regímenes, edades, sectores y comunidades suman los totales oficiales.</p>
+<h2>Vivienda, energía, cuentas públicas, salarios y sociedad</h2>
+<p>Estas fichas usan los mismos datos que los paneles de Brújula y se actualizan con ellos. Cada una indica su fuente y sus límites. Las fuentes son: Ministerio de Vivienda, Banco de España e INE (vivienda); Eurostat y Ember (energía); BOE, Eurostat e IGAE (presupuestos, deuda y comunidades); Seguridad Social (pensiones); Base de Datos Nacional de Subvenciones (ayudas y sindicatos); BOE e INE (salarios); Registro Central de Personal (empleo público); INE y Seguridad Social (inmigración); Eurostat (educación), y el registro LEI y el INE (sedes). La economía sumergida no se puede medir de forma directa: su ficha reúne estimaciones de terceros con su autor y su año. Antes de publicar, los programas comprueban que las sumas cuadran con los totales oficiales y se detienen si no es así.</p>
 <h2>Grandes empresas por facturación</h2>
 <p>El ranking de grandes empresas es propio y <b>no es exhaustivo</b>: se parte de una lista de empresas candidatas y solo entran las que tienen la facturación respaldada por un documento oficial, por lo que puede haber grandes empresas todavía sin incorporar y su puesto es relativo al conjunto publicado. Se ordena por la facturación consolidada del último ejercicio cerrado, tomada del informe anual, las cuentas anuales o la nota de resultados de cada empresa, con la URL del documento en su ficha (y se indica si la cifra procede de una nota de resultados y no de las cuentas auditadas). Una cifra que solo aparece en medios de comunicación, o que es provisional, no se publica. No se copian rankings de terceros. La cifra es la línea de ventas totales del grupo (cifra de negocios o ingresos); en bancos se usa el margen bruto y en aseguradoras las primas, por lo que no son estrictamente comparables y la ficha indica siempre el tipo de cifra. En filiales de multinacionales se usa el perímetro España publicado. Si una cifra no se puede verificar en un documento, no se publica: la empresa queda fuera del ranking y consta como excluida en los datos abiertos. Los ejercicios no coinciden siempre con el año natural (por ejemplo, Inditex y El Corte Inglés cierran en enero y febrero), y cada ficha indica el ejercicio y su fecha de cierre.</p>
 <h2>Patrimonio bursátil de personas y familias</h2>
@@ -614,22 +620,24 @@ def metodologia():
 <li>Un dato macro «preliminar» o «avance» puede revisarse; la ficha lo indica cuando es así.</li>
 <li>{NOAS}</li></ul>
 <h2>Datos abiertos y cómo citar</h2>
-<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a>, <a href="/brujula/data/ibex.json">ibex.json</a>, <a href="/brujula/data/oro.json">oro.json</a>, <a href="/brujula/data/poblacion.json">poblacion.json</a>, <a href="/brujula/data/mortalidad.json">mortalidad.json</a> y <a href="/brujula/data/trabajadores.json">trabajadores.json</a>. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
+<p>Los datos de las fichas están disponibles en <a href="/brujula/data/macro.json">macro.json</a>, <a href="/brujula/data/ibex.json">ibex.json</a>, <a href="/brujula/data/oro.json">oro.json</a>, <a href="/brujula/data/poblacion.json">poblacion.json</a>, <a href="/brujula/data/mortalidad.json">mortalidad.json</a> y <a href="/brujula/data/trabajadores.json">trabajadores.json</a>; las demás fichas enlazan el suyo. Puedes citarlos con atribución a Brújula (emirodgar.es/brujula) y a la fuente original; cada ficha incluye un bloque «Cómo citar».</p>
 <h2>Autor</h2><p><a href="{BASE}/sobre-mi">Emilio Rodríguez García</a>.</p>"""
     bc, bcl = migas(("Metodología", None))
-    desc = "De dónde sale cada dato de Brújula, cómo se calculan los indicadores del IBEX 35 y qué límites tiene."
+    desc = "De dónde sale cada dato de Brújula, cómo se calculan los indicadores y qué límites tiene."
     pagina(ruta, "Metodología y fuentes de Brújula: de dónde sale cada dato", desc, "Metodología y fuentes de Brújula", cuerpo,
            [articulo(url, "Metodología y fuentes de Brújula", desc, "Brújula"), bcl], bc)
 
 
 def indice():
+    tema = lambda g: [(f[0], f[1]) for f in fichas_temas.FICHAS if f[2][1] == g]
     ind = "".join(f'<li><a href="/brujula/fichas/indicador/{i["slug"]}/">{E(PREGUNTA[i["id"]][0])}</a> — {E(i["title"])}: {valor(i)}</li>' for i in macro["indicadores"])
     emp = "".join(f'<li><a href="/brujula/fichas/empresa/{e["slug"]}/">{E(e["nombre"])}</a> ({E(e["ticker"])}) — {E(e["sector"])}</li>' for e in sorted(ibex["empresas"], key=lambda x: x["nombre"]))
-    cuerpo = (f'<p class="ans">Fichas de Brújula con la cifra, su fecha y su fuente: {len(macro["indicadores"])} indicadores macroeconómicos de España y las {len(ibex["empresas"])} empresas del IBEX 35.</p>'
+    cuerpo = (f'<p class="ans">Fichas de Brújula con la cifra, su fecha y su fuente: {len(macro["indicadores"])} indicadores macroeconómicos de España, {len(FICHAS_POB + FICHAS_TRA + fichas_temas.FICHAS)} fichas de vivienda, energía, empleo, población y cuentas públicas, y las {len(ibex["empresas"])} empresas del IBEX 35.</p>'
               f'<h2 id="macro">Indicadores macroeconómicos</h2><ul>{ind}</ul>'
               + (f'<h2 id="mercados">Mercados</h2><ul><li><a href="/brujula/fichas/indicador/oro/">¿A cuánto está el oro hoy en euros?</a> — {nf(ORO["eur"]["gramo"])} €/gramo ({fecha_es(ORO["fecha"])})</li></ul>' if ORO else "")
               + ('<h2 id="poblacion">Población</h2><ul>' + "".join(f'<li><a href="/brujula/fichas/indicador/{s}/">{E(q)}</a></li>' for s, q in FICHAS_POB) + "</ul>" if POB and MOR else "")
-              + ('<h2 id="empleo">Empleo</h2><ul>' + "".join(f'<li><a href="/brujula/fichas/indicador/{s}/">{E(q)}</a></li>' for s, q in FICHAS_TRA) + "</ul>" if TRA else "")
+              + ('<h2 id="empleo">Empleo</h2><ul>' + "".join(f'<li><a href="/brujula/fichas/indicador/{s}/">{E(q)}</a></li>' for s, q in FICHAS_TRA + tema("empleo")) + "</ul>")
+              + "".join(f'<h2 id="{g[1]}">{E(g[0])}</h2><ul>' + "".join(f'<li><a href="/brujula/fichas/indicador/{s}/">{E(q)}</a></li>' for s, q in tema(g[1])) + "</ul>" for g in (fichas_temas.VIV, fichas_temas.CUE, fichas_temas.SOC))
               + f'<h2 id="ibex">Empresas del IBEX 35</h2><ul>{emp}</ul>'
               + (('<h2 id="empresas">Grandes empresas por facturación</h2><ul>' + "".join(
                   f'<li>{e["rank"]}. <a href="/brujula/fichas/gran-empresa/{e["slug"]}/">{E(e["nombre"])}</a> — {nf(e["facturacion_meur"], 0)} M€ ({E(e.get("ejercicio", ""))})</li>' for e in GE["empresas"]) + "</ul>") if GE else "")
@@ -638,17 +646,17 @@ def indice():
               +
               '<h2>Cómo se elaboran</h2><p>Consulta la <a href="/brujula/fichas/metodologia/">metodología y fuentes</a>.</p>')
     bc = '<a href="/brujula/">Brújula</a> › Fichas'
-    desc = "Fichas de indicadores macro de España y empresas del IBEX 35 con fuente y fecha de cada dato."
+    desc = "Fichas con datos oficiales de España: economía, vivienda, empleo, salarios, pensiones, deuda y empresas del IBEX 35, con fuente y fecha de cada dato."
     url = f"{BASE}/brujula/fichas/"
     bcl = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Brújula", "item": f"{BASE}/brujula/"}, {"@type": "ListItem", "position": 2, "name": "Fichas"}]}
-    pagina("", "Fichas de Brújula: macroeconomía de España e IBEX 35", desc, "Fichas de Brújula", cuerpo, [articulo(url, "Fichas de Brújula", desc, "Economía de España"), bcl], bc)
+    pagina("", "Fichas de Brújula: economía, vivienda, empleo y empresas de España", desc, "Fichas de Brújula", cuerpo, [articulo(url, "Fichas de Brújula", desc, "Economía de España"), bcl], bc)
 
 
 def sitemap():
-    urls = [f"{BASE}/brujula/fichas/{r}" for r in PAGINAS]
+    urls = [(f"{BASE}/brujula/fichas/{r}", f) for r, f in [(r, FECHA) for r in PAGINAS] + IGUALES]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"<url><loc>{u}</loc><lastmod>{FECHA}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+        f"<url><loc>{u}</loc><lastmod>{f}</lastmod></url>\n" for u, f in urls) + "</urlset>\n"
     (OUT / "sitemap.xml").write_text(xml, encoding="utf8")
 
 
@@ -676,11 +684,15 @@ def fichas_ibex():
         ficha_empresa(e, ranking, medias)
 
 
+def fichas_temas_todas():
+    fichas_temas.todas(sys.modules[__name__])
+
+
 def main():
     if sys.argv[1:2] == ["--solo"]:
-        solo = {"oro": ficha_oro, "ibex": fichas_ibex, "poblacion": fichas_poblacion, "trabajadores": fichas_trabajadores}.get(" ".join(sys.argv[2:]))
+        solo = {"oro": ficha_oro, "ibex": fichas_ibex, "poblacion": fichas_poblacion, "trabajadores": fichas_trabajadores, "temas": fichas_temas_todas}.get(" ".join(sys.argv[2:]))
         if not solo:
-            raise SystemExit("Uso: build_fichas.py [--solo oro|ibex|poblacion|trabajadores]")
+            raise SystemExit("Uso: build_fichas.py [--solo oro|ibex|poblacion|trabajadores|temas]")
         solo()
         if not PAGINAS:
             print("Fichas sin cambios")
@@ -698,6 +710,7 @@ def main():
         fichas_poblacion()
     if TRA:
         fichas_trabajadores()
+    fichas_temas_todas()
     fichas_ibex()
     if GE:
         for e in GE["empresas"]:
@@ -708,7 +721,7 @@ def main():
     metodologia()
     indice()
     sitemap()
-    print(f"{len(PAGINAS)} fichas generadas en {OUT}")
+    print(f"{len(PAGINAS)} fichas generadas y {len(IGUALES)} sin cambios en {OUT}")
 
 
 if __name__ == "__main__":
