@@ -34,7 +34,7 @@
     ['Territorios', '/brujula/territorios/', I('<path d="M4 7l5-3 6 3 5-3v13l-5 3-6-3-5 3z"/><path d="M9 4v13M15 7v13"/>')],
     ['Inmigración', '/brujula/inmigracion/', I('<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3m0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22"/>')],
     'Internacional',
-    ['Comparativas', '/brujula/comparativas/', I('<path d="M3 12h18M3 6h18M3 18h18M9 9v6M12 9v6M15 9v6"/>'), true]
+    ['Comparativas', '/brujula/comparativas/', I('<path d="M3 12h18M3 6h18M3 18h18M9 9v6M12 9v6M15 9v6"/>')]
   ];
   var small = window.matchMedia && matchMedia('(max-width:700px)').matches, saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}

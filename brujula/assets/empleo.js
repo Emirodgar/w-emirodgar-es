@@ -1,4 +1,4 @@
-/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/, /brujula/educacion/, /brujula/territorios/, /brujula/mapa-sedes/ y series de largo plazo de la portada */
+/* Brújula · Empleo público y salarios (datos reales): paneles /brujula/funcionarios/, /brujula/smi/, /brujula/trabajadores/, /brujula/inmigracion/, /brujula/vivienda/, /brujula/energia/, /brujula/economia-sumergida/, /brujula/pensiones/, /brujula/presupuestos/, /brujula/ayudas/, /brujula/sindicatos/, /brujula/educacion/, /brujula/territorios/, /brujula/mapa-sedes/, /brujula/comparativas/ y series de largo plazo de la portada */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
   var COL = { acc: '#f5b942', blue: '#60a5fa', ok: '#34d399', bad: '#f87171', mut: '#8e9ab3', line: '#1c2740' };
@@ -1068,6 +1068,79 @@
     $('#ic-deudan').textContent = 'Total de las administraciones públicas a cierre de año, en % del PIB. Las barras verdes, por debajo de cero, son años con superávit. Fuente: Eurostat e IGAE.';
   }
 
+  /* ================= Comparativas: España, la UE y el G7 ================= */
+  function comparativas(D) {
+    GOB = D.gobiernos; base();
+    var n = function (v, d) { return v == null ? '–' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0, useGrouping: 'always' }).replace('-', '−'); };
+    var col = function (s, k) { return s.map(function (x) { return x[k]; }); }, ult = function (s) { return s[s.length - 1]; }, I = {}, G = D.g7, W = {};
+    D.indicadores.forEach(function (x) { I[x.id] = x; }); G.indicadores.forEach(function (x) { W[x.id] = x; });
+    var MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'], mes = function (m) { return MES[+m.slice(5) - 1] + ' de ' + m.slice(0, 4); };
+    var val = function (x, v, largo) { return v == null ? 'sin dato' : n(v, x.dec) + (x.unidad === '%' ? ' %' : x.unidad === '$' ? ' $' : x.unidad === 'años' ? ' años' : x.unidad === '% del PIB' ? (largo ? ' % del PIB' : ' %') : ''); };
+    var idx = { mode: 'index', intersect: false }, sinX = { grid: { display: false } };
+    var L = function (label, data, c, w, raya) { return { label: label, data: data, borderColor: c, backgroundColor: c, borderWidth: w || 2, borderDash: raya ? [6, 4] : [], pointRadius: 0, pointHoverRadius: 4, tension: 0, spanGaps: true }; };
+    var tono = function (x, d) { d = +d.toFixed(x.dec); return !x.mejor || !d ? 'fl' : d * x.mejor > 0 ? 'up' : 'dn'; };
+
+    var P = D.mensual.paro, F = D.mensual.inflacion, e = ult(D.euros.serie), k = function (id) { return ult(I[id].serie); };
+    $('#fecha').textContent = 'Datos anuales: ' + I.pib.anio + ' · Paro: ' + mes(P.mes) + ' · Precios: ' + mes(F.mes);
+    kpis([['PIB por habitante', n(k('pib')[1]) + ' de 100', 'la UE es 100, con los precios igualados; ' + I.pib.anio],
+          ['En euros', n(e[1]) + ' €', 'por habitante en ' + e[0] + '; UE, ' + n(e[2]) + ' €'],
+          ['Tasa de paro', n(P.espana, 1) + ' %', mes(P.mes) + '; UE, ' + n(P.ue, 1) + ' %'],
+          ['Inflación', n(F.espana, 1) + ' %', 'en 12 meses, ' + mes(F.mes) + '; UE, ' + n(F.ue, 1) + ' %'],
+          ['Deuda pública', n(k('deuda')[1], 1) + ' %', 'del PIB en ' + I.deuda.anio + '; UE, ' + n(k('deuda')[2], 1) + ' %']]);
+
+    /* Resumen */
+    $('#res').innerHTML = D.indicadores.map(function (x) {
+      var u = ult(x.serie), d = u[1] - u[2], a = x.antes;
+      return '<tr><td style="white-space:normal;min-width:150px"><a href="#ranking" data-i="' + x.id + '">' + esc(x.nombre) + '</a> <small style="color:var(--mut)">' + esc(x.unidad) + ', ' + x.anio + '</small></td><td style="color:var(--acc)">' + n(u[1], x.dec) + '</td><td>' + n(u[2], x.dec) + '</td><td class="' + tono(x, d) + '">' + (+d.toFixed(x.dec) > 0 ? '+' : '') + n(d, x.dec) +
+        '</td><td>' + x.puesto + '.º</td><td>' + (a ? n(a[1], x.dec) : '–') + '</td><td>' + (a ? n(a[2], x.dec) : '–') + '</td><td>' + (a ? a[3] + '.º' : '–') + '</td></tr>';
+    }).join('');
+    $('#resn').textContent = 'Puesto entre los 27, de la cifra más alta a la más baja: ser el 1.º en paro significa tener la tasa más alta. En verde, España está mejor que la media de la UE; en rojo, peor; en gris, igual o depende de cómo se mire. Las columnas de «hace 10 años» comparan con el mismo dato una década antes.';
+
+    /* Ranking y evolución del indicador elegido */
+    var sel = $('#ind');
+    sel.innerHTML = D.indicadores.map(function (x) { return '<option value="' + x.id + '">' + esc(x.nombre) + '</option>'; }).join('');
+    function pinta() {
+      var x = I[sel.value], u = ult(x.serie), R = x.ranking.map(function (r) { return [r[0], r[1], 0]; }).concat([['Unión Europea', u[2], 1]]).sort(function (a, b) { return b[1] - a[1] || a[2] - b[2]; });
+      var eje = { ticks: { callback: function (v) { return n(v) + (x.unidad === '%' || x.unidad === '% del PIB' ? ' %' : ''); } } };
+      if (x.id === 'vida') eje.min = 70;
+      chart('rank', { type: 'bar', data: { labels: col(R, 0), datasets: [{ data: col(R, 1), backgroundColor: R.map(function (r) { return r[0] === 'España' ? COL.acc : r[2] ? '#e2e8f0' : 'rgba(96,165,250,.55)'; }) }] },
+        options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (t) { return val(x, t.parsed.x, 1) + (x.unidad === 'UE = 100' ? ' (UE = 100)' : ''); } } } }, scales: { x: eje, y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 11 }, color: function (t) { return R[t.index] && R[t.index][0] === 'España' ? COL.acc : COL.mut; } } } } } });
+      $('#ranka').textContent = '(' + x.anio + ')';
+      var empate = x.ranking.filter(function (r) { return r[1] === u[1]; }).length > 1;
+      $('#rankn').textContent = x.que + ' España ocupa el puesto ' + x.puesto + ' de 27, de más a menos' + (empate ? ', empatada con otro país' : '') + '.' + (x.id === 'vida' ? ' El eje empieza en 70 años.' : '');
+      var y = Object.assign({}, eje); delete y.min;
+      chart('evo', { type: 'line', plugins: [rupt], data: { labels: col(x.serie, 0), datasets: [L('España', col(x.serie, 1), COL.acc, 2.5), L('Unión Europea', col(x.serie, 2), '#e2e8f0', 2, 1)] },
+        options: { interaction: idx, plugins: { legend: leyenda, rupt: { anios: x.rupturas, texto: ' ' }, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + val(x, t.parsed.y, 1); } } } }, scales: { x: sinX, y: y } } });
+      $('#evoa').textContent = x.nombre;
+      $('#evon').innerHTML = 'El eje vertical no siempre empieza en cero.' + (x.rupturas.length ? ' Las líneas verticales marcan un cambio en la forma de medirlo en España: las cifras de antes y de después no son del todo comparables.' : '') + (x.serie.some(function (r) { return r[2] == null; }) ? ' Los primeros años no tienen media europea.' : '') + ' Fuente: <a href="https://ec.europa.eu/eurostat/databrowser/view/' + x.tabla + '/default/table?lang=en">Eurostat, ' + x.tabla + '</a>.';
+    }
+    sel.onchange = pinta; pinta();
+    $('#res').addEventListener('click', function (ev) { var a = ev.target.closest('a[data-i]'); if (a) { sel.value = a.getAttribute('data-i'); pinta(); } });
+
+    /* Convergencia */
+    var C = D.convergencia, c = C.serie, CC = [COL.acc, '#60a5fa', '#a78bfa', '#34d399', '#f472b6', '#fb923c'], mx = c.slice().sort(function (a, b) { return b[1] - a[1]; })[0], uc = ult(c);
+    chartG('conv', { type: 'line', data: { labels: col(c, 0), datasets: C.campos.slice(1).map(function (p, i) { return L(p, col(c, i + 1), CC[i], i ? 1.6 : 3); }) },
+      options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { label: function (t) { return t.dataset.label + ': ' + n(t.parsed.y, 0); } } } }, scales: { x: sinX, y: { title: { display: true, text: 'UE = 100' } } } } });
+    leyendaGob('gob-conv', c[0][0], uc[0], 'también influyen la economía mundial, la población y lo que hagan los demás países.');
+    $('#convn').textContent = 'PIB por habitante con los precios igualados entre países; 100 es la media de los 27 países actuales. España alcanzó su máximo en ' + mx[0] + ' (' + n(mx[1]) + ') y en ' + uc[0] + ' está en ' + n(uc[1]) + '. Italia ha pasado de ' + n(c[0][4]) + ' a ' + n(uc[4]) + ' y Polonia, de ' + n(c[0][6]) + ' a ' + n(uc[6]) + ' desde ' + c[0][0] + '. El eje no empieza en cero.';
+
+    /* G7 */
+    var per = function (p) { return p.length > 4 ? MES[+p.slice(5) - 1].slice(0, 3) + ' ' + p.slice(0, 4) : p; };
+    $('#g7h').innerHTML = '<th>País</th>' + G.indicadores.map(function (x) { return '<th style="white-space:normal;min-width:92px">' + esc(x.nombre) + ' <small>' + esc(x.unidad) + ', ' + per(x.periodo) + '</small></th>'; }).join('');
+    var fila = function (nom, f, est) { return '<tr' + (est ? ' style="' + est + '"' : '') + '><td>' + nom + '</td>' + G.indicadores.map(function (x) { return '<td>' + n(f(x), x.dec) + '</td>'; }).join('') + '</tr>'; };
+    $('#g7').innerHTML = G.paises.map(function (p) { return fila(p, function (x) { return x.datos[p]; }, p === 'España' ? 'color:var(--acc)' : ''); }).join('') + fila('Media de la UE', function (x) { return x.ue; }, 'color:var(--mut)') + fila('Media del G7', function (x) { return x.g7; }, 'color:var(--mut)');
+    $('#g7n').textContent = 'España no es miembro del G7: se incluye para comparar. Los importes son dólares que descuentan la diferencia de precios entre países, así que no coinciden con el cambio a euros: los del PIB, a precios de 2021, y los salarios, a precios de ' + G.base_salario + '. El guion indica que la fuente no publica esa media. El FMI puede revisar los últimos datos de deuda, déficit e inflación.';
+    var SG = { pib: W.pib, salario: W.salario, deuda: W.deuda }, CG = [COL.acc, '#60a5fa', '#f87171', '#e2e8f0', '#a78bfa', '#34d399', '#f472b6', '#fb923c'];
+    var TX = { pib: 'PIB por habitante, descontadas la inflación y la diferencia de precios entre países (dólares de 2021). Fuente: Banco Mundial.', salario: 'Salario bruto medio equivalente a jornada completa, descontadas la inflación y la diferencia de precios (dólares de ' + G.base_salario + '). Fuente: OCDE.', deuda: 'Deuda bruta de todas las administraciones, en % del PIB. Fuente: FMI.' };
+    tabs('g7m', [['pib', 'PIB por habitante'], ['salario', 'Salario medio'], ['deuda', 'Deuda pública']], function (m) {
+      var x = SG[m], Z = G.series[m], a = Z[0], z = ult(Z);
+      chart('g7c', { type: 'line', data: { labels: col(Z, 0), datasets: G.paises.map(function (p, i) { return L(p, col(Z, i + 1), CG[i], i ? 1.6 : 3); }) },
+        options: { interaction: idx, plugins: { legend: leyenda, tooltip: { itemSort: function (p, q) { return q.parsed.y - p.parsed.y; }, callbacks: { label: function (t) { return t.dataset.label + ': ' + val(x, t.parsed.y); } } } }, scales: { x: sinX, y: { min: 0, ticks: { callback: function (v) { return n(v) + (m === 'deuda' ? ' %' : ' $'); } } } } } });
+      $('#g7cn').textContent = TX[m] + ' En España ha pasado de ' + val(x, a[1]) + ' en ' + a[0] + ' a ' + val(x, z[1]) + ' en ' + z[0] + (m === 'deuda' ? '.' : ': un ' + n(Math.abs(z[1] / a[1] - 1) * 100) + ' % ' + (z[1] >= a[1] ? 'más' : 'menos') + '.');
+    });
+    $('#fbd').textContent = fecha(D.generado);
+  }
+
   var page = document.body.getAttribute('data-page');
   var err = function (e) { var m = $('#err'); m.hidden = false; m.textContent = 'No se pudieron cargar los datos: ' + e.message; };
   if (page === 'funcionarios') get('/brujula/data/funcionarios.json').then(funcionarios).catch(err);
@@ -1085,5 +1158,6 @@
   if (page === 'territorios') Promise.all([get('/brujula/data/territorios.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { territorios(r[0], r[1]); }).catch(err);
   if (page === 'mapa-sedes') Promise.all([get('/brujula/data/sedes.json'), get('/brujula/data/maquetas/espana.geojson'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { sedes(r[0], r[1]); }).catch(err);
   if (page === 'panel') Promise.all([get('/brujula/data/trabajadores.json'), get('/brujula/data/presupuestos.json'), get('/brujula/data/sedes.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { largoPlazo(r[0], r[1], r[2]); }).catch(err);
+  if (page === 'comparativas') Promise.all([get('/brujula/data/comparativas.json'), document.fonts ? document.fonts.load('11px Inter').catch(function () {}) : null]).then(function (r) { comparativas(r[0]); }).catch(err);
   if (page === 'smi') get('/brujula/data/salarios.json').then(salarios).catch(err);
 })();

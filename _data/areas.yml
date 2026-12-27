@@ -9,9 +9,8 @@
 # menu: false            -> (opcional) área activa que no entra en el menú superior; conserva hub y tarjeta en la home.
 #         en-construccion -> no se publica (hace falta al menos un panel propio)
 # Las publicaciones se asignan a un área con `area: [slug, ...]` en su front matter.
-# No enlazar las maquetas de Brújula ni sus secciones con «Datos de muestra»
-# (comparativas).
-# Con datos reales (dic-2026): macro, ibex, bancos, empresas, patrimonios, funcionarios, smi, trabajadores, inmigracion, vivienda, energia, economia-sumergida, pensiones, presupuestos, ayudas, sindicatos, educacion, territorios, mapa-sedes.
+# Ya no quedan maquetas en Brújula: todos sus paneles tienen datos reales.
+# Con datos reales (dic-2026): macro, ibex, bancos, empresas, patrimonios, funcionarios, smi, trabajadores, inmigracion, vivienda, energia, economia-sumergida, pensiones, presupuestos, ayudas, sindicatos, educacion, territorios, mapa-sedes, comparativas.
 
 areas:
   - slug: politica
@@ -133,7 +132,7 @@ areas:
     icono: users
     estado: en-construccion
     descripcion: Población, natalidad, envejecimiento e inmigración.
-    paneles: []   # /brujula/inmigracion/ es maqueta con datos de muestra
+    paneles: []   # /brujula/inmigracion/ ya tiene datos reales
 
   - slug: empleo
     nombre: Empleo

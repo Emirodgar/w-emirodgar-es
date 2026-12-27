@@ -3,20 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Comparativas | Brújula</title>
-<meta name="description" content="Benchmarking internacional: España vs UE vs G7 en indicadores económicos clave. Maqueta en desarrollo.">
-<meta name="robots" content="noindex, nofollow">
+<title>España frente a la UE y el G7: comparativa económica | Brújula</title>
+<meta name="description" content="España frente a la Unión Europea y el G7 con datos oficiales. PIB por habitante, paro, deuda, productividad, salarios, inflación y puesto entre los 27 países.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://emirodgar.es/brujula/comparativas/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/brujula/assets/shell.css">
 <link rel="stylesheet" href="/brujula/assets/fonts.css">
 <link rel="stylesheet" href="/brujula/assets/brujula.css">
+<script src="/brujula/assets/vendor/chartjs/chart.umd.min.js"></script>
 </head>
 <body data-page="comparativas">
-<script src="/brujula/assets/shell.js?v=7"></script>
-<header class="top"><h1><em>Comparativas</em> · España en contexto internacional</h1><span class="meta" id="fecha"></span></header>
-<div class="maqueta"><b>Maqueta</b><span>Panel en desarrollo. Pronto: España vs UE vs G7 en PIB, empleo, deuda, educación y otros indicadores.</span></div>
-<p class="note" style="margin-top:20px">Este panel está en fase de diseño. Próximamente: comparativas de España con la UE y países del G7 en indicadores clave como PIB per cápita, tasa de desempleo, deuda pública, gasto en educación y competitividad.</p>
-<script src="/brujula/assets/shell.js?v=7"></script>
+<script src="/brujula/assets/shell.js?v=25"></script>
+<header class="top"><h1><em>Comparativas</em> · España frente a la Unión Europea y el G7</h1><span class="meta" id="fecha"></span></header>
+<p id="err" class="note" hidden></p>
+<div class="kpis" id="kpis" aria-live="polite"></div>
+
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>España <em>y la media europea</em></span></h2><div class="scroll" style="max-height:none"><table class="t"><thead><tr><th>Indicador</th><th>España</th><th>UE</th><th>Diferencia</th><th>Puesto de 27</th><th>España hace 10 años</th><th>UE hace 10 años</th><th>Puesto hace 10 años</th></tr></thead><tbody id="res"></tbody></table></div><p class="note" style="padding-bottom:12px" id="resn"></p></section></div>
+<div class="grid" id="ranking" style="scroll-margin-top:70px"><section class="card"><h2 style="flex-wrap:wrap"><span>Los 27, <em>uno a uno</em> <small id="ranka"></small></span><select class="sel" id="ind" aria-label="Indicador"></select></h2><div class="body"><div class="chart" style="height:640px"><canvas id="rank" role="img" aria-label="Indicador elegido en los 27 países de la Unión Europea"></canvas></div></div><p class="note" style="padding-bottom:12px" id="rankn"></p></section><section class="card"><h2 style="flex-wrap:wrap"><span>Evolución: <em id="evoa"></em></span></h2><div class="body"><div class="chart" style="height:560px"><canvas id="evo" role="img" aria-label="Evolución del indicador elegido en España y la Unión Europea"></canvas></div></div><p class="note" style="padding-bottom:12px" id="evon"></p></section></div>
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>¿Se acerca España <em>a Europa</em>?</span></h2><div class="body"><div class="chart" style="height:380px"><canvas id="conv" role="img" aria-label="PIB por habitante de seis países respecto a la media de la Unión Europea, por año"></canvas></div></div><div class="gobleg" id="gob-conv"></div><p class="note" style="padding-bottom:12px" id="convn"></p></section></div>
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>España <em>y el G7</em></span></h2><div class="scroll" style="max-height:none"><table class="t"><thead><tr id="g7h"></tr></thead><tbody id="g7"></tbody></table></div><p class="note" style="padding-bottom:12px" id="g7n"></p></section></div>
+<div class="grid one"><section class="card"><h2 style="flex-wrap:wrap"><span>España y el G7, <em>año a año</em></span><div class="tabs" id="g7m" role="group" aria-label="Indicador"></div></h2><div class="body"><div class="chart" style="height:400px"><canvas id="g7c" role="img" aria-label="Indicador elegido en España y los países del G7 por año"></canvas></div></div><p class="note" style="padding-bottom:12px" id="g7cn"></p></section></div>
+
+<p class="note">Fuentes, consultadas el <span id="fbd"></span>. Unión Europea: Eurostat, con la tabla de cada indicador enlazada bajo su gráfico; además, <a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en">paro mensual</a> e <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en">inflación mensual</a>. G7: Banco Mundial (<a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD">PIB por habitante</a>, <a href="https://data.worldbank.org/indicator/SL.GDP.PCAP.EM.KD">por trabajador</a>, <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG">crecimiento</a>, <a href="https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS">I+D</a> y <a href="https://data.worldbank.org/indicator/SP.DYN.LE00.IN">esperanza de vida</a>), FMI (<a href="https://www.imf.org/external/datamapper/GGXWDG_NGDP">deuda</a>, <a href="https://www.imf.org/external/datamapper/GGXCNL_NGDP">saldo público</a> e <a href="https://www.imf.org/external/datamapper/PCPIPCH">inflación</a>) y <a href="https://data-explorer.oecd.org/">OCDE</a> (paro mensual y salario medio). Cada indicador usa una sola fuente para todos los países; por eso una misma cifra de España puede variar una o dos décimas entre las dos tablas. Datos en <a href="/brujula/data/comparativas.json">JSON</a>. Fichas para citar: <a href="/brujula/fichas/indicador/pib-per-capita/">¿Cuál es el PIB per cápita de España?</a> y <a href="/brujula/fichas/indicador/espana-union-europea/">¿Cómo está España en comparación con la Unión Europea?</a></p>
+<script src="/brujula/assets/empleo.js?v=17"></script>
 </body>
 </html>

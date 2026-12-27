@@ -1,9 +1,10 @@
-"""Brújula: fichas de vivienda, energía, cuentas públicas, salarios y sociedad. Las usa build_fichas.py (--solo temas).
+"""Brújula: fichas de vivienda, energía, cuentas públicas, salarios, sociedad y comparación internacional. Las usa build_fichas.py (--solo temas).
 
 Cada función recibe «b» (el módulo build_fichas, con sus utilidades) y llama a b.ficha_demografica con la respuesta
 directa, las tablas, las preguntas y la fuente. Todas las cifras salen de brujula/data/*.json; aquí no se escribe ninguna.
 """
 VIV, CUE, EMP, SOC = ("Vivienda y energía", "vivienda"), ("Cuentas públicas", "cuentas"), ("Empleo", "empleo"), ("Sociedad y empresas", "sociedad")
+UEG = ("España, la UE y el G7", "comparativas")
 # slug, pregunta (h1), grupo del índice, texto para llms.txt, datos
 FICHAS = [
     ("precio-vivienda", "¿Cuánto cuesta una vivienda en España?", VIV, "precio por metro cuadrado, años de renta, compraventas, hipotecas y alquiler (Ministerio de Vivienda, Banco de España e INE)", "vivienda.json"),
@@ -21,6 +22,8 @@ FICHAS = [
     ("inmigracion", "¿Cuántos inmigrantes hay en España?", SOC, "población extranjera y nacida fuera, nacionalidades, trabajadores y comunidades (INE y Seguridad Social)", "inmigracion.json"),
     ("abandono-escolar", "¿Cuál es la tasa de abandono escolar en España?", SOC, "abandono, nivel de estudios, PISA, paro juvenil y jóvenes que ni estudian ni trabajan (Eurostat)", "educacion.json"),
     ("sedes-empresas", "¿Dónde tienen su sede las grandes empresas de España?", SOC, "domicilio social de las grandes empresas, y empresas por provincia y comunidad (registro LEI e INE)", "sedes.json"),
+    ("pib-per-capita", "¿Cuál es el PIB per cápita de España?", UEG, "PIB por habitante en euros y comparado con la media europea, los 27 países y el G7 (Eurostat y Banco Mundial)", "comparativas.json"),
+    ("espana-union-europea", "¿Cómo está España en comparación con la Unión Europea?", UEG, "18 indicadores económicos y sociales, con la media europea y el puesto de España entre los 27 (Eurostat)", "comparativas.json"),
 ]
 PREGUNTAS = [(f[0], f[1]) for f in FICHAS]
 SIN_IPC = "Los importes no descuentan la inflación."
@@ -403,8 +406,61 @@ def sedes(b, D):
         'Las grandes empresas son las del <a href="/brujula/fichas/#empresas">ranking por facturación</a>.', "mapa-sedes", fd, "Sedes de grandes empresas")
 
 
+def comparativas(b, D):
+    u, n, n0 = U(b), b.nf, lambda x: b.nf(x, 0)
+    I, W, e, C, M = {x["id"]: x for x in D["indicadores"]}, {x["id"]: x for x in D["g7"]["indicadores"]}, D["euros"]["serie"], D["convergencia"], D["mensual"]
+    v = lambda x, y: "–" if y is None else n(y, x["dec"])
+    ult = lambda i: I[i]["serie"][-1]
+    uni = {"%": " %", "% del PIB": " % del PIB", "años": " años", "UE = 100": ""}
+    val = lambda i, k=1: v(I[i], ult(i)[k]) + uni[I[i]["unidad"]]
+    p, a, mx = I["pib"], I["pib"]["anio"], max(I["pib"]["serie"], key=lambda x: x[1])
+    R = [x[0] for x in p["ranking"]]
+    k = R.index("España")
+    G = sorted(W["pib"]["datos"].items(), key=lambda x: -x[1])
+    e0 = next(x for x in e if x[0] == e[-1][0] - 10)
+    resp = (f"El PIB per cápita de España fue de <b>{n0(e[-1][1])} € en {e[-1][0]}</b>, frente a {n0(e[-1][2])} € de media en la Unión Europea. Si se descuenta que los precios son distintos en cada país, España está en el {n0(ult('pib')[1])} % de la media europea. "
+            f"Es el puesto {p['puesto']} de los 27, de más a menos. Fuente: Eurostat.")
+    u.ficha("pib-per-capita", "PIB per cápita de España: comparación con la UE y el G7",
+        f"El PIB per cápita de España fue de {n0(e[-1][1])} € en {e[-1][0]}, el {n0(ult('pib')[1])} % de la media de la UE con los precios igualados. Evolución, 27 países y G7.", f"Datos de {a}", resp,
+        [("Datos clave", u.t(["Dato", "España", "Unión Europea", "Año"], [("PIB por habitante, en euros", n0(e[-1][1]), n0(e[-1][2]), str(e[-1][0]))] + [(I[i]["nombre"] + " (UE = 100)", val(i), "100", str(I[i]["anio"])) for i in ("pib", "consumo", "productividad", "precios")])),
+         (f"PIB por habitante en los 27 países ({a})", u.t(["Puesto", "País", "UE = 100"], [(str(1 + sum(y[1] > x[1] for y in p["ranking"])), x[0], n0(x[1])) for x in p["ranking"]]) + f"<p>{p['que']}</p>"),
+         (f"España y el G7 ({W['pib']['periodo']})", u.t(["País", "PIB por habitante", "PIB por trabajador"], [(c, f"{n0(y)} $", f"{n0(W['trabajador']['datos'][c])} $") for c, y in G]) + "<p>Dólares de 2021, descontada la diferencia de precios entre países. Fuente: Banco Mundial. España no es miembro del G7.</p>"),
+         ("Evolución", u.t(["Año", "España, €", "UE, €", "España (UE = 100)"], [(x[0], n0(x[1]), n0(x[2]), n0(y[1])) for x, y in zip(reversed(e), reversed(p["serie"]))]))],
+        [("¿Se acerca España a la media europea?", f"En {a} estaba en el {n0(ult('pib')[1])} % de la media de los 27, y diez años antes, en el {n0(p['antes'][1])} %. El máximo fue el {n0(mx[1])} % de {mx[0]}, con los precios igualados entre países."),
+         ("¿Cuánto ha crecido el PIB per cápita en 10 años?", f"Ha pasado de {n0(e0[1])} € en {e0[0]} a {n0(e[-1][1])} € en {e[-1][0]}: {u.vp(e[-1][1], e0[1])}, sin descontar la inflación."),
+         ("¿Qué países de la UE tienen un PIB per cápita parecido al de España?", f"Con los precios igualados, los más cercanos son {lista([f'{x[0]} ({n0(x[1])})' for x in p['ranking'][max(0, k - 2):k] + p['ranking'][k + 1:k + 3]])}; España tiene un {n0(ult('pib')[1])} sobre 100."),
+         ("¿Es lo mismo el PIB per cápita que el sueldo medio?", "No. El PIB per cápita reparte todo lo que produce el país entre todos sus habitantes, trabajen o no, e incluye los beneficios de las empresas y los impuestos.")],
+        "PIB por habitante en euros y comparación europea: Eurostat, contabilidad nacional anual; los últimos años son provisionales. «Con los precios igualados» quiere decir en paridad de poder adquisitivo: se descuenta que la misma cesta cuesta distinto en cada país. La comparación con el G7 es del Banco Mundial.",
+        "comparativas", str(a), "PIB per cápita")
+
+    con = [x for x in D["indicadores"] if x["mejor"]]
+    dd = {x["id"]: round(x["serie"][-1][1] - x["serie"][-1][2], x["dec"]) * x["mejor"] for x in con}
+    nom = lambda x: x["nombre"].replace("Déficit (−) o superávit", "Saldo público").replace("Inversión en I+D", "inversión en I+D")
+    baja = lambda x: nom(x) if nom(x)[:3] == "PIB" else nom(x)[0].lower() + nom(x)[1:]
+    mej, peo, igu = [x for x in con if dd[x["id"]] > 0], [x for x in con if dd[x["id"]] < 0], [x for x in con if dd[x["id"]] == 0]
+    par, inf = M["paro"], M["inflacion"]
+    f0 = f"{min(x['anio'] for x in D['indicadores'])}-{max(x['anio'] for x in D['indicadores'])}"
+    resp = (f"España está <b>mejor que la media europea en {len(mej)} de {len(con)} indicadores y peor en {len(peo)}</b>. Va por delante en {lista([baja(x) for x in mej])}. Va por detrás en {lista([baja(x) for x in peo])}. "
+            + (f"Está igual en {lista([baja(x) for x in igu])}. " if igu else "") + f"Fuente: Eurostat, último año disponible de cada indicador ({f0}).")
+    u.ficha("espana-union-europea", "España frente a la Unión Europea: 18 indicadores comparados",
+        f"España frente a la media de la UE en {len(D['indicadores'])} indicadores: PIB, paro, deuda, inflación, educación, pobreza y esperanza de vida, con su puesto entre los 27.", f"Datos de {f0}", resp,
+        [("España y la media europea", u.t(["Indicador", "España", "UE", "Puesto de 27", "Año"], [(f"{x['nombre']} ({x['unidad']})", v(x, x["serie"][-1][1]), v(x, x["serie"][-1][2]), f"{x['puesto']}.º", str(x["anio"])) for x in D["indicadores"]])
+            + "<p>El puesto va de la cifra más alta a la más baja: ser el 1.º en paro significa tener la tasa más alta.</p>"),
+         ("Hace diez años", u.t(["Indicador", "España", "UE", "Puesto de 27", "Año"], [(f"{x['nombre']} ({x['unidad']})", v(x, x["antes"][1]), v(x, x["antes"][2]), f"{x['antes'][3]}.º", str(x["antes"][0])) for x in D["indicadores"] if x["antes"]])),
+         ("El país con la cifra más alta y el de la más baja", u.t(["Indicador", "Más alta", "Más baja"], [(x["nombre"], *(f"{y[0]} ({v(x, y[1])})" for y in (x["ranking"][0], x["ranking"][-1]))) for x in D["indicadores"]])),
+         ("Qué mide cada indicador", "<ul>" + "".join(f"<li><b>{b.E(x['nombre'])}</b>: {b.E(x['que'])}</li>" for x in D["indicadores"]) + "</ul>")],
+        [("¿Tiene España más paro que la media europea?", f"{'Sí' if par['espana'] > par['ue'] else 'No'}: el {u.p(par['espana'])} en {u.mes(par['mes'])}, frente al {u.p(par['ue'])} de la Unión Europea, según Eurostat. La media de {I['paro']['anio']} fue del {val('paro')}, {'la más alta' if I['paro']['puesto'] == 1 else 'la ' + str(I['paro']['puesto']) + '.ª más alta'} de los 27."),
+         ("¿Suben más los precios en España que en Europa?", f"{'Sí' if inf['espana'] > inf['ue'] else 'No'}: en {u.mes(inf['mes'])} la inflación armonizada era del {u.p(inf['espana'])} en España y del {u.p(inf['ue'])} en la Unión Europea."),
+         ("¿Debe España más que la media europea?", f"{'Sí' if ult('deuda')[1] > ult('deuda')[2] else 'No'}: la deuda pública era del {val('deuda')} en {I['deuda']['anio']}, frente al {val('deuda', 2)} de media. En el déficit, el saldo fue del {val('saldo')} en España y del {val('saldo', 2)} en la UE."),
+         ("¿Se pagan más impuestos en España que en Europa?", f"En conjunto, {'más' if ult('impuestos')[1] > ult('impuestos')[2] else 'menos'}: los impuestos y las cotizaciones sumaron el {val('impuestos')} en {I['impuestos']['anio']}, frente al {val('impuestos', 2)} de la UE. Es la recaudación total, no lo que paga cada persona."),
+         ("¿Es más barato vivir en España que en la media de Europa?", f"{'Sí' if ult('precios')[1] < 100 else 'No'}: la misma cesta de bienes y servicios de los hogares cuesta {val('precios')} € en España por cada 100 € de media en la UE ({I['precios']['anio']}). No quiere decir que se viva mejor: los ingresos también son distintos en cada país.")],
+        "Todos los indicadores son de Eurostat, que recoge los datos oficiales de cada país con los mismos criterios. «Mejor» y «peor» comparan la cifra redondeada con la media de la UE en los indicadores donde más o menos es claramente mejor; quedan fuera el nivel de precios, los impuestos, el gasto en educación y la energía renovable. "
+        "Los últimos años pueden ser provisionales. En Irlanda y Luxemburgo, el PIB está inflado por las multinacionales y los trabajadores que viven al otro lado de la frontera.",
+        "comparativas", f0, "Comparación con la Unión Europea")
+
+
 GENERA = {"vivienda": vivienda, "energia": energia, "presupuestos": presupuestos, "ayudas": ayudas, "territorios": territorios, "pensiones": pensiones, "economia-sumergida": sumergida,
-          "salarios": salarios, "funcionarios": funcionarios, "sindicatos": sindicatos, "inmigracion": inmigracion, "educacion": educacion, "sedes": sedes}
+          "salarios": salarios, "funcionarios": funcionarios, "sindicatos": sindicatos, "inmigracion": inmigracion, "educacion": educacion, "sedes": sedes, "comparativas": comparativas}
 
 
 def todas(b):

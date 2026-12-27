@@ -1,0 +1,51 @@
+name: Brújula, comparativas
+
+on:
+  schedule:
+    # Una pasada por semana: Eurostat y la OCDE publican el paro cada mes; el resto se revisa una o dos veces al año (FMI, en abril y octubre).
+    # Si una tabla cambia de formato o las fuentes no coinciden entre sí, el script falla y GitHub avisa.
+    - cron: '20 14 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brujula-fichas   # compartido con los demás workflows de Brújula: escriben el índice y el sitemap de fichas
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # la punta de la rama, no el commit del disparo
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install openpyxl xlrd
+
+      - name: Actualizar datos y fichas
+        run: |
+          python3 scripts/brujula/build_comparativas.py
+          python3 scripts/brujula/build_fichas.py --solo temas
+
+      - name: Commit y push de lo que haya cambiado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add brujula/data/comparativas.json brujula/fichas
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "Actualiza comparativas ($(date +%F))"
+          git pull --rebase
+          git push
