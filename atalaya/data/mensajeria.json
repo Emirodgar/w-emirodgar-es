@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T15:48:02+00:00",
+ "actualizado": "2026-12-27T16:24:27+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -115,15 +115,19 @@
     {
      "f": "2026-12-26",
      "n": 5800
+    },
+    {
+     "f": "2026-12-27",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 6,
+    "dias": 7,
     "mensajes": 1,
-    "por_dia": 0.2,
+    "por_dia": 0.1,
     "vistas_total": 335,
     "vistas_mediana": 335,
     "vistas_por_seguidor": 0.06,
@@ -299,6 +303,10 @@
     },
     {
      "f": "2026-12-26",
+     "n": 18400
+    },
+    {
+     "f": "2026-12-27",
      "n": 18400
     }
    ],
@@ -490,6 +498,10 @@
     {
      "f": "2026-12-26",
      "n": 3930
+    },
+    {
+     "f": "2026-12-27",
+     "n": 3930
     }
    ],
    "mensajes_archivados": 181,
@@ -497,10 +509,10 @@
    "ultimo": "2026-12-24",
    "ventana": {
     "dias": 30,
-    "mensajes": 34,
-    "por_dia": 1.1,
-    "vistas_total": 15277,
-    "vistas_mediana": 482,
+    "mensajes": 30,
+    "por_dia": 1.0,
+    "vistas_total": 13245,
+    "vistas_mediana": 470,
     "vistas_por_seguidor": 0.12,
     "temas": {
      "empleo": 1,
@@ -508,16 +520,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 21,
-     "enlace": 7,
-     "texto": 6
+     "imagen": 19,
+     "enlace": 6,
+     "texto": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 4
-     },
      {
       "f": "2026-11-27",
       "n": 5
@@ -740,6 +748,10 @@
     {
      "f": "2026-12-26",
      "n": 544
+    },
+    {
+     "f": "2026-12-27",
+     "n": 544
     }
    ],
    "mensajes_archivados": 200,
@@ -747,31 +759,27 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 83,
-    "por_dia": 2.8,
-    "vistas_total": 6421,
+    "mensajes": 71,
+    "por_dia": 2.4,
+    "vistas_total": 5513,
     "vistas_mediana": 80,
     "vistas_por_seguidor": 0.15,
     "temas": {
-     "seguridad": 4,
      "economía": 4,
      "vivienda": 4,
+     "seguridad": 2,
      "empleo": 1,
      "educación": 1,
      "inmigración": 1
     },
-    "con_tema": 9,
+    "con_tema": 7,
     "formatos": {
-     "vídeo": 54,
-     "imagen": 28,
+     "vídeo": 47,
+     "imagen": 23,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 12
-     },
      {
       "f": "2026-11-27",
       "n": 15
@@ -1030,38 +1038,36 @@
     {
      "f": "2026-12-26",
      "n": 2840
+    },
+    {
+     "f": "2026-12-27",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 136,
+   "mensajes_archivados": 138,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 72,
-    "por_dia": 2.4,
-    "vistas_total": 40777,
-    "vistas_mediana": 561,
-    "vistas_por_seguidor": 0.2,
+    "mensajes": 66,
+    "por_dia": 2.2,
+    "vistas_total": 36833,
+    "vistas_mediana": 553,
+    "vistas_por_seguidor": 0.19,
     "temas": {
-     "empleo": 3,
      "seguridad": 2,
-     "vivienda": 1,
-     "economía": 1,
+     "empleo": 2,
      "corrupción y justicia": 1
     },
-    "con_tema": 6,
+    "con_tema": 5,
     "formatos": {
-     "imagen": 36,
-     "vídeo": 21,
-     "enlace": 12,
+     "imagen": 34,
+     "vídeo": 18,
+     "enlace": 11,
      "texto": 3
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 8
-     },
      {
       "f": "2026-11-27",
       "n": 5
@@ -1157,10 +1163,32 @@
      {
       "f": "2026-12-26",
       "n": 1
+     },
+     {
+      "f": "2026-12-27",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-27T11:02:01+00:00",
+     "t": "🎙 ENTREVISTA A partir de las 13:30, entrevistarán en RNE a la portavoz de EH Bildu en el Senado, Idurre Bideguren. Sigue la entrevista en directo",
+     "u": "https://t.me/ehbildu/10855",
+     "v": 323,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-27T08:02:18+00:00",
+     "t": "🤝 BURUJABETZAREN ALDEKO NAZIOAK EH Bilduk, ERCk eta BNGk aliantza estrategikoa sendotu dute Senatuan talde bateratua eratuta EH Bildu, Esquerra Republicana y el Bloque Nacionalista Galego han alcanzado un acuerdo para co",
+     "u": "https://t.me/ehbildu/10854",
+     "v": 482,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-26T08:28:22+00:00",
      "t": "Entrevista a Oskar Matute, portavoz de EH Bildu en el Congreso, en ElHuffPost: «Sabemos que vamos a ser el enemigo a batir y es un honor ser la némesis de PP y Vox en esta nueva fase de la historia». «No vamos a permitir",
@@ -1186,24 +1214,6 @@
      "v": 549,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-24T08:59:22+00:00",
-     "t": "⚡️🎙 Entrevista en Radio Euskadi a Oskar Matute, portavoz de EH Bildu en el Congreso. «Sabemos lo que viene: una agenda de involución, recortes y negación de derechos. Ya han empezado limitando el uso de lenguas oficiales",
-     "u": "https://t.me/ehbildu/10850",
-     "v": 614,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-24T06:22:02+00:00",
-     "t": "🎙 ENTREVISTA Egun on! A partir de las 9:00, entrevistarán al portavoz de EH Bildu en el Congreso, Oskar Matute, en 'Boulevard' de Radio Euskadi. Sigue la entrevista EN DIRECTO",
-     "u": "https://t.me/ehbildu/10849",
-     "v": 577,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1320,34 +1330,34 @@
     {
      "f": "2026-12-26",
      "n": 1420
+    },
+    {
+     "f": "2026-12-27",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 179,
+   "mensajes_archivados": 180,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 27,
-    "por_dia": 0.9,
-    "vistas_total": 5257,
-    "vistas_mediana": 173,
-    "vistas_por_seguidor": 0.12,
+    "mensajes": 22,
+    "por_dia": 0.7,
+    "vistas_total": 4624,
+    "vistas_mediana": 191,
+    "vistas_por_seguidor": 0.13,
     "temas": {
      "economía": 1,
      "corrupción y justicia": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 13,
-     "vídeo": 11,
+     "imagen": 11,
+     "vídeo": 8,
      "enlace": 3
     },
-    "reenviados": 1,
+    "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 6
-     },
      {
       "f": "2026-11-27",
       "n": 4
@@ -1399,10 +1409,23 @@
      {
       "f": "2026-12-23",
       "n": 1
+     },
+     {
+      "f": "2026-12-27",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-27T09:50:24+00:00",
+     "t": "▶️ EH Bildu, Esquerra Republicana e BNG crean un grupo conxunto no Senado ▶️ Baixo o nome de «Nacións pola Soberanía», as tres formacións reforzan a súa cooperación política e dan continuidade a unha estratexia compartid",
+     "u": "https://t.me/bloquenacionalistagalego/2924",
+     "v": 164,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-23T11:16:59+00:00",
      "t": "Co \"Sempre en Galiza\" na man, Bieito Lobeira promete o cargo de senador, unha voz para defender todo o pobo galego e as maiorías sociais.",
@@ -1437,15 +1460,6 @@
      "v": 169,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-16T08:11:11+00:00",
-     "t": "Contámoscho nós, porque na TVG non o vas ver nin na Radio Galega o vas escoitar. O primeiro goberno do PP, o de Aznar, deixou tres ministros condenados a prisión (Rato, Zaplana e Matas) e será lembrado polas mentiras do ",
-     "u": "https://t.me/bloquenacionalistagalego/2919",
-     "v": 222,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1562,6 +1576,10 @@
     {
      "f": "2026-12-26",
      "n": 83
+    },
+    {
+     "f": "2026-12-27",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
@@ -1569,27 +1587,23 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 7,
+    "mensajes": 5,
     "por_dia": 0.2,
-    "vistas_total": 42,
+    "vistas_total": 35,
     "vistas_mediana": 6,
     "vistas_por_seguidor": 0.07,
     "temas": {
-     "corrupción y justicia": 3,
+     "corrupción y justicia": 2,
      "empleo": 1
     },
-    "con_tema": 4,
+    "con_tema": 3,
     "formatos": {
-     "imagen": 4,
-     "vídeo": 2,
+     "imagen": 3,
+     "vídeo": 1,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 2
-     },
      {
       "f": "2026-11-28",
       "n": 1
@@ -1667,7 +1681,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5020,
+   "seguidores": 5010,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1772,6 +1786,10 @@
     {
      "f": "2026-12-26",
      "n": 5020
+    },
+    {
+     "f": "2026-12-27",
+     "n": 5010
     }
    ],
    "mensajes_archivados": 184,
@@ -1779,9 +1797,9 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 25,
+    "mensajes": 23,
     "por_dia": 0.8,
-    "vistas_total": 12427,
+    "vistas_total": 11183,
     "vistas_mediana": 541,
     "vistas_por_seguidor": 0.11,
     "temas": {
@@ -1791,17 +1809,13 @@
     },
     "con_tema": 2,
     "formatos": {
-     "texto": 13,
+     "texto": 12,
      "enlace": 6,
-     "imagen": 4,
+     "imagen": 3,
      "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 2
-     },
      {
       "f": "2026-11-27",
       "n": 9
@@ -1911,7 +1925,7 @@
    "url": "https://t.me/canalPSOE",
    "nombre": "PSOE",
    "origen": "enlazado_web",
-   "seguidores": 6860,
+   "seguidores": 6850,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -2016,33 +2030,33 @@
     {
      "f": "2026-12-26",
      "n": 6860
+    },
+    {
+     "f": "2026-12-27",
+     "n": 6850
     }
    ],
-   "mensajes_archivados": 169,
+   "mensajes_archivados": 170,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-26",
    "ventana": {
     "dias": 30,
-    "mensajes": 21,
-    "por_dia": 0.7,
-    "vistas_total": 10863,
-    "vistas_mediana": 563,
+    "mensajes": 18,
+    "por_dia": 0.6,
+    "vistas_total": 8854,
+    "vistas_mediana": 531,
     "vistas_por_seguidor": 0.08,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 10,
-     "vídeo": 10,
+     "vídeo": 9,
+     "imagen": 8,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 4
-     },
      {
       "f": "2026-11-27",
       "n": 2
@@ -2086,10 +2100,23 @@
      {
       "f": "2026-12-23",
       "n": 2
+     },
+     {
+      "f": "2026-12-26",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-26T19:06:41+00:00",
+     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda del PSOE del domingo 27 de diciembre. https://www.psoe.es/agenda/previsiones-domingo-27-de-diciembre/",
+     "u": "https://t.me/canalPSOE/11513",
+     "v": 531,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-23T17:26:34+00:00",
      "t": "🗓️ ¡Buenas tardes! Os compartimos la agenda de la Ejecutiva del PSOE del jueves 24 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-24-de-diciembre/",
@@ -2124,15 +2151,6 @@
      "v": 205,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-19T20:22:37+00:00",
-     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del domingo 20 de diciembre. https://www.psoe.es/agenda/previsiones-domingo-20-de-diciembre/",
-     "u": "https://t.me/canalPSOE/11508",
-     "v": 569,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -2249,6 +2267,10 @@
     {
      "f": "2026-12-26",
      "n": 3220
+    },
+    {
+     "f": "2026-12-27",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 155,
@@ -2256,25 +2278,21 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 18,
-    "por_dia": 0.6,
-    "vistas_total": 6508,
-    "vistas_mediana": 349,
+    "mensajes": 13,
+    "por_dia": 0.4,
+    "vistas_total": 4629,
+    "vistas_mediana": 343,
     "vistas_por_seguidor": 0.11,
     "temas": {
      "sanidad": 1
     },
     "con_tema": 1,
     "formatos": {
-     "imagen": 13,
-     "vídeo": 5
+     "imagen": 11,
+     "vídeo": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 5
-     },
      {
       "f": "2026-11-27",
       "n": 4
@@ -2473,6 +2491,10 @@
     {
      "f": "2026-12-26",
      "n": 1010
+    },
+    {
+     "f": "2026-12-27",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2510,7 +2532,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 595000,
+   "seguidores": 594000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2607,40 +2629,40 @@
     {
      "f": "2026-12-26",
      "n": 595000
+    },
+    {
+     "f": "2026-12-27",
+     "n": 594000
     }
    ],
-   "mensajes_archivados": 232,
+   "mensajes_archivados": 233,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-27",
    "ventana": {
     "dias": 30,
-    "mensajes": 101,
-    "por_dia": 3.4,
-    "vistas_total": 5711380,
-    "vistas_mediana": 58500,
+    "mensajes": 95,
+    "por_dia": 3.2,
+    "vistas_total": 5185480,
+    "vistas_mediana": 58200,
     "vistas_por_seguidor": 0.1,
     "temas": {
      "corrupción y justicia": 12,
-     "seguridad": 11,
-     "educación": 4,
+     "seguridad": 10,
+     "educación": 3,
      "empleo": 2,
      "inmigración": 1,
      "economía": 1,
      "sanidad": 1
     },
-    "con_tema": 26,
+    "con_tema": 25,
     "formatos": {
      "imagen": 45,
-     "vídeo": 34,
-     "texto": 17,
+     "vídeo": 30,
+     "texto": 15,
      "enlace": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 7
-     },
      {
       "f": "2026-11-27",
       "n": 7
@@ -2740,10 +2762,23 @@
      {
       "f": "2026-12-24",
       "n": 2
+     },
+     {
+      "f": "2026-12-27",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-27T15:42:06+00:00",
+     "t": "",
+     "u": "https://t.me/Alviseperez/15311",
+     "v": 11400,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-24T18:33:30+00:00",
      "t": "Feliz Navidad a todos, familia. Que Dios os bendiga. 💫 🇪🇸",
@@ -2776,15 +2811,6 @@
      "t": "🔴 Una jueza de Madrid abre diligencias contra José Bono por presuntos delitos de tráfico de influencias, falsedad documental y blanqueo de capitales. La penúltima promesa prometida por Alvise Pérez vuelve a cumplirse.",
      "u": "https://t.me/Alviseperez/15307",
      "v": 23000,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-22T14:53:04+00:00",
-     "t": "Ha costado mucho esfuerzo. Nadie agradecerá nada. Ningún periódico dará nombres. Pero puedo deciros en exclusiva que se ha logrado la libertad de un español secuestrado desde hace tiempo, solo con diplomacia, contactos y",
-     "u": "https://t.me/Alviseperez/15306",
-     "v": 27100,
      "fmt": [
       "texto"
      ]
@@ -2895,6 +2921,10 @@
     {
      "f": "2026-12-26",
      "n": 2430
+    },
+    {
+     "f": "2026-12-27",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 144,
@@ -2902,28 +2932,21 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 20,
-    "por_dia": 0.7,
-    "vistas_total": 16001,
-    "vistas_mediana": 696,
-    "vistas_por_seguidor": 0.29,
+    "mensajes": 14,
+    "por_dia": 0.5,
+    "vistas_total": 10589,
+    "vistas_mediana": 687,
+    "vistas_por_seguidor": 0.28,
     "temas": {
-     "vivienda": 2,
-     "economía": 1,
-     "empleo": 1,
      "inmigración": 1
     },
-    "con_tema": 3,
+    "con_tema": 1,
     "formatos": {
-     "vídeo": 13,
-     "imagen": 7
+     "vídeo": 9,
+     "imagen": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-26",
-      "n": 6
-     },
      {
       "f": "2026-11-27",
       "n": 5
