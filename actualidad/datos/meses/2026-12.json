@@ -575,7 +575,7 @@
         "titulo": "El Supremo ratifica la condena a Rubiales por agresión sexual a Jenni Hermoso",
         "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-22",
@@ -742,6 +742,34 @@
         "medio": "The Objective",
         "titulo": "La lucha contra el yihadismo marca récord en 2026 con 125 detenidos",
         "url": "https://theobjective.com/espana/2026-12-27/lucha-yihadismo-record-detenidos/"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-28",
+      "edicion": "2026-12-28",
+      "titulo": "Ataque militar de Estados Unidos contra Cuba",
+      "categoria": "Internacional",
+      "descripcion": "El presidente estadounidense Donald Trump anuncia el lanzamiento de un ataque de precisión contra el programa de misiles y drones en Cuba.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "EEUU lanza un \"ataque de precisión\" contra objetivos militares en Cuba",
+        "url": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-28",
+      "edicion": "2026-12-28",
+      "titulo": "El Tribunal Constitucional mantiene la suspensión de la Ley de Concordia",
+      "categoria": "Política",
+      "descripcion": "El TC ratifica la congelación parcial de la normativa extremeña al apreciar posibles perjuicios irreparables para los derechos de las víctimas.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura aprobada por PP y Vox",
+        "url": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b326719fdddff5e4a8b457b.html"
       },
       "destacado": false
     }
