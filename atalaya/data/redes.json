@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:24:27+00:00",
+ "actualizado": "2026-12-28T20:13:26+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -90,22 +90,18 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 9,
+    "mensajes": 8,
     "por_dia": 0.3,
-    "vistas_total": 8984,
-    "vistas_mediana": 1037,
+    "vistas_total": 7226,
+    "vistas_mediana": 317,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 9
+     "vídeo": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 1
-     },
      {
       "f": "2026-11-28",
       "n": 1
@@ -193,31 +189,27 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 149,
+   "mensajes_archivados": 157,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
-    "mensajes": 140,
+    "mensajes": 142,
     "por_dia": 4.7,
-    "vistas_total": 420191,
-    "vistas_mediana": 334,
+    "vistas_total": 423737,
+    "vistas_mediana": 360,
     "vistas_por_seguidor": null,
     "temas": {
      "economía": 2,
-     "empleo": 1,
-     "vivienda": 1
+     "vivienda": 1,
+     "corrupción y justicia": 1
     },
     "con_tema": 4,
     "formatos": {
-     "vídeo": 140
+     "vídeo": 142
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 6
-     },
      {
       "f": "2026-11-29",
       "n": 13
@@ -308,52 +300,56 @@
      },
      {
       "f": "2026-12-27",
-      "n": 2
+      "n": 3
+     },
+     {
+      "f": "2026-12-28",
+      "n": 7
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-27T10:31:18+00:00",
-     "t": "Aliantza zabalak eraiki eta eskubide demokratiko, sozial eta nazionalak defendatzea ezinbestekoa da.",
-     "u": "https://www.youtube.com/watch?v=dsG0KjAoYlc",
-     "v": 69,
+     "f": "2026-12-28T11:32:44+00:00",
+     "t": "Pello Otxandiano: «En los gobiernos PNV-PSE falta un propósito, pensar más allá de unas elecciones»",
+     "u": "https://www.youtube.com/watch?v=fP4Gw13yvBM",
+     "v": 1478,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-27T10:04:59+00:00",
-     "t": "Herriaren interesak lehenetsi behar dira, interes politikoaren aurretik.",
-     "u": "https://www.youtube.com/watch?v=W3SKZX-U9ek",
-     "v": 81,
+     "f": "2026-12-28T11:07:35+00:00",
+     "t": "Dar esperanza es poner por delante todo aquello que nos une para defender este país",
+     "u": "https://www.youtube.com/watch?v=pHrPDcqvrwk",
+     "v": 1258,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-26T19:47:51+00:00",
-     "t": "Convertir el miedo en rabia y la rabia en poder popular",
-     "u": "https://www.youtube.com/watch?v=3uWDqDhA0KY",
-     "v": 4853,
+     "f": "2026-12-28T10:31:44+00:00",
+     "t": "En Hego Euskal Herria tenemos las condiciones para construir algo diferente",
+     "u": "https://www.youtube.com/watch?v=EE36DTb3nuU",
+     "v": 1209,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-26T12:03:48+00:00",
-     "t": "Berdinen Euskal Errepublika eraikitzeko aukera dugu aurrean.",
-     "u": "https://www.youtube.com/watch?v=fwn6Hhc81E0",
-     "v": 62,
+     "f": "2026-12-28T09:45:50+00:00",
+     "t": "Trump y Estados Unidos demuestran su carácter imperialista atacando a Cuba, un país soberano.",
+     "u": "https://www.youtube.com/watch?v=j-NGOup37sk",
+     "v": 2699,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-26T11:31:58+00:00",
-     "t": "Ez gaituzte geldituko, serenitatea mantenduz eta gure bideari irmo eutsiz.",
-     "u": "https://www.youtube.com/watch?v=h1DAKgIT3Ik",
-     "v": 77,
+     "f": "2026-12-28T08:41:05+00:00",
+     "t": "Entrevista | PELLO OTXANDIANO, portavoz de EH Bildu en el Parlamento Vasco, en Radio Popular",
+     "u": "https://www.youtube.com/watch?v=c1eM_M8N6wA",
+     "v": 2903,
      "fmt": [
       "vídeo"
      ]
@@ -374,22 +370,18 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 34,
-    "por_dia": 1.1,
-    "vistas_total": 12317,
-    "vistas_mediana": 250,
+    "mensajes": 21,
+    "por_dia": 0.7,
+    "vistas_total": 9491,
+    "vistas_mediana": 397,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 34
+     "vídeo": 21
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 13
-     },
      {
       "f": "2026-11-28",
       "n": 2
@@ -510,24 +502,20 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 34,
-    "por_dia": 1.1,
-    "vistas_total": 59114,
-    "vistas_mediana": 1488,
+    "mensajes": 22,
+    "por_dia": 0.7,
+    "vistas_total": 41457,
+    "vistas_mediana": 1284,
     "vistas_por_seguidor": null,
     "temas": {
      "corrupción y justicia": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 34
+     "vídeo": 22
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 12
-     },
      {
       "f": "2026-11-28",
       "n": 1
@@ -651,7 +639,7 @@
    "primero": "2025-04-06",
    "ultimo": "2026-11-30",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 1,
     "por_dia": 0.0,
     "vistas_total": 280,
@@ -804,7 +792,7 @@
    "primero": "2026-09-10",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 5,
+    "dias": 6,
     "mensajes": 1,
     "por_dia": 0.2,
     "vistas_total": 1341,
@@ -878,7 +866,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 19010,
+   "seguidores": 19012,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -979,11 +967,15 @@
     {
      "f": "2026-12-27",
      "n": 19010
+    },
+    {
+     "f": "2026-12-28",
+     "n": 19012
     }
    ],
-   "mensajes_archivados": 219,
+   "mensajes_archivados": 220,
    "primero": "2026-08-16",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
     "mensajes": 20,
@@ -1004,10 +996,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 1
-     },
      {
       "f": "2026-11-29",
       "n": 2
@@ -1059,10 +1047,23 @@
      {
       "f": "2026-12-23",
       "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T10:21:36.161Z",
+     "t": "Seguimos sin conocer el contenido del pacto entre PP y Vox. ¿Qué están escondiendo? Lo que sí conocemos son los primeros pasos de su hoja de ruta ultra: el nombramiento de una presidenta del Congreso que rechaza el uso d",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n5pw6xtv7227",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-23T17:27:33.985Z",
      "t": "🗓️ ¡Buenas tardes! Os compartimos la agenda de la Ejecutiva del PSOE del jueves 24 de diciembre. www.psoe.es/agenda/previ...",
@@ -1094,15 +1095,6 @@
      "f": "2026-12-20T13:39:56.085Z",
      "t": "“Aquí en Galicia también conocemos cómo funciona el Partido Popular” recordando las “amistades peligrosas” de Feijóo con “aquel abrazo a Marcial Dorado y ahora el abrazo a Abascal” Gómez Besteiro ➕ información: www.psoe.",
      "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n545kasnsc2t",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-19T15:12:57.794Z",
-     "t": "Salvador Illa: “El mismo día que la UDEF entraba en la sede de Vox, Feijóo le abría a Vox las puertas de la Moncloa” “No son los mejores augurios para la entrada, por primera vez, de la extrema derecha en el gobierno de ",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n4zsboi6hs2y",
      "v": null,
      "fmt": [
       "enlace"
@@ -1218,6 +1210,10 @@
     {
      "f": "2026-12-27",
      "n": 23836
+    },
+    {
+     "f": "2026-12-28",
+     "n": 23836
     }
    ],
    "mensajes_archivados": 196,
@@ -1225,26 +1221,19 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 8,
-    "por_dia": 0.3,
+    "mensajes": 3,
+    "por_dia": 0.1,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
-    "temas": {
-     "empleo": 1
-    },
-    "con_tema": 1,
+    "temas": {},
+    "con_tema": 0,
     "formatos": {
-     "imagen": 4,
-     "vídeo": 3,
+     "imagen": 2,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 5
-     },
      {
       "f": "2026-11-29",
       "n": 1
@@ -1314,7 +1303,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15138,
+   "seguidores": 15147,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1415,35 +1404,36 @@
     {
      "f": "2026-12-27",
      "n": 15138
+    },
+    {
+     "f": "2026-12-28",
+     "n": 15147
     }
    ],
-   "mensajes_archivados": 99,
+   "mensajes_archivados": 100,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "ventana": {
-    "dias": 30,
+    "dias": 29,
     "mensajes": 19,
-    "por_dia": 0.6,
+    "por_dia": 0.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "economía": 2,
      "empleo": 1,
-     "corrupción y justicia": 1
+     "economía": 1,
+     "corrupción y justicia": 1,
+     "seguridad": 1
     },
     "con_tema": 3,
     "formatos": {
-     "enlace": 7,
+     "texto": 7,
      "imagen": 6,
-     "texto": 6
+     "enlace": 6
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 1
-     },
      {
       "f": "2026-11-30",
       "n": 1
@@ -1503,10 +1493,23 @@
      {
       "f": "2026-12-27",
       "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T07:34:51.257Z",
+     "t": "Trump ha bombardeado Cuba. Es un crimen contra el derecho internacional y la Carta de Naciones Unidas, cometido contra un país que no le había atacado. Es terrorismo de Estado. Quien bombardea otro país para imponerle su",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n5pmusgi4c2i",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-27T10:41:28.713Z",
      "t": "Las noticias que llegan sobre Cuba son muy preocupantes. Las amenazas de Trump son una violación más del derecho internacional y de la Carta de Naciones Unidas. El pueblo cubano tiene derecho a decidir su futuro sin inje",
@@ -1542,15 +1545,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-12-18T12:13:25.735Z",
-     "t": "Las derechas se distinguen entre sí en lo rápido que las pillan en los chanchullos. A las más tontas las pillan primero.",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n4wxrpybm22e",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
     }
    ]
   },
@@ -1561,7 +1555,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 7328,
+   "seguidores": 7412,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1662,15 +1656,19 @@
     {
      "f": "2026-12-27",
      "n": 7328
+    },
+    {
+     "f": "2026-12-28",
+     "n": 7412
     }
    ],
-   "mensajes_archivados": 174,
+   "mensajes_archivados": 175,
    "primero": "2026-11-08",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
-    "mensajes": 13,
-    "por_dia": 0.4,
+    "mensajes": 9,
+    "por_dia": 0.3,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1682,16 +1680,11 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 6,
-     "texto": 4,
-     "vídeo": 3
+     "imagen": 5,
+     "texto": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 5
-     },
      {
       "f": "2026-11-29",
       "n": 2
@@ -1715,10 +1708,23 @@
      {
       "f": "2026-12-27",
       "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T08:40:23.609Z",
+     "t": "",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n5pqjymelk2k",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-27T12:53:37.806Z",
      "t": "Seguimos con enorme preocupación las amenazas militares de Trump contra Cuba. Son un nuevo ataque a la legalidad internacional y a la seguridad de todo el planeta. Ninguna potencia puede decidir por las armas el futuro d",
@@ -1754,15 +1760,6 @@
      "fmt": [
       "texto"
      ]
-    },
-    {
-     "f": "2026-12-17T16:12:23.932Z",
-     "t": "Son una gran estafa.",
-     "u": "https://bsky.app/profile/frenteamplio.info/post/3n4uuo4in2s2g",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1773,7 +1770,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6720,
+   "seguidores": 6723,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1874,11 +1871,15 @@
     {
      "f": "2026-12-27",
      "n": 6720
+    },
+    {
+     "f": "2026-12-28",
+     "n": 6723
     }
    ],
-   "mensajes_archivados": 262,
+   "mensajes_archivados": 267,
    "primero": "2026-11-17",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
     "mensajes": 152,
@@ -1895,17 +1896,13 @@
     },
     "con_tema": 11,
     "formatos": {
-     "vídeo": 121,
-     "imagen": 20,
+     "vídeo": 124,
+     "imagen": 19,
      "enlace": 6,
-     "texto": 5
+     "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 5
-     },
      {
       "f": "2026-11-28",
       "n": 2
@@ -2005,50 +2002,54 @@
      {
       "f": "2026-12-27",
       "n": 6
+     },
+     {
+      "f": "2026-12-28",
+      "n": 5
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-27T13:48:44.275181997Z",
-     "t": "IdurreBideguren: «Será importante conformar refugios democráticos desde nuestros ayuntamientos y dar a las mayorías sociales la protección que necesitan ante los recortes que puedan venir del Gobierno de Madrid».",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5nrchbill26",
+     "f": "2026-12-28T12:09:23.545354707Z",
+     "t": "EH Bildutik bat egiten dugu Kubaren aurkako azken mehatxu eta erasoen aurrean elkartasuna eta mobilizazioa indartzeko egindako deialdiekin. Kubak bere oraina eta etorkizuna erabakitzeko eskubide osoa du. Bakearen eta bur",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5q47pu3352f",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-28T11:33:10.307611154Z",
+     "t": "@pellootxandiano.bsky.social alerta del deterioro de los gobiernos PNV-PSE y reclama proyectos compartidos en su balance de 2026. «Falta un propósito. Plantear cómo se sitúa este país en un contexto mundial difícil de in",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5q26xl7n62s",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-27T13:39:53.492706675Z",
-     "t": "PP y Vox querrían una Euskal Herria que renunciase a su lengua, a sus valores y a sus aspiraciones nacionales. La sociedad vasca ha dejado claro que ese no es su camino. Idurre Bideguren: «Sabemos el poco respeto que tie",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5nqsn3e5j24",
+     "f": "2026-12-28T11:07:55.963536574Z",
+     "t": "El 29N el mandato ha sido claro: poner por delante todo aquello que nos une para defender este país. Esa es la manera de dar esperanza a la gente. «Aquí se ha tratado de establecer una distinción entre el PP y Vox, pero ",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5pyrtfahp24",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-27T13:26:44.205950073Z",
-     "t": "Idurre Bideguren: «La sociedad vasca puede estar muy orgullosa de cómo respondió en las urnas. Tenemos una sociedad muy organizada, y eso va a ser importante para hacer frente a la ola reaccionaria».",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5nq34ea442d",
+     "f": "2026-12-28T10:32:00.727091142Z",
+     "t": "«Es importante tomar conciencia de la excepcionalidad del momento que vivimos: el desorden internacional y el auge de la extrema derecha son un síntoma de este contexto». Aquí tenemos las condiciones para construir algo ",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5pwrlyngq26",
      "v": null,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-27T13:10:42.699945366Z",
-     "t": "«El escenario ha cambiado mucho. Nos enfrentamos a recortes, negación de derechos y una apuesta por un Estado centralizado. Nos tocará unir fuerzas entre diferentes, dejar las diferencias a un lado y defender nuestros de",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5np6hex4j2s",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-27T10:31:32.577444029Z",
-     "t": "Autoritarismoaren eta eskuin muturraren gorakadari aurre egiteko, aliantza zabalak eraikitzea eta eskubide demokratiko, sozial eta nazionalak defendatzea ezinbestekoa da. Emakumeen, herrien eta langileen eskubideak arris",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5ngbtokqb2d",
+     "f": "2026-12-28T09:42:22.572449111Z",
+     "t": "«Trump y Estados Unidos demuestran su carácter imperialista atacando a Cuba, un país soberano, como ya hicieron en Irán y Venezuela. Trump encarna un proyecto totalitario. Es momento de alzar la voz y exigir que cesen es",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5ptytshz426",
      "v": null,
      "fmt": [
       "vídeo"
@@ -2063,7 +2064,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4063,
+   "seguidores": 4068,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2164,15 +2165,19 @@
     {
      "f": "2026-12-27",
      "n": 4063
+    },
+    {
+     "f": "2026-12-28",
+     "n": 4068
     }
    ],
-   "mensajes_archivados": 250,
+   "mensajes_archivados": 253,
    "primero": "2026-11-16",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
-    "mensajes": 77,
-    "por_dia": 2.6,
+    "mensajes": 55,
+    "por_dia": 1.8,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -2183,17 +2188,12 @@
     },
     "con_tema": 8,
     "formatos": {
-     "imagen": 39,
-     "enlace": 27,
-     "vídeo": 10,
+     "imagen": 31,
+     "enlace": 23,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 25
-     },
      {
       "f": "2026-11-28",
       "n": 2
@@ -2293,10 +2293,41 @@
      {
       "f": "2026-12-26",
       "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T14:51:24.243378002Z",
+     "t": "Este martes 29 participa nas mobilizacións organizadas pola Asociación de Amizade galego-cubana \"Francisco Villamil\" e a Plataforma Galiza pola Paz, contra a agresión imperialista a Cuba. 🇨🇺 VIVA CUBA LIBRE!!",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n5qfbga6pn2h",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-28T12:08:14.514Z",
+     "t": "▶️ BNG reclama ao Goberno que condene a agresión dos EUA contra Cuba ▶️ Néstor Rego e Carme da Silva rexistraron hoxe unha iniciativa parlamentar urxente para que o Goberno emprenda accións ante organismos internacionais",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n5q45nsoes2q",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-28T09:08:00.442263334Z",
+     "t": "🇨🇺 VIVA CUBA LIBRE!",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n5ps3evydi2u",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-26T11:29:13.577Z",
      "t": "Fronte ao bloqueo económico de Estados Unidos que afoga aos cubanos e cubanas; fronte as amenazas militares ianquis, desde Galiza queremos expresar todo o apoio e solidariedade co pobo cubano. VIVA CUBA LIBRE!",
@@ -2313,33 +2344,6 @@
      "v": null,
      "fmt": [
       "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-24T11:52:22.399767010Z",
-     "t": "🛍️ Mellor local, mellor galego! Cada compra conta e cada rúa gaña vida! Fronte ao modelo do PP que favorece as grandes superficies, desde o BNG apostamos polo comercio de proximidade, prezos xustos e apoio real ás persoa",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n5fzfm64wt2f",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-22T18:52:43.033Z",
-     "t": "▶️ Néstor Rego ao “Goberno da dereita ultra ”: “Vannos ter en frente cando pretendan recortes sociais” ▶️ O BNG apoiou a suba das pensións, o aumento dos permisos de falecementos e nacemento ou a prórroga das bonificació",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n5bpxfbxhc2i",
-     "v": null,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-22T12:52:23.037165478Z",
-     "t": "ENTREVISTA A NÉSTOR REGO NA TVG ▶️ Mércores 23 ▶️ A partir das 9.15 h.",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n5b3t336ct2u",
-     "v": null,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -2452,6 +2456,10 @@
     {
      "f": "2026-12-27",
      "n": 206
+    },
+    {
+     "f": "2026-12-28",
+     "n": 206
     }
    ],
    "mensajes_archivados": 10,
@@ -2525,7 +2533,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4224,
+   "seguidores": 4227,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2626,6 +2634,10 @@
     {
      "f": "2026-12-27",
      "n": 4224
+    },
+    {
+     "f": "2026-12-28",
+     "n": 4227
     }
    ],
    "mensajes_archivados": 3,
@@ -2681,7 +2693,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47836,
+   "seguidores": 47839,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2782,6 +2794,10 @@
     {
      "f": "2026-12-27",
      "n": 47836
+    },
+    {
+     "f": "2026-12-28",
+     "n": 47839
     }
    ],
    "mensajes_archivados": 126,
@@ -2855,7 +2871,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38902,
+   "seguidores": 38896,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2956,6 +2972,10 @@
     {
      "f": "2026-12-27",
      "n": 38902
+    },
+    {
+     "f": "2026-12-28",
+     "n": 38896
     }
    ],
    "mensajes_archivados": 40,

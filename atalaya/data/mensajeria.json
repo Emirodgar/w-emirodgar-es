@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:24:27+00:00",
+ "actualizado": "2026-12-28T20:13:26+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -119,13 +119,17 @@
     {
      "f": "2026-12-27",
      "n": 5800
+    },
+    {
+     "f": "2026-12-28",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 7,
+    "dias": 8,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 335,
@@ -308,30 +312,29 @@
     {
      "f": "2026-12-27",
      "n": 18400
+    },
+    {
+     "f": "2026-12-28",
+     "n": 18400
     }
    ],
    "mensajes_archivados": 159,
    "primero": "2026-05-11",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 30,
-    "mensajes": 2,
-    "por_dia": 0.1,
-    "vistas_total": 5080,
-    "vistas_mediana": 2540,
-    "vistas_por_seguidor": 0.14,
+    "dias": 6,
+    "mensajes": 1,
+    "por_dia": 0.2,
+    "vistas_total": 2770,
+    "vistas_mediana": 2770,
+    "vistas_por_seguidor": 0.15,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 1,
      "imagen": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 1
-     },
      {
       "f": "2026-12-23",
       "n": 1
@@ -502,34 +505,34 @@
     {
      "f": "2026-12-27",
      "n": 3930
+    },
+    {
+     "f": "2026-12-28",
+     "n": 3930
     }
    ],
    "mensajes_archivados": 181,
    "primero": "2026-09-22",
    "ultimo": "2026-12-24",
    "ventana": {
-    "dias": 30,
-    "mensajes": 30,
-    "por_dia": 1.0,
-    "vistas_total": 13245,
-    "vistas_mediana": 470,
-    "vistas_por_seguidor": 0.12,
+    "dias": 29,
+    "mensajes": 25,
+    "por_dia": 0.9,
+    "vistas_total": 11670,
+    "vistas_mediana": 501,
+    "vistas_por_seguidor": 0.13,
     "temas": {
      "empleo": 1,
      "economía": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 19,
-     "enlace": 6,
-     "texto": 5
+     "imagen": 17,
+     "enlace": 5,
+     "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 5
-     },
      {
       "f": "2026-11-30",
       "n": 2
@@ -752,16 +755,20 @@
     {
      "f": "2026-12-27",
      "n": 544
+    },
+    {
+     "f": "2026-12-28",
+     "n": 544
     }
    ],
-   "mensajes_archivados": 200,
+   "mensajes_archivados": 202,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-25",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
-    "mensajes": 71,
-    "por_dia": 2.4,
-    "vistas_total": 5513,
+    "mensajes": 58,
+    "por_dia": 1.9,
+    "vistas_total": 4550,
     "vistas_mediana": 80,
     "vistas_por_seguidor": 0.15,
     "temas": {
@@ -774,16 +781,11 @@
     },
     "con_tema": 7,
     "formatos": {
-     "vídeo": 47,
-     "imagen": 23,
-     "texto": 1
+     "vídeo": 38,
+     "imagen": 20
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 15
-     },
      {
       "f": "2026-11-28",
       "n": 1
@@ -875,10 +877,32 @@
      {
       "f": "2026-12-25",
       "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T16:33:33+00:00",
+     "t": "🇨🇺 Mostramos nuestra preocupación por el bombardeo llevado a cabo hoy por Estados Unidos en Cuba al margen del derecho internacional. EEUU debe aclarar lo sucedido y trasladar con transparencia sus motivos y sus objetivo",
+     "u": "https://t.me/eajpnveus/9977",
+     "v": 56,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-28T16:32:14+00:00",
+     "t": "🇨🇺 Gure kezka adierazi nahi dugu Estatu Batuek Kuban nazioarteko zuzenbidetik kanpo egindako bonbardaketagatik. AEBek gertatutakoa argitu behar dute, eta gardentasunez azaldu bere ekintzen arrazoiak eta helburuak. Ez dir",
+     "u": "https://t.me/eajpnveus/9976",
+     "v": 54,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-25T09:50:29+00:00",
      "t": "Maribel Vaquero, portavoz en el Congreso, sobre el discurso de Felipe VI: \"Se llena la boca con la unidad y la convivencia del 78 mientras se le olvida la necesidad de esclarecer lo ocurrido durante la Transición y recon",
@@ -904,24 +928,6 @@
      "v": 109,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-22T17:37:58+00:00",
-     "t": "Eusko Jaurlaritzak bi milioi euroko dirulaguntza emango dio Seaska - Iparraldeko Ikastolen Elkarteari, Donapaleuko lizeoa sortzeko helburu. Mugaren bi aldetan, euskara bultza eta indar dezagun! GEHIAGO IRAKURRI",
-     "u": "https://t.me/eajpnveus/9968",
-     "v": 116,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-22T12:24:26+00:00",
-     "t": "EAJ-PNV y Coalición Canaria hemos acordado constituirnos en grupo parlamentario en el Congreso de los Diputados bajo la denominación de “Grupo Parlamentario Vasco-Canario”. “Euskal-Kanariar Talde Parlamentario” berbera o",
-     "u": "https://t.me/eajpnveus/9967",
-     "v": 71,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1042,17 +1048,21 @@
     {
      "f": "2026-12-27",
      "n": 2840
+    },
+    {
+     "f": "2026-12-28",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 138,
+   "mensajes_archivados": 143,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
     "mensajes": 66,
     "por_dia": 2.2,
-    "vistas_total": 36833,
-    "vistas_mediana": 553,
+    "vistas_total": 36548,
+    "vistas_mediana": 548,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "seguridad": 2,
@@ -1068,10 +1078,6 @@
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 5
-     },
      {
       "f": "2026-11-29",
       "n": 8
@@ -1166,54 +1172,58 @@
      },
      {
       "f": "2026-12-27",
-      "n": 2
+      "n": 4
+     },
+     {
+      "f": "2026-12-28",
+      "n": 3
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2026-12-27T11:02:01+00:00",
-     "t": "🎙 ENTREVISTA A partir de las 13:30, entrevistarán en RNE a la portavoz de EH Bildu en el Senado, Idurre Bideguren. Sigue la entrevista en directo",
-     "u": "https://t.me/ehbildu/10855",
-     "v": 323,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-27T08:02:18+00:00",
-     "t": "🤝 BURUJABETZAREN ALDEKO NAZIOAK EH Bilduk, ERCk eta BNGk aliantza estrategikoa sendotu dute Senatuan talde bateratua eratuta EH Bildu, Esquerra Republicana y el Bloque Nacionalista Galego han alcanzado un acuerdo para co",
-     "u": "https://t.me/ehbildu/10854",
-     "v": 482,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-26T08:28:22+00:00",
-     "t": "Entrevista a Oskar Matute, portavoz de EH Bildu en el Congreso, en ElHuffPost: «Sabemos que vamos a ser el enemigo a batir y es un honor ser la némesis de PP y Vox en esta nueva fase de la historia». «No vamos a permitir",
-     "u": "https://t.me/ehbildu/10853",
-     "v": 405,
-     "fmt": [
-      "enlace"
-     ]
-    },
-    {
-     "f": "2026-12-24T11:20:03+00:00",
-     "t": "Hay que construir refugios democráticos y poner las instituciones al servicio de nuestro pueblo frente a la agenda de involución que nos quieren imponer. Nos quieren separados, pero les responderemos unidos. ENTREVISTA E",
-     "u": "https://t.me/ehbildu/10852",
-     "v": 535,
+     "f": "2026-12-28T10:01:57+00:00",
+     "t": "Desde Euskal Herria nuestra solidaridad con el pueblo cubano. Trump encarna un proyecto totalitario. Es momento de alzar la voz y exigir que cesen este tipo de ataques imperialistas contra países soberanos.",
+     "u": "https://t.me/ehbildu/10860",
+     "v": 548,
      "fmt": [
       "vídeo"
      ]
     },
     {
-     "f": "2026-12-24T10:18:40+00:00",
-     "t": "Los vascos y las vascas no tenemos Rey. Ni acudiremos a la ronda de consultas ni valoraremos su discurso. Gurea aske eta berdinen Euskal Errepublika! ✊",
-     "u": "https://t.me/ehbildu/10851",
-     "v": 549,
+     "f": "2026-12-28T09:31:57+00:00",
+     "t": "🎙️ Entrevista en Radio Popular a Pello Otxandiano, portavoz de EH Bildu en el Parlamento Vasco. «Trump y Estados Unidos demuestran su carácter imperialista atacando a un país soberano, como ya hicieron anteriormente en I",
+     "u": "https://t.me/ehbildu/10859",
+     "v": 581,
      "fmt": [
-      "vídeo"
+      "texto"
+     ]
+    },
+    {
+     "f": "2026-12-28T05:22:01+00:00",
+     "t": "🎙️ ELKARRIZKETA Egun on! Goizeko 8:30etik aurrera, Pello Otxandiano elkarrizketatuko dute Herri Irratian. Escucha en directo la entrevista a Pello Otxandiano en Radio Popular",
+     "u": "https://t.me/ehbildu/10858",
+     "v": 622,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-27T18:02:07+00:00",
+     "t": "🇨🇺 Kubaren aurkako eraso militar baten mehatxua gero eta ozenago entzuten ari den honetan, Karibeko uharteari gure babesa eta elkartasuna adierazi nahi dizkiogu. AEBk hamarkadak daramatza Kubari legez kanpoko blokeo ekon",
+     "u": "https://t.me/ehbildu/10857",
+     "v": 772,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-27T18:00:33+00:00",
+     "t": "🎙️ Entrevista a Idurre Bideguren, portavoz de EH Bildu en el Senado, en RNE: «Nos tocará unir fuerzas entre diferentes y dejar las diferencias a un lado». «Nos enfrentamos a una agenda de involución clarísima: recortes, ",
+     "u": "https://t.me/ehbildu/10856",
+     "v": 690,
+     "fmt": [
+      "texto"
      ]
     }
    ]
@@ -1334,34 +1344,34 @@
     {
      "f": "2026-12-27",
      "n": 1420
+    },
+    {
+     "f": "2026-12-28",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 180,
+   "mensajes_archivados": 182,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
-    "mensajes": 22,
+    "mensajes": 20,
     "por_dia": 0.7,
-    "vistas_total": 4624,
-    "vistas_mediana": 191,
-    "vistas_por_seguidor": 0.13,
+    "vistas_total": 4340,
+    "vistas_mediana": 196,
+    "vistas_por_seguidor": 0.14,
     "temas": {
      "economía": 1,
      "corrupción y justicia": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 11,
-     "vídeo": 8,
-     "enlace": 3
+     "imagen": 12,
+     "vídeo": 6,
+     "enlace": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 4
-     },
      {
       "f": "2026-11-29",
       "n": 1
@@ -1413,10 +1423,32 @@
      {
       "f": "2026-12-27",
       "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T14:52:03+00:00",
+     "t": "Este martes 29 participa nas mobilizacións organizadas pola Asociación de Amizade galego-cubana \"Francisco Villamil\" e a Plataforma Galiza pola Paz, contra a agresión imperialista a Cuba. 🇨🇺 VIVA CUBA LIBRE!! Comparte! 🙋",
+     "u": "https://t.me/bloquenacionalistagalego/2926",
+     "v": 161,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-28T11:22:09+00:00",
+     "t": "🇨🇺 VIVA CUBA LIBRE!",
+     "u": "https://t.me/bloquenacionalistagalego/2925",
+     "v": 238,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-27T09:50:24+00:00",
      "t": "▶️ EH Bildu, Esquerra Republicana e BNG crean un grupo conxunto no Senado ▶️ Baixo o nome de «Nacións pola Soberanía», as tres formacións reforzan a súa cooperación política e dan continuidade a unha estratexia compartid",
@@ -1440,24 +1472,6 @@
      "t": "Que nunca falten a esperanza e a ilusión. Bo Nadal!",
      "u": "https://t.me/bloquenacionalistagalego/2922",
      "v": 142,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-18T09:16:40+00:00",
-     "t": "O PP chámalle “neutralidade ideolóxica” ao que é censura pura e dura",
-     "u": "https://t.me/bloquenacionalistagalego/2921",
-     "v": 163,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-16T13:42:12+00:00",
-     "t": "Non imos parar ata que non pagues nin un só céntimo por circular pola AP-9. COMPARTE POR WHATSAPP E NAS REDES SOCIAIS Facebook https://www.facebook.com/reel/1192431486498607 Instagram https://www.instagram.com/p/DhAtuMTu",
-     "u": "https://t.me/bloquenacionalistagalego/2920",
-     "v": 169,
      "fmt": [
       "vídeo"
      ]
@@ -1579,6 +1593,10 @@
     },
     {
      "f": "2026-12-27",
+     "n": 83
+    },
+    {
+     "f": "2026-12-28",
      "n": 83
     }
    ],
@@ -1790,6 +1808,10 @@
     {
      "f": "2026-12-27",
      "n": 5010
+    },
+    {
+     "f": "2026-12-28",
+     "n": 5010
     }
    ],
    "mensajes_archivados": 184,
@@ -1797,29 +1819,21 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 23,
-    "por_dia": 0.8,
-    "vistas_total": 11183,
-    "vistas_mediana": 541,
-    "vistas_por_seguidor": 0.11,
+    "mensajes": 14,
+    "por_dia": 0.5,
+    "vistas_total": 6905,
+    "vistas_mediana": 490,
+    "vistas_por_seguidor": 0.1,
     "temas": {
-     "corrupción y justicia": 1,
-     "economía": 1,
      "educación": 1
     },
-    "con_tema": 2,
+    "con_tema": 1,
     "formatos": {
-     "texto": 12,
-     "enlace": 6,
-     "imagen": 3,
-     "vídeo": 2
+     "texto": 11,
+     "enlace": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 9
-     },
      {
       "f": "2026-11-28",
       "n": 1
@@ -1925,7 +1939,7 @@
    "url": "https://t.me/canalPSOE",
    "nombre": "PSOE",
    "origen": "enlazado_web",
-   "seguidores": 6850,
+   "seguidores": 6840,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -2034,33 +2048,32 @@
     {
      "f": "2026-12-27",
      "n": 6850
+    },
+    {
+     "f": "2026-12-28",
+     "n": 6840
     }
    ],
-   "mensajes_archivados": 170,
+   "mensajes_archivados": 172,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-26",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
     "mensajes": 18,
     "por_dia": 0.6,
-    "vistas_total": 8854,
-    "vistas_mediana": 531,
+    "vistas_total": 9482,
+    "vistas_mediana": 522,
     "vistas_por_seguidor": 0.08,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 9,
-     "imagen": 8,
-     "texto": 1
+     "vídeo": 10,
+     "imagen": 8
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 2
-     },
      {
       "f": "2026-11-29",
       "n": 2
@@ -2104,10 +2117,36 @@
      {
       "f": "2026-12-26",
       "n": 1
+     },
+     {
+      "f": "2026-12-27",
+      "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T10:24:15+00:00",
+     "t": "Seguimos sin conocer el contenido del pacto entre PP y Vox. ¿Qué están escondiendo? Lo que sí conocemos son los primeros pasos de su hoja de ruta ultra: el nombramiento de una presidenta del Congreso que rechaza el uso d",
+     "u": "https://t.me/canalPSOE/11515",
+     "v": 495,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-27T16:29:03+00:00",
+     "t": "🗓️ ¡Buenas tardes! Os compartimos la agenda del PSOE del lunes 28 de diciembre. https://www.psoe.es/agenda/previsiones-lunes-28-de-diciembre/",
+     "u": "https://t.me/canalPSOE/11514",
+     "v": 738,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-26T19:06:41+00:00",
      "t": "🗓️ ¡Buenas noches! Os compartimos la agenda del PSOE del domingo 27 de diciembre. https://www.psoe.es/agenda/previsiones-domingo-27-de-diciembre/",
@@ -2133,24 +2172,6 @@
      "v": 742,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-21T18:10:38+00:00",
-     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda de la Ejecutiva del PSOE del martes 22 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-martes-22-de-diciembre-de-2026/",
-     "u": "https://t.me/canalPSOE/11510",
-     "v": 182,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-20T13:45:13+00:00",
-     "t": "Gómez Besteiro: “Menudo calendario prenavideño que nos da el PP. Vamos a escándalo por día” ➕ información: https://www.psoe.es/actualidad/noticias-actualidad/gomez-besteiro-menudo-calendario-prenavideno-que-nos-da-el-par",
-     "u": "https://t.me/canalPSOE/11509",
-     "v": 205,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -2271,6 +2292,10 @@
     {
      "f": "2026-12-27",
      "n": 3220
+    },
+    {
+     "f": "2026-12-28",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 155,
@@ -2278,25 +2303,18 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 13,
-    "por_dia": 0.4,
-    "vistas_total": 4629,
-    "vistas_mediana": 343,
-    "vistas_por_seguidor": 0.11,
-    "temas": {
-     "sanidad": 1
-    },
-    "con_tema": 1,
+    "mensajes": 9,
+    "por_dia": 0.3,
+    "vistas_total": 3336,
+    "vistas_mediana": 380,
+    "vistas_por_seguidor": 0.12,
+    "temas": {},
+    "con_tema": 0,
     "formatos": {
-     "imagen": 11,
-     "vídeo": 2
+     "imagen": 9
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 4
-     },
      {
       "f": "2026-11-29",
       "n": 1
@@ -2495,6 +2513,10 @@
     {
      "f": "2026-12-27",
      "n": 1010
+    },
+    {
+     "f": "2026-12-28",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2633,40 +2655,40 @@
     {
      "f": "2026-12-27",
      "n": 594000
+    },
+    {
+     "f": "2026-12-28",
+     "n": 594000
     }
    ],
-   "mensajes_archivados": 233,
+   "mensajes_archivados": 235,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-27",
+   "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
-    "mensajes": 95,
-    "por_dia": 3.2,
-    "vistas_total": 5185480,
-    "vistas_mediana": 58200,
+    "mensajes": 90,
+    "por_dia": 3.0,
+    "vistas_total": 4830580,
+    "vistas_mediana": 56600,
     "vistas_por_seguidor": 0.1,
     "temas": {
      "corrupción y justicia": 12,
      "seguridad": 10,
      "educación": 3,
-     "empleo": 2,
+     "empleo": 3,
+     "economía": 2,
      "inmigración": 1,
-     "economía": 1,
      "sanidad": 1
     },
-    "con_tema": 25,
+    "con_tema": 26,
     "formatos": {
      "imagen": 45,
-     "vídeo": 30,
+     "vídeo": 26,
      "texto": 15,
-     "enlace": 5
+     "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 7
-     },
      {
       "f": "2026-11-28",
       "n": 3
@@ -2766,10 +2788,32 @@
      {
       "f": "2026-12-27",
       "n": 1
+     },
+     {
+      "f": "2026-12-28",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-28T10:18:47+00:00",
+     "t": "Alvise Pérez vuelve a insistir en proponer la cosoberanía de Cuba con España: El líder de SALF plantea que Madrid y La Habana negocien un tratado y que las Cortes españolas lo autoricen mediante una ley orgánica. La prop",
+     "u": "https://t.me/Alviseperez/15313",
+     "v": 48600,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-28T07:32:42+00:00",
+     "t": "EEUU bombardea instalaciones militares de Cuba.",
+     "u": "https://t.me/Alviseperez/15312",
+     "v": 59600,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-27T15:42:06+00:00",
      "t": "",
@@ -2795,24 +2839,6 @@
      "v": 55100,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-22T17:15:22+00:00",
-     "t": "ALVISE PÉREZ. «¡Buenos días a todos! Esta semana se empieza a cerrar por fin la instrucción del bulo de Cryptospain que el Parlamento Europeo ya archivó y del que la Audiencia Nacional me exculpó en su totalidad. Pero ti",
-     "u": "https://t.me/Alviseperez/15308",
-     "v": 79300,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-22T15:14:58+00:00",
-     "t": "🔴 Una jueza de Madrid abre diligencias contra José Bono por presuntos delitos de tráfico de influencias, falsedad documental y blanqueo de capitales. La penúltima promesa prometida por Alvise Pérez vuelve a cumplirse.",
-     "u": "https://t.me/Alviseperez/15307",
-     "v": 23000,
-     "fmt": [
-      "texto"
      ]
     }
    ]
@@ -2925,32 +2951,32 @@
     {
      "f": "2026-12-27",
      "n": 2430
+    },
+    {
+     "f": "2026-12-28",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 144,
    "primero": "2024-05-03",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 30,
-    "mensajes": 14,
-    "por_dia": 0.5,
-    "vistas_total": 10589,
-    "vistas_mediana": 687,
-    "vistas_por_seguidor": 0.28,
+    "dias": 29,
+    "mensajes": 9,
+    "por_dia": 0.3,
+    "vistas_total": 7046,
+    "vistas_mediana": 824,
+    "vistas_por_seguidor": 0.34,
     "temas": {
      "inmigración": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 9,
-     "imagen": 5
+     "vídeo": 5,
+     "imagen": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-27",
-      "n": 5
-     },
      {
       "f": "2026-11-30",
       "n": 2
