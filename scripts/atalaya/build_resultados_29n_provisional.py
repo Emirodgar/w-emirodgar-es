@@ -80,6 +80,7 @@ def main():
         prov[pc] = {"n": p["n"], "censo": censo, "votantes": round(part / 100 * censo), "validos": validos, "blanco": 0, "nulos": 0, "escrutado": esc,
                     **({"escrutado_escanos": ESCANOS_OVERRIDE[pc][1]} if ov else {}),
                     "v": {k: v[k] for k in sorted(v, key=lambda k: -v[k][0])}}
+    prov["15"]["v"]["PSOE"][1], prov["15"]["v"]["B.N.G."][1] = 3, 1   # voto CERA: ver cambios_cera en resultados-29n.json
     total = sum(x[1] for p in prov.values() for x in p["v"].values())
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     SALIDA.write_text(json.dumps({"eleccion": "congreso-2026-11", "provisional": True,

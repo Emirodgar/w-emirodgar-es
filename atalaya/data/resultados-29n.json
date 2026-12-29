@@ -12,7 +12,7 @@
  "mayoria_absoluta": 176,
  "congreso": {
   "PP": {"escanos": 132, "votos": 9203551, "pct": 32.53},
-  "PSOE": {"escanos": 116, "votos": 8168941, "pct": 28.87},
+  "PSOE": {"escanos": 117, "escanos_provisional": 116, "votos": 8168941, "pct": 28.87},
   "VOX": {"escanos": 52, "votos": 4555225, "pct": 16.1},
   "ERC": {"escanos": 11, "votos": 849520, "pct": 3.0},
   "SUMAR": {"escanos": 10, "votos": 1434767, "pct": 5.07, "nota": "Frente Amplio (incluye Sumar)"},
@@ -20,7 +20,7 @@
   "JUNTS": {"escanos": 5, "votos": 428895, "pct": 1.51},
   "ADELANTE": {"escanos": 4, "votos": 541427, "pct": 1.91, "nota": "Adelante Andalucía"},
   "COMPROMIS": {"escanos": 3, "votos": 395727, "pct": 1.39},
-  "BNG": {"escanos": 3, "votos": 287072, "pct": 1.01},
+  "BNG": {"escanos": 2, "escanos_provisional": 3, "votos": 287072, "pct": 1.01},
   "PNV": {"escanos": 3, "votos": 257067, "pct": 0.9},
   "CC": {"escanos": 2, "votos": 129066, "pct": 0.45},
   "UPN": {"escanos": 2, "votos": 118540, "pct": 0.41, "nota": "UPN-PP"},
@@ -28,6 +28,8 @@
   "PODEMOS": {"escanos": 0, "votos": 91185, "pct": 0.32, "nota": "Dato de Wikipedia (99,50 %); no aparece en el panel de The Objective"}
  },
  "total_escanos": 350,
+ "escanos_nota": "Escaños tras el voto exterior (CERA) según la prensa; no se ha localizado el resultado oficial en el BOE. Los votos y porcentajes siguen siendo los del recuento provisional de residentes en España.",
+ "cambios_cera": [{"pc": "15", "provincia": "A Coruña", "de": "BNG", "a": "PSOE", "t": "El último escaño de A Coruña pasa del BNG al PSOE: el voto exterior dio 4.635 votos al PSOE y 1.580 al BNG, que lo tenía por 1.619", "fecha": "2026-12-04", "fuente": "https://www.cope.es/emisoras/galicia/a-coruna-provincia/noticias/voto-cera-le-da-psoe-escano-coruna-arrebata-bng-20261204_3488910.html", "fuentes_extra": ["https://www.elliberal.cat/2026/12/06/el-psoe-gana-el-voto-cera-en-la-mayoria-de-provincias-y-arrebata-un-escano-al-bng/", "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"]}],
  "bloque_derecha": {"PP": 132, "VOX": 52, "UPN": 2, "total": 186},
  "participacion_detalle": {"electores_cere": 35957796, "votantes": 28593848, "blanco": 359232, "nulos": 303309, "nota": "Residentes en España, sin voto CERA. La participación comparable de 2023 es el 70,41 %; el 66,59 % de 2023 incluye el CERA y no es homogéneo.", "fuente": "https://politicheck.es/29n-resultados"},
  "senado_provisional": {
@@ -46,7 +48,7 @@
   "nota": "Las juntas electorales provinciales cuentan primero el voto CERA. Los votos de 163.355 nacionalizados por la ley de nietos con el voto suspendido no se computan.",
   "fuentes": ["https://www.estrelladigital.es/espana/voto-exterior-cera-escrutinio-general-escanos-once-provincias-burgos-vox-psoe/20261202232726454537.html", "https://www.libertaddigital.com/espana/politica/2026-12-01/adios-a-sanchez-el-boe-formaliza-su-cese-como-presidente-a-la-espera-de-la-investidura-de-feijoo-7500183/"]
  },
- "escanos_en_juego_cera": [
+ "escanos_en_juego_cera_previo": [
   {"pc": "33", "provincia": "Asturias", "t": "3.º escaño del PSOE frente a Frente Amplio", "margen": 122},
   {"pc": "04", "provincia": "Almería", "t": "último escaño de Vox frente al PP", "margen": 493},
   {"pc": "16", "provincia": "Cuenca", "t": "escaño del PP frente a Vox", "margen": 661},
@@ -66,6 +68,6 @@
   {"fecha": "2026-12-04", "t": "Empieza el escrutinio general en las juntas electorales provinciales (voto CERA primero); termina como tarde el 7-12."},
   {"fecha": "2026-12-05", "t": "Comité Federal del PSOE: ratificación de la comisión gestora."},
   {"fecha": "2026-12-23", "t": "Constitución de las Cortes Generales a las 10:00 (Real Decreto 806/2026 de disolución y convocatoria).", "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742"},
-  {"fecha": "2027-01", "t": "Investidura prevista en la segunda quincena de enero (previsión de prensa, no oficial)."}
+  {"fecha": "2027-01-12", "t": "Debate de investidura de Alberto Núñez Feijóo: 12 y 13 de enero."}
  ]
 }

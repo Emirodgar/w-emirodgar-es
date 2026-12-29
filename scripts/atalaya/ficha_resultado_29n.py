@@ -69,7 +69,7 @@ def provincia(c, pc, nombre, previa=None):
             + (("Repite como partido más votado, como en 2023. " if l23 == Lv else f"En 2023 había ganado {art(l23)}: es un cambio de partido más votado. ") if l23 else "")
             + (f"Reparto de escaños: {', '.join(f'{nom(k)} {s}' for k, (_, s) in orden if s)}. " if tot else "")
             + (f"Participación: {c1(part)} %. " if part else "")
-            + f"Datos provisionales ({c1(p['escrutado'])} % escrutado), pendientes del escrutinio oficial.")
+            + f"Votos del recuento provisional ({c1(p['escrutado'])} % escrutado), sin el voto exterior; escaños tras el escrutinio general, según la prensa.")
     if previa and previa[0]:
         pv = {"Vox": "VOX", "Sumar": "SUMAR", "Podemos": "PODEMOS"}.get(previa[0], previa[0])
         ok = pv == Lv
@@ -87,13 +87,14 @@ def provincia(c, pc, nombre, previa=None):
          + (f"<p>Diferencia entre la primera y la segunda lista: {c1(margen)} puntos.</p>" if margen is not None else "")
          + (f"<p>{E(prev_txt)}</p>" if prev_txt else ""))
     rn = J(D / "resultados-29n.json") if (D / "resultados-29n.json").exists() else {}
-    cera = next((x for x in rn.get("escanos_en_juego_cera", []) if x["pc"] == pc), None)
-    if cera:
-        eg = rn.get("escrutinio_general", {})
-        h += (f"<p class='warn'><b>Escaño en el aire:</b> el {E(cera['t'])} se decidió por {nes(cera['margen'])} votos en el recuento provisional, "
-              f"y el voto de los residentes en el extranjero (CERA), que se cuenta en el escrutinio general del {E(eg.get('inicio', ''))} al {E(eg.get('fin_maximo', ''))}, podría moverlo. "
-              f"<a href='{E(rn.get('escanos_en_juego_cera_fuente', ''))}' rel='nofollow noopener'>Fuente</a>.</p>")
-        resp += f" El {cera['t']} está pendiente del voto CERA (margen de {nes(cera['margen'])} votos)."
+    cambio = next((x for x in rn.get("cambios_cera", []) if x["pc"] == pc), None)
+    previo = next((x for x in rn.get("escanos_en_juego_cera_previo", []) if x["pc"] == pc), None)
+    if cambio:
+        h += f"<p class='warn'><b>El voto exterior cambió un escaño.</b> {E(cambio['t'])}. <a href='{E(cambio['fuente'])}' rel='nofollow noopener'>Fuente</a>.</p>"
+        resp += f" {cambio['t']}."
+    elif previo:
+        h += (f"<p>El {E(previo['t'])} se decidió por {nes(previo['margen'])} votos en el recuento provisional. El voto exterior no lo movió, según los balances de prensa del escrutinio general. "
+              f"<a href='{E(rn.get('escanos_en_juego_cera_fuente', ''))}' rel='nofollow noopener'>Fuente del margen</a>.</p>")
     faqs = [(f"¿Quién ganó las elecciones generales del 29N en {nombre}?", resp)]
     if tot: faqs.append((f"¿Cuántos diputados ha sacado cada partido en {nombre} el 29N?", f"{', '.join(f'{nom(k)}: {s}' for k, (_, s) in orden if s)} (de {tot}). Datos provisionales."))
     return h, resp, faqs, Lv
@@ -114,9 +115,9 @@ def nacional(c):
             f"por delante del {N[S]} ({Sd['escanos']} escaños, {c1(Sd['pct'])} %) y de Vox ({cg['VOX']['escanos']}). "
             + (f"PP, Vox y UPN suman {bd['total']} escaños, por encima de la mayoría absoluta de {r['mayoria_absoluta']}. " if bd.get("total") else "")
             + f"La participación fue del {c1(r['participacion'])} % ({c1(r['participacion_2023'])} % en 2023). "
-            f"Datos provisionales al {r['escrutado_pct']:.2f} % escrutado, a la espera del escrutinio oficial.".replace("99.99", "99,99"))
+            "Escaños tras el voto exterior, según la prensa; votos del recuento provisional.")
     esc_pct = f"{r['escrutado_pct']:.2f}".replace(".", ",")
-    h = (f"<h2>Resultado del 29N</h2><p class='warn'>Recuento provisional al {esc_pct} % escrutado, anterior al escrutinio general oficial (del 4 al 7 de diciembre, con el voto exterior) y a la proclamación de electos. "
+    h = (f"<h2>Resultado del 29N</h2><p class='warn'>Recuento provisional al {esc_pct} % escrutado para los votos, sin el voto exterior. {E(r.get('escanos_nota', ''))} "
          "Los votos y porcentajes pueden diferir en centésimas entre fuentes.</p>"
          "<table><thead><tr><th>Lista</th><th>Votos</th><th>%</th><th>Escaños</th></tr></thead>"
          f"<tbody>{filas}</tbody></table>"
@@ -137,16 +138,17 @@ def nacional(c):
     pd = r.get("participacion_detalle")
     if pd:
         h += (f"<p>Votaron {nes(pd['votantes'])} de {nes(pd['electores_cere'])} electores residentes en España; hubo {nes(pd['blanco'])} votos en blanco y {nes(pd['nulos'])} nulos. {E(pd['nota'])}</p>")
-    if r.get("escanos_en_juego_cera"):
-        h += ("<h2>Escaños que puede mover el voto exterior</h2><p>El escrutinio general suma el voto CERA. Estos escaños se decidieron por menos de 15.000 votos en el provisional:</p><ul>"
-              + "".join(f"<li>{E(x['provincia'])}: {E(x['t'])} ({nes(x['margen'])} votos)</li>" for x in r["escanos_en_juego_cera"])
-              + f"</ul><p class='meta'><a href='{E(r.get('escanos_en_juego_cera_fuente', ''))}' rel='nofollow noopener'>Fuente</a>.</p>")
+    if r.get("cambios_cera"):
+        h += ("<h2>Qué cambió con el voto exterior</h2><ul>" + "".join(f"<li>{E(x['t'])} (<a href='{E(x['fuente'])}' rel='nofollow noopener'>fuente</a>).</li>" for x in r["cambios_cera"])
+              + "</ul><p>Es el único cambio que recoge la prensa. Otros escaños ajustados en el recuento provisional no se movieron:</p><ul>"
+              + "".join(f"<li>{E(x['provincia'])}: {E(x['t'])} ({nes(x['margen'])} votos)</li>" for x in r.get("escanos_en_juego_cera_previo", []) if x["pc"] not in {y["pc"] for y in r["cambios_cera"]})
+              + "</ul>")
     if r.get("calendario"):
-        h += ("<h2>Qué viene ahora</h2><table><thead><tr><th>Fecha</th><th>Hito</th></tr></thead><tbody>"
+        h += ("<h2>Calendario tras las elecciones</h2><table><thead><tr><th>Fecha</th><th>Hito</th></tr></thead><tbody>"
               + "".join(f"<tr><td>{E(x['fecha'])}</td><td>{E(x['t'])}" + (f" <a href='{E(x['fuente'])}' rel='nofollow noopener'>BOE</a>" if x.get('fuente') else "") + "</td></tr>" for x in r["calendario"])
               + "</tbody></table>")
     faqs = [("¿Quién ganó las elecciones generales del 29 de noviembre de 2026?", resp),
-            ("¿Suman mayoría absoluta PP y Vox?", f"Sí: con los datos provisionales, PP ({cg['PP']['escanos']}), Vox ({cg['VOX']['escanos']}) y UPN ({cg['UPN']['escanos']}) suman {bd.get('total')} escaños; la mayoría absoluta son {r['mayoria_absoluta']}.")]
+            ("¿Suman mayoría absoluta PP y Vox?", f"Sí: PP ({cg['PP']['escanos']}), Vox ({cg['VOX']['escanos']}) y UPN ({cg['UPN']['escanos']}) suman {bd.get('total')} escaños; la mayoría absoluta son {r['mayoria_absoluta']}.")]
     return h, resp, faqs
 
 
@@ -169,7 +171,7 @@ def comunidad(c, pcs, nombre, en_, ps):
             f"Reparto de los {N} diputados: {reparto}. "
             + ("Ganó en todas sus provincias. " if len(gan) == 1 and len(pcs) > 1 else
                ("" if len(pcs) == 1 else "Por provincias: " + "; ".join(f"{nom(k)} en {', '.join(ps[x][0] for x in xs)}" for k, xs in gan.items()) + ". "))
-            + "Datos provisionales, pendientes del escrutinio oficial.")
+            + "Votos del recuento provisional; escaños tras el voto exterior, según la prensa.")
     filas = "".join(f"<tr><td>{E(nom(k))}</td><td>{nes(v[k])}</td><td>{c1(100 * v[k] / val)} %</td><td><b>{s[k]}</b></td></tr>" for k in pv)
     h = (f"<h2>Resultado del 29N {E(en_)}</h2><p class='warn'>Suma de los recuentos provisionales de cada provincia (sin votos en blanco ni nulos ni voto CERA). "
          f"El detalle y la comparación con 2023 están en cada provincia: " + ", ".join(f"<a href='/atalaya/fichas/{ps[pc][1]}'>{E(ps[pc][0])}</a>" for pc in pcs) + ".</p>"
