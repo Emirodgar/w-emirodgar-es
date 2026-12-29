@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T20:13:26+00:00",
+ "actualizado": "2026-12-29T17:26:47+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -123,13 +123,17 @@
     {
      "f": "2026-12-28",
      "n": 5800
+    },
+    {
+     "f": "2026-12-29",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 8,
+    "dias": 9,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 335,
@@ -316,15 +320,19 @@
     {
      "f": "2026-12-28",
      "n": 18400
+    },
+    {
+     "f": "2026-12-29",
+     "n": 18400
     }
    ],
    "mensajes_archivados": 159,
    "primero": "2026-05-11",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 6,
+    "dias": 7,
     "mensajes": 1,
-    "por_dia": 0.2,
+    "por_dia": 0.1,
     "vistas_total": 2770,
     "vistas_mediana": 2770,
     "vistas_por_seguidor": 0.15,
@@ -509,15 +517,19 @@
     {
      "f": "2026-12-28",
      "n": 3930
+    },
+    {
+     "f": "2026-12-29",
+     "n": 3930
     }
    ],
    "mensajes_archivados": 181,
    "primero": "2026-09-22",
    "ultimo": "2026-12-24",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 25,
-    "por_dia": 0.9,
+    "por_dia": 0.8,
     "vistas_total": 11670,
     "vistas_mediana": 501,
     "vistas_por_seguidor": 0.13,
@@ -646,7 +658,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 544,
+   "seguidores": 542,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -759,6 +771,10 @@
     {
      "f": "2026-12-28",
      "n": 544
+    },
+    {
+     "f": "2026-12-29",
+     "n": 542
     }
    ],
    "mensajes_archivados": 202,
@@ -766,9 +782,9 @@
    "ultimo": "2026-12-28",
    "ventana": {
     "dias": 30,
-    "mensajes": 58,
+    "mensajes": 57,
     "por_dia": 1.9,
-    "vistas_total": 4550,
+    "vistas_total": 4496,
     "vistas_mediana": 80,
     "vistas_por_seguidor": 0.15,
     "temas": {
@@ -782,14 +798,10 @@
     "con_tema": 7,
     "formatos": {
      "vídeo": 38,
-     "imagen": 20
+     "imagen": 19
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-28",
-      "n": 1
-     },
      {
       "f": "2026-11-29",
       "n": 3
@@ -1052,16 +1064,20 @@
     {
      "f": "2026-12-28",
      "n": 2840
+    },
+    {
+     "f": "2026-12-29",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 143,
+   "mensajes_archivados": 144,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "ventana": {
     "dias": 30,
-    "mensajes": 66,
+    "mensajes": 67,
     "por_dia": 2.2,
-    "vistas_total": 36548,
+    "vistas_total": 37040,
     "vistas_mediana": 548,
     "vistas_por_seguidor": 0.19,
     "temas": {
@@ -1072,7 +1088,7 @@
     "con_tema": 5,
     "formatos": {
      "imagen": 34,
-     "vídeo": 18,
+     "vídeo": 19,
      "enlace": 11,
      "texto": 3
     },
@@ -1177,10 +1193,23 @@
      {
       "f": "2026-12-28",
       "n": 3
+     },
+     {
+      "f": "2026-12-29",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-29T08:20:29+00:00",
+     "t": "Laura Aznal Nafarroako bozeramailearen urte amaierako mezua: «Nafarroaren etorkizuna ez da etsipenetik eta inertziatik eraikitzen, erabakitzeko eta adosteko gaitasunetik eta eraldatzeko borondatetik baizik. Garena defend",
+     "u": "https://t.me/ehbildu/10861",
+     "v": 492,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-28T10:01:57+00:00",
      "t": "Desde Euskal Herria nuestra solidaridad con el pueblo cubano. Trump encarna un proyecto totalitario. Es momento de alzar la voz y exigir que cesen este tipo de ataques imperialistas contra países soberanos.",
@@ -1215,15 +1244,6 @@
      "v": 772,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-27T18:00:33+00:00",
-     "t": "🎙️ Entrevista a Idurre Bideguren, portavoz de EH Bildu en el Senado, en RNE: «Nos tocará unir fuerzas entre diferentes y dejar las diferencias a un lado». «Nos enfrentamos a una agenda de involución clarísima: recortes, ",
-     "u": "https://t.me/ehbildu/10856",
-     "v": 690,
-     "fmt": [
-      "texto"
      ]
     }
    ]
@@ -1348,25 +1368,29 @@
     {
      "f": "2026-12-28",
      "n": 1420
+    },
+    {
+     "f": "2026-12-29",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 182,
+   "mensajes_archivados": 183,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "ventana": {
     "dias": 30,
-    "mensajes": 20,
+    "mensajes": 21,
     "por_dia": 0.7,
-    "vistas_total": 4340,
-    "vistas_mediana": 196,
-    "vistas_por_seguidor": 0.14,
+    "vistas_total": 4504,
+    "vistas_mediana": 191,
+    "vistas_por_seguidor": 0.13,
     "temas": {
      "economía": 1,
      "corrupción y justicia": 1
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 12,
+     "imagen": 13,
      "vídeo": 6,
      "enlace": 2
     },
@@ -1427,10 +1451,23 @@
      {
       "f": "2026-12-28",
       "n": 2
+     },
+     {
+      "f": "2026-12-29",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-29T11:11:08+00:00",
+     "t": "HOMENAXE NACIONAL A CASTELAO · Sábado 9 de xaneiro. · 12 horas. · Intervirán: Fran Rei, Rosana Pérez e Ana Pontón. Achégate e participa!",
+     "u": "https://t.me/bloquenacionalistagalego/2927",
+     "v": 164,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-28T14:52:03+00:00",
      "t": "Este martes 29 participa nas mobilizacións organizadas pola Asociación de Amizade galego-cubana \"Francisco Villamil\" e a Plataforma Galiza pola Paz, contra a agresión imperialista a Cuba. 🇨🇺 VIVA CUBA LIBRE!! Comparte! 🙋",
@@ -1463,15 +1500,6 @@
      "t": "Co \"Sempre en Galiza\" na man, Bieito Lobeira promete o cargo de senador, unha voz para defender todo o pobo galego e as maiorías sociais.",
      "u": "https://t.me/bloquenacionalistagalego/2923",
      "v": 256,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-21T14:35:18+00:00",
-     "t": "Que nunca falten a esperanza e a ilusión. Bo Nadal!",
-     "u": "https://t.me/bloquenacionalistagalego/2922",
-     "v": 142,
      "fmt": [
       "vídeo"
      ]
@@ -1598,6 +1626,10 @@
     {
      "f": "2026-12-28",
      "n": 83
+    },
+    {
+     "f": "2026-12-29",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
@@ -1605,27 +1637,22 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 5,
-    "por_dia": 0.2,
-    "vistas_total": 35,
+    "mensajes": 4,
+    "por_dia": 0.1,
+    "vistas_total": 29,
     "vistas_mediana": 6,
-    "vistas_por_seguidor": 0.07,
+    "vistas_por_seguidor": 0.08,
     "temas": {
-     "corrupción y justicia": 2,
-     "empleo": 1
+     "corrupción y justicia": 2
     },
-    "con_tema": 3,
+    "con_tema": 2,
     "formatos": {
-     "imagen": 3,
+     "imagen": 2,
      "vídeo": 1,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-28",
-      "n": 1
-     },
      {
       "f": "2026-11-30",
       "n": 1
@@ -1812,6 +1839,10 @@
     {
      "f": "2026-12-28",
      "n": 5010
+    },
+    {
+     "f": "2026-12-29",
+     "n": 5010
     }
    ],
    "mensajes_archivados": 184,
@@ -1819,25 +1850,19 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 14,
-    "por_dia": 0.5,
-    "vistas_total": 6905,
-    "vistas_mediana": 490,
+    "mensajes": 13,
+    "por_dia": 0.4,
+    "vistas_total": 6631,
+    "vistas_mediana": 510,
     "vistas_por_seguidor": 0.1,
-    "temas": {
-     "educación": 1
-    },
-    "con_tema": 1,
+    "temas": {},
+    "con_tema": 0,
     "formatos": {
-     "texto": 11,
+     "texto": 10,
      "enlace": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-28",
-      "n": 1
-     },
      {
       "f": "2026-11-30",
       "n": 1
@@ -1939,7 +1964,7 @@
    "url": "https://t.me/canalPSOE",
    "nombre": "PSOE",
    "origen": "enlazado_web",
-   "seguidores": 6840,
+   "seguidores": 6850,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -2052,25 +2077,29 @@
     {
      "f": "2026-12-28",
      "n": 6840
+    },
+    {
+     "f": "2026-12-29",
+     "n": 6850
     }
    ],
-   "mensajes_archivados": 172,
+   "mensajes_archivados": 173,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "ventana": {
     "dias": 30,
-    "mensajes": 18,
+    "mensajes": 19,
     "por_dia": 0.6,
-    "vistas_total": 9482,
-    "vistas_mediana": 522,
-    "vistas_por_seguidor": 0.08,
+    "vistas_total": 9965,
+    "vistas_mediana": 513,
+    "vistas_por_seguidor": 0.07,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
      "vídeo": 10,
-     "imagen": 8
+     "imagen": 9
     },
     "reenviados": 0,
     "serie": [
@@ -2125,10 +2154,23 @@
      {
       "f": "2026-12-28",
       "n": 1
+     },
+     {
+      "f": "2026-12-29",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-29T10:33:30+00:00",
+     "t": "Desde el PSOE nos sumamos a la manifestación «No a la agresión contra Cuba», en defensa de la paz, la soberanía de los pueblos y el respeto al Derecho Internacional. 🗓️ Miércoles 30 de diciembre a las 19:00h. #NoALaGuerr",
+     "u": "https://t.me/canalPSOE/11516",
+     "v": 483,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-28T10:24:15+00:00",
      "t": "Seguimos sin conocer el contenido del pacto entre PP y Vox. ¿Qué están escondiendo? Lo que sí conocemos son los primeros pasos de su hoja de ruta ultra: el nombramiento de una presidenta del Congreso que rechaza el uso d",
@@ -2161,15 +2203,6 @@
      "t": "🗓️ ¡Buenas tardes! Os compartimos la agenda de la Ejecutiva del PSOE del jueves 24 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-24-de-diciembre/",
      "u": "https://t.me/canalPSOE/11512",
      "v": 672,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-23T15:37:40+00:00",
-     "t": "A los socialistas nos preocupan las políticas de PP y Vox. Exigimos transparencia a Feijóo y Abascal. Los españoles y las españolas tienen derecho a saber qué están negociando y qué acuerdos pretenden alcanzar.",
-     "u": "https://t.me/canalPSOE/11511",
-     "v": 742,
      "fmt": [
       "vídeo"
      ]
@@ -2295,6 +2328,10 @@
     },
     {
      "f": "2026-12-28",
+     "n": 3220
+    },
+    {
+     "f": "2026-12-29",
      "n": 3220
     }
    ],
@@ -2517,6 +2554,10 @@
     {
      "f": "2026-12-28",
      "n": 1010
+    },
+    {
+     "f": "2026-12-29",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2659,40 +2700,40 @@
     {
      "f": "2026-12-28",
      "n": 594000
+    },
+    {
+     "f": "2026-12-29",
+     "n": 594000
     }
    ],
-   "mensajes_archivados": 235,
+   "mensajes_archivados": 238,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-28",
+   "ultimo": "2026-12-29",
    "ventana": {
     "dias": 30,
     "mensajes": 90,
     "por_dia": 3.0,
-    "vistas_total": 4830580,
+    "vistas_total": 4861920,
     "vistas_mediana": 56600,
     "vistas_por_seguidor": 0.1,
     "temas": {
-     "corrupción y justicia": 12,
-     "seguridad": 10,
+     "corrupción y justicia": 13,
+     "seguridad": 11,
      "educación": 3,
      "empleo": 3,
-     "economía": 2,
+     "economía": 3,
      "inmigración": 1,
      "sanidad": 1
     },
-    "con_tema": 26,
+    "con_tema": 28,
     "formatos": {
-     "imagen": 45,
-     "vídeo": 26,
+     "imagen": 47,
+     "vídeo": 24,
      "texto": 15,
      "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-28",
-      "n": 3
-     },
      {
       "f": "2026-11-29",
       "n": 4
@@ -2792,10 +2833,41 @@
      {
       "f": "2026-12-28",
       "n": 2
+     },
+     {
+      "f": "2026-12-29",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-29T13:59:50+00:00",
+     "t": "🔴 El PSOE pide imputar a todos los donantes de la agrupación de electores de Alvise Pérez: El Partido Socialista, que pagó 15.000 euros para ser acusación popular en todas las causas contra el líder de SALF, considera “f",
+     "u": "https://t.me/Alviseperez/15316",
+     "v": 32100,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-29T12:52:53+00:00",
+     "t": "Isabel Pardo de Vera hoy en el restaurante de lujo 5 Jotas de Baqueira. Sigue imputada por la trama de corrupción de Koldo y Ábalos, aunque el riesgo de prisión la hizo abandonar la política y cobrar como puerta giratori",
+     "u": "https://t.me/Alviseperez/15315",
+     "v": 38300,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-29T11:41:03+00:00",
+     "t": "¿Si Pedro Sánchez llevara 70 años en el poder asesinando, encarcelando y llevando a la pobreza extrema al 94% de los españoles, y fuéramos incapaces de echarle del poder, apoyarías que otro país bombardeara el Palacio de",
+     "u": "https://t.me/Alviseperez/15314",
+     "v": 41600,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-28T10:18:47+00:00",
      "t": "Alvise Pérez vuelve a insistir en proponer la cosoberanía de Cuba con España: El líder de SALF plantea que Madrid y La Habana negocien un tratado y que las Cortes españolas lo autoricen mediante una ley orgánica. La prop",
@@ -2812,33 +2884,6 @@
      "v": 59600,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-27T15:42:06+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15311",
-     "v": 11400,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-24T18:33:30+00:00",
-     "t": "Feliz Navidad a todos, familia. Que Dios os bendiga. 💫 🇪🇸",
-     "u": "https://t.me/Alviseperez/15310",
-     "v": 51800,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-24T17:05:39+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15309",
-     "v": 55100,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -2955,24 +3000,28 @@
     {
      "f": "2026-12-28",
      "n": 2430
+    },
+    {
+     "f": "2026-12-29",
+     "n": 2430
     }
    ],
-   "mensajes_archivados": 144,
+   "mensajes_archivados": 145,
    "primero": "2024-05-03",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-29",
    "ventana": {
-    "dias": 29,
-    "mensajes": 9,
+    "dias": 30,
+    "mensajes": 10,
     "por_dia": 0.3,
-    "vistas_total": 7046,
-    "vistas_mediana": 824,
-    "vistas_por_seguidor": 0.34,
+    "vistas_total": 7703,
+    "vistas_mediana": 778,
+    "vistas_por_seguidor": 0.32,
     "temas": {
      "inmigración": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 5,
+     "vídeo": 6,
      "imagen": 4
     },
     "reenviados": 0,
@@ -3000,10 +3049,23 @@
      {
       "f": "2026-12-23",
       "n": 1
+     },
+     {
+      "f": "2026-12-29",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-29T09:58:16+00:00",
+     "t": "Feijóo ha asumido, una vez más, la política internacional de Vox que es la de ser vasallos de un psicópata pedófilo como Trump o ser amigo de un genocida como Netanyahu. Y lo que está en juego no es menor. Existe la posi",
+     "u": "https://t.me/adacolau/2450",
+     "v": 657,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-23T10:50:27+00:00",
      "t": "La primera decisión de Feijóo ha sido nombrar presidenta del Congreso a Cayetana Álvarez de Toledo, toda una declaración de intenciones: una aristócrata, clasista y racista que defiende los privilegios de unos pocos, y q",
@@ -3038,15 +3100,6 @@
      "v": 641,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-04T15:16:49+00:00",
-     "t": "Vienen tiempos duros donde la ultraderecha ya está señalando a las mujeres feministas, a los migrantes y a las personas LGTBI, entre muchos otros colectivos. 🏳️‍🌈🏳️‍⚧️ Precisamente por eso, las personas que tenemos ciert",
-     "u": "https://t.me/adacolau/2445",
-     "v": 465,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
