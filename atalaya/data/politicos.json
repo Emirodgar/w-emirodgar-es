@@ -5,7 +5,7 @@
    "id": "alberto-nez-feijo",
    "nombre": "Alberto Núñez Feijóo",
    "partidoId": "PP",
-   "cargo": "Presidente del PP",
+   "cargo": "Presidente del PP y candidato a la investidura, propuesto por el Rey el 29-12-2026",
    "ambito": "nacional",
    "prov": null,
    "estado": "candidato",
@@ -13,6 +13,14 @@
    "alias": [
     "Feijóo",
     "Núñez Feijóo"
+   ],
+   "cargo_candidatura": "Presidente del PP",
+   "cambios": [
+    {
+     "fecha": "2026-12-29",
+     "texto": "El Rey lo propone como candidato a la Presidencia del Gobierno; debate de investidura el 12 y el 13 de enero de 2027",
+     "fuente": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/"
+    }
    ]
   },
   {

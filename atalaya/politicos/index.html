@@ -128,7 +128,7 @@ Promise.all([
     p.provs=p.prov?[p.prov]:[];map[k]=p;P.push(p);
   }
   nat.forEach(function(x){
-    if(x.id==='pedro-sanchez')add({tipo:'gob',nombre:x.nombre,wiki:x.wiki,rol:'Presidente del Gobierno de España',pk:'PSOE',nacional:true});
+    if(x.nombre==='Pedro Sánchez')add({tipo:'gob',nombre:x.nombre,wiki:x.wiki,rol:'Presidente del Gobierno en funciones',pk:'PSOE',nacional:true});
     if(x.estado==='candidato')add({tipo:'cand',nombre:x.nombre,wiki:x.wiki,rol:x.cargo||'Candidato a la presidencia',pk:x.partidoId,nacional:true});
     else if(x.estado==='seguimiento')add({tipo:'seg',nombre:x.nombre,wiki:x.wiki,rol:x.cargo,pk:x.partidoId,nacional:true});
     else if(x.estado==='por_definir')add({tipo:'cand',nombre:null,slot:x.partidoId,rol:x.nota||'Candidatura por definir',pk:x.partidoId,nacional:true});

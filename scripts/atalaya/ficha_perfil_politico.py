@@ -27,6 +27,8 @@ def fecha_hecho(f):
 
 
 def main():
+    promesas = {p["slug"]: p for p in J(D / "promesas_autonomicas.json")["politicos"]}
+    tendencias = J(D / "tendencias_busqueda.json")
     for p in J(D / "perfiles_politicos.json")["politicos"]:
         ruta = f"politico/{p['slug']}/"
         titulo = f"{p['nombre']}: quién es, cargo y trayectoria"
@@ -38,11 +40,14 @@ def main():
         comp = ("<h2>Competencias</h2><ul>" + "".join(f"<li>{E(c)}</li>" for c in p["competencias"]) + "</ul>") if p["competencias"] else ""
         enl = "".join(f"<li><a href='{E(u)}'>{E(t)}</a>: {E(d)}</li>" for t, u, d in p["enlaces"])
         faq = "".join(f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in p["faq"])
+        pr = promesas.get(p["slug"])
+        prom = (f"<h2 id='promesas'>Qué prometió en su investidura de {pr['programa']['fecha'][:4]} y qué cumplió</h2>"
+                + F.seccion_promesas(pr, tendencias, F.resumen_promesas(pr))) if pr else ""
         cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(p['actualizado'])} · {E(p['cargo'])} ({E(p['partido'])})</p>"
                   f"<p class='ans'>{E(p['resumen'])}</p>"
                   "<h2>Trayectoria, de lo más reciente a lo más antiguo</h2>" + hechos + comp +
                   f"<h2>Qué no está verificado</h2><p class='warn'>{E(p['no_verificado'])}</p>"
-                  "<h2>Preguntas frecuentes</h2>" + faq +
+                  "<h2>Preguntas frecuentes</h2>" + faq + prom +
                   "<h2>Para seguir profundizando</h2><ul>" + enl + "</ul>")
         url = f"{BASE}/atalaya/fichas/{ruta}"
         ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "headline": titulo, "description": p["resumen"], "inLanguage": "es",

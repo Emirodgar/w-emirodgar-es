@@ -352,7 +352,7 @@ def main():
                {"@type": "ListItem", "position": 1, "name": "Atalaya", "item": f"{BASE}/atalaya/"},
                {"@type": "ListItem", "position": 2, "name": "Fichas", "item": f"{BASE}/atalaya/fichas/"},
                {"@type": "ListItem", "position": 3, "name": "Presidente del Gobierno", "item": f"{BASE}/atalaya/fichas/presidente/"}]}]
-    pagina("presidente/", "¿Quién es el presidente de España? Cómo se elige y cuánto dura (2026)", desc_p, qp, cp, ldp, "<a href='/atalaya/'>Atalaya</a> › <a href='/atalaya/fichas/'>Fichas</a> › Presidente del Gobierno",
+    pagina("presidente/", J(D / "investidura.json")["titulo"], desc_p, qp, cp, ldp, "<a href='/atalaya/'>Atalaya</a> › <a href='/atalaya/fichas/'>Fichas</a> › Presidente del Gobierno",
            alt={"es": "presidente/", "en": "en/prime-minister-of-spain/"})
     urls.append(f"{BASE}/atalaya/fichas/presidente/")
     # Calendario y cómo votar (módulo aparte)
@@ -396,7 +396,7 @@ def main():
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Atalaya", "item": f"{BASE}/atalaya/"},
                 {"@type": "ListItem", "position": 2, "name": "Prime Minister of Spain", "item": f"{BASE}/atalaya/fichas/en/prime-minister-of-spain/"}]}]
-    pagina("en/prime-minister-of-spain/", "Who is the Prime Minister of Spain? How the PM is chosen (2026)", desc_en, qen, en_c, lden, "<a href='/atalaya/'>Atalaya</a> › Prime Minister of Spain",
+    pagina("en/prime-minister-of-spain/", J(D / "investidura.json")["titulo_en"], desc_en, qen, en_c, lden, "<a href='/atalaya/'>Atalaya</a> › Prime Minister of Spain",
            lang="en", alt={"es": "presidente/", "en": "en/prime-minister-of-spain/"}, pie=pie_en)
     urls.append(f"{BASE}/atalaya/fichas/en/prime-minister-of-spain/")
 
@@ -451,11 +451,11 @@ def main():
     FICHAS_POLITICO = [
         ("politico/manueco/", "¿Qué prometió Mañueco en su investidura de 2022 y qué ha cumplido?"),
         ("politico/ayuso/", "¿Qué prometió Ayuso en su investidura de 2023 y qué ha cumplido?"),
-        ("politico/feijoo/", "¿Qué prometió Feijóo en su investidura de 2016 y qué ha cumplido?"),
+        ("politico/feijoo/", "¿Quién es Alberto Núñez Feijóo, candidato a presidente del Gobierno?"),
         ("politico/abascal/", "¿Es coherente Abascal con los votos de Vox en el Congreso?"),
         ("politico/sanchidrian/", "¿Quién es Cristina Sanchidrián, consejera de Movilidad de Castilla y León?"),
         ("politico/garcia-carbayo/", "¿Quién es Carlos García Carbayo, alcalde de Salamanca?"),
-        ("politico/sanchez/", "¿Quién es Pedro Sánchez y por qué ha dimitido como líder del PSOE?"),
+        ("politico/sanchez/", "¿Quién es Pedro Sánchez, presidente del Gobierno en funciones?"),
         ("politico/colau/", "¿Quién es Ada Colau, candidata de Frente Amplio?"),
         ("politico/montero/", "¿Quién es Irene Montero, candidata de Podemos?"),
         ("politico/rufian/", "¿Quién es Gabriel Rufián, cabeza de lista de ERC por Barcelona?"),

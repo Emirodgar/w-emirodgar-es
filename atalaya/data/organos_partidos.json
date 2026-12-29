@@ -1,6 +1,6 @@
 {
  "aviso": "Órgano de dirección entre congresos de cada partido («comité federal» o equivalente) y sus reuniones, congresos y consultas documentadas. Cada entrada lleva fuente; nada se borra: una reunión convocada pasa a «celebrado» cuando ocurre o a «desconvocado». fecha_aprox marca fechas deducidas de la fuente. Las cifras del 29N que se citan son provisionales y proceden de prensa.",
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-29",
  "partidos": {
   "PP": {
    "organo": {
@@ -271,11 +271,13 @@
      "fecha": "2026-12-05",
      "organo": "Comité Federal",
      "tipo": "extraordinario",
-     "estado": "convocado",
+     "estado": "celebrado",
      "motivo": "Dimisión de Pedro Sánchez como secretario general tras el 29N: elección de una comisión gestora.",
-     "acuerdos": "Previsto: ratificar la gestora presidida por Francina Armengol, con Rebeca Torró como coordinadora. No fijará fecha del congreso; mandato de entre tres y nueve meses.",
-     "fuente": "https://www.que.es/2026/12/03/gestora-psoe-armengol-sucesion/",
-     "fecha_aprox": false
+     "acuerdos": "Ratifica por unanimidad una gestora de 22 miembros, con Francina Armengol como presidenta y Rebeca Torró como coordinadora. No fija fecha para el congreso ni las primarias.",
+     "fuente": "https://www.infobae.com/espana/2026/12/05/el-psoe-cierra-el-nombramiento-de-su-gestora-con-armengol-y-torro-al-frente-22-nombres-para-dirigir-el-partido-hasta-la-designacion-del-sucesor-de-sanchez/",
+     "fecha_aprox": false,
+     "lugar": "Ferraz, Madrid",
+     "previsto": "Previsto: ratificar la gestora presidida por Francina Armengol, con Rebeca Torró como coordinadora. No fijará fecha del congreso; mandato de entre tres y nueve meses."
     },
     {
      "fecha": "2026-10-17",

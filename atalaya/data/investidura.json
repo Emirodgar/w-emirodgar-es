@@ -1,0 +1,47 @@
+{
+ "aviso": "Investidura de la XVI legislatura, curada a mano. La leen ficha_presidente.py y ficha_en_primer_ministro.py. Feijóo es CANDIDATO: no cambiar el texto a «presidente» hasta el real decreto de nombramiento y la toma de posesión. La cronología solo se amplía.",
+ "actualizado": "2026-12-29",
+ "titulo": "¿Quién es el presidente de España? Sánchez, en funciones, y la investidura de Feijóo",
+ "titulo_en": "Who is the Prime Minister of Spain? Sánchez, and Feijóo's vote in January",
+ "candidato": "Alberto Núñez Feijóo",
+ "propuesta": "2026-12-29",
+ "debate_inicio": "2027-01-12",
+ "debate_fin": "2027-01-13",
+ "jura_prevista": "2027-01-14",
+ "votos_nota": "Posiciones anunciadas, no votos emitidos. El PP suma 133 porque incluye al diputado elegido en la lista conjunta UPN-PP de Navarra. Escaños tras el voto exterior según prensa y Wikipedia; el recuento provisional daba 116 al PSOE y 3 al BNG. No hemos localizado todavía el resultado oficial en el BOE.",
+ "votos": [
+  {"partido": "PP", "escanos": 133, "posicion": "si"},
+  {"partido": "Vox", "escanos": 52, "posicion": "si"},
+  {"partido": "UPN", "escanos": 1, "posicion": "si"},
+  {"partido": "PSOE", "escanos": 117, "posicion": "no"},
+  {"partido": "Frente Amplio", "escanos": 10, "posicion": "no"},
+  {"partido": "PNV", "escanos": 3, "posicion": "no"},
+  {"partido": "Compromís", "escanos": 3, "posicion": "no"},
+  {"partido": "Coalición Canaria", "escanos": 2, "posicion": "sin_decidir"},
+  {"partido": "ERC", "escanos": 11, "posicion": "sin_audiencia"},
+  {"partido": "EH Bildu", "escanos": 7, "posicion": "sin_audiencia"},
+  {"partido": "Junts", "escanos": 5, "posicion": "sin_audiencia"},
+  {"partido": "Adelante Andalucía", "escanos": 4, "posicion": "sin_audiencia"},
+  {"partido": "BNG", "escanos": 2, "posicion": "sin_audiencia"}
+ ],
+ "votos_fuentes": [
+  ["Demócrata", "https://www.democrata.es/politica/ampliacion-alvarez-de-toledo-fija-para-el-12-y-13-de-enero-la-investidura-de-feijoo-en-el-congreso/"],
+  ["Estrella Digital", "https://www.estrelladigital.es/espana/que-pasa-ahora-ronda-consultas-rey-investidura-feijoo-fecha-mayoria/20261229135000455957.html"],
+  ["Wikipedia", "https://es.wikipedia.org/wiki/XVI_legislatura_de_Espa%C3%B1a"],
+  ["DatosClaros", "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"]
+ ],
+ "cronologia": [
+  {"fecha": "2026-11-29", "texto": "El PP gana las elecciones generales con 132 escaños. PP, Vox y UPN suman 186, diez más que la mayoría absoluta.", "en": "The PP wins the general election with 132 seats. PP, Vox and UPN add up to 186, ten above the absolute majority.", "fuentes": [["Resultados en Atalaya", "/atalaya/fichas/espana/"]]},
+  {"fecha": "2026-11-30", "texto": "Pedro Sánchez dimite como secretario general del PSOE y anuncia que no recogerá su acta de diputado.", "en": "Pedro Sánchez resigns as PSOE leader and says he will not take up his seat in Congress.", "fuentes": [["La Vanguardia", "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html"]]},
+  {"fecha": "2026-12-01", "texto": "El BOE publica el cese del presidente. El Gobierno queda en funciones (art. 101 CE).", "en": "The Official State Gazette publishes Sánchez's dismissal. His Government stays on as a caretaker (Article 101).", "fuentes": [["Real Decreto 1084/2026", "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25185"]]},
+  {"fecha": "2026-12-02", "texto": "Feijóo y Abascal se reúnen y abren la negociación entre PP y Vox.", "en": "Feijóo and Vox leader Santiago Abascal meet and open negotiations.", "fuentes": [["Infobae", "https://www.infobae.com/espana/agencias/2026/12/03/feijoo-y-abascal-se-vieron-el-miercoles-para-empezar-a-negociar-un-gobierno-y-esperan-cerrarlo-lo-mas-pronto-posible/"]]},
+  {"fecha": "2026-12-05", "texto": "El Comité Federal del PSOE ratifica por unanimidad una gestora de 22 miembros presidida por Francina Armengol. El congreso para elegir líder no tiene fecha.", "en": "The PSOE ratifies a 22-member interim leadership chaired by Francina Armengol. No date is set for electing a new leader.", "fuentes": [["Infobae", "https://www.infobae.com/espana/2026/12/05/el-psoe-cierra-el-nombramiento-de-su-gestora-con-armengol-y-torro-al-frente-22-nombres-para-dirigir-el-partido-hasta-la-designacion-del-sucesor-de-sanchez/"]]},
+  {"fecha": "2026-12-23", "texto": "Se constituyen las Cortes. Cayetana Álvarez de Toledo (PP) es elegida presidenta del Congreso.", "en": "The new Parliament convenes. Cayetana Álvarez de Toledo (PP) is elected President of the Congress.", "fuentes": [["El Plural", "https://www.elplural.com/politica/espana/investidura-congreso-toma-posesion-zarzuela-camino-feijoo-moncloa-tiene-fechas_808199102"]]},
+  {"fecha": "2026-12-29", "texto": "Tras dos días de consultas, Felipe VI propone a Feijóo como candidato a la Presidencia del Gobierno. El Congreso convoca el debate para el 12 y el 13 de enero.", "en": "After two days of consultations, King Felipe VI proposes Feijóo as candidate. Congress schedules the debate for January 12 and 13.", "fuentes": [["Infobae", "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/"], ["Valencia Plaza (EP)", "https://valenciaplaza.com/valenciaplaza/nacional/alvarez-de-toledo-convoca-el-debate-de-investidura-de-feijoo-para-el-12-y-13-de-enero"]]}
+ ],
+ "coalicion": {
+  "texto": "Vox ha comprometido el voto de sus 52 diputados, pero a 29 de diciembre no hay acuerdo cerrado sobre si entrará en el Gobierno. Feijóo dijo ese día que prefiere un Ejecutivo de coalición, basado en un acuerdo programático. No hay lista oficial de ministros: los nombres que publica la prensa son quinielas.",
+  "en": "Vox has pledged its 52 votes, but as of December 29 there is no closed deal on whether it will join the Government. Feijóo said that day that he prefers a coalition cabinet based on a policy agreement. No ministers have been officially named.",
+  "fuentes": [["Córdoba Buenas Noticias", "https://www.cordobabn.com/nacional/amp-feijoo-trabaja-tener-gobierno-coalicion-dice-que-negociacion-vox-progresa-adecuadamente/20261229173433278727.html"], ["Estrella Digital", "https://www.estrelladigital.es/espana/que-pasa-ahora-ronda-consultas-rey-investidura-feijoo-fecha-mayoria/20261229135000455957.html"]]
+ }
+}

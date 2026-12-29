@@ -100,21 +100,40 @@ def bloque_promesa(p, fecha_disc):
             f"<p>{E(p['hecho'])}</p><p class='fu'>Fuentes:{fu}</p></div>")
 
 
+def seccion_promesas(pol, tendencias, resumen=""):
+    """Metodología, interés de búsqueda y promesas. La reutiliza ficha_perfil_politico.py si la persona tiene perfil."""
+    fecha_disc = fecha_es(pol["programa"]["fecha"])
+    return ((f"<p>{E(resumen)}</p>" if resumen else "") +
+            f"<p class='warn'>Metodología: cada promesa es una cita literal copiada del Diario de Sesiones {E(pol['institucion'])}, "
+            f"en el idioma original del discurso (<a href='{E(pol['programa']['url'])}' rel='nofollow noopener'>fuente oficial</a>, discurso de investidura del "
+            f"{fecha_disc}), nunca una paráfrasis. Cada hecho tiene su propia fuente verificable. "
+            "No es un balance exhaustivo del mandato: es una muestra representativa por tema, que se ampliará con el tiempo.</p>"
+            + bloque_tendencia(pol["slug"], tendencias)
+            + "<h2>Promesas y hechos, una por una</h2>"
+            + "".join(bloque_promesa(p, fecha_disc) for p in pol["promesas"]))
+
+
+def resumen_promesas(pol):
+    proms = pol["promesas"]
+    n_cumplidas = sum(1 for p in proms if p["estado"] == "cumplida")
+    n_incumplidas = sum(1 for p in proms if p["estado"] == "incumplida")
+    n_resto = len(proms) - n_cumplidas - n_incumplidas
+    v = lambda n, s, p: f"{n} {s}" if n == 1 else f"{n} {p}"
+    return (f"De {len(proms)} compromisos de su discurso de investidura de {pol['programa']['fecha'][:4]} con cita literal y fuente, "
+            f"{v(n_cumplidas, 'se cumplió', 'se cumplieron')} en el plazo prometido, "
+            f"{v(n_incumplidas, 'no se cumplió', 'no se cumplieron')} y "
+            f"{v(n_resto, 'sigue en marcha, se cumplió solo en parte o no hay pruebas suficientes para valorarlo', 'siguen en marcha, se cumplieron solo en parte o no hay pruebas suficientes para valorarlos')}.")
+
+
 def main():
+    con_perfil = {p["slug"] for p in J(D / "perfiles_politicos.json")["politicos"]}   # su ficha la escribe ficha_perfil_politico.py
     data = J(D / "promesas_autonomicas.json")
     tendencias = J(D / "tendencias_busqueda.json")
     for pol in data["politicos"]:
-        proms = pol["promesas"]
-        n_cumplidas = sum(1 for p in proms if p["estado"] == "cumplida")
-        n_incumplidas = sum(1 for p in proms if p["estado"] == "incumplida")
-        n_resto = len(proms) - n_cumplidas - n_incumplidas
-        v = lambda n, s, p: f"{n} {s}" if n == 1 else f"{n} {p}"
-        resumen = (f"De {len(proms)} compromisos de su discurso de investidura de {pol['programa']['fecha'][:4]} con cita literal y fuente, "
-                   f"{v(n_cumplidas, 'se cumplió', 'se cumplieron')} en el plazo prometido, "
-                   f"{v(n_incumplidas, 'no se cumplió', 'no se cumplieron')} y "
-                   f"{v(n_resto, 'sigue en marcha, se cumplió solo en parte o no hay pruebas suficientes para valorarlo', 'siguen en marcha, se cumplieron solo en parte o no hay pruebas suficientes para valorarlos')}.")
+        if pol["slug"] in con_perfil:
+            continue
+        resumen = resumen_promesas(pol)
         anio = pol["programa"]["fecha"][:4]
-        fecha_disc = fecha_es(pol["programa"]["fecha"])
         titulo = f"{pol['nombre']}: lo que prometió en {anio} y lo que dicen los datos"
         h1 = f"¿Qué prometió {pol['nombre'].split()[-1]} en su investidura de {anio} y qué ha cumplido?"
         desc = resumen
@@ -123,13 +142,7 @@ def main():
         cuerpo = (f"<p class='meta'>Actualizado el {fecha_es(pol['actualizado'])} · {E(pol['cargo'])} ({E(pol['partido'])})</p>"
                   f"<p class='ans'>{E(resumen)}</p>"
                   + nota +
-                  f"<p class='warn'>Metodología: cada promesa es una cita literal copiada del Diario de Sesiones {E(pol['institucion'])}, "
-                  f"en el idioma original del discurso (<a href='{E(pol['programa']['url'])}' rel='nofollow noopener'>fuente oficial</a>, discurso de investidura del "
-                  f"{fecha_disc}), nunca una paráfrasis. Cada hecho tiene su propia fuente verificable. "
-                  "No es un balance exhaustivo del mandato: es una muestra representativa por tema, que se ampliará con el tiempo.</p>"
-                  + bloque_tendencia(pol["slug"], tendencias)
-                  + "<h2>Promesas y hechos, una por una</h2>"
-                  + "".join(bloque_promesa(p, fecha_disc) for p in proms)
+                  seccion_promesas(pol, tendencias)
                   + "<h2>Para seguir profundizando</h2><ul>"
                   + enlaces
                   + f"<li><a href='{E(pol['wiki'])}'>Ficha de Wikipedia</a> de {E(pol['nombre'])}.</li>"

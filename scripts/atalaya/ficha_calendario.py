@@ -87,7 +87,7 @@ def construir(c):
         ("¿Cuál es la diferencia entre voto nulo y voto en blanco?", "El voto en blanco es un voto válido (sobre vacío) y cuenta en el total de votos válidos; el voto nulo, por papeleta alterada o de otra elección, no es válido."),
         ("¿Cuándo no se pueden publicar encuestas?", f"Desde el {fecha_es(ve['desde'])} hasta la votación: la ley electoral prohíbe difundir sondeos en los cinco días previos."),
         ("¿Qué es la jornada de reflexión?", "El día anterior a la votación (28 de noviembre de 2026), en el que no se puede hacer campaña ni pedir el voto."),
-        ("¿Cuándo se constituyen las nuevas Cortes?", f"El {fecha_es(hit['Constitución de las Cortes']['fecha'])}. La investidura del presidente del Gobierno no tiene fecha fijada."),
+        ("¿Cuándo se constituyen las nuevas Cortes?", f"El {fecha_es(hit['Constitución de las Cortes']['fecha'])}. El debate de investidura está convocado para el 12 y el 13 de enero de 2027."),
     ]
     faq_html = "<h2>Preguntas frecuentes</h2>" + "".join(f"<details><summary>{E(a)}</summary><p>{E(b)}</p></details>" for a, b in faqs)
     desc = "Las elecciones generales son el 29 de noviembre de 2026 (9:00 a 20:00). Calendario completo, cómo votar en persona o por correo, voto nulo y en blanco."

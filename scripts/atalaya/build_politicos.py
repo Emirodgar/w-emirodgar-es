@@ -23,6 +23,10 @@ CARGO_ACTUAL = {  # cambios de cargo posteriores a la candidatura (candidatos.js
                                    "fuente": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html"},
                                   {"fecha": "2026-12-01", "texto": "El BOE publica su cese; queda como presidente del Gobierno en funciones",
                                    "fuente": "https://www.telemadrid.es/noticias/nacional/b-e-publica-cese-pedro_1_2851369.html"}]},
+    "Alberto Núñez Feijóo": {"cargo": "Presidente del PP y candidato a la investidura, propuesto por el Rey el 29-12-2026",
+                             "cargo_candidatura": "Presidente del PP",
+                             "cambios": [{"fecha": "2026-12-29", "texto": "El Rey lo propone como candidato a la Presidencia del Gobierno; debate de investidura el 12 y el 13 de enero de 2027",
+                                          "fuente": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/"}]},
 }
 EXTRAS = [  # figuras que interesa seguir aunque no sean cabeza de lista nacional
     {"nombre": "José Luis Rodríguez Zapatero", "partidoId": "PSOE", "cargo": "Expresidente del Gobierno", "alias": ["Zapatero"]},
