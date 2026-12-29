@@ -757,7 +757,7 @@
         "titulo": "EEUU lanza un \"ataque de precisión\" contra objetivos militares en Cuba",
         "url": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-28",
@@ -770,6 +770,34 @@
         "medio": "El Mundo",
         "titulo": "El Constitucional mantiene la suspensión parcial de la Ley de Concordia de Extremadura aprobada por PP y Vox",
         "url": "https://www.elmundo.es/espana/extremadura/2026/12/28/6b326719fdddff5e4a8b457b.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-29",
+      "edicion": "2026-12-29",
+      "titulo": "Ataque de Estados Unidos a Cuba",
+      "categoria": "Internacional",
+      "descripcion": "Fuerzas de Estados Unidos llevan a cabo un ataque nocturno contra instalaciones en Cuba, generando una crisis diplomática.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Los 32 minutos desde la orden hasta el impacto: así atacó Estados Unidos a Cuba",
+        "url": "https://www.elmundo.es/internacional/2026/12/29/6b3396f6e9cf4a202d8b458f.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-29",
+      "edicion": "2026-12-29",
+      "titulo": "El Supremo rechaza repetir las elecciones en Melilla",
+      "categoria": "Política",
+      "descripcion": "La Sala de lo Contencioso del Tribunal Supremo desestima la petición de Vox de repetir los comicios generales en la circunscripción.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
+        "url": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html"
       },
       "destacado": false
     }

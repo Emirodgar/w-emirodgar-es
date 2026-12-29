@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-28",
-  "generado_en": "2026-12-28T14:00:15+00:00",
-  "titular": "Estados Unidos bombardea objetivos militares en Cuba y genera una crisis diplomática",
+  "fecha": "2026-12-29",
+  "generado_en": "2026-12-29T13:24:22+00:00",
+  "titular": "Ronda de contactos del Rey y reacciones al ataque de Estados Unidos a Cuba",
   "por_medio": {
     "El Mundo": 28,
-    "The Objective": 125
+    "The Objective": 131
   },
   "temas": [
     {
-      "tema": "Ataque militar de Estados Unidos en Cuba",
-      "categoria": "Internacional",
-      "descripcion": "El ejército estadounidense ha llevado a cabo un ataque de precisión contra infraestructuras y objetivos militares en Cuba, un movimiento que ha desencadenado reacciones encontradas a nivel internacional."
-    },
-    {
-      "tema": "Reacciones políticas en España ante la intervención en Cuba",
+      "tema": "Ronda de consultas para la investidura",
       "categoria": "Política",
-      "descripcion": "El líder del Partido Popular ha abogado por la contención y el derecho internacional, mientras sectores del gobierno y socios parlamentarios han exigido una condena firme a la intervención de Washington."
+      "descripcion": "El rey Felipe VI continúa la ronda de contactos con los partidos políticos para la investidura de Alberto Núñez Feijóo."
     },
     {
-      "tema": "Detención de disidentes en La Habana",
+      "tema": "Operación militar de Estados Unidos en Cuba",
       "categoria": "Internacional",
-      "descripcion": "El aparato represivo del régimen cubano ha procedido a la detención en La Habana del líder opositor Manuel Cuesta Morúa en el contexto de la reciente escalada de tensión."
+      "descripcion": "Diversos datos y reacciones oficiales tras el ataque nocturno ejecutado por Estados Unidos contra instalaciones en Cuba."
     },
     {
-      "tema": "Ronda de contactos para la investidura en España",
+      "tema": "Detenciones por crímenes y sucesos",
+      "categoria": "Sucesos",
+      "descripcion": "Arresto del presunto autor del homicidio en Carabanchel y detención de nuevos implicados en el apuñalamiento mortal en Barcelona."
+    },
+    {
+      "tema": "Decisiones del Tribunal Supremo en materia electoral y energética",
       "categoria": "Política",
-      "descripcion": "La Casa Real ha continuado con la ronda de consultas con los diferentes grupos parlamentarios para proponer un candidato a la presidencia del Gobierno."
+      "descripcion": "El Alto Tribunal rechaza repetir los comicios en Melilla solicitados por Vox y anula una partida sobre el coste de los residuos nucleares."
     }
   ]
 }
