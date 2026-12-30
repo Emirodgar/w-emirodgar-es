@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-15
+date_modified: 2026-12-30
 folder: europa
 permalink: soberania-digital-europea-nube-chips
 area: [digitalizacion]
@@ -57,6 +58,8 @@ Es justo lo que Europa discute sin acabar de ejecutar. La pregunta que queda abi
 ## Por qué esto no es solo un debate de infraestructura
 
 Esta dependencia tiene consecuencias muy concretas más allá de la teoría geopolítica. Las [gigafábricas de IA](https://emirodgar.es/europa-ia) que Europa quiere construir necesitan chips que hoy no fabrica, alojados en [centros de datos](https://emirodgar.es/centros-de-datos) que hoy no son mayoritariamente europeos, para entrenar modelos que compiten con los de empresas estadounidenses y chinas que sí controlan su propia cadena de valor de punta a punta. Cuanto más avanza la carrera de la IA, más caro y más urgente se vuelve resolver esta dependencia, porque cada capa que no se controla —chips, nube, modelos— es una capa en la que Europa negocia desde una posición más débil, tanto frente a Washington como frente a Pekín.
+
+La distancia ya se puede medir. Según [estimaciones de Epoch AI y Bruegel](https://maccus.fr/en/colossus-2-eu-ai-compute/), un solo complejo de xAI, Colossus 2, tiene unos 1,2 GW de potencia informática, frente a unos 2 GW para IA en toda Europa. Lo analizo en [industrializar la inteligencia](https://emirodgar.es/industrializar-inteligencia-nina-schick).
 
 ## Regular bien no sustituye a construir
 

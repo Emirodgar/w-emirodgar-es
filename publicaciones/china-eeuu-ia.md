@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-10
+date_modified: 2026-12-30
 folder: geopolitica
 permalink: china-eeuu-carrera-inteligencia-artificial
 ---
@@ -36,6 +37,10 @@ Un detalle no menor: el borrador exige que **al menos el 80% de la tecnología**
 ## La escala real de la inversión
 
 Aquí es donde conviene poner los números en perspectiva. Los 295.000 millones de dólares del plan chino son una cifra enorme para cualquier estándar histórico, pero **Meta, Microsoft y el resto de grandes tecnológicas estadounidenses van a destinar 725.000 millones de dólares solo en 2026** a inversión en IA, según estimaciones del sector. Es decir: Estados Unidos sigue gastando bastante más que China, aunque de forma muy distinta —capital privado, competitivo y descentralizado, frente a planificación estatal y centralizada—, algo que ya vimos al comparar el enfoque de EE. UU. con el europeo en nuestro [análisis del Presidential AI Challenge frente a las iniciativas europeas](https://emirodgar.es/analisis-ia-eeuu-europa).
+
+## La otra ventaja china: la electricidad
+
+El dinero no lo es todo si no hay dónde enchufar los servidores. China consumió [10.573 TWh en 2025, más del doble que los 4.536 de Estados Unidos](https://ember-energy.org/latest-insights/global-electricity-review-2026/major-countries-and-regions). Es el argumento de quienes, como Nina Schick, creen que la IA se ha convertido en un proceso industrial limitado por los chips y la energía. He revisado [qué se sostiene de esa tesis](https://emirodgar.es/industrializar-inteligencia-nina-schick).
 
 ## Entonces, ¿quién va ganando?
 

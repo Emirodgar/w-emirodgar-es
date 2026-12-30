@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2025-04-30
-date_modified: 2025-08-29
+date_modified: 2026-12-30
 folder: analisis
 permalink: analisis-apagon-electrico
 area: [economia]
@@ -17,6 +17,16 @@ area: [economia]
 
 El apagón eléctrico masivo que afectó a España y Portugal el 28 de abril de 2025 ha generado múltiples hipótesis y enfoques sobre sus causas y responsabilidades, en un patrón de [confrontación política entre administraciones similar al vivido tras la DANA de Valencia](https://emirodgar.es/analisis-barranco-poyo). 
 A continuación, analizamos la gestión política así como el tratamiento mediático que se hizo de dicho evento.
+
+## Actualización: qué concluyó el informe final
+
+Este análisis se escribió en los días posteriores al apagón, cuando todo eran hipótesis. En marzo de 2026, ENTSO-E, la asociación de operadores eléctricos europeos, publicó su [informe final](https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/). Estas son sus conclusiones, según los [resúmenes de POWER](https://www.powermag.com/anatomy-of-a-blackout-findings-from-the-spain-portugal-grid-collapse-final-report/) y [pv magazine](https://www.pv-magazine.com/2026/03/23/entso-e-report-finds-systemic-failures-behind-2025-iberian-blackout/):
+
+- **No hubo una causa única.** El problema central fue el control de la tensión, que subió hasta provocar desconexiones en cascada.
+- **Las renovables no fueron la causa, pero tampoco ayudaron lo suficiente.** Muchas plantas funcionaban en un modo que no estabilizaba la tensión y algunas se desconectaron antes de alcanzar los límites previstos.
+- **Los planes de defensa no estaban pensados para esto.** Se diseñaron para problemas de frecuencia, no para una subida rápida de tensión.
+
+La explicación de la «intermitencia» sigue circulando, como se ve en [la entrevista a Nina Schick de diciembre de 2026](https://emirodgar.es/industrializar-inteligencia-nina-schick).
 
 ---
 
