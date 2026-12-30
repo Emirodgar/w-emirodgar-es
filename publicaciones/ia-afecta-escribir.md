@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-03-05
-date_modified: 2026-11-30
+date_modified: 2026-12-30
 folder: ia
 permalink: por-que-cada-vez-escribimos-y-leemos-frases-mas-cortas
 ---
@@ -89,6 +89,8 @@ Y eso tiene consecuencias, sobre todo en temas donde los matices importan como e
 Un [preprint de Netanel Eliav](https://arxiv.org/html/2603.26707v1), del Machine Human Intelligence Lab (marzo de 2026, sin revisión por pares), describe una **"divergencia cognitiva"**: las ventanas de contexto de los modelos pasaron de 512 tokens en 2017 a 2 millones en 2026, mientras que nuestra capacidad de sostener la atención parece ir en dirección contraria. El autor estima que el "contexto efectivo" humano habría bajado de unos 16.000 tokens en 2004 a unos 1.800 en 2026, aunque reconoce que la cifra de 2026 es una extrapolación y que parte de supuestos de modelización.
 
 Recuerda además que el tiempo medio frente a una pantalla antes de cambiar de tarea pasó de unos **150 segundos en 2004** a unos **47 entre 2016 y 2020**. Son datos de Gloria Mark, no del propio Eliav, y miden cuánto dura cada episodio de atención en pantalla, no la capacidad de atención en sí. El propio preprint señala que ese descenso parece haberse estabilizado más que seguir cayendo.
+
+También de Gloria Mark sale una cifra que se repite mucho y casi siempre mal: que tardamos más de 20 minutos en recuperar la concentración tras una interrupción. Lo que midió, observando a trabajadores de oficina, fue el tiempo hasta [volver a la tarea interrumpida](https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx), unos 23 minutos de media, casi siempre después de pasar por otras dos tareas. No es lo que tarda el cerebro en recuperarse. Es lo que tardamos en volver.
 
 Eliav propone también un círculo vicioso, que él mismo dice que no está probado como sistema: cuanto más delegamos en la IA la lectura, la síntesis o el análisis, menos ejercitamos esas capacidades, y cuanto menos las ejercitamos, más tentador es delegarlas otra vez. Lo importante, a mi juicio, no es cuánto contexto puede manejar una IA, sino cuánto seguimos manejando nosotros. Si las herramientas sustituyen sistemáticamente el esfuerzo cognitivo, ganamos velocidad pero podemos perder la capacidad de supervisar lo que hemos acelerado.
 

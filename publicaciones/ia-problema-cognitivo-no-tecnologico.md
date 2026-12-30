@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-11-22
+date_modified: 2026-12-30
 folder: ia
 permalink: ia-problema-cognitivo-no-tecnologico
 ---
@@ -25,7 +26,7 @@ Que el cuello de botella no está en la capacidad de la máquina, del software o
 
 Generar, almacenar y transmitir información es casi gratis. Con la IA, producir texto, informes y análisis también. Pero nuestro ancho de banda para leer, filtrar y entender sigue siendo el mismo. El problema pasa de acceder a los datos a no ahogarse en ellos, y a no caer en la parálisis por análisis.
 
-Es la lógica de la [paradoja de Jevons](https://emirodgar.es/paradoja-jevons-ia): cuando producir cuesta menos, se produce más, y quien tiene que absorberlo es una persona con la misma cabeza de siempre.
+Es la lógica de la [paradoja de Jevons](https://emirodgar.es/paradoja-jevons-ia): cuando producir cuesta menos, se produce más, y quien tiene que absorberlo es una persona con la misma cabeza de siempre. Una consultora estadounidense calcula que, sumando lo que hacemos a la vez, ya vivimos [jornadas de 32 horas](https://emirodgar.es/paradoja-jevons-ia). El cerebro sigue teniendo 24.
 
 ### 2. Modelos mentales y sesgos
 
