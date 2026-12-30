@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-15
+date_modified: 2026-12-30
 folder: analisis
 permalink: analisis-ciberataques-infraestructuras-criticas-espana
 area: [seguridad]
@@ -31,6 +32,8 @@ A escala más amplia, INCIBE-CERT —el organismo que atiende a ciudadanos y emp
 ## Casos que ya no son hipótesis
 
 Estas cifras dejan de ser abstractas en cuanto se miran los casos concretos que ya se han hecho públicos. El **Hospital Clínic de Barcelona** sufrió un ataque de ransomware que afectó a los servicios de urgencias, laboratorio y farmacia, con un rescate exigido de **4,5 millones de dólares**. El **Ayuntamiento de Sanxenxo**, en Galicia, sufrió el 26 de enero de 2026 un ataque de ransomware que cifró miles de archivos internos; en ese caso, el consistorio rechazó pagar el rescate de 5.000 dólares en bitcoin exigido por los atacantes y restauró los sistemas desde sus copias de seguridad diarias, el desenlace que cualquier organismo público debería poder replicar y que muchos, en la práctica, no pueden.
+
+El último caso es el de la **DGT**. En diciembre de 2026, un ciberataque la llevó a [desconectar su sede electrónica y la aplicación miDGT](https://www.eldiario.es/motor/tecnologia/web-dgt-cae-ciberataque_1_13764241.html), con [cerca de 60.000 matriculaciones suspendidas](https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html) según El Mundo. Hay un detenido y la investigación aprecia indicios de que usó una herramienta de IA para automatizar el ataque. Lo cuento en [la ola de ciberataques en España](https://emirodgar.es/ola-ciberataques-ia-espana).
 
 El sector sanitario es, además, uno de los que más está notando el repunte: España registró un **40% más de ataques de ransomware en salud en 2026** respecto a 2025, con hasta **2.400 ciberataques semanales** contra el sector, según datos recogidos por [Digital Perito](https://digitalperito.es/blog/ciberataques-sector-sanitario-espana-2026-hospitales-datos/).
 

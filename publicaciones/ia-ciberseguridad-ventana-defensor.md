@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-11-30
+date_modified: 2026-12-30
 folder: ia
 permalink: ia-ciberseguridad-ventana-defensor
 ---
@@ -20,6 +21,8 @@ Durante décadas, descubrir una vulnerabilidad abría una pequeña ventana de op
 La inteligencia artificial permite analizar código, encontrar vulnerabilidades y preparar herramientas de ataque cada vez más rápido y más barato. Lo que antes exigía un equipo con experiencia durante días, hoy se acerca a algo que se puede automatizar.
 
 El caso reciente de PHP2Shell lo ilustra bien. Tras divulgarse dos vulnerabilidades críticas de PHP el 21 de octubre de 2026, [Cloudflare detectó decenas de miles de intentos de explotación en apenas 45 minutos](https://www.channelnewsasia.com/world/cloudfare-hack-exploit-attempts-php-websites-6481421), cientos de miles en dos horas y millones pocas horas después. Con esos tiempos, el ciclo clásico de "publicar el fallo, sacar el parche, actualizar" llega tarde casi por definición: muchas organizaciones no tienen ni siquiera tiempo de enterarse antes del primer ataque.
+
+En España ya hay un caso en los tribunales. La investigación del ciberataque a la DGT de diciembre de 2026 aprecia [indicios de una herramienta de IA](https://www.segre.com/es/sociedad/261230/prision-provisional-fianza-autor-ciberataque-dgt-ia_1442066.html) capaz de automatizar varias fases del ataque y ejecutar muchas operaciones a la vez. De momento son indicios, como explico en [la ola de ciberataques en España](https://emirodgar.es/ola-ciberataques-ia-espana).
 
 Es el mismo problema de fondo que veíamos en los [ciberataques a infraestructuras críticas en España](https://emirodgar.es/analisis-ciberataques-infraestructuras-criticas-espana), pero con el reloj acelerado. Y conecta con los riesgos de dar autonomía a los [agentes de IA](https://emirodgar.es/agentes-de-ia): la misma capacidad que permite a un agente leer y modificar código sirve para atacarlo.
 
