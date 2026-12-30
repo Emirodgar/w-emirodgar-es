@@ -785,7 +785,7 @@
         "titulo": "Los 32 minutos desde la orden hasta el impacto: así atacó Estados Unidos a Cuba",
         "url": "https://www.elmundo.es/internacional/2026/12/29/6b3396f6e9cf4a202d8b458f.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2026-12-29",
@@ -798,6 +798,34 @@
         "medio": "El Mundo",
         "titulo": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
         "url": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2026-12-29",
+      "edicion": "2026-12-30",
+      "titulo": "Ataque militar de Estados Unidos a Cuba",
+      "categoria": "Internacional",
+      "descripcion": "Estados Unidos lleva a cabo un ataque militar limitado en Cuba, desatando condenas internacionales y reacciones diplomáticas globales.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Rubio frenó una intervención a gran escala y Trump optó por un ataque limitado a Cuba",
+        "url": "https://www.elmundo.es/internacional/2026/12/29/6b33c84cfc6c83b4148b4588.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2026-12-30",
+      "edicion": "2026-12-30",
+      "titulo": "Detención del autor del ciberataque a la DGT",
+      "categoria": "Sucesos",
+      "descripcion": "La Guardia Civil detiene en Barcelona al presunto autor del hackeo informático que paralizó los sistemas de la Dirección General de Tráfico.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+        "url": "https://theobjective.com/sociedad/suceso/2026-12-30/guardia-civil-barcelona-ciberataque-dgt/"
       },
       "destacado": false
     }

@@ -1,31 +1,31 @@
 {
-  "fecha": "2026-12-29",
-  "generado_en": "2026-12-29T13:24:22+00:00",
-  "titular": "Ronda de contactos del Rey y reacciones al ataque de Estados Unidos a Cuba",
+  "fecha": "2026-12-30",
+  "generado_en": "2026-12-30T12:39:55+00:00",
+  "titular": "Ataque de Estados Unidos a Cuba y detención por el ciberataque a la DGT",
   "por_medio": {
-    "El Mundo": 28,
-    "The Objective": 131
+    "El Mundo": 27,
+    "The Objective": 123
   },
   "temas": [
     {
-      "tema": "Ronda de consultas para la investidura",
-      "categoria": "Política",
-      "descripcion": "El rey Felipe VI continúa la ronda de contactos con los partidos políticos para la investidura de Alberto Núñez Feijóo."
-    },
-    {
-      "tema": "Operación militar de Estados Unidos en Cuba",
+      "tema": "Reacciones internacionales al ataque estadounidense a Cuba",
       "categoria": "Internacional",
-      "descripcion": "Diversos datos y reacciones oficiales tras el ataque nocturno ejecutado por Estados Unidos contra instalaciones en Cuba."
+      "descripcion": "Diversas potencias y líderes internacionales han reaccionado al ataque militar de Estados Unidos en territorio cubano, generando advertencias sobre la estabilidad y las relaciones bilaterales."
     },
     {
-      "tema": "Detenciones por crímenes y sucesos",
+      "tema": "Detención por el ciberataque y recuperación de la DGT",
       "categoria": "Sucesos",
-      "descripcion": "Arresto del presunto autor del homicidio en Carabanchel y detención de nuevos implicados en el apuñalamiento mortal en Barcelona."
+      "descripcion": "Las autoridades han detenido en Barcelona a un joven de 21 años como presunto autor del hackeo a la Dirección General de Tráfico, mientras el organismo recupera paulatinamente sus servicios."
     },
     {
-      "tema": "Decisiones del Tribunal Supremo en materia electoral y energética",
+      "tema": "Negociaciones y tensiones políticas de cara a la investidura",
       "categoria": "Política",
-      "descripcion": "El Alto Tribunal rechaza repetir los comicios en Melilla solicitados por Vox y anula una partida sobre el coste de los residuos nucleares."
+      "descripcion": "Los partidos políticos afrontan el escenario de investidura con plazos para definir alianzas de gobierno en el Consejo de Ministros y debates sobre la financiación parlamentaria."
+    },
+    {
+      "tema": "Evolución de la inflación y el salario mínimo",
+      "categoria": "Economía",
+      "descripcion": "El Instituto Nacional de Estadística sitúa la inflación interanual en el 3,5% al cierre de diciembre, mientras se anuncia una subida del Salario Mínimo Interprofesional."
     }
   ]
 }
