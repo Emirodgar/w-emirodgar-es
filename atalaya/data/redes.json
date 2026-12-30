@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:26:47+00:00",
+ "actualizado": "2026-12-30T17:11:59+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -90,7 +90,7 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 7,
+    "mensajes": 6,
     "por_dia": 0.2,
     "vistas_total": 4309,
     "vistas_mediana": 229,
@@ -98,14 +98,10 @@
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 7
+     "vídeo": 6
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 1
-     },
      {
       "f": "2026-11-30",
       "n": 1
@@ -185,14 +181,14 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 158,
+   "mensajes_archivados": 159,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-29",
+   "ultimo": "2026-12-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 143,
-    "por_dia": 4.8,
-    "vistas_total": 424321,
+    "mensajes": 131,
+    "por_dia": 4.4,
+    "vistas_total": 375386,
     "vistas_mediana": 364,
     "vistas_por_seguidor": null,
     "temas": {
@@ -202,14 +198,10 @@
     },
     "con_tema": 4,
     "formatos": {
-     "vídeo": 143
+     "vídeo": 131
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 13
-     },
      {
       "f": "2026-11-30",
       "n": 10
@@ -305,10 +297,23 @@
      {
       "f": "2026-12-29",
       "n": 1
+     },
+     {
+      "f": "2026-12-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-30T11:54:53+00:00",
+     "t": "Gora Nafarroa eta urte berri on!",
+     "u": "https://www.youtube.com/watch?v=yOlSlibIxNo",
+     "v": 2587,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-29T08:00:23+00:00",
      "t": "2027: un año decisivo para Nafarroa | 2027: Urte erabakigarria Nafarroarentzat",
@@ -344,15 +349,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-28T09:45:50+00:00",
-     "t": "Trump y Estados Unidos demuestran su carácter imperialista atacando a Cuba, un país soberano.",
-     "u": "https://www.youtube.com/watch?v=j-NGOup37sk",
-     "v": 2699,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -365,27 +361,23 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 35,
+   "mensajes_archivados": 37,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 19,
-    "por_dia": 0.6,
-    "vistas_total": 8049,
-    "vistas_mediana": 377,
+    "mensajes": 20,
+    "por_dia": 0.7,
+    "vistas_total": 13573,
+    "vistas_mediana": 397,
     "vistas_por_seguidor": null,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "vídeo": 19
+     "vídeo": 20
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 1
-     },
      {
       "f": "2026-11-30",
       "n": 1
@@ -433,10 +425,32 @@
      {
       "f": "2026-12-23",
       "n": 2
+     },
+     {
+      "f": "2026-12-30",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-30T13:58:25+00:00",
+     "t": "Defensa férrea del autogobierno vasco y de los derechos civiles y sociales",
+     "u": "https://www.youtube.com/watch?v=tP0pfMzuguo",
+     "v": 440,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-30T11:25:25+00:00",
+     "t": "Maribel Vaquero: “No vamos a apoyar ningún gobierno donde esté Vox”",
+     "u": "https://www.youtube.com/watch?v=gt0tF4AaCGU",
+     "v": 5841,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-23T20:25:13+00:00",
      "t": "Maribel Vaqueroren agerraldia Kongresuan",
@@ -463,24 +477,6 @@
      "fmt": [
       "vídeo"
      ]
-    },
-    {
-     "f": "2026-12-21T10:15:03+00:00",
-     "t": "Joseba Díez Antxustegiri elkarrizketa Radio Euskadin",
-     "u": "https://www.youtube.com/watch?v=desj_OrmogI",
-     "v": 0,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-17T12:28:04+00:00",
-     "t": "Maribel Vaqueroren adierazpenak Kongresuan",
-     "u": "https://www.youtube.com/watch?v=nFKjamTdFMg",
-     "v": 0,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -493,22 +489,22 @@
    "origen": "enlazado_web",
    "seguidores": null,
    "historial_seguidores": [],
-   "mensajes_archivados": 36,
+   "mensajes_archivados": 37,
    "primero": "2026-11-26",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 21,
+    "mensajes": 22,
     "por_dia": 0.7,
-    "vistas_total": 38767,
-    "vistas_mediana": 1175,
+    "vistas_total": 39297,
+    "vistas_mediana": 1027,
     "vistas_por_seguidor": null,
     "temas": {
      "corrupción y justicia": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 21
+     "vídeo": 22
     },
     "reenviados": 0,
     "serie": [
@@ -567,10 +563,23 @@
      {
       "f": "2026-12-23",
       "n": 1
+     },
+     {
+      "f": "2026-12-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-30T10:43:10+00:00",
+     "t": "Que 2027 traia saúde, motivos para sorrir e o impulso para dar un paso adiante como País. Feliz ano!",
+     "u": "https://www.youtube.com/watch?v=M3JP3GvBQ7o",
+     "v": 530,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-23T08:35:03+00:00",
      "t": "Néstor Rego na TVG: «Nesta lexislatura teremos máis forza para defender Galiza!»",
@@ -603,15 +612,6 @@
      "t": "Rueda debe unha explicación porque o que el chama casos \"illados\"",
      "u": "https://www.youtube.com/watch?v=YtIV-LqD-dE",
      "v": 1393,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-18T07:50:57+00:00",
-     "t": "O PP chámalle “neutralidade ideolóxica” ao que é censura pura e dura",
-     "u": "https://www.youtube.com/watch?v=2f1HBzzRz7Y",
-     "v": 1535,
      "fmt": [
       "vídeo"
      ]
@@ -784,7 +784,7 @@
    "primero": "2026-09-10",
    "ultimo": "2026-12-29",
    "ventana": {
-    "dias": 7,
+    "dias": 8,
     "mensajes": 3,
     "por_dia": 0.4,
     "vistas_total": 1489,
@@ -971,11 +971,15 @@
     {
      "f": "2026-12-29",
      "n": 19013
+    },
+    {
+     "f": "2026-12-30",
+     "n": 19013
     }
    ],
-   "mensajes_archivados": 221,
+   "mensajes_archivados": 223,
    "primero": "2026-08-16",
-   "ultimo": "2026-12-29",
+   "ultimo": "2026-12-30",
    "ventana": {
     "dias": 30,
     "mensajes": 21,
@@ -990,16 +994,12 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 11,
-     "vídeo": 5,
+     "imagen": 10,
+     "vídeo": 6,
      "enlace": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 2
-     },
      {
       "f": "2026-12-01",
       "n": 1
@@ -1054,11 +1054,33 @@
      },
      {
       "f": "2026-12-29",
+      "n": 2
+     },
+     {
+      "f": "2026-12-30",
       "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-30T16:30:28.213Z",
+     "t": "🇨🇺 El derecho de un pueblo a vivir en paz jamás puede depender de que otras potencias aprueben su sistema político. Con Cuba, por la paz y la soberanía de los pueblos.",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n5vlqfk27c2r",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-29T20:34:08.771Z",
+     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda del PSOE del miércoles 30 de diciembre. www.psoe.es/agenda/previ...",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n5tiv7dawc2k",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-29T10:32:48.506Z",
      "t": "Desde el PSOE nos sumamos a la manifestación «No a la agresión contra Cuba», en defensa de la paz, la soberanía de los pueblos y el respeto al Derecho Internacional. 🗓️ Miércoles 30 de diciembre a las 19:00h. #NoALaGuerr",
@@ -1084,24 +1106,6 @@
      "v": null,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-21T16:45:13.664Z",
-     "t": "El Consejo de Ministros prorroga hasta enero de 2027 las medidas frente a la crisis en Oriente Medio para seguir apoyando a la economía y a las familias que más lo necesitan. Más tiempo, más protección.",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n56yeit2ik2g",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-21T15:39:42.277Z",
-     "t": "El Gobierno indulta parcialmente al exfiscal general del Estado por \"razones de justicia y de equidad\". El #CMin prorroga hasta el 31 de enero el bono social eléctrico, la garantía de suministro y las rebajas a los carbu",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n56updknes2g",
-     "v": null,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1222,6 +1226,10 @@
     {
      "f": "2026-12-29",
      "n": 23834
+    },
+    {
+     "f": "2026-12-30",
+     "n": 23834
     }
    ],
    "mensajes_archivados": 196,
@@ -1229,7 +1237,7 @@
    "ultimo": "2026-12-23",
    "ventana": {
     "dias": 30,
-    "mensajes": 3,
+    "mensajes": 2,
     "por_dia": 0.1,
     "vistas_total": 0,
     "vistas_mediana": null,
@@ -1237,15 +1245,11 @@
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "imagen": 2,
-     "enlace": 1
+     "enlace": 1,
+     "imagen": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 1
-     },
      {
       "f": "2026-11-30",
       "n": 1
@@ -1420,6 +1424,10 @@
     {
      "f": "2026-12-29",
      "n": 15148
+    },
+    {
+     "f": "2026-12-30",
+     "n": 15148
     }
    ],
    "mensajes_archivados": 100,
@@ -1567,7 +1575,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 7460,
+   "seguidores": 7506,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1676,36 +1684,35 @@
     {
      "f": "2026-12-29",
      "n": 7460
+    },
+    {
+     "f": "2026-12-30",
+     "n": 7506
     }
    ],
    "mensajes_archivados": 176,
    "primero": "2026-11-08",
    "ultimo": "2026-12-28",
    "ventana": {
-    "dias": 30,
-    "mensajes": 10,
-    "por_dia": 0.3,
+    "dias": 15,
+    "mensajes": 8,
+    "por_dia": 0.5,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
-     "empleo": 2,
      "corrupción y justicia": 2,
-     "educación": 1,
+     "empleo": 1,
      "seguridad": 1
     },
-    "con_tema": 5,
+    "con_tema": 4,
     "formatos": {
-     "imagen": 5,
      "texto": 4,
+     "imagen": 3,
      "vídeo": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 2
-     },
      {
       "f": "2026-12-16",
       "n": 1
@@ -1896,15 +1903,19 @@
     {
      "f": "2026-12-29",
      "n": 6722
+    },
+    {
+     "f": "2026-12-30",
+     "n": 6722
     }
    ],
-   "mensajes_archivados": 270,
+   "mensajes_archivados": 272,
    "primero": "2026-11-17",
-   "ultimo": "2026-12-29",
+   "ultimo": "2026-12-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 153,
-    "por_dia": 5.1,
+    "mensajes": 140,
+    "por_dia": 4.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1917,17 +1928,13 @@
     },
     "con_tema": 10,
     "formatos": {
-     "vídeo": 124,
-     "imagen": 20,
-     "enlace": 6,
+     "vídeo": 115,
+     "imagen": 17,
+     "enlace": 5,
      "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 15
-     },
      {
       "f": "2026-11-30",
       "n": 11
@@ -2027,10 +2034,32 @@
      {
       "f": "2026-12-29",
       "n": 2
+     },
+     {
+      "f": "2026-12-30",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-30T13:52:19.911Z",
+     "t": "Escucha el mensaje personal de fin de año de @aotegi.bsky.social, en el canal de WhatsApp de EH Bildu. 🔗 whatsapp.com/channel/0029...",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5vcvmrxe22v",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-30T13:41:02.587Z",
+     "t": "Entzun @aotegi.bsky.social idazkari nagusiaren urte amaierako mezu pertsonala, EH Bilduren WhatsApp kanalean. 📲 whatsapp.com/channel/0029VaETvrgKLaHr4JYmrl3V",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5vcbgtp4c2z",
+     "v": null,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-29T08:10:45.278630538Z",
      "t": "«2027 será un año decisivo para anticiparnos a los retos, defender lo que somos y dar un nuevo impulso a Nafarroa. Sabemos de dónde venimos y todo lo que queda por hacer. Tenemos confianza y muchísimo futuro por construi",
@@ -2057,24 +2086,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-12-28T12:09:23.545354707Z",
-     "t": "EH Bildutik bat egiten dugu Kubaren aurkako azken mehatxu eta erasoen aurrean elkartasuna eta mobilizazioa indartzeko egindako deialdiekin. Kubak bere oraina eta etorkizuna erabakitzeko eskubide osoa du. Bakearen eta bur",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5q47pu3352f",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-28T11:33:10.307611154Z",
-     "t": "@pellootxandiano.bsky.social alerta del deterioro de los gobiernos PNV-PSE y reclama proyectos compartidos en su balance de 2026. «Falta un propósito. Plantear cómo se sitúa este país en un contexto mundial difícil de in",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5q26xl7n62s",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
     }
    ]
   },
@@ -2085,7 +2096,7 @@
    "url": "https://bsky.app/profile/obloque.gal",
    "nombre": "BNG - Bloque Nacionalista Galego",
    "origen": "enlazado_web",
-   "seguidores": 4069,
+   "seguidores": 4068,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2194,15 +2205,19 @@
     {
      "f": "2026-12-29",
      "n": 4069
+    },
+    {
+     "f": "2026-12-30",
+     "n": 4068
     }
    ],
-   "mensajes_archivados": 254,
+   "mensajes_archivados": 255,
    "primero": "2026-11-16",
-   "ultimo": "2026-12-29",
+   "ultimo": "2026-12-30",
    "ventana": {
     "dias": 30,
-    "mensajes": 54,
-    "por_dia": 1.8,
+    "mensajes": 50,
+    "por_dia": 1.7,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -2213,16 +2228,12 @@
     },
     "con_tema": 8,
     "formatos": {
-     "imagen": 30,
+     "imagen": 26,
      "enlace": 23,
      "texto": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-29",
-      "n": 5
-     },
      {
       "f": "2026-11-30",
       "n": 6
@@ -2322,10 +2333,23 @@
      {
       "f": "2026-12-29",
       "n": 1
+     },
+     {
+      "f": "2026-12-30",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-30T12:23:30.708276225Z",
+     "t": "O PP máis ultra e antigalego ataca a lingua propia de Galiza. Rueda e Feijóo son executores cómplices da man da ultradereita.",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n5v5wsouta2b",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-29T11:08:23.587724872Z",
      "t": "HOMENAXE NACIONAL A CASTELAO · Sábado 9 de xaneiro. · 12 horas. · Intervirán: Fran Rei, Rosana Pérez e Ana Pontón. Achégate e participa!",
@@ -2357,15 +2381,6 @@
      "f": "2026-12-28T09:08:00.442263334Z",
      "t": "🇨🇺 VIVA CUBA LIBRE!",
      "u": "https://bsky.app/profile/obloque.gal/post/3n5ps3evydi2u",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-26T11:29:13.577Z",
-     "t": "Fronte ao bloqueo económico de Estados Unidos que afoga aos cubanos e cubanas; fronte as amenazas militares ianquis, desde Galiza queremos expresar todo o apoio e solidariedade co pobo cubano. VIVA CUBA LIBRE!",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n5kz22exhk2t",
      "v": null,
      "fmt": [
       "imagen"
@@ -2489,6 +2504,10 @@
     {
      "f": "2026-12-29",
      "n": 206
+    },
+    {
+     "f": "2026-12-30",
+     "n": 206
     }
    ],
    "mensajes_archivados": 10,
@@ -2562,7 +2581,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4230,
+   "seguidores": 4231,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2671,6 +2690,10 @@
     {
      "f": "2026-12-29",
      "n": 4230
+    },
+    {
+     "f": "2026-12-30",
+     "n": 4231
     }
    ],
    "mensajes_archivados": 3,
@@ -2726,7 +2749,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47836,
+   "seguidores": 47832,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2835,6 +2858,10 @@
     {
      "f": "2026-12-29",
      "n": 47836
+    },
+    {
+     "f": "2026-12-30",
+     "n": 47832
     }
    ],
    "mensajes_archivados": 126,
@@ -3016,6 +3043,10 @@
     },
     {
      "f": "2026-12-29",
+     "n": 38895
+    },
+    {
+     "f": "2026-12-30",
      "n": 38895
     }
    ],
