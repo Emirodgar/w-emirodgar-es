@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:11:59+00:00",
+ "actualizado": "2026-12-31T17:24:32+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -131,13 +131,17 @@
     {
      "f": "2026-12-30",
      "n": 5800
+    },
+    {
+     "f": "2026-12-31",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 10,
+    "dias": 11,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 335,
@@ -332,13 +336,17 @@
     {
      "f": "2026-12-30",
      "n": 18300
+    },
+    {
+     "f": "2026-12-31",
+     "n": 18300
     }
    ],
    "mensajes_archivados": 159,
    "primero": "2026-05-11",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 8,
+    "dias": 9,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 2770,
@@ -412,7 +420,7 @@
    "url": "https://t.me/juntsxcat",
    "nombre": "Junts per Catalunya🎗",
    "origen": "enlazado_web",
-   "seguidores": 3930,
+   "seguidores": 3920,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -533,18 +541,22 @@
     {
      "f": "2026-12-30",
      "n": 3930
+    },
+    {
+     "f": "2026-12-31",
+     "n": 3920
     }
    ],
-   "mensajes_archivados": 181,
+   "mensajes_archivados": 182,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-24",
+   "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 25,
+    "mensajes": 24,
     "por_dia": 0.8,
-    "vistas_total": 11670,
-    "vistas_mediana": 501,
-    "vistas_por_seguidor": 0.13,
+    "vistas_total": 11038,
+    "vistas_mediana": 476,
+    "vistas_por_seguidor": 0.12,
     "temas": {
      "empleo": 1,
      "economía": 1
@@ -552,15 +564,11 @@
     "con_tema": 2,
     "formatos": {
      "imagen": 17,
-     "enlace": 5,
+     "enlace": 4,
      "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 2
-     },
      {
       "f": "2026-12-01",
       "n": 1
@@ -612,10 +620,23 @@
      {
       "f": "2026-12-24",
       "n": 2
+     },
+     {
+      "f": "2026-12-31",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-31T07:01:34+00:00",
+     "t": "",
+     "u": "https://t.me/juntsxcat/6094",
+     "v": 386,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-24T15:04:07+00:00",
      "t": "📣 Convocatòria a l'acte d'homenatge al president Macià “Catalans, sapigueu fer-vos dignes de Catalunya!\" 📅 Divendres 25 de desembre de 2026, a les 8.25h 📌 Pla de la Fe, Cementiri de Montjuïc 📲 https://x.com/juntsxcat/sta",
@@ -651,15 +672,6 @@
      "fmt": [
       "enlace"
      ]
-    },
-    {
-     "f": "2026-12-22T17:24:24+00:00",
-     "t": "📄NOTA DE PREMSA https://junts.cat/actualitat/junts-vota-a-favor-de-les-mesures-de-suport-als-autonoms-i-de-la-prorroga-de-limpost-a-la-banca-per-coherencia-amb-les-posicions-que-sempr",
-     "u": "https://t.me/juntsxcat/6089",
-     "v": 697,
-     "fmt": [
-      "enlace"
-     ]
     }
    ]
   },
@@ -670,7 +682,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 542,
+   "seguidores": 541,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -791,17 +803,21 @@
     {
      "f": "2026-12-30",
      "n": 542
+    },
+    {
+     "f": "2026-12-31",
+     "n": 541
     }
    ],
-   "mensajes_archivados": 205,
+   "mensajes_archivados": 206,
    "primero": "2026-11-09",
-   "ultimo": "2026-12-30",
+   "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 57,
+    "mensajes": 58,
     "por_dia": 1.9,
-    "vistas_total": 4485,
-    "vistas_mediana": 80,
+    "vistas_total": 4534,
+    "vistas_mediana": 79,
     "vistas_por_seguidor": 0.15,
     "temas": {
      "economía": 4,
@@ -813,7 +829,7 @@
     },
     "con_tema": 7,
     "formatos": {
-     "vídeo": 38,
+     "vídeo": 39,
      "imagen": 19
     },
     "reenviados": 0,
@@ -909,10 +925,23 @@
      {
       "f": "2026-12-30",
       "n": 3
+     },
+     {
+      "f": "2026-12-31",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-31T13:21:40+00:00",
+     "t": "✨ 2027. urte berrian, irmo babestuko dugu eraiki dugun Euskadi, gure autogobernua, nortasuna, hizkuntza eta kultura propioa. Gure aurrekoak gogan eta etorkizunera begira. Imanol Pradales Lehendakaria: “Vamos a defender d",
+     "u": "https://t.me/eajpnveus/9982",
+     "v": 49,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-30T13:56:57+00:00",
      "t": "Defensa férrea del autogobierno vasco y de los derechos civiles y sociales. Maribel Vaquero, portavoz en el Congreso: “Ante el negacionismo, la uniformidad, la recentralización y la involución en derechos que traen el PP",
@@ -945,15 +974,6 @@
      "t": "🇨🇺 Mostramos nuestra preocupación por el bombardeo llevado a cabo hoy por Estados Unidos en Cuba al margen del derecho internacional. EEUU debe aclarar lo sucedido y trasladar con transparencia sus motivos y sus objetivo",
      "u": "https://t.me/eajpnveus/9977",
      "v": 56,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-28T16:32:14+00:00",
-     "t": "🇨🇺 Gure kezka adierazi nahi dugu Estatu Batuek Kuban nazioarteko zuzenbidetik kanpo egindako bonbardaketagatik. AEBek gertatutakoa argitu behar dute, eta gardentasunez azaldu bere ekintzen arrazoiak eta helburuak. Ez dir",
-     "u": "https://t.me/eajpnveus/9976",
-     "v": 54,
      "fmt": [
       "imagen"
      ]
@@ -1088,17 +1108,21 @@
     {
      "f": "2026-12-30",
      "n": 2840
+    },
+    {
+     "f": "2026-12-31",
+     "n": 2840
     }
    ],
-   "mensajes_archivados": 145,
+   "mensajes_archivados": 147,
    "primero": "2026-11-12",
-   "ultimo": "2026-12-29",
+   "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 60,
-    "por_dia": 2.0,
-    "vistas_total": 32103,
-    "vistas_mediana": 548,
+    "mensajes": 58,
+    "por_dia": 1.9,
+    "vistas_total": 30585,
+    "vistas_mediana": 545,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "seguridad": 2,
@@ -1107,17 +1131,13 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 30,
-     "vídeo": 16,
-     "enlace": 11,
+     "imagen": 28,
+     "vídeo": 17,
+     "enlace": 10,
      "texto": 3
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 4
-     },
      {
       "f": "2026-12-01",
       "n": 5
@@ -1213,10 +1233,32 @@
      {
       "f": "2026-12-29",
       "n": 2
+     },
+     {
+      "f": "2026-12-31",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-31T12:44:41+00:00",
+     "t": "Beldurraren gainetik, ziurtasuna. Mehatxuaren aurrean, komunitatea. Ziurgabetasunaren aurrean, proiektua. Etsipenaren kontra, esperantza. Neguaren ostean, Euskal Udaberria. Urte berri on!",
+     "u": "https://t.me/ehbildu/10864",
+     "v": 601,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-31T11:33:39+00:00",
+     "t": "Nerea Kortajarena: «Urte honen amaieran, EH Bilduk eskerrak eman nahi dizkio herri honi, zuen konpromisoagatik eta hitzordu historikoetan huts ez egiteagatik. 2027an, gure duintasuna eta adorea erakutsiko dugu berriro». ",
+     "u": "https://t.me/ehbildu/10863",
+     "v": 426,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-29T18:41:03+00:00",
      "t": "x.com/oskarmatute/status/2137978430733905988",
@@ -1242,24 +1284,6 @@
      "v": 548,
      "fmt": [
       "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-28T09:31:57+00:00",
-     "t": "🎙️ Entrevista en Radio Popular a Pello Otxandiano, portavoz de EH Bildu en el Parlamento Vasco. «Trump y Estados Unidos demuestran su carácter imperialista atacando a un país soberano, como ya hicieron anteriormente en I",
-     "u": "https://t.me/ehbildu/10859",
-     "v": 581,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-28T05:22:01+00:00",
-     "t": "🎙️ ELKARRIZKETA Egun on! Goizeko 8:30etik aurrera, Pello Otxandiano elkarrizketatuko dute Herri Irratian. Escucha en directo la entrevista a Pello Otxandiano en Radio Popular",
-     "u": "https://t.me/ehbildu/10858",
-     "v": 622,
-     "fmt": [
-      "imagen"
      ]
     }
    ]
@@ -1392,34 +1416,35 @@
     {
      "f": "2026-12-30",
      "n": 1420
+    },
+    {
+     "f": "2026-12-31",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 184,
+   "mensajes_archivados": 186,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-30",
+   "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 21,
+    "mensajes": 20,
     "por_dia": 0.7,
-    "vistas_total": 4264,
-    "vistas_mediana": 185,
-    "vistas_por_seguidor": 0.13,
+    "vistas_total": 3812,
+    "vistas_mediana": 169,
+    "vistas_por_seguidor": 0.12,
     "temas": {
      "economía": 1,
-     "corrupción y justicia": 1
+     "corrupción y justicia": 1,
+     "vivienda": 1,
+     "medio ambiente": 1
     },
-    "con_tema": 2,
+    "con_tema": 3,
     "formatos": {
-     "imagen": 14,
-     "vídeo": 6,
-     "enlace": 1
+     "imagen": 13,
+     "vídeo": 7
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 3
-     },
      {
       "f": "2026-12-01",
       "n": 1
@@ -1475,10 +1500,32 @@
      {
       "f": "2026-12-30",
       "n": 1
+     },
+     {
+      "f": "2026-12-31",
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-31T09:02:08+00:00",
+     "t": "En 2027 seguiremos a traballar por unha Galiza mellor, contigo! FELIZ ANINOVO! 🤍💙",
+     "u": "https://t.me/bloquenacionalistagalego/2930",
+     "v": 161,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-31T08:01:22+00:00",
+     "t": "Levamos décadas loitando contra proxectos que ameazan o noso territorio, os nosos recursos naturais e o futuro do país. Estivemos contra Ence, contra a depredación ambiental e hoxe estamos contra Altri. Galiza debe poder",
+     "u": "https://t.me/bloquenacionalistagalego/2929",
+     "v": 170,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-30T11:04:09+00:00",
      "t": "Que 2027 nos traia saúde, motivos para sorrir e o impulso para dar un paso adiante como País. Feliz ano! 📹 https://youtu.be/M3JP3GvBQ7o",
@@ -1502,24 +1549,6 @@
      "t": "Este martes 29 participa nas mobilizacións organizadas pola Asociación de Amizade galego-cubana \"Francisco Villamil\" e a Plataforma Galiza pola Paz, contra a agresión imperialista a Cuba. 🇨🇺 VIVA CUBA LIBRE!! Comparte! 🙋",
      "u": "https://t.me/bloquenacionalistagalego/2926",
      "v": 161,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-28T11:22:09+00:00",
-     "t": "🇨🇺 VIVA CUBA LIBRE!",
-     "u": "https://t.me/bloquenacionalistagalego/2925",
-     "v": 238,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-27T09:50:24+00:00",
-     "t": "▶️ EH Bildu, Esquerra Republicana e BNG crean un grupo conxunto no Senado ▶️ Baixo o nome de «Nacións pola Soberanía», as tres formacións reforzan a súa cooperación política e dan continuidade a unha estratexia compartid",
-     "u": "https://t.me/bloquenacionalistagalego/2924",
-     "v": 164,
      "fmt": [
       "imagen"
      ]
@@ -1654,6 +1683,10 @@
     {
      "f": "2026-12-30",
      "n": 83
+    },
+    {
+     "f": "2026-12-31",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
@@ -1661,26 +1694,22 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 4,
+    "mensajes": 3,
     "por_dia": 0.1,
-    "vistas_total": 29,
-    "vistas_mediana": 6,
+    "vistas_total": 25,
+    "vistas_mediana": 7,
     "vistas_por_seguidor": 0.08,
     "temas": {
      "corrupción y justicia": 2
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 2,
+     "imagen": 1,
      "vídeo": 1,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 1
-     },
      {
       "f": "2026-12-02",
       "n": 1
@@ -1871,30 +1900,30 @@
     {
      "f": "2026-12-30",
      "n": 5010
+    },
+    {
+     "f": "2026-12-31",
+     "n": 5010
     }
    ],
-   "mensajes_archivados": 184,
+   "mensajes_archivados": 185,
    "primero": "2026-09-28",
-   "ultimo": "2026-12-23",
+   "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
     "mensajes": 13,
     "por_dia": 0.4,
-    "vistas_total": 6631,
+    "vistas_total": 6642,
     "vistas_mediana": 510,
     "vistas_por_seguidor": 0.1,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "texto": 10,
-     "enlace": 3
+     "texto": 9,
+     "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 1
-     },
      {
       "f": "2026-12-02",
       "n": 2
@@ -1934,10 +1963,23 @@
      {
       "f": "2026-12-23",
       "n": 1
+     },
+     {
+      "f": "2026-12-31",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-31T07:00:16+00:00",
+     "t": "🕘 En unos minutos comienza la entrevista a la cocoordinadora general de Movimiento Sumar Verónica Barbero es entrevistada en ‘La Mirada Crítica’ de Telecinco, a partir de las 8.15 horas. 📺 Podéis seguirlo aquí: https://s",
+     "u": "https://t.me/Sumar_Oficial/5002",
+     "v": 473,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-23T17:20:09+00:00",
      "t": "‼️ ACTUALIZACIÓN DE #AGENDA ⏰ 18:35 La diputada del Frente Amplio y Cocoordinadora de Sumar, Verónica Barbero, es entrevistado en ‘Malas Lenguas’ de La2. 📺 Podéis seguirla en directo en este enlace: https://sumar.ink/3Yg",
@@ -1970,15 +2012,6 @@
      "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Martes, 26 de diciembre ⏰ 10:00. Los diputados y diputadas del Grupo Parlamentario Plurinacional Sumar que forman parte de la Diputación Permanente asisten a la s",
      "u": "https://t.me/Sumar_Oficial/4998",
      "v": 239,
-     "fmt": [
-      "texto"
-     ]
-    },
-    {
-     "f": "2026-12-20T18:07:26+00:00",
-     "t": "👋¡Hola! ¿Cómo estáis? Os dejamos la agenda de mañana: 📣 📆 Lunes, 21 de diciembre ⏰ 10:30. Verónica Barbero, diputada del Grupo Plurinacional Frente Amplio y Cocoordinadora de Sumar, entrega sus credenciales para obtener ",
-     "u": "https://t.me/Sumar_Oficial/4997",
-     "v": 700,
      "fmt": [
       "texto"
      ]
@@ -2113,24 +2146,28 @@
     {
      "f": "2026-12-30",
      "n": 6840
+    },
+    {
+     "f": "2026-12-31",
+     "n": 6840
     }
    ],
-   "mensajes_archivados": 175,
+   "mensajes_archivados": 176,
    "primero": "2026-09-09",
    "ultimo": "2026-12-30",
    "ventana": {
-    "dias": 26,
-    "mensajes": 19,
+    "dias": 27,
+    "mensajes": 20,
     "por_dia": 0.7,
-    "vistas_total": 9467,
-    "vistas_mediana": 495,
+    "vistas_total": 9954,
+    "vistas_mediana": 492,
     "vistas_por_seguidor": 0.07,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 11,
+     "vídeo": 12,
      "imagen": 8
     },
     "reenviados": 0,
@@ -2189,11 +2226,20 @@
      },
      {
       "f": "2026-12-30",
-      "n": 1
+      "n": 2
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-30T20:35:36+00:00",
+     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda del PSOE del jueves 31 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-31-de-diciembre-de-2026/",
+     "u": "https://t.me/canalPSOE/11519",
+     "v": 487,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-30T16:30:59+00:00",
      "t": "🇨🇺 El derecho de un pueblo a vivir en paz jamás puede depender de que otras potencias aprueben su sistema político. Con Cuba, por la paz y la soberanía de los pueblos.",
@@ -2226,15 +2272,6 @@
      "t": "Seguimos sin conocer el contenido del pacto entre PP y Vox. ¿Qué están escondiendo? Lo que sí conocemos son los primeros pasos de su hoja de ruta ultra: el nombramiento de una presidenta del Congreso que rechaza el uso d",
      "u": "https://t.me/canalPSOE/11515",
      "v": 495,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-27T16:29:03+00:00",
-     "t": "🗓️ ¡Buenas tardes! Os compartimos la agenda del PSOE del lunes 28 de diciembre. https://www.psoe.es/agenda/previsiones-lunes-28-de-diciembre/",
-     "u": "https://t.me/canalPSOE/11514",
-     "v": 738,
      "fmt": [
       "vídeo"
      ]
@@ -2369,6 +2406,10 @@
     {
      "f": "2026-12-30",
      "n": 3220
+    },
+    {
+     "f": "2026-12-31",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 155,
@@ -2376,22 +2417,18 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 8,
-    "por_dia": 0.3,
-    "vistas_total": 3029,
-    "vistas_mediana": 396,
-    "vistas_por_seguidor": 0.12,
+    "mensajes": 7,
+    "por_dia": 0.2,
+    "vistas_total": 2649,
+    "vistas_mediana": 413,
+    "vistas_por_seguidor": 0.13,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "imagen": 8
+     "imagen": 7
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 1
-     },
      {
       "f": "2026-12-01",
       "n": 1
@@ -2594,6 +2631,10 @@
     {
      "f": "2026-12-30",
      "n": 1010
+    },
+    {
+     "f": "2026-12-31",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2631,7 +2672,7 @@
    "url": "https://t.me/AlvisePerez",
    "nombre": "Alvise Pérez",
    "origen": "hallado_por_nombre",
-   "seguidores": 594000,
+   "seguidores": 593000,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2744,20 +2785,24 @@
     {
      "f": "2026-12-30",
      "n": 594000
+    },
+    {
+     "f": "2026-12-31",
+     "n": 593000
     }
    ],
-   "mensajes_archivados": 239,
+   "mensajes_archivados": 240,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-30",
+   "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 87,
-    "por_dia": 2.9,
-    "vistas_total": 4624720,
-    "vistas_mediana": 55800,
+    "mensajes": 82,
+    "por_dia": 2.7,
+    "vistas_total": 4216620,
+    "vistas_mediana": 53450,
     "vistas_por_seguidor": 0.09,
     "temas": {
-     "corrupción y justicia": 13,
+     "corrupción y justicia": 12,
      "seguridad": 11,
      "empleo": 3,
      "economía": 3,
@@ -2765,19 +2810,15 @@
      "educación": 1,
      "sanidad": 1
     },
-    "con_tema": 26,
+    "con_tema": 25,
     "formatos": {
-     "imagen": 47,
-     "vídeo": 21,
-     "texto": 15,
+     "imagen": 45,
+     "vídeo": 20,
+     "texto": 13,
      "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 6
-     },
      {
       "f": "2026-12-01",
       "n": 3
@@ -2877,10 +2918,23 @@
      {
       "f": "2026-12-30",
       "n": 1
+     },
+     {
+      "f": "2026-12-31",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2026-12-31T10:05:00+00:00",
+     "t": "",
+     "u": "https://t.me/Alviseperez/15319",
+     "v": 38500,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-30T00:28:13+00:00",
      "t": "https://x.com/alviseperez/status/2138069390234960124?s=46",
@@ -2913,15 +2967,6 @@
      "t": "¿Si Pedro Sánchez llevara 70 años en el poder asesinando, encarcelando y llevando a la pobreza extrema al 94% de los españoles, y fuéramos incapaces de echarle del poder, apoyarías que otro país bombardeara el Palacio de",
      "u": "https://t.me/Alviseperez/15314",
      "v": 41600,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-28T10:18:47+00:00",
-     "t": "Alvise Pérez vuelve a insistir en proponer la cosoberanía de Cuba con España: El líder de SALF plantea que Madrid y La Habana negocien un tratado y que las Cortes españolas lo autoricen mediante una ley orgánica. La prop",
-     "u": "https://t.me/Alviseperez/15313",
-     "v": 48600,
      "fmt": [
       "imagen"
      ]
@@ -3048,32 +3093,32 @@
     {
      "f": "2026-12-30",
      "n": 2420
+    },
+    {
+     "f": "2026-12-31",
+     "n": 2420
     }
    ],
    "mensajes_archivados": 145,
    "primero": "2024-05-03",
    "ultimo": "2026-12-29",
    "ventana": {
-    "dias": 30,
-    "mensajes": 10,
+    "dias": 29,
+    "mensajes": 8,
     "por_dia": 0.3,
-    "vistas_total": 7703,
-    "vistas_mediana": 778,
-    "vistas_por_seguidor": 0.32,
+    "vistas_total": 6146,
+    "vistas_mediana": 801,
+    "vistas_por_seguidor": 0.33,
     "temas": {
      "inmigración": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 6,
-     "imagen": 4
+     "vídeo": 5,
+     "imagen": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-11-30",
-      "n": 2
-     },
      {
       "f": "2026-12-03",
       "n": 1
