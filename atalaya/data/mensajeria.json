@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:24:32+00:00",
+ "actualizado": "2027-01-01T17:37:52+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -135,13 +135,17 @@
     {
      "f": "2026-12-31",
      "n": 5800
+    },
+    {
+     "f": "2027-01-01",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 11,
+    "dias": 12,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 335,
@@ -340,13 +344,17 @@
     {
      "f": "2026-12-31",
      "n": 18300
+    },
+    {
+     "f": "2027-01-01",
+     "n": 18300
     }
    ],
    "mensajes_archivados": 159,
    "primero": "2026-05-11",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 9,
+    "dias": 10,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 2770,
@@ -545,6 +553,10 @@
     {
      "f": "2026-12-31",
      "n": 3920
+    },
+    {
+     "f": "2027-01-01",
+     "n": 3920
     }
    ],
    "mensajes_archivados": 182,
@@ -552,10 +564,10 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 24,
+    "mensajes": 23,
     "por_dia": 0.8,
-    "vistas_total": 11038,
-    "vistas_mediana": 476,
+    "vistas_total": 10610,
+    "vistas_mediana": 482,
     "vistas_por_seguidor": 0.12,
     "temas": {
      "empleo": 1,
@@ -563,16 +575,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 17,
+     "imagen": 16,
      "enlace": 4,
      "texto": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-01",
-      "n": 1
-     },
      {
       "f": "2026-12-02",
       "n": 5
@@ -807,6 +815,10 @@
     {
      "f": "2026-12-31",
      "n": 541
+    },
+    {
+     "f": "2027-01-01",
+     "n": 541
     }
    ],
    "mensajes_archivados": 206,
@@ -814,9 +826,9 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 58,
+    "mensajes": 56,
     "por_dia": 1.9,
-    "vistas_total": 4534,
+    "vistas_total": 4309,
     "vistas_mediana": 79,
     "vistas_por_seguidor": 0.15,
     "temas": {
@@ -829,15 +841,11 @@
     },
     "con_tema": 7,
     "formatos": {
-     "vídeo": 39,
+     "vídeo": 37,
      "imagen": 19
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-01",
-      "n": 2
-     },
      {
       "f": "2026-12-03",
       "n": 3
@@ -1112,6 +1120,10 @@
     {
      "f": "2026-12-31",
      "n": 2840
+    },
+    {
+     "f": "2027-01-01",
+     "n": 2840
     }
    ],
    "mensajes_archivados": 147,
@@ -1119,10 +1131,10 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 58,
-    "por_dia": 1.9,
-    "vistas_total": 30585,
-    "vistas_mediana": 545,
+    "mensajes": 53,
+    "por_dia": 1.8,
+    "vistas_total": 27569,
+    "vistas_mediana": 535,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "seguridad": 2,
@@ -1131,17 +1143,13 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 28,
-     "vídeo": 17,
+     "imagen": 26,
+     "vídeo": 14,
      "enlace": 10,
      "texto": 3
     },
     "reenviados": 2,
     "serie": [
-     {
-      "f": "2026-12-01",
-      "n": 5
-     },
      {
       "f": "2026-12-02",
       "n": 4
@@ -1420,6 +1428,10 @@
     {
      "f": "2026-12-31",
      "n": 1420
+    },
+    {
+     "f": "2027-01-01",
+     "n": 1420
     }
    ],
    "mensajes_archivados": 186,
@@ -1427,9 +1439,9 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 20,
-    "por_dia": 0.7,
-    "vistas_total": 3812,
+    "mensajes": 19,
+    "por_dia": 0.6,
+    "vistas_total": 3627,
     "vistas_mediana": 169,
     "vistas_por_seguidor": 0.12,
     "temas": {
@@ -1440,15 +1452,11 @@
     },
     "con_tema": 3,
     "formatos": {
-     "imagen": 13,
+     "imagen": 12,
      "vídeo": 7
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-01",
-      "n": 1
-     },
      {
       "f": "2026-12-02",
       "n": 1
@@ -1687,6 +1695,10 @@
     {
      "f": "2026-12-31",
      "n": 83
+    },
+    {
+     "f": "2027-01-01",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
@@ -1779,7 +1791,7 @@
    "url": "https://t.me/sumar_oficial",
    "nombre": "Sumar",
    "origen": "hallado_por_nombre",
-   "seguidores": 5010,
+   "seguidores": 5000,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -1904,6 +1916,10 @@
     {
      "f": "2026-12-31",
      "n": 5010
+    },
+    {
+     "f": "2027-01-01",
+     "n": 5000
     }
    ],
    "mensajes_archivados": 185,
@@ -2150,24 +2166,28 @@
     {
      "f": "2026-12-31",
      "n": 6840
+    },
+    {
+     "f": "2027-01-01",
+     "n": 6840
     }
    ],
-   "mensajes_archivados": 176,
+   "mensajes_archivados": 177,
    "primero": "2026-09-09",
-   "ultimo": "2026-12-30",
+   "ultimo": "2027-01-01",
    "ventana": {
-    "dias": 27,
-    "mensajes": 20,
-    "por_dia": 0.7,
-    "vistas_total": 9954,
-    "vistas_mediana": 492,
+    "dias": 28,
+    "mensajes": 21,
+    "por_dia": 0.8,
+    "vistas_total": 10050,
+    "vistas_mediana": 489,
     "vistas_por_seguidor": 0.07,
     "temas": {
      "economía": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 12,
+     "vídeo": 13,
      "imagen": 8
     },
     "reenviados": 0,
@@ -2227,10 +2247,23 @@
      {
       "f": "2026-12-30",
       "n": 2
+     },
+     {
+      "f": "2027-01-01",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2027-01-01T17:12:32+00:00",
+     "t": "¡Buenas tardes! Os compartimos la agenda del PSOE del sábado 2 de enero. https://www.psoe.es/agenda/1-de-enero-de-2027/",
+     "u": "https://t.me/canalPSOE/11520",
+     "v": 96,
+     "fmt": [
+      "vídeo"
+     ]
+    },
     {
      "f": "2026-12-30T20:35:36+00:00",
      "t": "🗓️ ¡Buenas noches! Os compartimos la agenda del PSOE del jueves 31 de diciembre. https://www.psoe.es/agenda/previsiones-informativas-31-de-diciembre-de-2026/",
@@ -2265,15 +2298,6 @@
      "v": 483,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-28T10:24:15+00:00",
-     "t": "Seguimos sin conocer el contenido del pacto entre PP y Vox. ¿Qué están escondiendo? Lo que sí conocemos son los primeros pasos de su hoja de ruta ultra: el nombramiento de una presidenta del Congreso que rechaza el uso d",
-     "u": "https://t.me/canalPSOE/11515",
-     "v": 495,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -2410,6 +2434,10 @@
     {
      "f": "2026-12-31",
      "n": 3220
+    },
+    {
+     "f": "2027-01-01",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 155,
@@ -2417,22 +2445,18 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 7,
+    "mensajes": 6,
     "por_dia": 0.2,
-    "vistas_total": 2649,
+    "vistas_total": 2356,
     "vistas_mediana": 413,
     "vistas_por_seguidor": 0.13,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "imagen": 7
+     "imagen": 6
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-01",
-      "n": 1
-     },
      {
       "f": "2026-12-02",
       "n": 1
@@ -2635,6 +2659,10 @@
     {
      "f": "2026-12-31",
      "n": 1010
+    },
+    {
+     "f": "2027-01-01",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2789,40 +2817,40 @@
     {
      "f": "2026-12-31",
      "n": 593000
+    },
+    {
+     "f": "2027-01-01",
+     "n": 593000
     }
    ],
-   "mensajes_archivados": 240,
+   "mensajes_archivados": 244,
    "primero": "2026-10-29",
-   "ultimo": "2026-12-31",
+   "ultimo": "2027-01-01",
    "ventana": {
     "dias": 30,
-    "mensajes": 82,
-    "por_dia": 2.7,
-    "vistas_total": 4216620,
-    "vistas_mediana": 53450,
+    "mensajes": 83,
+    "por_dia": 2.8,
+    "vistas_total": 4212220,
+    "vistas_mediana": 52200,
     "vistas_por_seguidor": 0.09,
     "temas": {
-     "corrupción y justicia": 12,
+     "corrupción y justicia": 13,
      "seguridad": 11,
+     "economía": 4,
      "empleo": 3,
-     "economía": 3,
      "inmigración": 1,
      "educación": 1,
      "sanidad": 1
     },
-    "con_tema": 25,
+    "con_tema": 26,
     "formatos": {
      "imagen": 45,
-     "vídeo": 20,
+     "vídeo": 21,
      "texto": 13,
      "enlace": 4
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-01",
-      "n": 3
-     },
      {
       "f": "2026-12-02",
       "n": 5
@@ -2921,52 +2949,56 @@
      },
      {
       "f": "2026-12-31",
-      "n": 1
+      "n": 3
+     },
+     {
+      "f": "2027-01-01",
+      "n": 2
      }
     ]
    },
    "ultimos": [
     {
+     "f": "2027-01-01T14:01:53+00:00",
+     "t": "“Devuélveme mi dinero” ya disponible en Amazon: https://amzn.eu/d/03ChPDu4",
+     "u": "https://t.me/Alviseperez/15323",
+     "v": 24900,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2027-01-01T08:05:47+00:00",
+     "t": "🔖 Desde hoy está disponible «Devuélveme mi dinero», el primer manual práctico para que dejen de robarte. Tras el n°1 en Amazon, mayor bestseller de 2026 en España y “mejor ensayo político de la década” según Forbes, lleg",
+     "u": "https://t.me/Alviseperez/15322",
+     "v": 46300,
+     "fmt": [
+      "vídeo"
+     ]
+    },
+    {
+     "f": "2026-12-31T19:42:22+00:00",
+     "t": "¡Feliz Nochevieja! ¡Muchas ganas de veros de vuelta a todos en la batalla 2027!",
+     "u": "https://t.me/Alviseperez/15321",
+     "v": 55700,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2026-12-31T17:57:43+00:00",
+     "t": "¡Feliz Nochevieja, familia!",
+     "u": "https://t.me/Alviseperez/15320",
+     "v": 57600,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
      "f": "2026-12-31T10:05:00+00:00",
      "t": "",
      "u": "https://t.me/Alviseperez/15319",
      "v": 38500,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-30T00:28:13+00:00",
-     "t": "https://x.com/alviseperez/status/2138069390234960124?s=46",
-     "u": "https://t.me/Alviseperez/15317",
-     "v": 48700,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-29T13:59:50+00:00",
-     "t": "🔴 El PSOE pide imputar a todos los donantes de la agrupación de electores de Alvise Pérez: El Partido Socialista, que pagó 15.000 euros para ser acusación popular en todas las causas contra el líder de SALF, considera “f",
-     "u": "https://t.me/Alviseperez/15316",
-     "v": 32100,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-29T12:52:53+00:00",
-     "t": "Isabel Pardo de Vera hoy en el restaurante de lujo 5 Jotas de Baqueira. Sigue imputada por la trama de corrupción de Koldo y Ábalos, aunque el riesgo de prisión la hizo abandonar la política y cobrar como puerta giratori",
-     "u": "https://t.me/Alviseperez/15315",
-     "v": 38300,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-29T11:41:03+00:00",
-     "t": "¿Si Pedro Sánchez llevara 70 años en el poder asesinando, encarcelando y llevando a la pobreza extrema al 94% de los españoles, y fuéramos incapaces de echarle del poder, apoyarías que otro país bombardeara el Palacio de",
-     "u": "https://t.me/Alviseperez/15314",
-     "v": 41600,
      "fmt": [
       "imagen"
      ]
@@ -3097,13 +3129,17 @@
     {
      "f": "2026-12-31",
      "n": 2420
+    },
+    {
+     "f": "2027-01-01",
+     "n": 2420
     }
    ],
    "mensajes_archivados": 145,
    "primero": "2024-05-03",
    "ultimo": "2026-12-29",
    "ventana": {
-    "dias": 29,
+    "dias": 30,
     "mensajes": 8,
     "por_dia": 0.3,
     "vistas_total": 6146,
