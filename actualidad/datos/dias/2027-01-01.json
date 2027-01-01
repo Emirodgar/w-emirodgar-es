@@ -1,0 +1,933 @@
+{
+  "fecha": "2027-01-01",
+  "generado_en": "2027-01-01T13:29:04+00:00",
+  "modelo": "gemini-2.5-flash",
+  "titular": "Comienzan 2027 con atención a Ceuta, nuevos nacimientos y medidas de seguridad y pensiones",
+  "resumen": "La actualidad de este inicio de 2027 viene marcada por la atención política a Ceuta y las críticas cruzadas entre formaciones, así como por la llegada de los primeros bebés del año, destacando el nacimiento de Vera en Madrid y otro en Almería.\n\nEn el ámbito económico y social, se han anunciado novedades sobre la jubilación y los cálculos de las pensiones, mientras que la crónica internacional registra medidas restrictivas para menores en redes sociales en Grecia y el impacto de fenómenos meteorológicos adversos.",
+  "temas": [
+    {
+      "tema": "Atención política y apoyo a Ceuta",
+      "categoria": "Política",
+      "descripcion": "El Partido Popular denuncia la reducción de agentes de seguridad en la ciudad autónoma, mientras que Canal Sur realiza por primera vez las campanadas desde allí.",
+      "medios": [
+        "El Mundo",
+        "The Objective"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
+          "url": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "El PP felicita el 2027 con referencias a Ceuta y reivindica que empieza un año «apasionante»",
+          "url": "https://theobjective.com/espana/politica/2027-01-01/pp-ceuta-ano/"
+        },
+        {
+          "medio": "The Objective",
+          "titulo": "Canal Sur retransmite por primera vez las Campanadas desde Ceuta en apoyo a la ciudad",
+          "url": "https://theobjective.com/espana/2027-01-01/canal-sur-campanadas-ceuta/"
+        }
+      ]
+    },
+    {
+      "tema": "Nacimientos de Año Nuevo",
+      "categoria": "Sociedad",
+      "descripcion": "Se registra el nacimiento de Vera en Madrid como el primer bebé español de 2027, seguido por otro alumbramiento en Almería un minuto después.",
+      "medios": [
+        "El Mundo"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+          "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+        }
+      ]
+    },
+    {
+      "tema": "Modificaciones en las pensiones y jubilación",
+      "categoria": "Economía",
+      "descripcion": "La normativa de la Seguridad Social para 2027 permite a los trabajadores que se jubilen descartar meses de cotización para el cálculo de su pensión.",
+      "medios": [
+        "El Mundo"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
+          "url": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html"
+        }
+      ]
+    },
+    {
+      "tema": "Restricciones a menores en redes sociales en Grecia",
+      "categoria": "Internacional",
+      "descripcion": "Entra en vigor en Grecia la prohibición de cuentas en plataformas digitales a menores de 15 años tras la ley aprobada el pasado otoño.",
+      "medios": [
+        "El Mundo"
+      ],
+      "fuentes": [
+        {
+          "medio": "El Mundo",
+          "titulo": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años",
+          "url": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html"
+        }
+      ]
+    }
+  ],
+  "enfoques": "Ambos diarios recogen informaciones de carácter general sobre la llegada del nuevo año y la actualidad política nacional. Mientras que El Mundo destaca temas de calado internacional como la situación en Cuba y la seguridad, The Objective presta especial atención a la crónica social, los balances políticos autonómicos y entrevistas de carácter cultural.",
+  "por_medio": {
+    "El Mundo": 27,
+    "The Objective": 89
+  },
+  "por_categoria": {
+    "Política": 1,
+    "Economía": 1,
+    "Internacional": 1,
+    "Sociedad": 1
+  },
+  "hitos": [
+    {
+      "fecha": "2027-01-01",
+      "edicion": "2027-01-01",
+      "titulo": "Entrada en vigor de la prohibición de redes sociales a menores en Grecia",
+      "categoria": "Internacional",
+      "descripcion": "Grecia prohíbe formalmente el uso de cuentas en redes sociales a los menores de 15 años mediante una verificación obligatoria en las plataformas.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años",
+        "url": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html"
+      }
+    },
+    {
+      "fecha": "2027-01-01",
+      "edicion": "2027-01-01",
+      "titulo": "Nacimiento del primer bebé de 2027 en España",
+      "categoria": "Sociedad",
+      "descripcion": "Vera se convierte en la primera recién nacida española del año en Madrid, seguida inmediatamente por otro nacimiento en Almería.",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+        "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+      }
+    }
+  ],
+  "noticias": [
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Montero tacha de «vacío e hipócrita» el mensaje de Año Nuevo de Moreno",
+      "url": "https://theobjective.com/espana/politica/2027-01-01/montero-mensaje-ano-nuevo-moreno/",
+      "fecha": "2027-01-01T13:14:43+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
+      "url": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html",
+      "fecha": "2027-01-01T12:44:28+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La Casa Real apela a la convivencia y el respeto para recibir 2027",
+      "url": "https://theobjective.com/espana/2027-01-01/casa-real-convivencia-2027/",
+      "fecha": "2027-01-01T12:40:02+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "deportes",
+      "titulo": "La crisis del Barça se lleva por delante a su entrenador: Sekulic, despedido el Día de Año Nuevo",
+      "url": "https://www.elmundo.es/deportes/baloncesto/2027/01/01/6b3793ace85ececb738b4593.html",
+      "fecha": "2027-01-01T12:22:28+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "La tormenta Eric causa grandes estragos con más de 60 departamentos en alerta naranja",
+      "url": "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html",
+      "fecha": "2027-01-01T12:19:27+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "Los trabajadores que se jubilen en 2027 podrán descartar cuatro meses de cotización para calcular su pensión",
+      "url": "https://www.elmundo.es/economia/2027/01/01/6b3793bee4d4d8d8448b458f.html",
+      "fecha": "2027-01-01T12:15:23+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El PP felicita el 2027 con referencias a Ceuta y reivindica que empieza un año «apasionante»",
+      "url": "https://theobjective.com/espana/politica/2027-01-01/pp-ceuta-ano/",
+      "fecha": "2027-01-01T12:12:30+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "THE OBJECTIVE le desea un Feliz 2027",
+      "url": "https://theobjective.com/videos/medios/2027-01-01/the-objective-feliz-2027/",
+      "fecha": "2027-01-01T11:45:07+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "salud",
+      "titulo": "El nutricionista de 82 años que tiene la clave para recuperarse de los excesos de nochevieja",
+      "url": "https://www.elmundo.es/salud/2027/01/01/6b377e0dfc6c8337308b4599.html",
+      "fecha": "2027-01-01T11:41:26+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Rescatados dos jóvenes de 19 años tras sufrir un accidente en la sierra de Guadarrama",
+      "url": "https://theobjective.com/sociedad/suceso/2027-01-01/rescatados-jovenes-accidente-sierra-guadarrama/",
+      "fecha": "2027-01-01T11:33:21+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "madrid",
+      "titulo": "Rescatados dos jóvenes atrapados en una zona escarpada del pico Peñalara en Nochevieja",
+      "url": "https://www.elmundo.es/madrid/2027/01/01/6b378a0b21efa0a6408b456f.html",
+      "fecha": "2027-01-01T11:33:17+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+      "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html",
+      "fecha": "2027-01-01T11:26:57+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "China valora su respuesta a la prohbición de vender sus coches en EEUU: así se puede vengar, desde las baterías a las tierras raras",
+      "url": "https://www.elmundo.es/economia/2027/01/01/6b378699e9cf4af01d8b456f.html",
+      "fecha": "2027-01-01T11:24:29+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "comunidad-valenciana",
+      "titulo": "Dos bebés entre los cinco heridos por inhalación en un incendio en Benetússer",
+      "url": "https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b378a1cfdddfffd1f8b4594.html",
+      "fecha": "2027-01-01T11:17:54+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años",
+      "url": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html",
+      "fecha": "2027-01-01T11:06:22+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "madrid",
+      "titulo": "Ayuso lanza una pulla a los profesores en huelga durante su discurso de fin de año",
+      "url": "https://www.elmundo.es/madrid/2027/01/01/6b3787b2fdddff1f738b45b6-video.html",
+      "fecha": "2027-01-01T11:02:12+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Detenidos cinco jóvenes por una presunta agresión sexual a una menor en Mallorca",
+      "url": "https://theobjective.com/sociedad/suceso/2027-01-01/detenidos-jovenes-agresion-sexual-mallorca/",
+      "fecha": "2027-01-01T10:48:59+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Un hombre muere en un accidente de tráfico durante la Nochevieja en Braojos (Madrid)",
+      "url": "https://theobjective.com/sociedad/suceso/2027-01-01/muere-accidente-trafico-nochevieja/",
+      "fecha": "2027-01-01T10:34:21+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Las confesiones minoritarias piden al Gobierno el fin de la discriminación religiosa",
+      "url": "https://theobjective.com/sociedad/2027-01-01/confesiones-minoritarias-gobierno-discriminaciones-religiosas/",
+      "fecha": "2027-01-01T10:17:27+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "El calendario laboral de 2027 recoge 9 festivos comunes en toda España, con varios fines de semana largos",
+      "url": "https://www.elmundo.es/economia/2027/01/01/6b377929e85ece8b2d8b4582.html",
+      "fecha": "2027-01-01T10:08:16+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Irán convoca a cinco países árabes y Turquía para abordar la seguridad regional",
+      "url": "https://theobjective.com/internacional/2027-01-01/iran-paises-arabes-turquia-seguridad/",
+      "fecha": "2027-01-01T09:52:29+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "En huelga los trabajadores de los filtros de seguridad del aeropuerto de Barcelona",
+      "url": "https://theobjective.com/economia/transporte/2027-01-01/huelga-seguridad-aeropuerto-barcelona/",
+      "fecha": "2027-01-01T09:24:09+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Muere un hombre en el incendio de una vivienda en Jaén",
+      "url": "https://theobjective.com/sociedad/suceso/2027-01-01/muere-hombre-incendio-vivienda-jaen/",
+      "fecha": "2027-01-01T08:57:40+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "baleares",
+      "titulo": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una menor ebria y drogada",
+      "url": "https://www.elmundo.es/baleares/2027/01/01/6b37664721efa0e0738b4571.html",
+      "fecha": "2027-01-01T08:48:07+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Canal Sur retransmite por primera vez las Campanadas desde Ceuta en apoyo a la ciudad",
+      "url": "https://theobjective.com/espana/2027-01-01/canal-sur-campanadas-ceuta/",
+      "fecha": "2027-01-01T08:30:40+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "galerias",
+      "titulo": "El mundo da la bienvenida a 2027, en imágenes",
+      "url": "https://theobjective.com/galerias/sociedad/2027-01-01/mundo-bienvenida-2027-imagenes/",
+      "fecha": "2027-01-01T08:05:17+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Trump descarta ataques inminentes contra Irán, pero advierte de que «se está portando mal»",
+      "url": "https://theobjective.com/internacional/2027-01-01/trump-ataques-inminentes-iran/",
+      "fecha": "2027-01-01T07:40:15+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "Trump asegura que los Castro se irán de Cuba y Raúl reaparece en el Granma",
+      "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html",
+      "fecha": "2027-01-01T07:23:34+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El Supremo confirma 21 años de cárcel por matar de un disparo a un menor en Barcelona",
+      "url": "https://theobjective.com/espana/tribunales/2027-01-01/supremo-carcel-disparo-barcelona/",
+      "fecha": "2027-01-01T07:12:59+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "La llegada de Adolfo Suárez a La Moncloa en 1977: «Lo primero que le sorprendió fueron los jardines; su mujer, Amparo, tenía una minúscula oficina donde atendía sus obligaciones»",
+      "url": "https://theobjective.com/gente/2027-01-01/llegada-adolfo-suarez-moncloa-jardines-mujer-amparo-minuscula-oficina/",
+      "fecha": "2027-01-01T06:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "El refugio donde Eva González deja atrás sus penas: un pueblo de Sevilla cargado de recuerdos, raíces y tradición",
+      "url": "https://theobjective.com/gente/2027-01-01/refugio-eva-gonzalez-pueblo-sevilla-cargado-recuerdos-raices-tradicion/",
+      "fecha": "2027-01-01T06:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "Los psicólogos advierten: el error que cometes con tus propósitos de Año Nuevo y que hace que los abandones en febrero",
+      "url": "https://theobjective.com/lifestyle/2027-01-01/los-psicologos-advierten-el-error-que-cometes-con-tus-propositos-de-ano-nuevo-y-que-hace-que-los-abandones-en-febrero/",
+      "fecha": "2027-01-01T06:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "Juan Leal, experto capilar: «El error que cometes a diario y que está dañando tu cabello sin darte cuenta»",
+      "url": "https://theobjective.com/lifestyle/belleza/2027-01-01/juan-leal-experto-capilar-el-error-que-cometes-a-diario-y-que-esta-danando-tu-cabello-sin-darte-cuenta/",
+      "fecha": "2027-01-01T05:30:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "Podcast | Especial exclusivas 2026",
+      "url": "https://theobjective.com/podcasts/al-tanto-podcast/podcast-al-tanto-especial-exclusivas-2026/",
+      "fecha": "2027-01-01T04:25:26+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "podcasts",
+      "titulo": "El purgatorio de David Cuesta",
+      "url": "https://theobjective.com/podcasts/el-purgatorio/podcast-el-purgatorio-david-cuesta/",
+      "fecha": "2027-01-01T04:25:02+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "La bula televisiva por ser progre",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2027-01-01/bula-televisiva-articulo-marcos-ondarra/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Que España se parezca al Museo del Prado",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2027-01-01/espana-museo-prado-articulo-manuel-buron/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Se echa en falta a unos cuantos ‘abajofirmantes’",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2027-01-01/falta-cuantos-abajofirmantes-articulo-ignacio-vidal-folch/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "La trampa de Vox",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2027-01-01/trampa-vox-articulo-javier-benegas/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "La Habana para un castrismo difunto",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2027-01-01/la-habana-articulo-javier-rioyo/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "elsubjetivo",
+      "titulo": "Contra la romantización de Azaña",
+      "url": "https://theobjective.com/elsubjetivo/opinion/2027-01-01/romantizacion-azana-articulo-guadalupe-sanchez/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El fracaso de Igualdad: mismos feminicidios que en 2018 y el doble de violaciones",
+      "url": "https://theobjective.com/espana/politica/2027-01-01/fracaso-igualdad-mismos-feminicidios-violaciones/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "motor",
+      "titulo": "Prueba: el Dacia Striker gasta poco, viaja cómodo y se disfruta en las curvas",
+      "url": "https://theobjective.com/motor/2027-01-01/dacia-striker-comodo-curvas/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "tecnologia",
+      "titulo": "La IA dinamita la seguridad de las empresas españolas: 9.000 ciberataques en un año",
+      "url": "https://theobjective.com/tecnologia/2027-01-01/calendario-adviento-hackers-brechas-seguridad-2026/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Un estudio científico descubre que el riesgo de sufrir un infarto podría detectarse 30 años antes",
+      "url": "https://theobjective.com/sociedad/ciencia/2027-01-01/un-estudio-cientifico-descubre-que-el-riesgo-de-sufrir-un-infarto-podria-detectarse-30-anos-antes/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gastronomia",
+      "titulo": "Karlos Arguiñano, cocinero: «Para que el pollo frito quede crujiente al estilo Kentucky, pero más sabroso, rebózalo con 200 g de harina de trigo, una cucharadita de curry y otra de ajo en polvo»",
+      "url": "https://theobjective.com/gastronomia/2027-01-01/karlos-arguinano-cocinero-para-que-el-pollo-frito-quede-crujiente-al-estilo-kentucky-pero-mas-sabroso-rebozalo-con-200-g-de-harina-de-trigo-una-cucharadita-de-curry-y-otra-de-ajo-en-polvo/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "Los bancos digitales vuelven a perder negocio a pesar de su pelea por captar clientes",
+      "url": "https://theobjective.com/economia/banca/2027-01-01/bancos-digitales-pierden-negocio-espana/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "L’Oréal, a la cabeza de los expedientes por publicidad irregular por culpa de las ‘influencers’",
+      "url": "https://theobjective.com/economia/2027-01-01/loreal-lidera-ranking-expedientes-publicidad-irregular-nfluencers/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Defensa eleva un 44% el presupuesto para externalizar el control de sus instalaciones",
+      "url": "https://theobjective.com/espana/2027-01-01/defensa-presusupuesto-control-instalaciones/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "David Cuesta: «Deberíamos preocuparnos por la guerra en Europa, aunque sea por aprender»",
+      "url": "https://theobjective.com/espana/2027-01-01/david-cuesta-el-purgatorio-mentalidad-de-mando/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "¿Qué hacía Bolaños pasando la Navidad en Tánger tras solo cinco meses de la invasión de Ceuta?",
+      "url": "https://theobjective.com/espana/tribunales/2027-01-01/meses-invasion-ceuta-bolanos-navidad-tanger/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "El Gobierno suspende la licitación en la que pedía comer por 7,90 euros en Moncloa",
+      "url": "https://theobjective.com/espana/2027-01-01/moncloa-suspende-licitacion-menu-790-euros/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "De Mario Casas a Carmen Machi: las cuatro películas españolas que Netflix estrenó en 2026 y que merecen un hueco en Año Nuevo",
+      "url": "https://theobjective.com/cultura/cine/2027-01-01/de-mario-casas-a-carmen-machi-las-4-peliculas-espanolas-que-netflix-estreno-en-2026-y-que-merecen-un-hueco-en-ano-nuevo/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "José Almendros, penalizado con un 30% en su pensión: «La fábrica cerró. Tengo 45 años cotizados trabajando seis días a la semana en turnos de mañana, tarde y noche»",
+      "url": "https://theobjective.com/economia/2027-01-01/jose-almendros-penalizado-con-un-30-en-su-pension-la-fabrica-cerro-tengo-45-anos-cotizados-trabajando-seis-dias-a-la-semana-en-turnos-de-manana-tarde-y-noche/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "Ni ‘Entrevías’ ni ‘Vivir sin permiso’: la serie de Luis Zahera que fue top 1 en España vuelve hoy a Netflix",
+      "url": "https://theobjective.com/cultura/series/2027-01-01/ni-entrevias-ni-vivir-sin-permiso-la-serie-de-luis-zahera-que-fue-top-1-en-espana-vuelve-hoy-a-netflix/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Stefanos Tsitsipás, tenista de 28 años: «Éramos de una familia de clase media pero nos costaba mucho pagar el alquiler y lo básico. Mi padre iba a buscar comida porque no teníamos nada»",
+      "url": "https://theobjective.com/gente/2027-01-01/stefanos-tsitsipas-tenista-de-28-anos-eramos-de-una-familia-de-clase-media-pero-nos-costaba-mucho-pagar-el-alquiler-y-lo-basico-mi-padre-iba-a-buscar-comida-porque-no-teniamos-nada/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Borja Mayoral, futbolista del Getafe: «Invierto un 60% de mi patrimonio en suelo en España. Tengo casas propias, alquiladas y dinero en bolsa y fondos»",
+      "url": "https://theobjective.com/gente/2027-01-01/borja-mayoral-futbolista-del-getafe-invierto-un-60-de-mi-patrimonio-en-suelo-en-espana-tengo-casas-propias-alquiladas-y-dinero-en-bolsa-y-fondos/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "cultura",
+      "titulo": "‘Ink’: el día que Rupert Murdoch tomó al asalto Fleet Street",
+      "url": "https://theobjective.com/cultura/cine/2027-01-01/ink-rupert-murdoch-fleet-street/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Yolanda Díaz deja el cargo con una media de mortalidad laboral superior a sus predecesoras",
+      "url": "https://theobjective.com/espana/politica/2027-01-01/yolanda-diaz-deja-cargo-mortalidad-laboral-superior/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "lifestyle",
+      "titulo": "Ascen Castillo, psicóloga: «No tienes por qué ser siempre amable ni simpático con tu familia; de hecho enfadarte puede ser más saludable que perdonarlo todo»",
+      "url": "https://theobjective.com/lifestyle/2027-01-01/ascen-castillo-psicologa-no-tienes-por-que-ser-siempre-amable-ni-simpatico-con-tu-familia-de-hecho-enfadarte-puede-ser-mas-saludable-que-perdonarlo-todo/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Histórica multa por las represalias contra la denunciante de acoso de un alcalde socialista",
+      "url": "https://theobjective.com/espana/comunidad-valenciana/2027-01-01/antifraude-multa-empresa-almusafes-represalias-denunciante/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "opinion",
+      "titulo": "El error de hacer balance ‘cinco minutos antes de la cuenta atrás’",
+      "url": "https://theobjective.com/opinion/2027-01-01/balance-cinco-minutos-antonio-albert/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Álvaro Nieto y Rocío Regidor repasan las exclusivas de THE OBJECTIVE durante 2026",
+      "url": "https://theobjective.com/espana/2027-01-01/especial-al-tanto-exclusivas-2026/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "actualidad",
+      "titulo": "Pedro Sánchez: año nuevo, mansión nueva",
+      "url": "https://theobjective.com/actualidad/2027-01-01/sanchez-mansion-nueva-articulo-manu-galvez/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "opinion",
+      "titulo": "Automejora recursiva (RSI): el concepto que marcará el futuro de la IA de 2027 en adelante",
+      "url": "https://theobjective.com/opinion/2027-01-01/automejora-recursiva-futuro-ia-2027/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Nuevo Gobierno, vivienda, la amenaza de la IA…",
+      "url": "https://theobjective.com/espana/2027-01-01/gobierno-vivienda-ia-noticia-espana-2027/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Marlaska destina la única UIP de Ceuta a vigilar las uvas pese a los 15.000 invasores",
+      "url": "https://theobjective.com/espana/2027-01-01/marlaska-uip-ceuta-uvas-invasores/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | David Cuesta: «Deberíamos de preocuparnos por la guerra en Europa, aunque solo sea por aprender»",
+      "url": "https://theobjective.com/videos/espana/2027-01-01/video-david-cuesta/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | AL TANTO | Especial EXCLUSIVAS 2026",
+      "url": "https://theobjective.com/videos/espana/2027-01-01/video-al-tanto-especial-exclusivas-2026/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "La viñeta sobre… 2027",
+      "url": "https://theobjective.com/videos/espana/2027-01-01/la-vineta-sobre-2027/",
+      "fecha": "2027-01-01T04:25:00+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "album",
+      "titulo": "Todos los vestidos de las campanadas 2026: del modelo con bombillas LED de Cristina Pedroche a la boa de 50 metros de Sílvia Abril",
+      "url": "https://www.elmundo.es/album/yodona/moda/2027/01/01/6b36cffb21efa0d5358b4586.html",
+      "fecha": "2026-12-31T23:35:11+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "yodona",
+      "titulo": "Mujeres contra Trump: quiénes son las nueve demócratas que lideran la marea azul",
+      "url": "https://www.elmundo.es/yodona/actualidad/2027/01/01/6b322e29e4d4d8e4588b457d.html",
+      "fecha": "2026-12-31T23:02:34+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Cristina Pedroche, sobre su vestido en las Campanadas, con luces y 250 metros de fibra óptica: «Significa que incluso en los momentos de mayor felicidad pueden existir sombras»",
+      "url": "https://theobjective.com/gente/2027-01-01/cristina-pedroche-sobre-su-vestido-en-las-campanadas-con-luces-y-250-metros-de-fibra-optica-significa-que-incluso-en-los-momentos-de-mayor-felicidad-pueden-existir-sombras/",
+      "fecha": "2026-12-31T23:01:37+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Cristina Pedroche arriesga con un vestido que brilla con luz propia en las Campanadas de 2026: «Soy la Zendaya de Vallecas»",
+      "url": "https://theobjective.com/gente/2027-01-01/cristina-pedroche-arriesga-vestido-campanadas-2026/",
+      "fecha": "2026-12-31T23:00:31+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "El barril de petróleo sube un 7,13%, hasta los 90 dólares, en fin de año por la guerra de Irán",
+      "url": "https://theobjective.com/economia/energia/2026-12-31/barril-petroleo-90-dolares-guerra-iran/",
+      "fecha": "2026-12-31T21:35:29+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Ayuso llama a encarar 2027 «sin miedo» y con «aires de cambio» en España, Venezuela y Cuba",
+      "url": "https://theobjective.com/espana/madrid/2026-12-31/ayuso-2027-espana-venezuela-cuba/",
+      "fecha": "2026-12-31T20:38:20+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Al menos 32 muertos y 56.000 evacuados en Paraguay por las inundaciones de El Niño",
+      "url": "https://theobjective.com/internacional/2026-12-31/32-muertos-56000-evacuados-paraguay-el-nino/",
+      "fecha": "2026-12-31T20:14:31+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "madrid",
+      "titulo": "La San Silvestre madrileña despide el año entre la fiesta popular y el sabor amargo: \"Es una pena, pero él estará siempre en nuestro recuerdo\"",
+      "url": "https://www.elmundo.es/madrid/2026/12/31/6b36b4e9e4d4d8ec358b4597.html",
+      "fecha": "2026-12-31T20:08:41+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Investigan a tres oficiales israelíes por usar a palestinos como escudos humanos en Gaza",
+      "url": "https://theobjective.com/internacional/2026-12-31/israel-palestinos-escudos-humanos-gaza/",
+      "fecha": "2026-12-31T19:31:15+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Derrumbe parcial de un edificio en Alguaire (Lérida) sin heridos",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-31/derrumbe-parcial-edificio-alguaire/",
+      "fecha": "2026-12-31T18:38:12+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "La apuesta más personal de Marco Rubio en Cuba divide a Estados Unidos y sacude la carrera de 2028",
+      "url": "https://www.elmundo.es/internacional/2026/12/31/6b360064e9cf4a120d8b4573.html",
+      "fecha": "2026-12-31T18:20:11+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+      "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html",
+      "fecha": "2026-12-31T18:10:26+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "espana",
+      "titulo": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y \"falta de respeto\" del PP",
+      "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+      "fecha": "2026-12-31T18:06:37+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "El último mensaje del Papa en 2026: «Seamos tejedores de esperanza»",
+      "url": "https://theobjective.com/sociedad/2026-12-31/ultimo-mensaje-papa-2026-esperanza/",
+      "fecha": "2026-12-31T18:03:38+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "deportes",
+      "titulo": "Bodhana Sivanandan, la niña prodigio del ajedrez que se ha convertido en una cuestión de Estado en Reino Unido",
+      "url": "https://www.elmundo.es/deportes/2026/12/31/6b355de4fc6c839f0a8b45aa.html",
+      "fecha": "2026-12-31T18:03:21+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "papel",
+      "titulo": "Así estafaron hackers coreanos a 1.400 víctimas utilizando herramientas de IA estadounidenses",
+      "url": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html",
+      "fecha": "2026-12-31T17:57:06+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "internacional",
+      "titulo": "La tragedia de Crans-Montana cumple un año: 92 segundos de fuego ante las cámaras, 41 muertos, 17 investigados por homicidio y años sin inspecciones",
+      "url": "https://www.elmundo.es/internacional/2026/12/31/6b3555ebfc6c83ce5b8b45c0.html",
+      "fecha": "2026-12-31T17:51:57+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Díaz-Canel envía a los cubanos su mensaje de Nochevieja: «Un año duro y doloroso»",
+      "url": "https://theobjective.com/internacional/2026-12-31/diaz-canel-cubanos-mensaje-nochevieja/",
+      "fecha": "2026-12-31T17:44:38+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "deportes",
+      "titulo": "Otro Mundial femenino... ¿con Rubiales de presidente?",
+      "url": "https://www.elmundo.es/deportes/futbol/futbol-femenino/2026/12/31/6b2aac0621efa03c478b45c8.html",
+      "fecha": "2026-12-31T17:21:39+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Aumentan a 123 los muertos por las fuertes lluvias en Kinshasa, la capital del Congo",
+      "url": "https://theobjective.com/internacional/2026-12-31/aumentan-muertos-fuertes-lluvias-kinshasa-congo/",
+      "fecha": "2026-12-31T17:15:06+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Los socios de Sánchez mantienen el muro y no acudirán a los contactos para investir a Feijóo",
+      "url": "https://theobjective.com/espana/politica/2026-12-31/socios-sanchez-mantienen-muro-feijoo/",
+      "fecha": "2026-12-31T17:10:56+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "economia",
+      "titulo": "Un mundo llevado 'al límite' empieza a contar cada dólar invertido en IA",
+      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/31/6b2bf4e8e85eced1358b456e.html",
+      "fecha": "2026-12-31T17:10:17+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "la-lectura",
+      "titulo": "Las 10 series más esperadas de 2027",
+      "url": "https://www.elmundo.es/la-lectura/2026/12/31/6b2b908cfdddff342d8b45a8.html",
+      "fecha": "2026-12-31T17:03:09+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "La Junta de Castilla y León rectifica y mantendrá abierto el Centro del Lobo Ibérico",
+      "url": "https://theobjective.com/espana/castilla-y-leon/2026-12-31/junta-de-castilla-y-leon-centro-del-lobo-iberico-rodriguez-de-la-fuente/",
+      "fecha": "2026-12-31T16:54:33+00:00"
+    },
+    {
+      "medio": "El Mundo",
+      "seccion": "metropoli",
+      "titulo": "Doce restaurantes que han brillado de lo lindo en 2026",
+      "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/31/6b350cffe4d4d847538b4588.html",
+      "fecha": "2026-12-31T16:49:51+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "sociedad",
+      "titulo": "Rescatados 155 inmigrantes que viajaban hasta El Hierro a bordo de un cayuco",
+      "url": "https://theobjective.com/sociedad/suceso/2026-12-31/rescatados-155-inmigrantes-el-hierro-cayuco/",
+      "fecha": "2026-12-31T16:19:44+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "medios",
+      "titulo": "Javier Ruiz y Sarah Santaolalla celebran el 3,6% de cuota de pantalla de La Séptima en 2026",
+      "url": "https://theobjective.com/medios/television/2026-12-31/javier-ruiz-sarah-santaolalla-la-septima-audiencia-2026/",
+      "fecha": "2026-12-31T16:03:56+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Chicote, sobre su mujer: «Es la persona en la que más confío; cuando empecé en la tele lo pasamos mal, hubo quien se esforzó en separarnos»",
+      "url": "https://theobjective.com/gente/2026-12-31/chicote-mujer-persona-confio-tele-esforzo-separarnos/",
+      "fecha": "2026-12-31T16:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "meteorologia",
+      "titulo": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España",
+      "url": "https://theobjective.com/meteorologia/2026-12-31/2027-arranca-con-lluvia-nieve/",
+      "fecha": "2026-12-31T15:45:46+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Frente Amplio decidirá en su próxima Mesa de partidos si acude a la cita con Feijóo",
+      "url": "https://theobjective.com/espana/politica/2026-12-31/frente-amplio-proxima-mesa-feijoo/",
+      "fecha": "2026-12-31T15:33:44+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Carlos del Amor, más allá de las cámaras: su matrimonio con Ruth Méndez y dos hijos que son su gran orgullo",
+      "url": "https://theobjective.com/gente/2026-12-31/carlos-del-amor-mas-alla-camaras-matrimonio-ruth-mendez-dos-hijos/",
+      "fecha": "2026-12-31T15:30:34+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Entramos en el acogedor salón de Cristina Pedroche en su casa de La Finca: mucha luz, texturas naturales y una decoración moderna",
+      "url": "https://theobjective.com/gente/2026-12-31/acogedor-salon-cristina-pedroche-finca-mucha-luz-texturas-naturales/",
+      "fecha": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Laura Escanes, sobre su casa de Menorca: «Parece casi un hotel; tiene magia y te atrapa, creo que la gente que ha estado también lo siente»",
+      "url": "https://theobjective.com/gente/2026-12-31/laura-escanes-menorca-hotel-tiene-magia-atrapa-siente/",
+      "fecha": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Liberan al opositor cubano Manuel Cuesta Morúa tras 57 horas detenido",
+      "url": "https://theobjective.com/internacional/2026-12-31/liberan-opositor-cubano-manuel-cuesta-morua/",
+      "fecha": "2026-12-31T14:57:53+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Francia despliega un dispositivo de seguridad de 93.000 efectivos ante posibles disturbios",
+      "url": "https://theobjective.com/internacional/2026-12-31/francia-despliega-dispositivo-seguridad-disturbios/",
+      "fecha": "2026-12-31T14:36:56+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "La Bolsa argentina cierra un 2026 de amargo sabor para los inversores",
+      "url": "https://theobjective.com/internacional/2026-12-31/bolsa-argentina-2026-inversores/",
+      "fecha": "2026-12-31T14:27:34+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Azcón reclama al futuro Gobierno una financiación justa y mejores infraestructuras",
+      "url": "https://theobjective.com/espana/politica/2026-12-31/azcon-futuro-gobierno-financiacion-justa/",
+      "fecha": "2026-12-31T14:04:05+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "El refugio murciano de María Amores, la mujer de Ion Aramendi con la que compartió plató: playas kilométricas, aguas cálidas y mucho pino",
+      "url": "https://theobjective.com/gente/2026-12-31/refugio-murciano-maria-amores-mujer-ion-aramendi-playas-aguas-pino/",
+      "fecha": "2026-12-31T14:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "China exige a EEUU que cese los ataques contra Cuba y advierte de una escalada",
+      "url": "https://theobjective.com/internacional/2026-12-31/china-eeuu-ataques-cuba/",
+      "fecha": "2026-12-31T13:49:53+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Compromís también rechaza reunirse con Feijóo y le acusa de pactar recortes con Vox",
+      "url": "https://theobjective.com/espana/politica/2026-12-31/compromis-reunion-feijoo-pactar-vox/",
+      "fecha": "2026-12-31T13:34:26+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "economia",
+      "titulo": "El IBEX 35 cierra 2026 con alza del 12,79% y encadena cuatro años seguidos de subidas",
+      "url": "https://theobjective.com/economia/2026-12-31/ibex-35-024-ultima-sesion-ano/",
+      "fecha": "2026-12-31T13:19:11+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "espana",
+      "titulo": "Page presume de «coherencia» y «conciencia tranquila» por delante de «cualquier partido»",
+      "url": "https://theobjective.com/espana/2026-12-31/garcia-page-coherencia-conciencia-tranquila/",
+      "fecha": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "videos",
+      "titulo": "VÍDEO | ¿Sabes por qué comemos uvas en Nochevieja?",
+      "url": "https://theobjective.com/videos/curiosidades/2026-12-31/video-sabes-por-que-comemos-uvas-en-nochevieja/",
+      "fecha": "2026-12-31T13:15:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "internacional",
+      "titulo": "Irán advierte a EEUU de que está «más preparado que nunca» para la guerra",
+      "url": "https://theobjective.com/internacional/2026-12-31/iran-eeuu-preparado-guerra/",
+      "fecha": "2026-12-31T13:09:33+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "gente",
+      "titulo": "Desde dentro la casa de campo de Silvia Abril en Cabrera de Mar: se construyó en el año 1900, tiene un aire rural y está muy cerca del mar",
+      "url": "https://theobjective.com/gente/2026-12-31/casa-campo-silvia-abril-cabrera-mar-aire-rural-cerca-mar/",
+      "fecha": "2026-12-31T13:00:00+00:00"
+    },
+    {
+      "medio": "The Objective",
+      "seccion": "deportes",
+      "titulo": "Courtois se retira del entrenamiento del Real Madrid y estará de baja mínimo tres semanas",
+      "url": "https://theobjective.com/deportes/futbol/laliga/2026-12-31/courtois-entrenamiento-real-madrid/",
+      "fecha": "2026-12-31T12:59:44+00:00"
+    }
+  ]
+}

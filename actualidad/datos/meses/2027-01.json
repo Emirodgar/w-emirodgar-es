@@ -1,0 +1,35 @@
+{
+  "mes": "2027-01",
+  "titulo_mes": "Enero 2027",
+  "resumen_mes": "",
+  "hitos": [
+    {
+      "fecha": "2027-01-01",
+      "edicion": "2027-01-01",
+      "titulo": "Entrada en vigor de la prohibición de redes sociales a menores en Grecia",
+      "categoria": "Internacional",
+      "descripcion": "Grecia prohíbe formalmente el uso de cuentas en redes sociales a los menores de 15 años mediante una verificación obligatoria en las plataformas.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años",
+        "url": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2027-01-01",
+      "edicion": "2027-01-01",
+      "titulo": "Nacimiento del primer bebé de 2027 en España",
+      "categoria": "Sociedad",
+      "descripcion": "Vera se convierte en la primera recién nacida española del año en Madrid, seguida inmediatamente por otro nacimiento en Almería.",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
+        "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+      },
+      "destacado": false
+    }
+  ]
+}
