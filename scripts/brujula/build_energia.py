@@ -34,6 +34,8 @@ GRUPOS = [("Eólica", ["RA300"]), ("Solar fotovoltaica", ["RA420"]), ("Hidráuli
           ("Gas natural", ["G3000"]), ("Derivados del petróleo", ["O4000XBIO"]), ("Carbón", ["C0000"]), ("Bombeo y otras", ["RA130", "CF_NR_OTH", "X9900"])]
 PAISES = {"ES": "España", "EU27_2020": "Unión Europea", "DE": "Alemania", "FR": "Francia", "IT": "Italia", "PT": "Portugal"}
 GEOS = "&".join("geo=" + g for g in PAISES)
+# Tramos de consumo anual de los hogares. El precio «de portada» es el del tramo medio
+TRAMOS = {"KWH_LT1000": "Menos de 1.000 kWh", "KWH1000-2499": "De 1.000 a 2.499 kWh", "KWH2500-4999": "De 2.500 a 4.999 kWh", "KWH5000-14999": "De 5.000 a 14.999 kWh", "KWH_GE15000": "15.000 kWh o más"}
 GAS = {"DZ": "Argelia", "US": "Estados Unidos", "RU": "Rusia", "NG": "Nigeria"}
 
 
@@ -105,7 +107,7 @@ def eurostat(baja):
          "dep": ("nrg_ind_id", f"siec=TOTAL&unit=PC&{GEOS}&sinceTimePeriod=2004"),
          "ren": ("nrg_ind_ren", f"unit=PC&nrg_bal=REN&nrg_bal=REN_ELC&{GEOS}&sinceTimePeriod=2004"),
          "bal": ("nrg_bal_s", "unit=KTOE&geo=ES&nrg_bal=GAE&sinceTimePeriod=2015"),
-         "luz": ("nrg_pc_204", f"unit=KWH&currency=EUR&tax=I_TAX&nrg_cons=KWH2500-4999&{GEOS}&sinceTimePeriod=2008-S1"),
+         "luz": ("nrg_pc_204", f"unit=KWH&currency=EUR&tax=I_TAX&{'&'.join('nrg_cons=' + t for t in TRAMOS)}&{GEOS}&sinceTimePeriod=2008-S1"),
          "gas": ("nrg_pc_202", f"unit=KWH&currency=EUR&tax=I_TAX&nrg_cons=GJ20-199&{GEOS}&sinceTimePeriod=2008-S1"),
          "ori": ("nrg_ti_gasm", f"unit=MIO_M3&siec=G3000&geo=ES&sinceTimePeriod=2022-01"),
          "ora": ("nrg_ti_gas", "unit=MIO_M3&siec=G3000&geo=ES&sinceTimePeriod=2015"),
@@ -120,20 +122,26 @@ def eurostat(baja):
             if all(c[a] == b for a, b in f.items()):
                 t[c["time"]][c["geo"]] = v
         return t
-    dep, ren, elc, luz, gas = pais("dep"), pais("ren", nrg_bal="REN"), pais("ren", nrg_bal="REN_ELC"), pais("luz"), pais("gas")
+    dep, ren, elc, luz, gas = pais("dep"), pais("ren", nrg_bal="REN"), pais("ren", nrg_bal="REN_ELC"), pais("luz", nrg_cons="KWH2500-4999"), pais("gas")
     par = lambda t: [[a, t[a]["ES"], t[a]["EU27_2020"]] for a in sorted(t) if {"ES", "EU27_2020"} <= set(t[a])]
     ult = lambda t: par(t)[-1][0]
     for t, que in ((dep, "la dependencia energética"), (ren, "la cuota de renovables")):
         fresco(ult(t) + "-12", que, 24)
     for t, que in ((luz, "el precio de la luz"), (gas, "el precio del gas")):
         fresco(ult(t)[:4] + ("-06" if ult(t).endswith("1") else "-12"), que, 14)
+    tramos = []
+    for t, nombre in TRAMOS.items():
+        x = pais("luz", nrg_cons=t)[ult(luz)]
+        exige({"ES", "EU27_2020"} <= set(x), f"falta el precio de la luz del tramo {t} en {ult(luz)}")
+        tramos.append([nombre, x["ES"], x["EU27_2020"]])
     r1 = lambda x: None if x is None else round(x, 1)
     datos = {"electricidad": {"campos": ["mes", *(n for n, _ in GRUPOS)], "unidad": "GWh netos", "renovables": 4, "serie": generacion(d["gen"])},
              "intercambios": intercambios(d["exp"], d["imp"]),
              "dependencia": [[int(a), r1(x), r1(y)] for a, x, y in par(dep)],
              "renovables": {"campos": ["año", "España, total", "UE, total", "España, electricidad", "UE, electricidad"],
                             "serie": [[int(a), r1(x), r1(y), r1(elc[a].get("ES")), r1(elc[a].get("EU27_2020"))] for a, x, y in par(ren)]},
-             "hogares": {"campos": ["semestre", "España", "UE"], "unidad": "€/kWh con impuestos", "luz": par(luz), "gas": par(gas)},
+             "hogares": {"campos": ["semestre", "España", "UE"], "unidad": "€/kWh con impuestos", "luz": par(luz), "gas": par(gas),
+                         "tramos": {"semestre": ult(luz), "campos": ["consumo anual", "España", "UE"], "datos": tramos}},
              "paises": {"fechas": [ult(dep), ult(ren), ult(luz), ult(gas)], "campos": ["país", "dependencia %", "renovables %", "luz €/kWh", "gas €/kWh"],
                         "datos": [[n, r1(dep[ult(dep)].get(g)), r1(ren[ult(ren)].get(g)), luz[ult(luz)].get(g), gas[ult(gas)].get(g)] for g, n in PAISES.items()]}}
 

@@ -104,19 +104,29 @@ def energia(b, D):
     tot, ren = sum(s12), sum(s12[:E["renovables"]])
     mix = sorted(zip(nom, s12), key=lambda x: -x[1])
     fin = u.mes(E["serie"][-1][0])
-    resp = (f"Los hogares españoles pagaban la luz a <b>{cts(l[1])} por kWh</b>, impuestos incluidos, en el {sem(l[0])}: un {n(abs(l[1] / l1[1] - 1) * 100, 1)} % {'más' if l[1] > l1[1] else 'menos'} que un año antes. "
-            f"La media de la Unión Europea era de {cts(l[2])}. En el mercado mayorista, el precio medio de {u.mes(m[0])} fue de {n(m[1], 1)} €/MWh. Fuentes: Eurostat y Ember.")
+    T = D["hogares"]["tramos"]["datos"]
+    hogar = "un hogar que gasta entre 2.500 y 4.999 kWh al año"
+    dif = lambda x: round((x[1] - x[2]) * 100, 2)
+    caros = [x for x in T if dif(x) > 0]
+    frase = lambda x: f"{x[0][0].lower() + x[0][1:]} al año ({n(x[1] * 100, 2)} céntimos frente a {n(x[2] * 100, 2)})"
+    por_tramo = ("España es más cara que la media europea en todos los tramos de consumo." if len(caros) == len(T) else
+                 f"España es más cara que la media europea en los hogares que gastan {lista([frase(x) for x in caros])}, y no lo es en los demás tramos." if caros else
+                 "España no supera la media europea en ningún tramo de consumo.")
+    resp = (f"En España, {hogar} pagaba la luz a <b>{cts(l[1])} por kWh</b>, impuestos incluidos, en el {sem(l[0])}: un {n(abs(l[1] / l1[1] - 1) * 100, 1)} % {'más' if l[1] > l1[1] else 'menos'} que un año antes. "
+            f"La media de la Unión Europea para ese consumo era de {cts(l[2])}. En el mercado mayorista, el precio medio de {u.mes(m[0])} fue de {n(m[1], 1)} €/MWh. Fuentes: Eurostat y Ember.")
     u.ficha("precio-luz", "Precio de la luz en España: hogares, mayorista y renovables",
-        f"Los hogares pagan la luz a {cts(l[1])} por kWh en España ({sem(l[0])}). Comparación con Europa, mercado mayorista, gas y renovables.", f"Datos del {sem(l[0])}", resp,
-        [("Datos clave", u.t(["Dato", "España", "Un año antes", "Fecha"], [("Luz en los hogares, con impuestos", f"{cts(l[1])}/kWh", cts(l1[1]), sem(l[0])), ("Gas en los hogares, con impuestos", f"{cts(g[1])}/kWh", cts(g1[1]), sem(g[0])),
+        f"Un hogar de consumo medio paga la luz a {cts(l[1])} por kWh en España ({sem(l[0])}). Precio según el consumo, comparación con Europa, mercado mayorista y gas.", f"Datos del {sem(l[0])}", resp,
+        [("Datos clave", u.t(["Dato", "España", "Un año antes", "Fecha"], [("Luz en los hogares (2.500 a 4.999 kWh al año), con impuestos", f"{cts(l[1])}/kWh", cts(l1[1]), sem(l[0])), ("Gas en los hogares, con impuestos", f"{cts(g[1])}/kWh", cts(g1[1]), sem(g[0])),
             ("Precio mayorista de la luz", f"{n(m[1], 1)} €/MWh", n(m1[1], 1), u.mes(m[0])), ("Energía que se importa", u.p(dep[1]), u.p(D["dependencia"][-2][1]), str(dep[0]))])),
+         ("Precio de la luz según el consumo del hogar", u.t(["Consumo al año", "España, cts/kWh", "UE, cts/kWh", "Diferencia"], [(x[0], n(x[1] * 100, 2), n(x[2] * 100, 2), b.sg(dif(x), 2)) for x in T])
+             + f"<p>Precios del {sem(l[0])}, con impuestos. {por_tramo} El kWh suele salir más caro cuanto menos se consume, porque los costes fijos de la factura se reparten entre menos kWh. Fuente: Eurostat, <a href=\"https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table\">nrg_pc_204</a>.</p>"),
          ("De dónde sale la electricidad", u.t(["Fuente", "GWh en 12 meses", "% del total"], [(a, n0(x), u.pc(x, tot)) for a, x in mix]) + f"<p>Generación neta en los 12 meses hasta {fin}. Las renovables suman el {u.pc(ren, tot)}; el bombeo no cuenta como renovable.</p>"),
          ("Comparación europea", u.t(["País", "Luz, €/kWh", "Gas, €/kWh", "Energía importada", "Renovables en toda la energía"], [(x[0], n(x[3], 4), n(x[4], 4), u.p(x[1]), u.p(x[2])) for x in D["paises"]["datos"]])),
          ("Evolución del precio de la luz en los hogares", u.t(["Semestre", "España, €/kWh", "UE, €/kWh"], [(sem(x[0]), n(x[1], 4), n(x[2], 4)) for x in reversed(L[-16:])]))],
-        [("¿Es más cara la luz en España que en Europa?", f"{'No' if l[1] < l[2] else 'Sí'}: en el {sem(l[0])} los hogares españoles pagaban {cts(l[1])} por kWh y la media de la Unión Europea era de {cts(l[2])}, impuestos incluidos."),
+        [("¿Es más cara la luz en España que en Europa?", f"{'Depende del consumo' if 0 < len(caros) < len(T) else 'Sí' if caros else 'No'}. En el {sem(l[0])}, {hogar} pagaba {cts(l[1])} por kWh en España y {cts(l[2])} de media en la Unión Europea, impuestos incluidos. {por_tramo}"),
          ("¿Cuánta electricidad renovable produce España?", f"El {u.pc(ren, tot)} de la electricidad generada en los 12 meses hasta {fin}. Las dos mayores fuentes fueron {mix[0][0].lower()} ({u.pc(mix[0][1], tot)}) y {mix[1][0].lower()} ({u.pc(mix[1][1], tot)})."),
          ("¿Cuánta energía importa España?", f"El {u.p(dep[1])} de la que usa, según Eurostat ({dep[0]}), frente al {u.p(dep[2])} de la Unión Europea. Incluye el petróleo y el gas, no solo la electricidad.")],
-        "Precio de los hogares: Eurostat, tramo de consumo medio, con todos los impuestos. Precio mayorista: Ember, con datos de ENTSO-E (licencia CC BY 4.0); es la media del mercado diario y no incluye peajes ni impuestos. Generación, dependencia y renovables: Eurostat. "
+        "Precio de los hogares: Eurostat, con todos los impuestos. Si no se indica otra cosa, es el de los hogares que gastan entre 2.500 y 4.999 kWh de luz, o entre 20 y 200 GJ de gas, al año. Precio mayorista: Ember, con datos de ENTSO-E (licencia CC BY 4.0); es la media del mercado diario y no incluye peajes ni impuestos. Generación, dependencia y renovables: Eurostat. "
         "El precio de cada factura depende de la tarifa y la potencia contratadas. Los últimos datos de Eurostat son provisionales. " + SIN_IPC,
         "energia", sem(l[0]), "Precio de la luz")
 

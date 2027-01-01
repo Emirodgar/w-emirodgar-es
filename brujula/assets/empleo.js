@@ -370,7 +370,7 @@
     $('#fecha').textContent = 'Electricidad: ' + mesT(a[0]) + ' · precio mayorista: ' + mesT(m[0]) + ' · hogares: ' + sem(luz[0]) + ' · dependencia: ' + dep[0];
     kpis([['Electricidad renovable', n(ren(a), 1) + ' %', 'hace un año, ' + n(ren(a1), 1) + ' % · 12 meses hasta ' + mesT(a[0])],
           ['Precio mayorista de la luz', n(m[1], 1) + ' €/MWh', 'hace un año, ' + n(m1[1], 1) + ' · ' + mesT(m[0])],
-          ['Luz en los hogares', n(luz[1] * 100, 1) + ' cts/kWh', sg(v(luz[1], luz1[1]), 1) + ' % en un año · UE: ' + n(luz[2] * 100, 1)],
+          ['Luz en los hogares', n(luz[1] * 100, 1) + ' cts/kWh', sg(v(luz[1], luz1[1]), 1) + ' % en un año · UE: ' + n(luz[2] * 100, 1) + ' · hogar de 2.500 a 4.999 kWh al año'],
           ['Gas en los hogares', n(gas[1] * 100, 1) + ' cts/kWh', sg(v(gas[1], gas1[1]), 1) + ' % en un año · UE: ' + n(gas[2] * 100, 1)],
           ['Energía que viene de fuera', n(dep[1], 1) + ' %', 'Unión Europea: ' + n(dep[2], 1) + ' % · ' + dep[0]],
           ['Renovables en toda la energía', n(r[1], 1) + ' %', 'Unión Europea: ' + n(r[2], 1) + ' % · ' + r[0]]]);
@@ -389,12 +389,15 @@
     chart('mayorista', { type: 'line', data: { labels: col(M, 0), datasets: [linea('España', col(M, 1), COL.acc), linea('Alemania', col(M, 2), COL.blue), linea('Francia', col(M, 3), '#a78bfa')] },
       options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return mesT(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' €/MWh'; } } } }, scales: { x: ejeAnios(M), y: Object.assign({ min: 0 }, eje(' €')) } } });
     $('#mayon').textContent = 'Media mensual del mercado diario, en €/MWh (100 €/MWh son 10 céntimos por kWh). No incluye peajes ni impuestos.';
-    var HN = { luz: 'Precio con impuestos de un hogar que gasta entre 2.500 y 5.000 kWh al año.', gas: 'Precio con impuestos de un hogar que gasta entre 20 y 200 GJ al año (de 5.600 a 55.600 kWh).' };
+    var HN = { luz: 'Precio con impuestos de un hogar que gasta entre 2.500 y 4.999 kWh al año.', gas: 'Precio con impuestos de un hogar que gasta entre 20 y 200 GJ al año (de 5.600 a 55.600 kWh).' };
     tabs('hog', [['luz', 'Luz'], ['gas', 'Gas']], function (k) {
       var H = D.hogares[k]; $('#hogn').textContent = HN[k];
       chart('hogares', { type: 'line', data: { labels: col(H, 0), datasets: [linea('España', H.map(function (x) { return x[1] * 100; }), COL.acc), linea('Unión Europea', H.map(function (x) { return x[2] * 100; }), COL.blue)] },
         options: { interaction: idx, plugins: { legend: leyenda, tooltip: { callbacks: { title: function (t) { return sem(t[0].label); }, label: function (c) { return c.dataset.label + ': ' + n(c.parsed.y, 1) + ' cts/kWh'; } } } }, scales: { x: ejeAnios(H), y: Object.assign({ min: 0 }, eje(' cts')) } } });
     });
+
+    var TR = D.hogares.tramos; $('#trs').textContent = '(' + sem(TR.semestre) + ')';
+    $('#tramos').innerHTML = TR.datos.map(function (x) { var d = (x[1] - x[2]) * 100; return '<tr><td>' + esc(x[0]) + '</td><td>' + n(x[1] * 100, 2) + '</td><td>' + n(x[2] * 100, 2) + '</td><td>' + sg(d, 2) + '</td></tr>'; }).join('');
 
     var dos = function (id, s, i, j, max, c) {
       c(id, { type: 'line', data: { labels: col(s, 0), datasets: [linea('España', col(s, i), COL.acc), linea('Unión Europea', col(s, j), COL.blue)] },
