@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-12-23
-date_modified: 2026-12-30
+date_modified: 2027-01-01
 folder: analisis
 permalink: ola-ciberataques-ia-espana
 area: [seguridad]
@@ -44,11 +44,13 @@ La Agencia Española de Protección de Datos (AEPD) recibió [1.771 notificacion
 | Enero a noviembre de 2026 | 8.861 |
 | Solo octubre y noviembre de 2026 | 3.347 |
 
-Octubre y noviembre suman más avisos que todo 2025. Y no son despistes: el 82% de las notificaciones de noviembre presentadas por el formulario de la AEPD declara un origen malintencionado y el 76%, un acceso no autorizado a sistemas de información.
+La subida venía de antes del otoño: 216 avisos en enero, 786 en marzo, 919 en julio, 1.576 en octubre. Octubre y noviembre suman más que todo 2025.
+
+Y no son despistes: el 82% de las notificaciones de noviembre presentadas por el formulario de la AEPD declara un origen malintencionado y el 76%, un acceso no autorizado a sistemas de información.
 
 Dos matices antes de seguir:
 
-- **Una notificación no es un ciberataque.** Si cae un proveedor que trabaja para cien empresas, puede haber cien avisos por un solo ataque.
+- **Una notificación no es un ciberataque.** Si cae un proveedor que trabaja para cien empresas, puede haber cien avisos por un solo ataque. Cuando leáis que España ha sufrido [9.000 ciberataques en un año](https://theobjective.com/tecnologia/2027-01-01/calendario-adviento-hackers-brechas-seguridad-2026/), esa cifra son avisos a la AEPD: 9.129 entre diciembre de 2025 y noviembre de 2026. También cuentan los errores internos, como un correo enviado a quien no era.
 - **Las personas avisadas no han crecido al mismo ritmo.** Las organizaciones declararon unos 209 millones de comunicaciones a afectados en 2025 y unos 172 millones en los últimos doce meses. Son avisos, no personas distintas, así que una misma persona cuenta varias veces.
 
 Hay muchas más brechas, pero de media más pequeñas: el 63% de las de noviembre afectó a menos de 1.000 personas. Mi lectura, y es una suposición, es que ahora sale rentable atacar a organizaciones que antes no compensaban el esfuerzo.
@@ -59,11 +61,23 @@ Hay muchas más brechas, pero de media más pequeñas: el 63% de las de noviembr
 - **Redsys.** Quedaron expuestas [unas 500.000 tarjetas](https://www.infobae.com/espana/2026/12/19/mas-de-20-ciberataques-en-una-semana-en-espana-la-oleada-de-brechas-de-seguridad-en-organismos-publicos-bancos-y-empresas-de-transporte-y-paqueteria-dispara-las-alertas/), según la propia compañía.
 - **Agencia Tributaria.** Entre el 4 y el 9 de diciembre alguien hizo consultas masivas para obtener el [nombre asociado a un NIF](https://www.infobae.com/espana/2026/12/17/la-agencia-tributaria-alerta-de-un-acceso-irregular-a-su-sede-electronica-que-permitio-consultar-nombres-y-apellidos-con-el-nif/). Usó certificados válidos de colaboradores, posiblemente robados. Según Hacienda, no se accedió a declaraciones ni a cuentas.
 - **GLS.** Entraron en la extranet que usan algunas empresas para gestionar envíos y accedieron a nombres, direcciones, correos y teléfonos.
+- **Iberia.** Alguien entró en el sistema de [equipajes extraviados](https://es.euronews.com/2026/12/25/ciberataque-sistema-equipajes-iberia-expone-datos-personales-dispara-alerta-fraudes) y quedaron expuestos teléfonos, números de billete, rutas y direcciones de entrega. La compañía dice que afecta a muy pocas personas, sin dar cifra, y descarta contraseñas y tarjetas.
 - **Revolut.** Es de septiembre y nadie rompió nada. La empresa [entregó los datos ella misma](https://techcrunch.com/2026/09/12/revolut-confirms-customer-data-breach-through-fake-government-requests/), documentos de identidad incluidos, tras recibir solicitudes falsas desde el dominio de correo de un organismo público real.
 
 No he encontrado a ninguna de estas organizaciones atribuyendo su incidente a la IA. La excepción en esta ola es la DGT, y ahí quien lo apunta es la investigación policial. En varios casos, la causa ni siquiera es pública.
 
-También circulan en la misma lista dos episodios de noviembre que no deberían estar ahí. En el parón aéreo de Estados Unidos, el Gobierno dijo que [no había indicios de ciberataque](https://news.northeastern.edu/2026/11/13/faa-ground-stop-telecommunications-issue/). En la caída mundial de Outlook, Microsoft [lo descartó](https://news.northeastern.edu/2026/11/13/global-microsoft-outage-cause/). No todo lo que se cae ha sido atacado.
+Cuidado también con las listas. Una que circula por redes, un calendario de adviento con 48 casos del 1 al 19 de diciembre, junta [incidentes confirmados, otros que solo reclama un grupo de atacantes y otros simplemente informados](https://theobjective.com/tecnologia/2027-01-01/calendario-adviento-hackers-brechas-seguridad-2026/). Que una empresa aparezca ahí no prueba que le hayan robado nada.
+
+También circulan como parte de la ola dos episodios de noviembre que no lo son. En el parón aéreo de Estados Unidos, el Gobierno dijo que [no había indicios de ciberataque](https://news.northeastern.edu/2026/11/13/faa-ground-stop-telecommunications-issue/). En la caída mundial de Outlook, Microsoft [lo descartó](https://news.northeastern.edu/2026/11/13/global-microsoft-outage-cause/). No todo lo que se cae ha sido atacado.
+
+## Un proveedor cae y avisan ochenta empresas
+
+En parte de los avisos de diciembre, el ataque no fue a la empresa que os escribe, sino a alguien que trabaja para ella.
+
+- **Ikea.** El acceso fue a Yotpo, la plataforma que [gestiona las reseñas de sus productos](https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html). Afecta a clientes a los que pidió opinión sobre compras de 2024 o anteriores. Por esa misma brecha han avisado a sus clientes [más de 80 empresas](https://www.escudodigital.com/ciberseguridad/mas-de-80-empresas-alertan-de-una-filtracion-de-datos-de-clientes-tras-el-ciberataque-a-su-proveedor-de-resenas-online.html) de varios países, entre ellas el Liverpool FC.
+- **Endesa.** Atacaron al proveedor con el que [firma contratos por vía digital](https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html). Salieron nombres y teléfonos, y también [DNI](https://www.diaridetarragona.com/sociedad/278980/ciberataque-proveedor-endesa-expone-datos-clientes-incluidos-dni-telefono.html). La empresa lo supo el 9 de diciembre y no ha dicho cuántos clientes son.
+
+Podéis confiar en una marca y no haber oído nunca el nombre de quien guarda vuestros datos por ella. Y en el caso de Ikea, hablamos de reseñas de hace dos años o más. ¿Para qué seguían ahí, asociadas a un correo?
 
 ## Lo que sí sabemos de la IA
 
@@ -82,6 +96,8 @@ La frase que mejor lo resume es de CERT-EU: las técnicas no son nuevas, la velo
 Nada de eso lo ha inventado la IA. Son años de tareas pendientes que se sostenían porque buscar fallos empresa por empresa era lento y caro. Ahora un agente puede hacerlo a todas horas y en miles de sitios a la vez.
 
 El margen para corregirlo también se encoge. En abril, CERT-EU recomendaba actualizar en días los sistemas expuestos a internet. Ahora pide hacerlo en uno o menos. Es lo que contaba en [la IA cierra la ventana del defensor](https://emirodgar.es/ia-ciberseguridad-ventana-defensor).
+
+Y cada vez hay más que corregir. Entre el 1 de enero y el 22 de diciembre se publicaron [124.307 vulnerabilidades](https://www.stingrai.io/blog/cve-statistics-2026) en la base de datos pública de Estados Unidos, 2,6 veces las de todo 2025. Solo el 0,23% figura en el catálogo oficial de fallos que ya se están explotando, así que el problema está en saber cuáles corren prisa.
 
 La IA no ha creado el agujero. Ha abaratado encontrarlo.
 
@@ -110,8 +126,11 @@ Seguiremos discutiendo cuánta culpa tiene la IA. Mientras tanto, las contraseñ
 ## Fuentes
 
 - AEPD, [Notificaciones de brechas de datos personales, noviembre de 2026](https://www.aepd.es/documento/informe-brechas-noviembre-2026.pdf). Los porcentajes son cálculos propios sobre las 1.692 notificaciones recibidas por formulario, y el acumulado de enero a noviembre es la suma de sus datos mensuales.
+- The Objective, [La IA dinamita la seguridad de las empresas españolas](https://theobjective.com/tecnologia/2027-01-01/calendario-adviento-hackers-brechas-seguridad-2026/) (enero de 2027). Da 8.865 avisos de enero a noviembre; aquí mantengo 8.861, que es lo que suman los datos mensuales del último informe de la AEPD.
 - AEPD, [Primera notificación de una brecha causada por un ataque ejecutado mediante un agente de IA](https://www.aepd.es/prensa-y-comunicacion/blog/primera-notiviacion-brecha-datos-personales-causada-por-ataque-ejecutado-mediante-agente-ia) (septiembre de 2026).
 - Sobre la DGT: [Segre](https://www.segre.com/es/sociedad/261230/prision-provisional-fianza-autor-ciberataque-dgt-ia_1442066.html), [Motor.es](https://motor.es/noticias/ciberataque-dgt-detenido-prision-todo-lo-que-se-sabe-2026118602.html), [Ara](https://es.ara.cat/sociedad/detenido-barcelona-presunto-autor-ciberataque-paralizado-dgt_1_5956943.html), [elDiario.es](https://www.eldiario.es/motor/tecnologia/web-dgt-cae-ciberataque_1_13764241.html) y [El Mundo](https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html) (29 y 30 de diciembre de 2026).
+- Sobre los proveedores: [elDiario.es, Ikea](https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html), [elDiario.es, Endesa](https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html), [Diari de Tarragona](https://www.diaridetarragona.com/sociedad/278980/ciberataque-proveedor-endesa-expone-datos-clientes-incluidos-dni-telefono.html) y [Escudo Digital](https://www.escudodigital.com/ciberseguridad/mas-de-80-empresas-alertan-de-una-filtracion-de-datos-de-clientes-tras-el-ciberataque-a-su-proveedor-de-resenas-online.html) (diciembre de 2026).
+- Stingrai, [CVE Statistics 2026](https://www.stingrai.io/blog/cve-statistics-2026), recuento propio sobre la base de datos NVD hasta el 22 de diciembre de 2026.
 - CERT-EU, [AI-driven attacks are here. Close the doors before the break](https://cert.europa.eu/blog/close-the-doors-before-the-break) (diciembre de 2026).
 - Infobae, [Más de 20 ciberataques en una semana en España](https://www.infobae.com/espana/2026/12/19/mas-de-20-ciberataques-en-una-semana-en-espana-la-oleada-de-brechas-de-seguridad-en-organismos-publicos-bancos-y-empresas-de-transporte-y-paqueteria-dispara-las-alertas/) (diciembre de 2026).
 - Northeastern University, sobre [el parón aéreo](https://news.northeastern.edu/2026/11/13/faa-ground-stop-telecommunications-issue/) y [la caída de Microsoft](https://news.northeastern.edu/2026/11/13/global-microsoft-outage-cause/) (noviembre de 2026).
