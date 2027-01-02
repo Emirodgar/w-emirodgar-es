@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-09-10
-date_modified: 2026-11-30
+date_modified: 2027-01-02
 folder: ia
 permalink: deepfakes-desinformacion-ia
 ---
@@ -57,6 +57,20 @@ Durante años hemos asociado la desinformación con noticias falsas, fotos manip
 El contexto técnico favorece la tercera. Según el [informe Bad Bot de Thales Imperva de 2026](https://cpl.thalesgroup.com/sites/default/files/content/campaigns/badbot/2026-thales-bad-bot-report.pdf), el tráfico automatizado fue el **53% del tráfico web en 2025**. No todo es desinformación, ni mucho menos: buena parte son rastreadores legítimos, como contamos en las [huellas digitales de los robots](https://emirodgar.es/huellas-digitales-robots). Pero da una idea del terreno.
 
 Es lo que se ha llamado la teoría del "Internet muerto". Creo que la gran amenaza para la confianza pública quizá no sea acabar creyendo algo falso, sino perder la capacidad de distinguir qué parte de lo que leemos es auténtica, cuál se ha seleccionado deliberadamente y cuál se ha fabricado para nosotros.
+
+### Un hilo entero sin nadie dentro
+
+Las conversaciones fabricadas no son solo cosa de la política. Imaginad un foro de café. Alguien cuenta que ha cambiado de molinillo y que la diferencia es enorme. A los tres minutos otro responde que tiene una pinta estupenda, un tercero pregunta dónde se compra y un cuarto deja varios párrafos impecables sobre la importancia de la molienda. Nadie dice qué café usa, nadie se queja del ruido y nadie vuelve al día siguiente. El hilo solo espera a que una persona de verdad pinche en el enlace.
+
+El ejemplo es inventado, pero el patrón os sonará. Y tiene lógica económica: generar esas cuatro respuestas cuesta casi nada y basta con que pique uno.
+
+Leer bien el texto ya no es suficiente, porque el texto suele estar perfecto. Yo me fijo más en lo que lo rodea:
+
+- **El historial de la cuenta**: si lleva tiempo, si habla de más cosas y si alguna vez ha discrepado de alguien.
+- **Si contesta a lo que se le pregunta** o suelta una parrafada que valdría para cualquier hilo.
+- **Los detalles incómodos**: quien ha usado algo de verdad casi siempre tiene una pega.
+
+Ninguna de estas señales prueba nada por sí sola. Hay humanos que escriben como un manual y bots con años de historial. Lo que más me preocupa es el efecto contrario: que acabemos tratando como máquina a quien sí estaba ahí.
 
 ## No hace falta un vídeo: basta una estadística falsa
 

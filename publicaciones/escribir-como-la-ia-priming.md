@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-11-10
+date_modified: 2027-01-02
 folder: ia
 permalink: escribir-como-la-ia-priming
 ---
@@ -50,6 +51,16 @@ En la práctica, Lazer lo traduce en tres hábitos:
 - **Contar una historia personal** que solo tú puedes contar.
 
 Y añade una pregunta sencilla que conviene incorporar a la revisión final, junto con la ortografía y la gramática: *¿esto suena a IA?*
+
+## El error humano cotiza al alza
+
+Durante años una falta de ortografía restaba credibilidad. Ahora a veces la suma: ves una tilde perdida o una frase que se enreda y piensas que ahí detrás hay una persona. La IA ha puesto en valor el error humano, algo que pocos habríamos imaginado.
+
+¿Durará? Mi suposición es que no mucho, al menos con la ortografía. Pedirle a un modelo que meta dos erratas y se coma una coma no cuesta nada, y en cuanto la falta dé credibilidad habrá quien la fabrique. Una errata es una señal muy barata de falsificar.
+
+Hay otras cosas más difíciles de imitar: contar qué salió mal en un proyecto, cambiar de opinión y explicar por qué, o sostener durante años una manía reconocible. Eso pide tener un pasado, y que alguien pueda comprobarlo.
+
+Así que no os recomiendo escribir con faltas para parecer humanos. Yo seguiré corrigiendo las mías, aunque alguna se escapará.
 
 ## Lo que me llevo
 

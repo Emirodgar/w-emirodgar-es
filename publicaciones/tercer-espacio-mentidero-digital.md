@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-10-12
+date_modified: 2027-01-02
 folder: analisis
 permalink: tercer-espacio-mentidero-digital
 ---
@@ -42,6 +43,14 @@ Podría pensarse que la conversación sigue, solo que en otro canal. Los datos n
 Mi explicación, que es una hipótesis, tiene tres partes. El mentidero digital no te sienta junto al vecino que piensa distinto, sino con quien el algoritmo cree que te va a enganchar. No cuesta nada irse de la conversación, que es una virtud del bar: tenías que volver a verle la cara mañana. Y lo que se premia no es hablar, sino reaccionar. Ya lo vimos con [los móviles y los jóvenes](https://emirodgar.es/impacto-moviles-jovenes): la ira se difunde más que lo neutro.
 
 Tampoco quiero idealizar. El mentidero también difundía bulos, y el nombre lo dice. La diferencia es que el bulo del bar tenía alcance de barrio y dueño conocido.
+
+## ¿Y si al otro lado no hay nadie?
+
+En el mentidero podían mentirte, pero te mentía alguien. En un foro abierto eso ya no está garantizado: hay [hilos enteros fabricados](https://emirodgar.es/deepfakes-desinformacion-ia), con cuentas que preguntan, responden y se dan la razón entre ellas. Lo triste es pasar media hora discutiendo en serio con algo que no sabe que existes.
+
+Creo que los espacios abiertos serán los que peor lo lleven, porque entrar no cuesta nada, tampoco a un bot. Aguantarán mejor los que piden algo a cambio: un grupo pequeño donde se conocen los nombres, una lista de correo sobre un tema muy concreto, una comunidad donde la reputación tarda años en ganarse, una quedada. Es una suposición, pero encaja con lo que describía Oldenburg, porque lo que sostiene el sitio son los habituales.
+
+Tiene un coste. Lo que se cierra también deja de ser accesible para quien llega de nuevas, y muchos aprendimos leyendo foros en los que no conocíamos a nadie.
 
 ## Un apunte sobre Byung-Chul Han
 
