@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:37:52+00:00",
+ "actualizado": "2027-01-02T16:28:24+00:00",
  "ventana_dias": 30,
  "aviso": "Canales públicos de YouTube (feed RSS: últimos 15 vídeos, con las visualizaciones de la captura; sin seguidores) y de Bluesky (publicaciones propias, sin respuestas ni reposts; sin visualizaciones). Los canales sin confirmar se marcan en 'origen'.",
  "canales": [
@@ -89,7 +89,7 @@
    "primero": "2026-11-16",
    "ultimo": "2026-12-18",
    "ventana": {
-    "dias": 23,
+    "dias": 24,
     "mensajes": 5,
     "por_dia": 0.2,
     "vistas_total": 2545,
@@ -182,10 +182,10 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 117,
-    "por_dia": 3.9,
-    "vistas_total": 271387,
-    "vistas_mediana": 248,
+    "mensajes": 105,
+    "por_dia": 3.5,
+    "vistas_total": 261449,
+    "vistas_mediana": 272,
     "vistas_por_seguidor": null,
     "temas": {
      "economía": 2,
@@ -194,14 +194,10 @@
     },
     "con_tema": 4,
     "formatos": {
-     "vídeo": 117
+     "vídeo": 105
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 12
-     },
      {
       "f": "2026-12-03",
       "n": 2
@@ -482,24 +478,20 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 22,
+    "mensajes": 21,
     "por_dia": 0.7,
-    "vistas_total": 37072,
-    "vistas_mediana": 744,
+    "vistas_total": 34825,
+    "vistas_mediana": 609,
     "vistas_por_seguidor": null,
     "temas": {
      "corrupción y justicia": 1
     },
     "con_tema": 1,
     "formatos": {
-     "vídeo": 22
+     "vídeo": 21
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 1
-     },
      {
       "f": "2026-12-03",
       "n": 1
@@ -765,7 +757,7 @@
    "primero": "2026-09-10",
    "ultimo": "2026-12-29",
    "ventana": {
-    "dias": 10,
+    "dias": 11,
     "mensajes": 3,
     "por_dia": 0.3,
     "vistas_total": 1489,
@@ -843,7 +835,7 @@
    "url": "https://bsky.app/profile/psoe-cef.bsky.social",
    "nombre": "PSOE",
    "origen": "hallado_por_nombre",
-   "seguidores": 19020,
+   "seguidores": 19022,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -964,14 +956,18 @@
     {
      "f": "2027-01-01",
      "n": 19020
+    },
+    {
+     "f": "2027-01-02",
+     "n": 19022
     }
    ],
-   "mensajes_archivados": 226,
+   "mensajes_archivados": 227,
    "primero": "2026-08-16",
-   "ultimo": "2027-01-01",
+   "ultimo": "2027-01-02",
    "ventana": {
-    "dias": 28,
-    "mensajes": 23,
+    "dias": 29,
+    "mensajes": 24,
     "por_dia": 0.8,
     "vistas_total": 0,
     "vistas_mediana": null,
@@ -982,7 +978,7 @@
     },
     "con_tema": 4,
     "formatos": {
-     "imagen": 9,
+     "imagen": 10,
      "vídeo": 8,
      "enlace": 5,
      "texto": 1
@@ -1048,10 +1044,23 @@
      {
       "f": "2027-01-01",
       "n": 2
+     },
+     {
+      "f": "2027-01-02",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2027-01-02T13:21:54.779Z",
+     "t": "La diputada socialista, @evagranados.bsky.social, reclama a Feijóo que acabe con el oscurantismo de las negociaciones con Vox antes de la investidura. Más información en la web: www.psoe.es/actualidad/n...",
+     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n64slyllv22p",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2027-01-01T17:21:16.146Z",
      "t": "¡Buenas tardes! Os compartimos la agenda del PSOE del sábado 2 de enero. www.psoe.es/agenda/1-de-...",
@@ -1086,15 +1095,6 @@
      "v": null,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-29T20:34:08.771Z",
-     "t": "🗓️ ¡Buenas noches! Os compartimos la agenda del PSOE del miércoles 30 de diciembre. www.psoe.es/agenda/previ...",
-     "u": "https://bsky.app/profile/psoe-cef.bsky.social/post/3n5tiv7dawc2k",
-     "v": null,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -1227,13 +1227,17 @@
     {
      "f": "2027-01-01",
      "n": 23832
+    },
+    {
+     "f": "2027-01-02",
+     "n": 23832
     }
    ],
    "mensajes_archivados": 196,
    "primero": "2026-09-28",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 10,
+    "dias": 11,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 0,
@@ -1307,7 +1311,7 @@
    "url": "https://bsky.app/profile/movimientosumar.es",
    "nombre": "Sumar",
    "origen": "enlazado_web",
-   "seguidores": 15149,
+   "seguidores": 15150,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1428,27 +1432,31 @@
     {
      "f": "2027-01-01",
      "n": 15149
+    },
+    {
+     "f": "2027-01-02",
+     "n": 15150
     }
    ],
-   "mensajes_archivados": 100,
+   "mensajes_archivados": 101,
    "primero": "2026-09-22",
-   "ultimo": "2026-12-28",
+   "ultimo": "2027-01-02",
    "ventana": {
     "dias": 30,
-    "mensajes": 17,
+    "mensajes": 18,
     "por_dia": 0.6,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
     "temas": {
+     "economía": 2,
      "empleo": 1,
-     "economía": 1,
      "corrupción y justicia": 1,
      "seguridad": 1
     },
-    "con_tema": 3,
+    "con_tema": 4,
     "formatos": {
-     "texto": 7,
+     "texto": 8,
      "imagen": 5,
      "enlace": 5
     },
@@ -1509,10 +1517,23 @@
      {
       "f": "2026-12-28",
       "n": 1
+     },
+     {
+      "f": "2027-01-02",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2027-01-02T09:40:26.260Z",
+     "t": "Estados Unidos e Israel vuelven a bombardear Irán. Es una nueva agresión ilegal que condenamos con toda firmeza. El proyecto de violencia e impunidad de Trump y Eisenkot pone en peligro a toda la región y va a desatar ot",
+     "u": "https://bsky.app/profile/movimientosumar.es/post/3n64g7xo4ls2x",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-28T07:34:51.257Z",
      "t": "Trump ha bombardeado Cuba. Es un crimen contra el derecho internacional y la Carta de Naciones Unidas, cometido contra un país que no le había atacado. Es terrorismo de Estado. Quien bombardea otro país para imponerle su",
@@ -1548,15 +1569,6 @@
      "fmt": [
       "texto"
      ]
-    },
-    {
-     "f": "2026-12-21T12:24:32.760Z",
-     "t": "Los indultos que aprobamos hoy devuelven parte de la justicia que dos personas honestas habían perdido.",
-     "u": "https://bsky.app/profile/movimientosumar.es/post/3n56jseihas2x",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
     }
    ]
   },
@@ -1567,7 +1579,7 @@
    "url": "https://bsky.app/profile/frenteamplio.info",
    "nombre": "Frente Amplio",
    "origen": "hallado_por_nombre",
-   "seguidores": 7575,
+   "seguidores": 7610,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1688,14 +1700,18 @@
     {
      "f": "2027-01-01",
      "n": 7575
+    },
+    {
+     "f": "2027-01-02",
+     "n": 7610
     }
    ],
-   "mensajes_archivados": 176,
+   "mensajes_archivados": 177,
    "primero": "2026-11-08",
-   "ultimo": "2026-12-28",
+   "ultimo": "2027-01-02",
    "ventana": {
-    "dias": 17,
-    "mensajes": 8,
+    "dias": 18,
+    "mensajes": 9,
     "por_dia": 0.5,
     "vistas_total": 0,
     "vistas_mediana": null,
@@ -1707,7 +1723,7 @@
     },
     "con_tema": 4,
     "formatos": {
-     "texto": 4,
+     "texto": 5,
      "imagen": 3,
      "vídeo": 1
     },
@@ -1736,10 +1752,23 @@
      {
       "f": "2026-12-28",
       "n": 2
+     },
+     {
+      "f": "2027-01-02",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2027-01-02T09:27:39.851Z",
+     "t": "Trump solo busca desestabilizar el mundo y cuenta con un aliado: el gobierno genocida de Israel. Una escalada que vulnera el derecho internacional y encarece la vida en todo el mundo. Feijóo y Abascal tiene que defender ",
+     "u": "https://bsky.app/profile/frenteamplio.info/post/3n64fj4re622x",
+     "v": null,
+     "fmt": [
+      "texto"
+     ]
+    },
     {
      "f": "2026-12-28T21:39:32.619Z",
      "t": "La agresión de hoy de Estados Unidos contra Cuba vuelve a evidenciar el desprecio de Trump por el derecho internacional y por la soberanía de los pueblos.",
@@ -1775,15 +1804,6 @@
      "fmt": [
       "imagen"
      ]
-    },
-    {
-     "f": "2026-12-23T10:29:00.254Z",
-     "t": "Primer día de legislatura y Vox ya ha hecho historia, la primera vez que la Fiscalía Europea acude al Supremo por un diputado español.",
-     "u": "https://bsky.app/profile/frenteamplio.info/post/3n5debm2pss2m",
-     "v": null,
-     "fmt": [
-      "texto"
-     ]
     }
    ]
   },
@@ -1794,7 +1814,7 @@
    "url": "https://bsky.app/profile/ehbildu.bsky.social",
    "nombre": "EH Bildu",
    "origen": "hallado_por_nombre",
-   "seguidores": 6726,
+   "seguidores": 6732,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -1915,15 +1935,19 @@
     {
      "f": "2027-01-01",
      "n": 6726
+    },
+    {
+     "f": "2027-01-02",
+     "n": 6732
     }
    ],
-   "mensajes_archivados": 276,
+   "mensajes_archivados": 277,
    "primero": "2026-11-17",
-   "ultimo": "2026-12-31",
+   "ultimo": "2027-01-02",
    "ventana": {
     "dias": 30,
-    "mensajes": 128,
-    "por_dia": 4.3,
+    "mensajes": 114,
+    "por_dia": 3.8,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -1936,17 +1960,13 @@
     },
     "con_tema": 10,
     "formatos": {
-     "vídeo": 105,
-     "imagen": 17,
+     "vídeo": 92,
+     "imagen": 16,
      "enlace": 4,
      "texto": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 15
-     },
      {
       "f": "2026-12-03",
       "n": 2
@@ -2042,10 +2062,23 @@
      {
       "f": "2026-12-31",
       "n": 4
+     },
+     {
+      "f": "2027-01-02",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2027-01-02T12:46:50.704Z",
+     "t": "Kubarekiko elkartasuna adierazi eta AEBen esku-hartze militarrak salatzeko mobilizazioetan parte hartu dugu, Hego Euskal Herriko hiriburuetan. Kubako herriak bere etorkizuna erabakitzeko duen eskubidea aldarrikatu eta bl",
+     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n64qnbyhzk2p",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-31T12:44:35.278556228Z",
      "t": "Beldurraren gainetik, ziurtasuna. Mehatxuaren aurrean, komunitatea. Ziurgabetasunaren aurrean, proiektua. Etsipenaren kontra, esperantza. Neguaren ostean, Euskal Udaberria. Urte berri on!",
@@ -2080,15 +2113,6 @@
      "v": null,
      "fmt": [
       "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-30T13:52:19.911Z",
-     "t": "Escucha el mensaje personal de fin de año de @aotegi.bsky.social, en el canal de WhatsApp de EH Bildu. 🔗 whatsapp.com/channel/0029...",
-     "u": "https://bsky.app/profile/ehbildu.bsky.social/post/3n5vcvmrxe22v",
-     "v": null,
-     "fmt": [
-      "vídeo"
      ]
     }
    ]
@@ -2221,15 +2245,19 @@
     {
      "f": "2027-01-01",
      "n": 4068
+    },
+    {
+     "f": "2027-01-02",
+     "n": 4068
     }
    ],
-   "mensajes_archivados": 259,
+   "mensajes_archivados": 262,
    "primero": "2026-11-16",
-   "ultimo": "2026-12-31",
+   "ultimo": "2027-01-02",
    "ventana": {
     "dias": 30,
-    "mensajes": 46,
-    "por_dia": 1.5,
+    "mensajes": 47,
+    "por_dia": 1.6,
     "vistas_total": 0,
     "vistas_mediana": null,
     "vistas_por_seguidor": null,
@@ -2242,16 +2270,12 @@
     "con_tema": 9,
     "formatos": {
      "imagen": 24,
-     "enlace": 20,
+     "enlace": 21,
      "texto": 1,
      "vídeo": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 2
-     },
      {
       "f": "2026-12-03",
       "n": 2
@@ -2347,10 +2371,41 @@
      {
       "f": "2026-12-31",
       "n": 4
+     },
+     {
+      "f": "2027-01-02",
+      "n": 3
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2027-01-02T13:22:05.283Z",
+     "t": "▶️ BNG condena os ataques dos Estados Unidos e Israel contra Irán ▶️ Trátase dunha agresión á marxe da legalidade internacional, da soberanía dos Pobos e da Carta das Nacións Unidas 🔗 www.bng.gal/novas/comuni...",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n64smcmmds26",
+     "v": null,
+     "fmt": [
+      "imagen"
+     ]
+    },
+    {
+     "f": "2027-01-02T11:01:26.378Z",
+     "t": "▶️ BNG denuncia que Rueda recorta as axudas ás familias máis vulnerables coa modificación dos criterios da “Tarxeta Benvida” ▶️ Ariadna Fernández pide unha rectificación porque cos novos requisitos a achega ás familias q",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n64kqsn6kk2w",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
+    {
+     "f": "2027-01-02T10:59:35.153Z",
+     "t": "▶️ BNG esixe ao PP unha moratoria real do eucalipto que controle novas plantacións e repoboacións en zonas queimadas ▶️ Montse Valcárcel denuncia que os propios datos da Xunta indican que esta especie aumentou un 10% en ",
+     "u": "https://bsky.app/profile/obloque.gal/post/3n64kniktg22e",
+     "v": null,
+     "fmt": [
+      "enlace"
+     ]
+    },
     {
      "f": "2026-12-31T11:53:22.931929581Z",
      "t": "🛍️ Mellor local, mellor galego! Cada compra conta e cada rúa gaña vida! Fronte ao modelo do PP que favorece as grandes superficies, desde o BNG apostamos polo comercio de proximidade, prezos xustos e apoio real ás persoa",
@@ -2364,33 +2419,6 @@
      "f": "2026-12-31T11:30:21.970Z",
      "t": "▶️ BNG pide a retirada da sanción á docente do IES Antón Fraguas ▶️ Cristina Fernández: “Estamos ante un caso de censura e control ideolóxico do Goberno do PP que nega o pensamento crítico da comunidade educativa” 🔗 www.",
      "u": "https://bsky.app/profile/obloque.gal/post/3n5xlgow6c22u",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-31T09:04:04.723006836Z",
-     "t": "En 2027 seguiremos a traballar por unha Galiza mellor, contigo! FELIZ ANINOVO! 🤍💙",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n5xdb4irmj2k",
-     "v": null,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-31T08:03:28.207659828Z",
-     "t": "Levamos décadas loitando contra proxectos que ameazan o noso territorio, os nosos recursos naturais e o futuro do país. Estivemos contra Ence, contra a depredación ambiental e hoxe estamos contra Altri. Onte, hoxe e Semp",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n5x7uqsn2h2i",
-     "v": null,
-     "fmt": [
-      "vídeo"
-     ]
-    },
-    {
-     "f": "2026-12-30T12:23:30.708276225Z",
-     "t": "O PP máis ultra e antigalego ataca a lingua propia de Galiza. Rueda e Feijóo son executores cómplices da man da ultradereita.",
-     "u": "https://bsky.app/profile/obloque.gal/post/3n5v5wsouta2b",
      "v": null,
      "fmt": [
       "imagen"
@@ -2526,6 +2554,10 @@
     {
      "f": "2027-01-01",
      "n": 206
+    },
+    {
+     "f": "2027-01-02",
+     "n": 206
     }
    ],
    "mensajes_archivados": 10,
@@ -2599,7 +2631,7 @@
    "url": "https://bsky.app/profile/adacolau.bsky.social",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 4232,
+   "seguidores": 4234,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2720,6 +2752,10 @@
     {
      "f": "2027-01-01",
      "n": 4232
+    },
+    {
+     "f": "2027-01-02",
+     "n": 4234
     }
    ],
    "mensajes_archivados": 3,
@@ -2775,7 +2811,7 @@
    "url": "https://bsky.app/profile/grufian.bsky.social",
    "nombre": "Gabriel Rufián",
    "origen": "hallado_por_nombre",
-   "seguidores": 47833,
+   "seguidores": 47837,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -2896,6 +2932,10 @@
     {
      "f": "2027-01-01",
      "n": 47833
+    },
+    {
+     "f": "2027-01-02",
+     "n": 47837
     }
    ],
    "mensajes_archivados": 126,
@@ -2969,7 +3009,7 @@
    "url": "https://bsky.app/profile/irenemonterog.bsky.social",
    "nombre": "Irene Montero",
    "origen": "hallado_por_nombre",
-   "seguidores": 38894,
+   "seguidores": 38891,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -3090,6 +3130,10 @@
     {
      "f": "2027-01-01",
      "n": 38894
+    },
+    {
+     "f": "2027-01-02",
+     "n": 38891
     }
    ],
    "mensajes_archivados": 40,

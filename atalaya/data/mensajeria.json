@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:37:52+00:00",
+ "actualizado": "2027-01-02T16:28:24+00:00",
  "ventana_dias": 30,
  "aviso": "Solo canales públicos de Telegram enlazados por la web de cada partido (o confirmados). Las visualizaciones son las de la primera captura de cada mensaje; los mensajes recientes pueden estar infravalorados. No es una medida de apoyo ni de alcance total. Los partidos sin canal confirmado no aparecen.",
  "canales": [
@@ -139,13 +139,17 @@
     {
      "f": "2027-01-01",
      "n": 5800
+    },
+    {
+     "f": "2027-01-02",
+     "n": 5800
     }
    ],
    "mensajes_archivados": 155,
    "primero": "2025-01-09",
    "ultimo": "2026-12-21",
    "ventana": {
-    "dias": 12,
+    "dias": 13,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 335,
@@ -348,13 +352,17 @@
     {
      "f": "2027-01-01",
      "n": 18300
+    },
+    {
+     "f": "2027-01-02",
+     "n": 18300
     }
    ],
    "mensajes_archivados": 159,
    "primero": "2026-05-11",
    "ultimo": "2026-12-23",
    "ventana": {
-    "dias": 10,
+    "dias": 11,
     "mensajes": 1,
     "por_dia": 0.1,
     "vistas_total": 2770,
@@ -557,6 +565,10 @@
     {
      "f": "2027-01-01",
      "n": 3920
+    },
+    {
+     "f": "2027-01-02",
+     "n": 3920
     }
    ],
    "mensajes_archivados": 182,
@@ -564,10 +576,10 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 23,
-    "por_dia": 0.8,
-    "vistas_total": 10610,
-    "vistas_mediana": 482,
+    "mensajes": 18,
+    "por_dia": 0.6,
+    "vistas_total": 8356,
+    "vistas_mediana": 476,
     "vistas_por_seguidor": 0.12,
     "temas": {
      "empleo": 1,
@@ -575,16 +587,12 @@
     },
     "con_tema": 2,
     "formatos": {
-     "imagen": 16,
-     "enlace": 4,
-     "texto": 3
+     "imagen": 14,
+     "texto": 2,
+     "enlace": 2
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 5
-     },
      {
       "f": "2026-12-03",
       "n": 2
@@ -690,7 +698,7 @@
    "url": "https://t.me/eajpnveus",
    "nombre": "EAJ-PNV",
    "origen": "enlazado_web",
-   "seguidores": 541,
+   "seguidores": 540,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -819,6 +827,10 @@
     {
      "f": "2027-01-01",
      "n": 541
+    },
+    {
+     "f": "2027-01-02",
+     "n": 540
     }
    ],
    "mensajes_archivados": 206,
@@ -1124,6 +1136,10 @@
     {
      "f": "2027-01-01",
      "n": 2840
+    },
+    {
+     "f": "2027-01-02",
+     "n": 2840
     }
    ],
    "mensajes_archivados": 147,
@@ -1131,10 +1147,10 @@
    "ultimo": "2026-12-31",
    "ventana": {
     "dias": 30,
-    "mensajes": 53,
-    "por_dia": 1.8,
-    "vistas_total": 27569,
-    "vistas_mediana": 535,
+    "mensajes": 49,
+    "por_dia": 1.6,
+    "vistas_total": 25578,
+    "vistas_mediana": 533,
     "vistas_por_seguidor": 0.19,
     "temas": {
      "seguridad": 2,
@@ -1143,17 +1159,13 @@
     },
     "con_tema": 5,
     "formatos": {
-     "imagen": 26,
-     "vídeo": 14,
-     "enlace": 10,
+     "imagen": 24,
+     "vídeo": 13,
+     "enlace": 9,
      "texto": 3
     },
-    "reenviados": 2,
+    "reenviados": 1,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 4
-     },
      {
       "f": "2026-12-03",
       "n": 2
@@ -1432,17 +1444,21 @@
     {
      "f": "2027-01-01",
      "n": 1420
+    },
+    {
+     "f": "2027-01-02",
+     "n": 1420
     }
    ],
-   "mensajes_archivados": 186,
+   "mensajes_archivados": 187,
    "primero": "2026-06-18",
-   "ultimo": "2026-12-31",
+   "ultimo": "2027-01-02",
    "ventana": {
-    "dias": 30,
+    "dias": 28,
     "mensajes": 19,
-    "por_dia": 0.6,
-    "vistas_total": 3627,
-    "vistas_mediana": 169,
+    "por_dia": 0.7,
+    "vistas_total": 3509,
+    "vistas_mediana": 164,
     "vistas_por_seguidor": 0.12,
     "temas": {
      "economía": 1,
@@ -1457,10 +1473,6 @@
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 1
-     },
      {
       "f": "2026-12-06",
       "n": 2
@@ -1512,10 +1524,23 @@
      {
       "f": "2026-12-31",
       "n": 2
+     },
+     {
+      "f": "2027-01-02",
+      "n": 1
      }
     ]
    },
    "ultimos": [
+    {
+     "f": "2027-01-02T13:23:48+00:00",
+     "t": "▶️ BNG condena os ataques dos Estados Unidos e Israel contra Irán ▶️ Trátase dunha agresión á marxe da legalidade internacional, da soberanía dos Pobos e da Carta das Nacións Unidas Comunicado da Executiva Nacional do BN",
+     "u": "https://t.me/bloquenacionalistagalego/2931",
+     "v": 117,
+     "fmt": [
+      "imagen"
+     ]
+    },
     {
      "f": "2026-12-31T09:02:08+00:00",
      "t": "En 2027 seguiremos a traballar por unha Galiza mellor, contigo! FELIZ ANINOVO! 🤍💙",
@@ -1548,15 +1573,6 @@
      "t": "HOMENAXE NACIONAL A CASTELAO · Sábado 9 de xaneiro. · 12 horas. · Intervirán: Fran Rei, Rosana Pérez e Ana Pontón. Achégate e participa!",
      "u": "https://t.me/bloquenacionalistagalego/2927",
      "v": 164,
-     "fmt": [
-      "imagen"
-     ]
-    },
-    {
-     "f": "2026-12-28T14:52:03+00:00",
-     "t": "Este martes 29 participa nas mobilizacións organizadas pola Asociación de Amizade galego-cubana \"Francisco Villamil\" e a Plataforma Galiza pola Paz, contra a agresión imperialista a Cuba. 🇨🇺 VIVA CUBA LIBRE!! Comparte! 🙋",
-     "u": "https://t.me/bloquenacionalistagalego/2926",
-     "v": 161,
      "fmt": [
       "imagen"
      ]
@@ -1699,6 +1715,10 @@
     {
      "f": "2027-01-01",
      "n": 83
+    },
+    {
+     "f": "2027-01-02",
+     "n": 83
     }
    ],
    "mensajes_archivados": 164,
@@ -1706,26 +1726,21 @@
    "ultimo": "2026-12-18",
    "ventana": {
     "dias": 30,
-    "mensajes": 3,
+    "mensajes": 2,
     "por_dia": 0.1,
-    "vistas_total": 25,
-    "vistas_mediana": 7,
+    "vistas_total": 13,
+    "vistas_mediana": 6,
     "vistas_por_seguidor": 0.08,
     "temas": {
-     "corrupción y justicia": 2
+     "corrupción y justicia": 1
     },
-    "con_tema": 2,
+    "con_tema": 1,
     "formatos": {
-     "imagen": 1,
      "vídeo": 1,
      "enlace": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 1
-     },
      {
       "f": "2026-12-03",
       "n": 1
@@ -1920,30 +1935,30 @@
     {
      "f": "2027-01-01",
      "n": 5000
+    },
+    {
+     "f": "2027-01-02",
+     "n": 5000
     }
    ],
    "mensajes_archivados": 185,
    "primero": "2026-09-28",
    "ultimo": "2026-12-31",
    "ventana": {
-    "dias": 30,
-    "mensajes": 13,
+    "dias": 26,
+    "mensajes": 11,
     "por_dia": 0.4,
-    "vistas_total": 6642,
+    "vistas_total": 5964,
     "vistas_mediana": 510,
     "vistas_por_seguidor": 0.1,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "texto": 9,
-     "enlace": 4
+     "texto": 8,
+     "enlace": 3
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 2
-     },
      {
       "f": "2026-12-08",
       "n": 1
@@ -2041,7 +2056,7 @@
    "url": "https://t.me/canalPSOE",
    "nombre": "PSOE",
    "origen": "enlazado_web",
-   "seguidores": 6840,
+   "seguidores": 6830,
    "historial_seguidores": [
     {
      "f": "2026-11-26",
@@ -2170,15 +2185,19 @@
     {
      "f": "2027-01-01",
      "n": 6840
+    },
+    {
+     "f": "2027-01-02",
+     "n": 6830
     }
    ],
    "mensajes_archivados": 177,
    "primero": "2026-09-09",
    "ultimo": "2027-01-01",
    "ventana": {
-    "dias": 28,
+    "dias": 29,
     "mensajes": 21,
-    "por_dia": 0.8,
+    "por_dia": 0.7,
     "vistas_total": 10050,
     "vistas_mediana": 489,
     "vistas_por_seguidor": 0.07,
@@ -2438,6 +2457,10 @@
     {
      "f": "2027-01-01",
      "n": 3220
+    },
+    {
+     "f": "2027-01-02",
+     "n": 3220
     }
    ],
    "mensajes_archivados": 155,
@@ -2445,22 +2468,18 @@
    "ultimo": "2026-12-25",
    "ventana": {
     "dias": 30,
-    "mensajes": 6,
+    "mensajes": 5,
     "por_dia": 0.2,
-    "vistas_total": 2356,
+    "vistas_total": 1942,
     "vistas_mediana": 413,
     "vistas_por_seguidor": 0.13,
     "temas": {},
     "con_tema": 0,
     "formatos": {
-     "imagen": 6
+     "imagen": 5
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 1
-     },
      {
       "f": "2026-12-03",
       "n": 1
@@ -2663,6 +2682,10 @@
     {
      "f": "2027-01-01",
      "n": 1010
+    },
+    {
+     "f": "2027-01-02",
+     "n": 1010
     }
    ],
    "mensajes_archivados": 1,
@@ -2821,40 +2844,39 @@
     {
      "f": "2027-01-01",
      "n": 593000
+    },
+    {
+     "f": "2027-01-02",
+     "n": 593000
     }
    ],
-   "mensajes_archivados": 244,
+   "mensajes_archivados": 255,
    "primero": "2026-10-29",
-   "ultimo": "2027-01-01",
+   "ultimo": "2027-01-02",
    "ventana": {
     "dias": 30,
-    "mensajes": 83,
-    "por_dia": 2.8,
-    "vistas_total": 4212220,
-    "vistas_mediana": 52200,
+    "mensajes": 89,
+    "por_dia": 3.0,
+    "vistas_total": 4359620,
+    "vistas_mediana": 51200,
     "vistas_por_seguidor": 0.09,
     "temas": {
-     "corrupción y justicia": 13,
-     "seguridad": 11,
-     "economía": 4,
+     "seguridad": 13,
+     "corrupción y justicia": 11,
+     "economía": 7,
      "empleo": 3,
-     "inmigración": 1,
-     "educación": 1,
      "sanidad": 1
     },
-    "con_tema": 26,
+    "con_tema": 27,
     "formatos": {
-     "imagen": 45,
-     "vídeo": 21,
-     "texto": 13,
-     "enlace": 4
+     "imagen": 47,
+     "vídeo": 20,
+     "texto": 17,
+     "enlace": 4,
+     "documento": 1
     },
     "reenviados": 0,
     "serie": [
-     {
-      "f": "2026-12-02",
-      "n": 5
-     },
      {
       "f": "2026-12-03",
       "n": 1
@@ -2953,54 +2975,58 @@
      },
      {
       "f": "2027-01-01",
-      "n": 2
+      "n": 5
+     },
+     {
+      "f": "2027-01-02",
+      "n": 8
      }
     ]
    },
    "ultimos": [
     {
-     "f": "2027-01-01T14:01:53+00:00",
-     "t": "“Devuélveme mi dinero” ya disponible en Amazon: https://amzn.eu/d/03ChPDu4",
-     "u": "https://t.me/Alviseperez/15323",
-     "v": 24900,
+     "f": "2027-01-02T15:22:31+00:00",
+     "t": "El informe de Inteligencia de las agencias de EEUU refleja que Irán incluyó a España y otros países como nuevos objetivos de atentados terroristas.",
+     "u": "https://t.me/Alviseperez/15334",
+     "v": 17100,
      "fmt": [
-      "vídeo"
+      "documento"
      ]
     },
     {
-     "f": "2027-01-01T08:05:47+00:00",
-     "t": "🔖 Desde hoy está disponible «Devuélveme mi dinero», el primer manual práctico para que dejen de robarte. Tras el n°1 en Amazon, mayor bestseller de 2026 en España y “mejor ensayo político de la década” según Forbes, lleg",
-     "u": "https://t.me/Alviseperez/15322",
-     "v": 46300,
+     "f": "2027-01-02T12:55:30+00:00",
+     "t": "🔴 IRÁN ANUNCIA ATAQUES A CABLES DE INTERNET PARA INTERRUMPIR INTERNET EN TODO MEDIO ORIENTE: La Guardia Revolucionaria iraní: «Pronto, internet en Medio Oriente quedará fuera de servicio». El Comandante de la Guardia Rev",
+     "u": "https://t.me/Alviseperez/15333",
+     "v": 37300,
      "fmt": [
-      "vídeo"
+      "texto"
      ]
     },
     {
-     "f": "2026-12-31T19:42:22+00:00",
-     "t": "¡Feliz Nochevieja! ¡Muchas ganas de veros de vuelta a todos en la batalla 2027!",
-     "u": "https://t.me/Alviseperez/15321",
-     "v": 55700,
+     "f": "2027-01-02T12:38:39+00:00",
+     "t": "Ni con el mayor bestseller de 2026 podemos meter la obra “Devuélveme mi Dinero” en ninguna gran plataforma de España. No importa: Tenemos las redes sociales. https://amzn.eu/d/0iL9eNyR",
+     "u": "https://t.me/Alviseperez/15332",
+     "v": 38100,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-31T17:57:43+00:00",
-     "t": "¡Feliz Nochevieja, familia!",
-     "u": "https://t.me/Alviseperez/15320",
-     "v": 57600,
+     "f": "2027-01-02T12:01:58+00:00",
+     "t": "Alvise Pérez pide al nuevo Gobierno PP-VOX que eliminan urgentemente toda limitación por uso de efectivo: “La inseguridad bancaria es un motivo más para despenalizar los pagos superiores a 1.000 euros entre profesionales",
+     "u": "https://t.me/Alviseperez/15331",
+     "v": 39900,
      "fmt": [
       "imagen"
      ]
     },
     {
-     "f": "2026-12-31T10:05:00+00:00",
-     "t": "",
-     "u": "https://t.me/Alviseperez/15319",
-     "v": 38500,
+     "f": "2027-01-02T11:41:01+00:00",
+     "t": "🔴 BLOQUEO TOTAL DEL GOLFO PÉRSICO: La Guardia Revolucionaria ejecuta el bloqueo total bajo amenaza de bombardeos a todo petrolero que intente cruzarlo. El precio del petróleo ya subió un 48,45% en 2026 y se prevén subida",
+     "u": "https://t.me/Alviseperez/15330",
+     "v": 41700,
      "fmt": [
-      "imagen"
+      "texto"
      ]
     }
    ]
@@ -3012,7 +3038,7 @@
    "url": "https://t.me/adacolau",
    "nombre": "Ada Colau",
    "origen": "hallado_por_nombre",
-   "seguidores": 2420,
+   "seguidores": 2430,
    "historial_seguidores": [
     {
      "f": "2026-11-28",
@@ -3133,6 +3159,10 @@
     {
      "f": "2027-01-01",
      "n": 2420
+    },
+    {
+     "f": "2027-01-02",
+     "n": 2430
     }
    ],
    "mensajes_archivados": 145,
