@@ -15,7 +15,7 @@
         "titulo": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años",
         "url": "https://www.elmundo.es/internacional/2027/01/01/6b378648fdddff22748b4592.html"
       },
-      "destacado": true
+      "destacado": false
     },
     {
       "fecha": "2027-01-01",
@@ -28,6 +28,48 @@
         "medio": "El Mundo",
         "titulo": "Vera, una niña nacida en Madrid, la primera bebé española de 2027",
         "url": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2027-01-02",
+      "edicion": "2027-01-02",
+      "titulo": "Ofensiva aérea de EEUU e Israel sobre Irán",
+      "categoria": "Internacional",
+      "descripcion": "Estados Unidos e Israel ejecutan ataques conjuntos contra instalaciones nucleares y de enriquecimiento de uranio en Irán, causando al menos 97 muertos según los balances oficiales confirmados.",
+      "relevancia": 5,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "El ataque contra Irán deja ya al menos 97 muertos",
+        "url": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html"
+      },
+      "destacado": true
+    },
+    {
+      "fecha": "2027-01-02",
+      "edicion": "2027-01-02",
+      "titulo": "Fallecimiento de Raúl Cimas",
+      "categoria": "Cultura",
+      "descripcion": "Muere a los 50 años en su domicilio de Guadalajara el actor y humorista Raúl Cimas, referente del stand-up comedy en España.",
+      "relevancia": 4,
+      "fuente": {
+        "medio": "The Objective",
+        "titulo": "Muere Raúl Cimas, uno de los pioneros del ‘stand-up comedy’ español, a los 50 años",
+        "url": "https://theobjective.com/cultura/cine/2027-01-02/muere-actor-humorista-raul-cimas/"
+      },
+      "destacado": false
+    },
+    {
+      "fecha": "2027-01-02",
+      "edicion": "2027-01-02",
+      "titulo": "Desalojos por incendio forestal en Granada",
+      "categoria": "Sociedad",
+      "descripcion": "La evolución del incendio forestal originado en Vélez de Benaudalla obliga a la evacuación preventiva de las poblaciones de Lagos y Lújar.",
+      "relevancia": 3,
+      "fuente": {
+        "medio": "El Mundo",
+        "titulo": "Desalojan la pedanía de Lagos y Lújar tras enviar un ES-Alert por el incendio de Vélez de Benaudalla (Granada)",
+        "url": "https://www.elmundo.es/andalucia/2027/01/02/6b38d067e9cf4a625b8b458a.html"
       },
       "destacado": false
     }
