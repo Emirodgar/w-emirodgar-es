@@ -7,7 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2026-11-22
-date_modified: 2026-11-30
+date_modified: 2027-01-02
 folder: ia
 permalink: ia-empleo-ampliar-capacidades
 ---
@@ -21,6 +21,12 @@ Cuando se habla de cómo cambiará el empleo, lo habitual es una lista de [profe
 Daron Acemoglu, David Autor y Simon Johnson lo plantean en un [documento de trabajo del NBER](https://www.nber.org/papers/w34854) de febrero de 2026. Llaman IA pro-trabajador a la que aumenta el valor de las habilidades humanas porque amplía lo que los trabajadores pueden hacer. Solo la tecnología que crea tareas nuevas es, para ellos, inequívocamente pro-trabajador. Y advierten de que los incentivos de empresas y desarrolladores, la inercia y una ideología favorable a la automatización pueden llevar a invertir poco en ese camino.
 
 No dicen que automatizar sea malo, y yo tampoco. El problema es que sustituir sea el objetivo por defecto. Mi suposición es que se elige porque es lo más fácil de medir: una plantilla más pequeña sale en el balance, unas personas más capaces no tanto.
+
+## ¿Quién se queda con la mejora?
+
+Ampliar capacidades tampoco garantiza que el trabajador salga ganando. Pensad en un estudio de arquitectura pequeño que automatiza parte de su trabajo y saca el triple de proyectos. El primer año es una ventaja enorme. Cuando todos los estudios hacen lo mismo, el cliente ya cuenta con ello y lo normal es que baje el precio de cada proyecto.
+
+No usar la herramienta tampoco es una salida, porque te quedas fuera antes. Lo que yo haría es aprovechar esa ventaja mientras dura para invertir en lo que no se copia con una suscripción: la relación con el cliente, el criterio y la responsabilidad sobre el resultado. De esto último hablo en [qué frena de verdad la sustitución de una profesión](https://emirodgar.es/40-profesiones-en-riesgo-por-la-inteligencia-artificial).
 
 ## La rendición cognitiva
 

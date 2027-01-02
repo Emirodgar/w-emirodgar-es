@@ -7,6 +7,7 @@ lang: es_ES
 sitemap: 1
 feed: 1
 date: 2025-10-15
+date_modified: 2027-01-02
 folder: ia
 permalink: 40-profesiones-en-riesgo-por-la-inteligencia-artificial
 area: [empleo]
@@ -46,10 +47,28 @@ Por ejemplo:
 - Personal sanitario y cuidadores  
 - Obreros de la construcción  
 - Técnicos de mantenimiento  
-- Conductores y transportistas  
 
 La IA puede escribir y analizar mejor que nunca, pero **todavía no tiene manos**. Ni la empatía para atender a una persona mayor, ni la destreza para reparar un motor o colocar un azulejo.
 
+Los conductores y transportistas son un caso aparte. Su trabajo es físico, pero los [vehículos autónomos](https://emirodgar.es/coches-autonomos) apuntan justo a él, así que no los pondría entre los seguros.
+
+
+## Que la IA pueda hacer tu trabajo no significa que te sustituya
+
+Estas listas miden qué tareas puede hacer una máquina. Que la profesión desaparezca depende de más cosas, y por eso dos empleos igual de expuestos pueden acabar de forma muy distinta. Yo me haría cuatro preguntas:
+
+- **¿Dónde está el cuello de botella?** En una oficina suele ser el tiempo de las personas: si la IA lo ahorra, sale más trabajo con la misma plantilla. En un avión es el propio avión. Quitar al piloto no añade vuelos, y obliga a cambiar aeronaves y normativa.
+- **¿Quién responde si sale mal?** Un texto corriente se traduce solo. Una traducción jurada necesita a alguien habilitado que la firme, y lo mismo pasa con un proyecto de arquitectura. La IA puede hacer el borrador, pero no asumir la responsabilidad legal.
+- **¿Compensa económicamente?** Un robot caro compite mal con un trabajo mal pagado. Es una razón poco agradable para conservar un empleo, pero cuenta.
+- **¿El cliente quiere a una persona?** A muchos les da igual que uses IA, siempre que alguien les coja el teléfono cuando hay un problema.
+
+Cuantas más respuestas jueguen a favor de la persona, más tardará el cambio. Tardar no es lo mismo que librarse: las normas se modifican y los robots se abaratan.
+
+## Antes que el empleo puede caer su valor
+
+Creo que miramos demasiado si una profesión desaparece y poco cuánto se pagará por ella. Si una parte de tu trabajo la puede hacer cualquiera con una herramienta, sigues teniendo empleo, pero negocias peor.
+
+Esto también alcanza a los oficios que acabo de llamar seguros. A un fontanero no le hace falta un robot enfrente para notar la IA: basta con que mucha gente expulsada de las oficinas se pase a su sector y los precios bajen. Es una hipótesis, y en contra juega que aprender un oficio lleva años. Pero «seguro» quiere decir difícil de automatizar, no bien pagado para siempre.
 
 ## ¿Qué podemos hacer ante este cambio?
 
